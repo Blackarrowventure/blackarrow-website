@@ -1782,30 +1782,30 @@ STATIC_PAGES = {
     'offers': {
         'en': {
             'title': 'Filament Offers and Bundles in Saudi Arabia | Black Arrow 3D',
-            'desc': 'Save on 3D printer filament in Saudi Arabia: 25 SAR off 10 spools, 75 SAR off 15 spools of any brands, or 5 SAR off every spool with any 3D printer.',
+            'desc': 'Save on 3D printer filament in Saudi Arabia: 10 SAR off 5 spools, 40 SAR off 10, 90 SAR off 15 spools of any brands, or 5 SAR off every spool with a 3D printer.',
             'h1': 'Offers and bundles',
             'crumb': 'Offers',
             'custom': 'offers',
             'body': [],
             'faq': [
-                ('Can I use two offers together?', 'No. If your order has a 3D printer, the Printer Starter Deal (5 SAR off every spool) applies. If it is filament only, the Maker Pack or Pro Pack applies once you reach 10 or 15 spools.'),
+                ('Can I use two offers together?', 'No. If your order has a 3D printer, the Printer Starter Deal (5 SAR off every spool) applies. If it is filament only, the Starter, Maker or Pro Pack applies once you reach 5, 10 or 15 spools.'),
                 ('Do different brands count towards one pack?', 'Yes. Every filament spool in your cart counts, whatever the brand or colour. TPU is the only filament that does not count towards a pack.'),
-                ('Do I still get the bank transfer or cash saving?', 'Yes on Maker and Pro Packs. No on orders with a 3D printer: the Printer Starter Deal replaces it.'),
+                ('Do I still get the bank transfer or cash saving?', 'Yes on Starter, Maker and Pro Packs. No on orders with a 3D printer: the Printer Starter Deal replaces it.'),
                 ('Can I pay with Tabby or Tamara?', 'Yes. The saving is taken off the spool prices before you pay, whichever way you pay.'),
                 ('What if a colour is out of stock?', 'Packs are built from the colours in stock. Pick another colour, or message us on WhatsApp and we will tell you when it is back.'),
             ],
         },
         'ar': {
             'title': 'عروض وباقات الفلمنت في السعودية | Black Arrow 3D',
-            'desc': 'وفّر على فلمنت الطباعة ثلاثية الأبعاد في السعودية: 25 ريالًا على 10 بكرات، و75 ريالًا على 15 بكرة من أي علامة، أو 5 ريالات على كل بكرة مع أي طابعة.',
+            'desc': 'وفّر على فلمنت الطباعة ثلاثية الأبعاد في السعودية: 10 ريالات على 5 بكرات، و40 ريالًا على 10، و90 ريالًا على 15 بكرة من أي علامة، أو 5 ريالات على كل بكرة مع طابعة.',
             'h1': 'العروض والباقات',
             'crumb': 'العروض',
             'custom': 'offers',
             'body': [],
             'faq': [
-                ('هل يمكنني استخدام عرضين معًا؟', 'لا. إذا كان طلبك يحتوي على طابعة ثلاثية الأبعاد فيُطبَّق عرض بداية الطابعة (5 ريالات على كل بكرة). وإذا كان فلمنت فقط فتُطبَّق باقة الصانع أو باقة المحترفين عند وصولك إلى 10 أو 15 بكرة.'),
+                ('هل يمكنني استخدام عرضين معًا؟', 'لا. إذا كان طلبك يحتوي على طابعة ثلاثية الأبعاد فيُطبَّق عرض بداية الطابعة (5 ريالات على كل بكرة). وإذا كان فلمنت فقط فتُطبَّق باقة البداية أو الصانع أو المحترفين عند وصولك إلى 5 أو 10 أو 15 بكرة.'),
                 ('هل تُحسب العلامات المختلفة في باقة واحدة؟', 'نعم. كل بكرة فلمنت في سلتك تُحسب مهما كانت العلامة أو اللون. فلمنت TPU وحده لا يُحسب في الباقات.'),
-                ('هل أحصل على خصم التحويل البنكي أو الدفع النقدي؟', 'نعم مع باقة الصانع وباقة المحترفين. ولا مع الطلبات التي تحتوي على طابعة، لأن عرض بداية الطابعة يحل محله.'),
+                ('هل أحصل على خصم التحويل البنكي أو الدفع النقدي؟', 'نعم مع باقات البداية والصانع والمحترفين. ولا مع الطلبات التي تحتوي على طابعة، لأن عرض بداية الطابعة يحل محله.'),
                 ('هل يمكنني الدفع بتابي أو تمارا؟', 'نعم. يُخصم التوفير من أسعار البكرات قبل الدفع، أيًّا كانت طريقة الدفع.'),
                 ('ماذا لو كان اللون غير متوفر؟', 'تُكوَّن الباقات من الألوان المتوفرة. اختر لونًا آخر، أو راسلنا عبر واتساب وسنخبرك عند توفره.'),
             ],
@@ -2255,11 +2255,12 @@ def offers_main_html(lang):
         tpu = g_['kind'] == 'tpu'
         trs.append('<tr><td><div class="b3d-of__brand">' + _offer_logo(g_['brand'], lang) + '<span>' + esc(names) + '</span></div></td>'
                    + '<td>' + _offer_range(pr) + '</td>'
-                   + '<td>' + (na if tpu else _offer_range(pr, 2.5)) + '</td>'
-                   + '<td>' + (na if tpu else '<strong>' + _offer_range(pr, 5) + '</strong>') + '</td>'
+                   + '<td>' + (na if tpu else _offer_range(pr, 2)) + '</td>'
+                   + '<td>' + (na if tpu else _offer_range(pr, 4)) + '</td>'
+                   + '<td>' + (na if tpu else '<strong>' + _offer_range(pr, 6) + '</strong>') + '</td>'
                    + '<td class="b3d-of__printer"><strong>' + _offer_range(pr, 5) + '</strong></td></tr>')
-    th = (['الفلمنت', 'السعر العادي', 'باقة الصانع (10+)', 'باقة المحترفين (15+)', 'مع طابعة'] if ar
-          else ['Filament', 'Normal', 'Maker Pack (10+)', 'Pro Pack (15+)', 'With a printer'])
+    th = (['الفلمنت', 'السعر العادي', 'باقة البداية (5+)', 'باقة الصانع (10+)', 'باقة المحترفين (15+)', 'مع طابعة'] if ar
+          else ['Filament', 'Normal', 'Starter Pack (5+)', 'Maker Pack (10+)', 'Pro Pack (15+)', 'With a printer'])
     table = ('<div class="b3d-table-wrap b3d-of__table"><table><thead><tr>' + ''.join('<th>' + esc(h) + '</th>' for h in th)
              + '</tr></thead><tbody>' + ''.join(trs) + '</tbody></table></div>')
 
@@ -2287,7 +2288,7 @@ def offers_main_html(lang):
     printers = '/3d/ar/shop/3d-printers/' if ar else '/3d/shop/3d-printers/'
     faq = STATIC_PAGES['offers'][lang]['faq']
     if ar:
-        hero = ('<p class="b3d-of__eyebrow">العروض والباقات</p><h1>خزّن الفلمنت ووفّر 75 ريالًا على 15 بكرة</h1>'
+        hero = ('<p class="b3d-of__eyebrow">العروض والباقات</p><h1>خزّن الفلمنت ووفّر 90 ريالًا على 15 بكرة</h1>'
                 '<p class="b3d-of__lead">طريقتان للتوفير في Black Arrow 3D. سلتك تطبّق التوفير تلقائيًا دون كود، ويعمل مع البطاقة وApple Pay وتابي وتمارا والتحويل البنكي والدفع نقدًا عند الاستلام.</p>')
         printer_card = ('<article class="b3d-of__card"><p class="b3d-of__label">عرض بداية الطابعة</p>'
                         '<p class="b3d-of__big">5 ريالات <span>خصم على كل بكرة</span></p>'
@@ -2296,9 +2297,10 @@ def offers_main_html(lang):
                         '<p class="b3d-of__small">لا يُضاف خصم التحويل البنكي أو الدفع النقدي (حوالي 1%) على طلبات الطابعات.</p>'
                         '<a class="btn btn-primary" href="' + printers + '">تسوّق الطابعات</a></article>')
         packs_card = ('<article class="b3d-of__card"><p class="b3d-of__label">باقات الفلمنت · اخلط أي علامات</p><div class="b3d-of__packs">'
-                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">باقة الصانع</p><p class="b3d-of__pack-n">10 بكرات</p><p class="b3d-of__pack-save">وفّر 25 ريالًا</p><p class="b3d-of__pack-n">2.5 ريال على كل بكرة</p></div>'
-                      '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">الأفضل قيمة</span><p class="b3d-of__pack-name">باقة المحترفين</p><p class="b3d-of__pack-n">15 بكرة</p><p class="b3d-of__pack-save">وفّر 75 ريالًا</p><p class="b3d-of__pack-n">5 ريالات على كل بكرة</p></div></div>'
-                      '<p>اخلط أي علامات وألوان: كل بكرة فلمنت في سلتك تُحسب، وما زاد على 15 بكرة يبقى بخصم 5 ريالات للبكرة. مثال: 15 بكرة KINGROON PLA <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 5) * 15) + ' ريال</strong>.</p>'
+                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">باقة البداية</p><p class="b3d-of__pack-n">5 بكرات</p><p class="b3d-of__pack-save">وفّر 10 ريالات</p><p class="b3d-of__pack-n">2 ريال على كل بكرة</p></div>'
+                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">باقة الصانع</p><p class="b3d-of__pack-n">10 بكرات</p><p class="b3d-of__pack-save">وفّر 40 ريالًا</p><p class="b3d-of__pack-n">4 ريالات على كل بكرة</p></div>'
+                      '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">الأفضل قيمة</span><p class="b3d-of__pack-name">باقة المحترفين</p><p class="b3d-of__pack-n">15 بكرة</p><p class="b3d-of__pack-save">وفّر 90 ريالًا</p><p class="b3d-of__pack-n">6 ريالات على كل بكرة</p></div></div>'
+                      '<p>اخلط أي علامات وألوان: كل بكرة فلمنت في سلتك تُحسب، وما زاد على 15 بكرة يبقى بخصم 6 ريالات للبكرة. مثال: 15 بكرة KINGROON PLA <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 6) * 15) + ' ريال</strong>.</p>'
                       '<p class="b3d-of__small">فلمنت TPU لا يُحسب في الباقات. الألوان حسب التوفر.</p>'
                       '<a class="btn btn-primary" href="#build-pack" data-b3d-pack-open>كوّن باقتك</a></article>')
         how = ('<h2>كيف يعمل</h2><ol class="b3d-of__steps">'
@@ -2309,7 +2311,7 @@ def offers_main_html(lang):
         build_h = '<h2 id="build">كوّن باقتك</h2>'
         faq_h = 'الأسئلة والشروط'
     else:
-        hero = ('<p class="b3d-of__eyebrow">Offers &amp; bundles</p><h1>Stock up on filament. Save 75 SAR on 15 spools.</h1>'
+        hero = ('<p class="b3d-of__eyebrow">Offers &amp; bundles</p><h1>Stock up on filament. Save 90 SAR on 15 spools.</h1>'
                 '<p class="b3d-of__lead">Two ways to save at Black Arrow 3D. Your cart applies the saving by itself, with no code to type, and it works with card, Apple Pay, Tabby, Tamara, bank transfer and cash at pickup.</p>')
         printer_card = ('<article class="b3d-of__card"><p class="b3d-of__label">Printer Starter Deal</p>'
                         '<p class="b3d-of__big">−5 SAR <span>on every spool</span></p>'
@@ -2318,9 +2320,10 @@ def offers_main_html(lang):
                         '<p class="b3d-of__small">The bank transfer / cash saving (about 1%) is not added on printer orders.</p>'
                         '<a class="btn btn-primary" href="' + printers + '">Shop 3D printers</a></article>')
         packs_card = ('<article class="b3d-of__card"><p class="b3d-of__label">Filament packs · mix any brands</p><div class="b3d-of__packs">'
-                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">Maker Pack</p><p class="b3d-of__pack-n">10 spools</p><p class="b3d-of__pack-save">Save 25 SAR</p><p class="b3d-of__pack-n">2.5 SAR off every spool</p></div>'
-                      '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">Best value</span><p class="b3d-of__pack-name">Pro Pack</p><p class="b3d-of__pack-n">15 spools</p><p class="b3d-of__pack-save">Save 75 SAR</p><p class="b3d-of__pack-n">5 SAR off every spool</p></div></div>'
-                      '<p>Mix any brands and colours: every filament spool in your cart counts, and more than 15 keeps saving 5 SAR a spool. Example: 15 KINGROON PLA, <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 5) * 15) + ' SAR</strong>.</p>'
+                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">Starter Pack</p><p class="b3d-of__pack-n">5 spools</p><p class="b3d-of__pack-save">Save 10 SAR</p><p class="b3d-of__pack-n">2 SAR off every spool</p></div>'
+                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">Maker Pack</p><p class="b3d-of__pack-n">10 spools</p><p class="b3d-of__pack-save">Save 40 SAR</p><p class="b3d-of__pack-n">4 SAR off every spool</p></div>'
+                      '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">Best value</span><p class="b3d-of__pack-name">Pro Pack</p><p class="b3d-of__pack-n">15 spools</p><p class="b3d-of__pack-save">Save 90 SAR</p><p class="b3d-of__pack-n">6 SAR off every spool</p></div></div>'
+                      '<p>Mix any brands and colours: every filament spool in your cart counts, and more than 15 keeps saving 6 SAR a spool. Example: 15 KINGROON PLA, <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 6) * 15) + ' SAR</strong>.</p>'
                       '<p class="b3d-of__small">TPU is not counted in packs. Colours depend on stock.</p>'
                       '<a class="btn btn-primary" href="#build-pack" data-b3d-pack-open>Build your pack</a></article>')
         how = ('<h2>How it works</h2><ol class="b3d-of__steps">'

@@ -2164,9 +2164,9 @@
 
   // ---- Offers (29 Nov 2026; page /3d/offers/). Same rules as api/_lib/pricing.js (OFFERS, offerFor):
   //   Printer Starter Deal: any 3D printer in the cart -> every filament spool 5 SAR off (TPU too).
-  //   Maker Pack: 10+ filament spools of any brands, no printer -> 2.5 SAR off each; Pro Pack: 15+ -> 5 SAR off each.
+  //   Packs (no printer, any brands): Starter 5+ spools -> 2 SAR off each, Maker 10+ -> 4, Pro 15+ -> 6 (30 Nov 2026).
   //   TPU is not counted in packs. Never combined. The offer price replaces the spool's unit price.
-  var OFFERS = { printerOff: 5, makerMin: 10, makerOff: 2.5, proMin: 15, proOff: 5 };
+  var OFFERS = { printerOff: 5, starterMin: 5, starterOff: 2, makerMin: 10, makerOff: 4, proMin: 15, proOff: 6 };
   var lastOffer = null;
   function isTpuProduct(p) { return /(^|-)tpu(-|$)/i.test(p.id || '') || /\bTPU\b/.test(p.name || ''); }
   function cartOffer(cart, byId) {
@@ -2182,6 +2182,7 @@
     if (hasPrinter) { o.kind = 'printer'; o.off = OFFERS.printerOff; }
     else if (packSpools >= OFFERS.proMin) { o.kind = 'pro'; o.off = OFFERS.proOff; }
     else if (packSpools >= OFFERS.makerMin) { o.kind = 'maker'; o.off = OFFERS.makerOff; }
+    else if (packSpools >= OFFERS.starterMin) { o.kind = 'starter'; o.off = OFFERS.starterOff; }
     return o;
   }
   function offerOffFor(offer, p, unit) {
@@ -2193,6 +2194,7 @@
     var ar = isAr();
     if (kind === 'printer') return ar ? 'عرض بداية الطابعة' : 'Printer Starter Deal';
     if (kind === 'pro') return ar ? 'باقة المحترفين' : 'Pro Pack';
+    if (kind === 'starter') return ar ? 'باقة البداية' : 'Starter Pack';
     return ar ? 'باقة الصانع' : 'Maker Pack';
   }
   function offersUrl() { return isArPage() ? '/3d/ar/offers/' : '/3d/offers/'; }
@@ -2219,18 +2221,23 @@
         : '<strong>Add filament now:</strong> every spool is 5 SAR off with your printer.';
     } else if (offer.kind === 'pro') {
       pct = 100;
-      msg = ar ? '<strong>تم تفعيل باقة المحترفين:</strong> وفّرت ' + sarNum(offer.saved) + ' ريال (5 ريالات على كل بكرة).'
-        : '<strong>Pro Pack unlocked:</strong> you save ' + sarNum(offer.saved) + ' SAR (5 SAR off every spool).';
+      msg = ar ? '<strong>تم تفعيل باقة المحترفين:</strong> وفّرت ' + sarNum(offer.saved) + ' ريال (' + sarNum(OFFERS.proOff) + ' ريالات على كل بكرة).'
+        : '<strong>Pro Pack unlocked:</strong> you save ' + sarNum(offer.saved) + ' SAR (' + sarNum(OFFERS.proOff) + ' SAR off every spool).';
     } else if (offer.kind === 'maker') {
       var need = OFFERS.proMin - offer.packSpools;
       pct = offer.packSpools / OFFERS.proMin * 100;
       msg = ar ? '<strong>تم تفعيل باقة الصانع:</strong> وفّرت ' + sarNum(offer.saved) + ' ريال. أضف ' + need + ' بكرات أخرى لباقة المحترفين ووفّر ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' ريالًا بدلًا من ذلك.'
         : '<strong>Maker Pack unlocked:</strong> you save ' + sarNum(offer.saved) + ' SAR. Add ' + need + ' more spool' + (need === 1 ? '' : 's') + ' for the Pro Pack and save ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' SAR instead.';
-    } else if (offer.packSpools > 0) {
-      var needM = OFFERS.makerMin - offer.packSpools;
+    } else if (offer.kind === 'starter') {
+      var needS = OFFERS.makerMin - offer.packSpools;
       pct = offer.packSpools / OFFERS.makerMin * 100;
-      msg = ar ? 'أضف <strong>' + needM + '</strong> بكرات أخرى من أي علامة لباقة الصانع ووفّر ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + ' ريالًا.'
-        : 'Add <strong>' + needM + ' more spool' + (needM === 1 ? '' : 's') + '</strong> of any brand for the Maker Pack and save ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + ' SAR.';
+      msg = ar ? '<strong>تم تفعيل باقة البداية:</strong> وفّرت ' + sarNum(offer.saved) + ' ريال. أضف ' + needS + ' بكرات أخرى لباقة الصانع ووفّر ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + ' ريالًا بدلًا من ذلك.'
+        : '<strong>Starter Pack unlocked:</strong> you save ' + sarNum(offer.saved) + ' SAR. Add ' + needS + ' more spool' + (needS === 1 ? '' : 's') + ' for the Maker Pack and save ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + ' SAR instead.';
+    } else if (offer.packSpools > 0) {
+      var needM = OFFERS.starterMin - offer.packSpools;
+      pct = offer.packSpools / OFFERS.starterMin * 100;
+      msg = ar ? 'أضف <strong>' + needM + '</strong> بكرات أخرى من أي علامة لباقة البداية ووفّر ' + sarNum(OFFERS.starterMin * OFFERS.starterOff) + ' ريالات.'
+        : 'Add <strong>' + needM + ' more spool' + (needM === 1 ? '' : 's') + '</strong> of any brand for the Starter Pack and save ' + sarNum(OFFERS.starterMin * OFFERS.starterOff) + ' SAR.';
     }
     bar.hidden = !msg;
     if (!msg) return;
@@ -2244,7 +2251,8 @@
     var each = function (n) { return '<strong>' + sarNum(Math.max(0, price - n)) + ' ' + (ar ? 'ريال' : 'SAR') + '</strong>'; };
     var rows = [];
     if (!tpu) {
-      rows.push(ar ? '<strong>باقة الصانع</strong>، 10 بكرات من أي علامة: ' + each(OFFERS.makerOff) + ' للبكرة' : '<strong>Maker Pack</strong>, 10 spools of any brands: ' + each(OFFERS.makerOff) + ' each');
+      rows.push(ar ? '<strong>باقة البداية</strong>، 5 بكرات من أي علامة: ' + each(OFFERS.starterOff) + ' للبكرة' : '<strong>Starter Pack</strong>, 5 spools of any brands: ' + each(OFFERS.starterOff) + ' each');
+      rows.push(ar ? '<strong>باقة الصانع</strong>، 10 بكرات: ' + each(OFFERS.makerOff) + ' للبكرة' : '<strong>Maker Pack</strong>, 10 spools: ' + each(OFFERS.makerOff) + ' each');
       rows.push(ar ? '<strong>باقة المحترفين</strong>، 15 بكرة: ' + each(OFFERS.proOff) + ' للبكرة' : '<strong>Pro Pack</strong>, 15 spools: ' + each(OFFERS.proOff) + ' each');
     }
     rows.push(ar ? '<strong>عرض بداية الطابعة</strong>: ' + each(OFFERS.printerOff) + ' للبكرة مع أي طابعة ثلاثية الأبعاد' : '<strong>Printer Starter Deal</strong>: ' + each(OFFERS.printerOff) + ' each with any 3D printer');
@@ -3657,7 +3665,7 @@
       lastFreeShipping = hasPrinter || artworkSubtotal >= FREE_SHIP_ARTWORK_MIN || subtotal >= FREE_SHIP_PRINTER_MIN || memberFreeDelivery();
       updateFreeShippingUi(artworkSubtotal, subtotal);
       lastOrderSummaryText = groupedSummary(summaryLines, function (p) { return L(p, 'name'); })
-        + (offer.kind && offer.saved ? '\nOffer: ' + ({ printer: 'Printer Starter Deal', pro: 'Pro Pack', maker: 'Maker Pack' })[offer.kind] + ' (' + (offer.kind === 'printer' ? offer.spools : offer.packSpools) + ' filament spools), saved ' + sarNum(offer.saved) + ' SAR, already in the prices above' : '')
+        + (offer.kind && offer.saved ? '\nOffer: ' + ({ printer: 'Printer Starter Deal', pro: 'Pro Pack', maker: 'Maker Pack', starter: 'Starter Pack' })[offer.kind] + ' (' + (offer.kind === 'printer' ? offer.spools : offer.packSpools) + ' filament spools), saved ' + sarNum(offer.saved) + ' SAR, already in the prices above' : '')
         + '\nTotal: ' + subtotal.toLocaleString('en-US') + ' SAR';
       if (summaryEl._recheckCoupon) summaryEl._recheckCoupon(); else updateOrderTotals();
 
@@ -5028,14 +5036,15 @@
   function initPackBuilder(openers) {
     var ar = isAr(), S = ar ? 'ريال' : 'SAR';
     var PACKS = {
-      maker: { n: OFFERS.makerMin, off: OFFERS.makerOff, name: ar ? 'باقة الصانع' : 'Maker Pack' },
+      starter: { n: OFFERS.starterMin, off: OFFERS.starterOff, name: ar ? 'باقة البداية' : 'Starter Pack', next: 'maker' },
+      maker: { n: OFFERS.makerMin, off: OFFERS.makerOff, name: ar ? 'باقة الصانع' : 'Maker Pack', next: 'pro' },
       pro: { n: OFFERS.proMin, off: OFFERS.proOff, name: ar ? 'باقة المحترفين' : 'Pro Pack' }
     };
     var state = { pack: null, qty: {}, brand: 'all' }, items = null, dlg = null, lastFocus = null;
     var BRAND_ORDER = ['KINGROON', 'eSUN', 'SUNLU', 'Bambu Lab', 'Generic'];
 
     function count() { var n = 0; for (var k in state.qty) n += state.qty[k]; return n; }
-    function packFor(n) { return n >= OFFERS.proMin ? 'pro' : (n >= OFFERS.makerMin ? 'maker' : null); }
+    function packFor(n) { return n >= OFFERS.proMin ? 'pro' : (n >= OFFERS.makerMin ? 'maker' : (n >= OFFERS.starterMin ? 'starter' : null)); }
     function room(it) {
       var max = maxQtyOf(it.id);
       if (max == null) return Infinity;
@@ -5090,7 +5099,7 @@
       }
       return head(ar ? 'أي باقة تريد؟' : 'Which pack do you want?')
         + '<p class="b3d-pk__lead">' + (ar ? 'اخلط أي علامات وألوان. ستختار البكرات في الخطوة التالية.' : 'Mix any brands and colours. You pick the spools in the next step.') + '</p>'
-        + '<div class="b3d-pk__choices">' + card('maker') + card('pro') + '</div>'
+        + '<div class="b3d-pk__choices">' + card('starter') + card('maker') + card('pro') + '</div>'
         + '<p class="b3d-pk__fine">' + (ar ? 'فلمنت TPU غير مشمول في الباقات.' : 'TPU is not included in packs.') + '</p>';
     }
     function statusHtml() {
@@ -5106,12 +5115,14 @@
     }
     function upgradeHtml() {
       var n = count();
-      if (state.pack !== 'maker' || n < OFFERS.makerMin || n >= OFFERS.proMin) return '';
-      var need = OFFERS.proMin - n;
+      // Pack full and a bigger pack exists: offer the next one (Starter -> Maker -> Pro).
+      var cur = PACKS[state.pack], nx = cur.next && PACKS[cur.next];
+      if (!nx || n < cur.n || n >= nx.n) return '';
+      var need = nx.n - n;
       return '<div class="b3d-pk__up"><p>' + (ar
-        ? '<strong>اكتملت باقة الصانع!</strong> أضف ' + need + ' بكرات أخرى للترقية إلى باقة المحترفين ووفّر ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' ريالًا بدلًا من ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + '.'
-        : '<strong>Maker Pack complete!</strong> Add ' + need + ' more spool' + (need === 1 ? '' : 's') + ' to upgrade to the Pro Pack and save ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' SAR instead of ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + '.')
-        + '</p><button type="button" class="b3d-pk__upbtn" data-pk="upgrade">' + (ar ? 'ترقية إلى باقة المحترفين' : 'Upgrade to Pro Pack') + '</button></div>';
+        ? '<strong>اكتملت ' + cur.name + '!</strong> أضف ' + need + ' بكرات أخرى للترقية إلى ' + nx.name + ' ووفّر ' + sarNum(nx.n * nx.off) + ' ريالًا بدلًا من ' + sarNum(cur.n * cur.off) + '.'
+        : '<strong>' + cur.name + ' complete!</strong> Add ' + need + ' more spool' + (need === 1 ? '' : 's') + ' to upgrade to the ' + nx.name + ' and save ' + sarNum(nx.n * nx.off) + ' SAR instead of ' + sarNum(cur.n * cur.off) + '.')
+        + '</p><button type="button" class="b3d-pk__upbtn" data-pk="upgrade">' + (ar ? 'ترقية إلى ' + nx.name : 'Upgrade to ' + nx.name) + '</button></div>';
     }
     function totals() {
       var n = count(), k = packFor(n), off = k ? PACKS[k].off : 0, full = 0;
@@ -5192,7 +5203,7 @@
       if (a === 'close') return close();
       if (a === 'pick') { state.pack = t.getAttribute('data-pack'); return render(); }
       if (a === 'back') { state.pack = null; return render(); }
-      if (a === 'upgrade') { state.pack = 'pro'; return refresh(); }
+      if (a === 'upgrade') { state.pack = PACKS[state.pack].next || state.pack; return refresh(); }
       if (a === 'brand') { state.brand = t.getAttribute('data-brand'); return render(); }
       if (a === 'plus' || a === 'minus') {
         var it = items.filter(function (x) { return x.id === id; })[0];

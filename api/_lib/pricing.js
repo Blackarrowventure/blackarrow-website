@@ -12,10 +12,10 @@ const FREE_SHIP_ORDER_MIN = 500;
 // Offers (29 Nov 2026, Afzal; shown on /3d/offers/). Applied by lowering each qualifying spool's unit
 // price, so every payment route, the emails and the CRM invoice carry the offer price. Never combined:
 //   Printer Starter Deal: an order with any 3D printer -> every filament spool 5 SAR off (TPU too).
-//   Filament packs (no printer): 10+ filament spools of any brands -> 2.5 SAR off each (Maker Pack),
-//   15+ -> 5 SAR off each (Pro Pack). TPU is not counted and gets no pack price.
+//   Filament packs (no printer, any brands): 5+ spools -> 2 SAR off each (Starter Pack), 10+ -> 4 SAR off
+//   each (Maker Pack), 15+ -> 6 SAR off each (Pro Pack); amounts changed 30 Nov 2026. TPU is not counted and gets no pack price.
 // The cart page (3d-store.js cartOffer) works out the same.
-const OFFERS = { printerOffCents: 500, makerMin: 10, makerOffCents: 250, proMin: 15, proOffCents: 500 };
+const OFFERS = { printerOffCents: 500, starterMin: 5, starterOffCents: 200, makerMin: 10, makerOffCents: 400, proMin: 15, proOffCents: 600 };
 function isTpu(product) {
   return /(^|-)tpu(-|$)/i.test(product.id || '') || /\bTPU\b/.test(product.name || '');
 }
@@ -29,6 +29,7 @@ function offerFor(lines) {
   const spools = filament.filter((l) => !l.tpu).reduce((a, l) => a + l.qty, 0);
   if (spools >= OFFERS.proMin) return { kind: 'pro', name: 'Pro Pack', offCents: OFFERS.proOffCents, applies: (l) => !l.tpu, spools };
   if (spools >= OFFERS.makerMin) return { kind: 'maker', name: 'Maker Pack', offCents: OFFERS.makerOffCents, applies: (l) => !l.tpu, spools };
+  if (spools >= OFFERS.starterMin) return { kind: 'starter', name: 'Starter Pack', offCents: OFFERS.starterOffCents, applies: (l) => !l.tpu, spools };
   return null;
 }
 
