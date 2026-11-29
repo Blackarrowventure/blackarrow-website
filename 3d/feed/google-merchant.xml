@@ -113,7 +113,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-04.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-05.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-06.jpg</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>3449.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -3497,7 +3497,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-purple.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -4306,6 +4306,614 @@
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>3D Printing &gt; Filament</g:product_type>
       <g:item_group_id>kingroon-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-black</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Black</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-aqua</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Aqua</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-peak-green</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Peak Green</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-rgb-red</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - RGB Red</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-barbie-pink</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Barbie Pink</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-brown</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Brown</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-white</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - White</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-grey</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Grey</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-gold</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Gold</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-blue</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Blue</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-dark-blue</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Dark Blue</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-green</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Green</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-yellow</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Yellow</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-yellow.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-orange</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Orange</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-orange.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-pink</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Pink</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-pink.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-purple</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Purple</g:title>
+      <g:description>eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-purple.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-petg-basic-filament-blue</g:id>
+      <g:title>eSUN PETG-Basic Filament 1.75 mm (1 kg) - Blue</g:title>
+      <g:description>eSUN PETG-Basic combines PLA's easy printing with PETG's extra strength, flexibility and resistance to heat and impact - a good step up for functional parts, outdoor items and anything that needs more durability than PLA. Prints at 230-250°C on a 65-80°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-petg-basic-filament-red</g:id>
+      <g:title>eSUN PETG-Basic Filament 1.75 mm (1 kg) - Red</g:title>
+      <g:description>eSUN PETG-Basic combines PLA's easy printing with PETG's extra strength, flexibility and resistance to heat and impact - a good step up for functional parts, outdoor items and anything that needs more durability than PLA. Prints at 230-250°C on a 65-80°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-red.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-petg-basic-filament-silver</g:id>
+      <g:title>eSUN PETG-Basic Filament 1.75 mm (1 kg) - Silver</g:title>
+      <g:description>eSUN PETG-Basic combines PLA's easy printing with PETG's extra strength, flexibility and resistance to heat and impact - a good step up for functional parts, outdoor items and anything that needs more durability than PLA. Prints at 230-250°C on a 65-80°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-petg-basic-filament-grey</g:id>
+      <g:title>eSUN PETG-Basic Filament 1.75 mm (1 kg) - Grey</g:title>
+      <g:description>eSUN PETG-Basic combines PLA's easy printing with PETG's extra strength, flexibility and resistance to heat and impact - a good step up for functional parts, outdoor items and anything that needs more durability than PLA. Prints at 230-250°C on a 65-80°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-petg-basic-filament-white</g:id>
+      <g:title>eSUN PETG-Basic Filament 1.75 mm (1 kg) - White</g:title>
+      <g:description>eSUN PETG-Basic combines PLA's easy printing with PETG's extra strength, flexibility and resistance to heat and impact - a good step up for functional parts, outdoor items and anything that needs more durability than PLA. Prints at 230-250°C on a 65-80°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-petg-basic-filament-black</g:id>
+      <g:title>eSUN PETG-Basic Filament 1.75 mm (1 kg) - Black</g:title>
+      <g:description>eSUN PETG-Basic combines PLA's easy printing with PETG's extra strength, flexibility and resistance to heat and impact - a good step up for functional parts, outdoor items and anything that needs more durability than PLA. Prints at 230-250°C on a 65-80°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>60.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-petg-basic-filament</g:item_group_id>
       <g:shipping>
         <g:country>SA</g:country>
         <g:service>Standard</g:service>

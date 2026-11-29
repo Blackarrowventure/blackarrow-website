@@ -40,7 +40,7 @@
   {
    "id": "bambu-lab-a1",
    "variant": "Combo (printer + AMS Lite)",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -197,6 +197,138 @@
    "id": "elegoo-centauri-carbon-2",
    "variant": "",
    "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-petg-basic-filament",
+   "variant": "Black",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-petg-basic-filament",
+   "variant": "Blue",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-petg-basic-filament",
+   "variant": "Grey",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-petg-basic-filament",
+   "variant": "Red",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-petg-basic-filament",
+   "variant": "Silver",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-petg-basic-filament",
+   "variant": "White",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Aqua",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Barbie Pink",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Black",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Blue",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Brown",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Dark Blue",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Gold",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Green",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Grey",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Orange",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Peak Green",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Pink",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Purple",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "RGB Red",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "White",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Yellow",
+   "available": true,
    "preorder": false
   },
   {
@@ -394,7 +526,7 @@
   {
    "id": "kingroon-pla-basic-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
