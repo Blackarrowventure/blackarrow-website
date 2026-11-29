@@ -2300,7 +2300,7 @@ def offers_main_html(lang):
                       '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">الأفضل قيمة</span><p class="b3d-of__pack-name">باقة المحترفين</p><p class="b3d-of__pack-n">15 بكرة</p><p class="b3d-of__pack-save">وفّر 75 ريالًا</p><p class="b3d-of__pack-n">5 ريالات على كل بكرة</p></div></div>'
                       '<p>اخلط أي علامات وألوان: كل بكرة فلمنت في سلتك تُحسب، وما زاد على 15 بكرة يبقى بخصم 5 ريالات للبكرة. مثال: 15 بكرة KINGROON PLA <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 5) * 15) + ' ريال</strong>.</p>'
                       '<p class="b3d-of__small">فلمنت TPU لا يُحسب في الباقات. الألوان حسب التوفر.</p>'
-                      '<a class="btn btn-primary" href="#build">كوّن باقتك</a></article>')
+                      '<a class="btn btn-primary" href="#build-pack" data-b3d-pack-open>كوّن باقتك</a></article>')
         how = ('<h2>كيف يعمل</h2><ol class="b3d-of__steps">'
                '<li><strong>أضف الفلمنت</strong><span>اختر أي علامات وألوان، وأضف طابعة أيضًا إن كنت ستشتري واحدة.</span></li>'
                '<li><strong>السلة توفّر لك</strong><span>تعدّ بكراتك وتعرض التوفير، وكم بكرة تحتاج للباقة التالية.</span></li>'
@@ -2322,7 +2322,7 @@ def offers_main_html(lang):
                       '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">Best value</span><p class="b3d-of__pack-name">Pro Pack</p><p class="b3d-of__pack-n">15 spools</p><p class="b3d-of__pack-save">Save 75 SAR</p><p class="b3d-of__pack-n">5 SAR off every spool</p></div></div>'
                       '<p>Mix any brands and colours: every filament spool in your cart counts, and more than 15 keeps saving 5 SAR a spool. Example: 15 KINGROON PLA, <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 5) * 15) + ' SAR</strong>.</p>'
                       '<p class="b3d-of__small">TPU is not counted in packs. Colours depend on stock.</p>'
-                      '<a class="btn btn-primary" href="#build">Build your pack</a></article>')
+                      '<a class="btn btn-primary" href="#build-pack" data-b3d-pack-open>Build your pack</a></article>')
         how = ('<h2>How it works</h2><ol class="b3d-of__steps">'
                '<li><strong>Add your filament</strong><span>Pick any brands and colours. Add a printer too if you are buying one.</span></li>'
                '<li><strong>The cart saves for you</strong><span>It counts your spools and shows the saving, and how many more spools unlock the next pack.</span></li>'

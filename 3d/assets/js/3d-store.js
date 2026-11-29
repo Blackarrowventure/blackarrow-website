@@ -4997,6 +4997,224 @@
     return ids;
   }
 
+  // ---- Pack builder (30 Nov 2026): "Build your pack" on /3d/offers/ opens a pop-up. The customer picks
+  // the Maker Pack (10) or Pro Pack (15), then colours of any brands; a counter shows how many are left,
+  // a full Maker Pack offers the upgrade to Pro, and "Add pack to cart" moves the spools to the cart,
+  // where cartOffer() / api/_lib/pricing.js apply the pack price as usual (TPU is left out, as in packs).
+  function packShortName(p) {
+    var n = L(p, 'name') || p.name || '';
+    if (isAr()) return n.replace(/^(فيلامنت|فلمنت)\s+/, '').replace(/\s+بقطر.*$/, '').replace(/\s+1\s*كجم$/, '');
+    return n.replace(/\s*Filament.*$/i, '').replace(/\s*1\.75.*$/, '') || p.brand;
+  }
+  function packItems(list) {
+    var out = [];
+    list.forEach(function (p) {
+      if (p.category !== 'Filament' || p.available === false || isTpuProduct(p) || p.comingSoon) return;
+      var vs = p.variants && p.variants.length ? p.variants : null;
+      (vs || [null]).forEach(function (v, i) {
+        if (v && v.available === false) return;
+        var price = v && v.price != null ? Number(v.price) : Number(p.price);
+        if (!(price > 0)) return;
+        var img = (v && v.image) || '';
+        out.push({
+          id: lineId(p.id, v ? i : null), p: p, brand: p.brand || 'Generic',
+          name: packShortName(p), colour: v ? LVariant(v) : '', swatch: v && v.swatch || '',
+          img: img && imgSize(img) ? smallImg(img, 160) : '', price: price, preorder: !!(v ? v.preorder : p.preorder)
+        });
+      });
+    });
+    return out;
+  }
+  function initPackBuilder(openers) {
+    var ar = isAr(), S = ar ? 'ريال' : 'SAR';
+    var PACKS = {
+      maker: { n: OFFERS.makerMin, off: OFFERS.makerOff, name: ar ? 'باقة الصانع' : 'Maker Pack' },
+      pro: { n: OFFERS.proMin, off: OFFERS.proOff, name: ar ? 'باقة المحترفين' : 'Pro Pack' }
+    };
+    var state = { pack: null, qty: {}, brand: 'all' }, items = null, dlg = null, lastFocus = null;
+    var BRAND_ORDER = ['KINGROON', 'eSUN', 'SUNLU', 'Bambu Lab', 'Generic'];
+
+    function count() { var n = 0; for (var k in state.qty) n += state.qty[k]; return n; }
+    function packFor(n) { return n >= OFFERS.proMin ? 'pro' : (n >= OFFERS.makerMin ? 'maker' : null); }
+    function room(it) {
+      var max = maxQtyOf(it.id);
+      if (max == null) return Infinity;
+      return Math.max(0, max - (getCart()[it.id] || 0));
+    }
+    function close() {
+      if (!dlg) return;
+      dlg.hidden = true;
+      document.documentElement.classList.remove('b3d-pk-open');
+      if (lastFocus) try { lastFocus.focus(); } catch (e) {}
+    }
+    function open(e) {
+      if (e) e.preventDefault();
+      lastFocus = document.activeElement;
+      if (!dlg) {
+        dlg = document.createElement('div');
+        dlg.className = 'b3d-pk';
+        dlg.setAttribute('role', 'dialog');
+        dlg.setAttribute('aria-modal', 'true');
+        dlg.setAttribute('aria-label', ar ? 'كوّن باقتك' : 'Build your pack');
+        document.body.appendChild(dlg);
+        dlg.addEventListener('click', onClick);
+        dlg.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') close(); });
+      }
+      dlg.hidden = false;
+      document.documentElement.classList.add('b3d-pk-open');
+      render();
+      if (!items) {
+        fetchProducts().then(function (list) {
+          items = packItems(list);
+          items.sort(function (a, b) {
+            var ia = BRAND_ORDER.indexOf(a.brand), ib = BRAND_ORDER.indexOf(b.brand);
+            return (ia < 0 ? 50 : ia) - (ib < 0 ? 50 : ib);
+          });
+          render();
+        }).catch(function () { items = []; render(); });
+      }
+    }
+    function head(title, back) {
+      return '<div class="b3d-pk__top">' + (back ? '<button type="button" class="b3d-pk__back" data-pk="back" aria-label="' + (ar ? 'تغيير الباقة' : 'Change pack') + '">' + (ar ? '→' : '←') + '</button>' : '') + '<p class="b3d-pk__title">' + title + '</p><button type="button" class="b3d-pk__x" data-pk="close" aria-label="' + (ar ? 'إغلاق' : 'Close') + '">×</button></div>';
+    }
+    function choiceHtml() {
+      function card(k) {
+        var P = PACKS[k];
+        return '<button type="button" class="b3d-pk__choice' + (k === 'pro' ? ' b3d-pk__choice--pro' : '') + '" data-pk="pick" data-pack="' + k + '">'
+          + (k === 'pro' ? '<span class="b3d-pk__badge">' + (ar ? 'الأفضل قيمة' : 'Best value') + '</span>' : '')
+          + '<span class="b3d-pk__cname">' + P.name + '</span>'
+          + '<span class="b3d-pk__cn">' + P.n + (ar ? ' بكرة' : ' spools') + '</span>'
+          + '<span class="b3d-pk__csave">' + (ar ? 'وفّر ' + sarNum(P.n * P.off) + ' ريال' : 'Save ' + sarNum(P.n * P.off) + ' SAR') + '</span>'
+          + '<span class="b3d-pk__cn">' + (ar ? sarNum(P.off) + ' ريال على كل بكرة' : sarNum(P.off) + ' SAR off every spool') + '</span>'
+          + '<span class="b3d-pk__cgo">' + (ar ? 'اختر الألوان ←' : 'Choose colours →') + '</span></button>';
+      }
+      return head(ar ? 'أي باقة تريد؟' : 'Which pack do you want?')
+        + '<p class="b3d-pk__lead">' + (ar ? 'اخلط أي علامات وألوان. ستختار البكرات في الخطوة التالية.' : 'Mix any brands and colours. You pick the spools in the next step.') + '</p>'
+        + '<div class="b3d-pk__choices">' + card('maker') + card('pro') + '</div>'
+        + '<p class="b3d-pk__fine">' + (ar ? 'فلمنت TPU غير مشمول في الباقات.' : 'TPU is not included in packs.') + '</p>';
+    }
+    function statusHtml() {
+      var P = PACKS[state.pack], n = count(), left = P.n - n, html = '';
+      if (left > 0) {
+        html = ar ? '<strong>' + n + '</strong> مضافة · بقي <strong>' + left + '</strong>'
+          : '<strong>' + n + '</strong> added · <strong>' + left + '</strong> left';
+      } else {
+        html = ar ? '<strong>' + n + '</strong> مضافة · اكتملت ' + PACKS[packFor(n)].name + ' ✓'
+          : '<strong>' + n + '</strong> added · ' + PACKS[packFor(n)].name + ' complete ✓';
+      }
+      return '<p class="b3d-pk__count" role="status">' + html + '</p><div class="b3d-pk__track" aria-hidden="true"><span style="width:' + Math.min(100, Math.round(n / P.n * 100)) + '%"></span></div>';
+    }
+    function upgradeHtml() {
+      var n = count();
+      if (state.pack !== 'maker' || n < OFFERS.makerMin || n >= OFFERS.proMin) return '';
+      var need = OFFERS.proMin - n;
+      return '<div class="b3d-pk__up"><p>' + (ar
+        ? '<strong>اكتملت باقة الصانع!</strong> أضف ' + need + ' بكرات أخرى للترقية إلى باقة المحترفين ووفّر ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' ريالًا بدلًا من ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + '.'
+        : '<strong>Maker Pack complete!</strong> Add ' + need + ' more spool' + (need === 1 ? '' : 's') + ' to upgrade to the Pro Pack and save ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' SAR instead of ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + '.')
+        + '</p><button type="button" class="b3d-pk__upbtn" data-pk="upgrade">' + (ar ? 'ترقية إلى باقة المحترفين' : 'Upgrade to Pro Pack') + '</button></div>';
+    }
+    function totals() {
+      var n = count(), k = packFor(n), off = k ? PACKS[k].off : 0, full = 0;
+      items.forEach(function (it) { var q = state.qty[it.id] || 0; full += q * it.price; });
+      var save = 0;
+      items.forEach(function (it) { var q = state.qty[it.id] || 0; save += q * Math.min(off, it.price); });
+      return { n: n, full: full, save: save, pay: full - save };
+    }
+    function footHtml() {
+      var t = totals(), P = PACKS[state.pack], left = P.n - t.n;
+      var sum = t.n ? '<p class="b3d-pk__sum"><span>' + (ar ? 'المجموع' : 'Total') + '</span> '
+        + (t.save ? '<s>' + sarNum(t.full) + '</s> ' : '') + '<strong>' + sarNum(t.pay) + ' ' + S + '</strong>'
+        + (t.save ? '<em>' + (ar ? 'وفّرت ' + sarNum(t.save) + ' ريال' : 'You save ' + sarNum(t.save) + ' SAR') + '</em>' : '') + '</p>' : '<p class="b3d-pk__sum"></p>';
+      var btn = left > 0
+        ? '<button type="button" class="btn btn-primary b3d-pk__add" disabled>' + (ar ? 'أضف ' + left + ' بكرات أخرى' : 'Add ' + left + ' more spool' + (left === 1 ? '' : 's')) + '</button>'
+        : '<button type="button" class="btn btn-primary b3d-pk__add" data-pk="add">' + (ar ? 'أضف الباقة إلى السلة' : 'Add pack to cart') + '</button>';
+      return sum + btn;
+    }
+    function gridHtml() {
+      var P = PACKS[state.pack], n = count(), k = packFor(Math.max(n, P.n)), off = PACKS[k].off;
+      var list = items.filter(function (it) { return state.brand === 'all' || it.brand === state.brand; });
+      return list.map(function (it) {
+        var q = state.qty[it.id] || 0, r = room(it);
+        var pic = it.img ? '<img src="' + it.img + '" alt="" width="160" height="160" loading="lazy">' : '<span class="b3d-pk__dot" style="background:' + (it.swatch || '#ccc') + '"></span>';
+        var ctl = q
+          ? '<div class="b3d-pk__step"><button type="button" data-pk="minus" data-id="' + it.id + '" aria-label="' + (ar ? 'أنقص' : 'Remove one') + '">−</button><span>' + q + '</span><button type="button" data-pk="plus" data-id="' + it.id + '" aria-label="' + (ar ? 'زد' : 'Add one') + '"' + (q >= r ? ' disabled' : '') + '>+</button></div>'
+          : '<button type="button" class="b3d-pk__addone" data-pk="plus" data-id="' + it.id + '"' + (r < 1 ? ' disabled' : '') + '>' + (r < 1 ? (ar ? 'نفد' : 'Sold out') : (ar ? '+ أضف' : '+ Add')) + '</button>';
+        return '<div class="b3d-pk__item' + (q ? ' is-on' : '') + '">' + pic
+          + (it.swatch ? '<span class="b3d-pk__sw" style="background:' + it.swatch + '"></span>' : '')
+          + '<p class="b3d-pk__iname">' + pdEsc(it.colour || it.name) + '</p><p class="b3d-pk__ibrand">' + pdEsc(it.name) + '</p>'
+          + '<p class="b3d-pk__iprice"><s>' + sarNum(it.price) + '</s> <strong>' + sarNum(it.price - Math.min(off, it.price)) + ' ' + S + '</strong></p>'
+          + (r !== Infinity && r <= 5 && r > 0 ? '<p class="b3d-pk__few">' + (ar ? 'متبقي ' + r : 'Only ' + r + ' left') + '</p>' : '')
+          + ctl + '</div>';
+      }).join('') || '<p>' + (ar ? 'لا توجد ألوان متوفرة.' : 'No colours in stock.') + '</p>';
+    }
+    function chipsHtml() {
+      var brands = [];
+      items.forEach(function (it) { if (brands.indexOf(it.brand) < 0) brands.push(it.brand); });
+      return '<div class="b3d-pk__chips">' + ['all'].concat(brands).map(function (b) {
+        var label = b === 'all' ? (ar ? 'كل العلامات' : 'All brands') : (b === 'Generic' && ar ? 'عام' : b);
+        return '<button type="button" data-pk="brand" data-brand="' + pdEsc(b) + '" aria-pressed="' + (state.brand === b) + '">' + pdEsc(label) + '</button>';
+      }).join('') + '</div>';
+    }
+    function render() {
+      if (!dlg) return;
+      var inner;
+      if (!state.pack) inner = choiceHtml();
+      else if (!items) inner = head(PACKS[state.pack].name) + '<p class="b3d-pk__lead">' + (ar ? 'جارٍ تحميل الألوان…' : 'Loading colours…') + '</p>';
+      else {
+        inner = '<div class="b3d-pk__sticky">' + head(PACKS[state.pack].name + ' <span class="b3d-pk__change" data-pk="back">' + (ar ? 'تغيير' : 'Change') + '</span>', true)
+          + '<div data-pk-status>' + statusHtml() + '</div><div data-pk-up>' + upgradeHtml() + '</div>' + chipsHtml() + '</div>'
+          + '<div class="b3d-pk__grid" data-pk-grid>' + gridHtml() + '</div>'
+          + '<div class="b3d-pk__foot" data-pk-foot>' + footHtml() + '</div>';
+      }
+      var scroll = dlg.querySelector('.b3d-pk__box');
+      var st = scroll ? scroll.scrollTop : 0;
+      dlg.innerHTML = '<div class="b3d-pk__back-drop" data-pk="close"></div><div class="b3d-pk__box' + (state.pack && items ? ' b3d-pk__box--wide' : '') + '">' + inner + '</div>';
+      var box = dlg.querySelector('.b3d-pk__box');
+      box.scrollTop = st;
+      var f = box.querySelector('[data-pk="pick"], [data-pk="plus"], [data-pk="close"]');
+      if (f && !box.contains(document.activeElement)) try { f.focus({ preventScroll: true }); } catch (e) {}
+    }
+    function refresh(focusId, which) {
+      // Light update: keep the scroll position and focus on the button the customer just used.
+      dlg.querySelector('[data-pk-status]').innerHTML = statusHtml();
+      dlg.querySelector('[data-pk-up]').innerHTML = upgradeHtml();
+      dlg.querySelector('[data-pk-grid]').innerHTML = gridHtml();
+      dlg.querySelector('[data-pk-foot]').innerHTML = footHtml();
+      if (focusId) {
+        var b = dlg.querySelector('[data-pk="' + which + '"][data-id="' + focusId + '"]') || dlg.querySelector('[data-pk="plus"][data-id="' + focusId + '"]');
+        if (b && !b.disabled) try { b.focus({ preventScroll: true }); } catch (e) {}
+      }
+    }
+    function onClick(ev) {
+      var t = ev.target.closest('[data-pk]');
+      if (!t || !dlg.contains(t)) return;
+      var a = t.getAttribute('data-pk'), id = t.getAttribute('data-id');
+      if (a === 'close') return close();
+      if (a === 'pick') { state.pack = t.getAttribute('data-pack'); return render(); }
+      if (a === 'back') { state.pack = null; return render(); }
+      if (a === 'upgrade') { state.pack = 'pro'; return refresh(); }
+      if (a === 'brand') { state.brand = t.getAttribute('data-brand'); return render(); }
+      if (a === 'plus' || a === 'minus') {
+        var it = items.filter(function (x) { return x.id === id; })[0];
+        if (!it) return;
+        var q = state.qty[id] || 0;
+        if (a === 'plus' && q < room(it)) q++;
+        if (a === 'minus') q--;
+        if (q > 0) state.qty[id] = q; else delete state.qty[id];
+        return refresh(id, a);
+      }
+      if (a === 'add') {
+        var added = 0;
+        Object.keys(state.qty).forEach(function (k) { added += addToCart(k, state.qty[k]); });
+        if (!added) return;
+        state.qty = {};
+        location.href = '/3d/cart/';
+      }
+    }
+    openers.forEach(function (b) { b.addEventListener('click', open); });
+    if (location.hash === '#build-pack') open();
+  }
+
   function autoInit() {
     updateCartBadges();
     initMotionToggle();
@@ -5116,6 +5334,9 @@
         });
       });
     }
+
+    var packOpeners = document.querySelectorAll('[data-b3d-pack-open]');
+    if (packOpeners.length) initPackBuilder(Array.prototype.slice.call(packOpeners));
 
     var productContainer = document.querySelector('[data-b3d-product]');
     if (productContainer) renderProductDetail(productContainer);
