@@ -123,13 +123,16 @@ module.exports = async (req, res) => {
   const savingBase = order.itemsCents - discountCents;
   let evenPay = Math.round((savingBase - savingBase * 0.01) / 200) * 200;
   if (evenPay >= savingBase) evenPay = Math.ceil(savingBase / 200) * 200 - 200;
-  const savingCents = savingBase <= 0 || evenPay <= 0 ? 0 : savingBase - evenPay;
+  // No bank / cash saving on an order with the Printer Starter Deal (owner's rule, 29 Nov 2026).
+  const printerDeal = !!(order.offer && order.offer.kind === 'printer');
+  const savingCents = printerDeal || savingBase <= 0 || evenPay <= 0 ? 0 : savingBase - evenPay;
   const totalCents = order.itemsCents - discountCents - savingCents + shippingCents;
 
   const details = crmDetails(Object.assign({}, order, { discountCents: discountCents + savingCents, shippingCents, totalCents, feeCents: 0 }));
   const notes = [];
   if (couponCents) notes.push('Coupon ' + couponCode + ': -' + couponCents / 100 + ' SAR');
   if (rewardsCents) notes.push('Loyalty Rewards used: -' + rewardsCents / 100 + ' SAR');
+  if (order.offer) notes.push('Offer: ' + order.offer.name + ' (' + order.offer.spools + ' spools): -' + order.offer.savedCents / 100 + ' SAR, already in the item prices');
   if (savingCents) notes.push((cash ? 'Cash payment saving (about 1%, rounded to an even total): -' : 'Bank transfer saving (about 1%, rounded to an even total): -') + (savingCents / 100) + ' SAR');
   checks.forEach((c) => notes.push('CHECK: ' + c));
   notes.push(cash

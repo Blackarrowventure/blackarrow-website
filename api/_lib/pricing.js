@@ -9,6 +9,29 @@ const MAX_QTY = 10;
 const FREE_SHIP_ARTWORK_MIN = 100;
 const FREE_SHIP_ORDER_MIN = 500;
 
+// Offers (29 Nov 2026, Afzal; shown on /3d/offers/). Applied by lowering each qualifying spool's unit
+// price, so every payment route, the emails and the CRM invoice carry the offer price. Never combined:
+//   Printer Starter Deal: an order with any 3D printer -> every filament spool 5 SAR off (TPU too).
+//   Filament packs (no printer): 10+ filament spools of any brands -> 2.5 SAR off each (Maker Pack),
+//   15+ -> 5 SAR off each (Pro Pack). TPU is not counted and gets no pack price.
+// The cart page (3d-store.js cartOffer) works out the same.
+const OFFERS = { printerOffCents: 500, makerMin: 10, makerOffCents: 250, proMin: 15, proOffCents: 500 };
+function isTpu(product) {
+  return /(^|-)tpu(-|$)/i.test(product.id || '') || /\bTPU\b/.test(product.name || '');
+}
+function offerFor(lines) {
+  const filament = lines.filter((l) => l.category === 'Filament');
+  if (!filament.length) return null;
+  if (lines.some((l) => l.category === '3D Printers')) {
+    return { kind: 'printer', name: 'Printer Starter Deal', offCents: OFFERS.printerOffCents, applies: () => true,
+      spools: filament.reduce((a, l) => a + l.qty, 0) };
+  }
+  const spools = filament.filter((l) => !l.tpu).reduce((a, l) => a + l.qty, 0);
+  if (spools >= OFFERS.proMin) return { kind: 'pro', name: 'Pro Pack', offCents: OFFERS.proOffCents, applies: (l) => !l.tpu, spools };
+  if (spools >= OFFERS.makerMin) return { kind: 'maker', name: 'Maker Pack', offCents: OFFERS.makerOffCents, applies: (l) => !l.tpu, spools };
+  return null;
+}
+
 function unitPrice(product, variantIndex) {
   if (product.variants && product.variants.length) {
     const v = product.variants[variantIndex];
@@ -37,14 +60,27 @@ function priceCart(items, products) {
     const unitCents = Math.round(unit * 100);
     const variant = product.variants && product.variants.length ? product.variants[variantIndex] : null;
     const name = variant && variant.label ? product.name + ' - ' + variant.label : product.name;
-    lines.push({ id: product.id, name, productName: product.name, brand: product.brand || '', category: product.category, variantLabel: variant && variant.label ? variant.label : '', unitCents, qty });
-    itemsCents += unitCents * qty;
+    lines.push({ id: product.id, name, productName: product.name, brand: product.brand || '', category: product.category, variantLabel: variant && variant.label ? variant.label : '', unitCents, qty, tpu: isTpu(product) });
     if (product.category === '3D Artwork') artworkCents += unitCents * qty;
     categories.add(product.category);
   }
+  // Offer price on qualifying filament lines (see OFFERS above), then the items total.
+  const found = offerFor(lines);
+  let offer = null;
+  if (found) {
+    let savedCents = 0;
+    for (const l of lines) {
+      if (l.category !== 'Filament' || !found.applies(l)) continue;
+      const off = Math.min(found.offCents, l.unitCents);
+      l.unitCents -= off;
+      savedCents += off * l.qty;
+    }
+    if (savedCents > 0) offer = { kind: found.kind, name: found.name, spools: found.spools, offCents: found.offCents, savedCents };
+  }
+  for (const l of lines) itemsCents += l.unitCents * l.qty;
   // Free Regular delivery: any order with a 3D printer, 3D artwork from 100 SAR, anything from 500 SAR.
   const freeShipping = categories.has('3D Printers') || artworkCents >= FREE_SHIP_ARTWORK_MIN * 100 || itemsCents >= FREE_SHIP_ORDER_MIN * 100;
-  return { lines, itemsCents, freeShipping, categories };
+  return { lines, itemsCents, freeShipping, categories, offer };
 }
 
 // The first cart line asking for more than is in hand (the CRM's max_qty, see crm-catalog.js),
@@ -191,6 +227,7 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
 
   const sar = (c) => (c / 100).toLocaleString('en-US') + ' SAR';
   const summary = groupedSummary(priced.lines, sar);
+  if (priced.offer) summary.push('Offer: ' + priced.offer.name + ' (' + priced.offer.spools + ' filament spools), saved ' + sar(priced.offer.savedCents) + ', already in the prices above');
   if (discountCents) summary.push('Black Arrow Loyalty Rewards balance used: -' + sar(discountCents));
   if (feeCents) summary.push('Pay-later service fee: ' + sar(feeCents));
   summary.push('Shipping: ' + shippingLabel + ' — ' + (free ? 'Free' : sar(shippingCents)));
@@ -199,4 +236,4 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
   return Object.assign({}, priced, { shippingCents, shippingLabel, feeCents, discountCents, totalCents, summary });
 }
 
-module.exports = { buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN };
+module.exports = { buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN, OFFERS };

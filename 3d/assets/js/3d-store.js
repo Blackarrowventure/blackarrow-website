@@ -2152,12 +2152,104 @@
   // Shown to the customer only as the amount saved. The server (api/bank-order.js) works out the same.
   var BANK_SAVE_RATE = 0.01;
   function bankSaving() {
+    // No bank / cash saving on an order with the Printer Starter Deal (same as api/bank-order.js).
+    if (lastOffer && lastOffer.kind === 'printer') return 0;
     var cents = Math.round((lastSubtotal - couponDiscount() - rewardsDiscount()) * 100);
     if (cents <= 0) return 0;
     var pay = Math.round((cents - cents * BANK_SAVE_RATE) / 200) * 200;
     if (pay >= cents) pay = Math.ceil(cents / 200) * 200 - 200;
     if (pay <= 0) return 0;
     return (cents - pay) / 100;
+  }
+
+  // ---- Offers (29 Nov 2026; page /3d/offers/). Same rules as api/_lib/pricing.js (OFFERS, offerFor):
+  //   Printer Starter Deal: any 3D printer in the cart -> every filament spool 5 SAR off (TPU too).
+  //   Maker Pack: 10+ filament spools of any brands, no printer -> 2.5 SAR off each; Pro Pack: 15+ -> 5 SAR off each.
+  //   TPU is not counted in packs. Never combined. The offer price replaces the spool's unit price.
+  var OFFERS = { printerOff: 5, makerMin: 10, makerOff: 2.5, proMin: 15, proOff: 5 };
+  var lastOffer = null;
+  function isTpuProduct(p) { return /(^|-)tpu(-|$)/i.test(p.id || '') || /\bTPU\b/.test(p.name || ''); }
+  function cartOffer(cart, byId) {
+    var hasPrinter = false, spools = 0, packSpools = 0;
+    Object.keys(cart).forEach(function (id) {
+      var p = byId[parseLineId(id).productId];
+      if (!p) return;
+      if (p.category === '3D Printers') hasPrinter = true;
+      if (p.category === 'Filament') { spools += cart[id]; if (!isTpuProduct(p)) packSpools += cart[id]; }
+    });
+    var o = { kind: null, off: 0, spools: spools, packSpools: packSpools, hasPrinter: hasPrinter, saved: 0 };
+    if (!spools) return o;
+    if (hasPrinter) { o.kind = 'printer'; o.off = OFFERS.printerOff; }
+    else if (packSpools >= OFFERS.proMin) { o.kind = 'pro'; o.off = OFFERS.proOff; }
+    else if (packSpools >= OFFERS.makerMin) { o.kind = 'maker'; o.off = OFFERS.makerOff; }
+    return o;
+  }
+  function offerOffFor(offer, p, unit) {
+    if (!offer || !offer.kind || p.category !== 'Filament') return 0;
+    if (offer.kind !== 'printer' && isTpuProduct(p)) return 0;
+    return Math.min(offer.off, unit);
+  }
+  function offerName(kind) {
+    var ar = isAr();
+    if (kind === 'printer') return ar ? 'عرض بداية الطابعة' : 'Printer Starter Deal';
+    if (kind === 'pro') return ar ? 'باقة المحترفين' : 'Pro Pack';
+    return ar ? 'باقة الصانع' : 'Maker Pack';
+  }
+  function offersUrl() { return isArPage() ? '/3d/ar/offers/' : '/3d/offers/'; }
+  function sarNum(n) { return (Math.round(n * 100) / 100).toLocaleString('en-US'); }
+  // The banner above the cart lines: what the cart saves now, and how many more spools unlock the next pack.
+  function renderOfferBar(listEl, offer) {
+    var bar = document.querySelector('[data-b3d-offer-bar]');
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.className = 'b3d-offer-bar';
+      bar.setAttribute('data-b3d-offer-bar', '');
+      bar.setAttribute('role', 'status');
+      listEl.parentNode.insertBefore(bar, listEl);
+    }
+    var ar = isAr(), msg = '', pct = null, tone = 'amber';
+    var link = ' <a href="' + offersUrl() + '">' + (ar ? 'تفاصيل العروض' : 'See offers') + '</a>';
+    if (offer.kind === 'printer') {
+      tone = 'green';
+      msg = ar ? '<strong>عرض بداية الطابعة:</strong> وفّرت ' + sarNum(offer.saved) + ' ريال على الفلمنت (5 ريالات على كل بكرة).'
+        : '<strong>Printer Starter Deal:</strong> you save ' + sarNum(offer.saved) + ' SAR on filament (5 SAR off every spool).';
+    } else if (offer.hasPrinter) {
+      tone = 'green';
+      msg = ar ? '<strong>أضف الفلمنت الآن:</strong> كل بكرة أرخص بـ5 ريالات مع طابعتك.'
+        : '<strong>Add filament now:</strong> every spool is 5 SAR off with your printer.';
+    } else if (offer.kind === 'pro') {
+      pct = 100;
+      msg = ar ? '<strong>تم تفعيل باقة المحترفين:</strong> وفّرت ' + sarNum(offer.saved) + ' ريال (5 ريالات على كل بكرة).'
+        : '<strong>Pro Pack unlocked:</strong> you save ' + sarNum(offer.saved) + ' SAR (5 SAR off every spool).';
+    } else if (offer.kind === 'maker') {
+      var need = OFFERS.proMin - offer.packSpools;
+      pct = offer.packSpools / OFFERS.proMin * 100;
+      msg = ar ? '<strong>تم تفعيل باقة الصانع:</strong> وفّرت ' + sarNum(offer.saved) + ' ريال. أضف ' + need + ' بكرات أخرى لباقة المحترفين ووفّر ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' ريالًا بدلًا من ذلك.'
+        : '<strong>Maker Pack unlocked:</strong> you save ' + sarNum(offer.saved) + ' SAR. Add ' + need + ' more spool' + (need === 1 ? '' : 's') + ' for the Pro Pack and save ' + sarNum(OFFERS.proMin * OFFERS.proOff) + ' SAR instead.';
+    } else if (offer.packSpools > 0) {
+      var needM = OFFERS.makerMin - offer.packSpools;
+      pct = offer.packSpools / OFFERS.makerMin * 100;
+      msg = ar ? 'أضف <strong>' + needM + '</strong> بكرات أخرى من أي علامة لباقة الصانع ووفّر ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + ' ريالًا.'
+        : 'Add <strong>' + needM + ' more spool' + (needM === 1 ? '' : 's') + '</strong> of any brand for the Maker Pack and save ' + sarNum(OFFERS.makerMin * OFFERS.makerOff) + ' SAR.';
+    }
+    bar.hidden = !msg;
+    if (!msg) return;
+    bar.className = 'b3d-offer-bar b3d-offer-bar--' + tone;
+    bar.innerHTML = '<p>' + msg + link + '</p>' + (pct != null ? '<div class="b3d-offer-bar__track" aria-hidden="true"><span style="width:' + Math.min(100, Math.round(pct)) + '%"></span></div>' : '');
+  }
+  // Product pages, filament only: the offer prices for this spool, under the price.
+  function offerBoxHtml(p, price) {
+    if (!p || p.category !== 'Filament' || !(price > 0)) return '';
+    var ar = isAr(), tpu = isTpuProduct(p);
+    var each = function (n) { return '<strong>' + sarNum(Math.max(0, price - n)) + ' ' + (ar ? 'ريال' : 'SAR') + '</strong>'; };
+    var rows = [];
+    if (!tpu) {
+      rows.push(ar ? '<strong>باقة الصانع</strong>، 10 بكرات من أي علامة: ' + each(OFFERS.makerOff) + ' للبكرة' : '<strong>Maker Pack</strong>, 10 spools of any brands: ' + each(OFFERS.makerOff) + ' each');
+      rows.push(ar ? '<strong>باقة المحترفين</strong>، 15 بكرة: ' + each(OFFERS.proOff) + ' للبكرة' : '<strong>Pro Pack</strong>, 15 spools: ' + each(OFFERS.proOff) + ' each');
+    }
+    rows.push(ar ? '<strong>عرض بداية الطابعة</strong>: ' + each(OFFERS.printerOff) + ' للبكرة مع أي طابعة ثلاثية الأبعاد' : '<strong>Printer Starter Deal</strong>: ' + each(OFFERS.printerOff) + ' each with any 3D printer');
+    return '<div class="b3d-pd-offer"><p class="b3d-pd-offer__title">' + (ar ? 'وفّر مع العروض' : 'Save with offers') + '</p><ul>'
+      + rows.map(function (r) { return '<li>' + r + '</li>'; }).join('') + '</ul><a href="' + offersUrl() + '">' + (ar ? 'كل العروض' : 'See all offers') + ' →</a></div>';
   }
 
   var TAG_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg>';
@@ -3459,6 +3551,7 @@
 
       var byId = {};
       products.forEach(function (p) { byId[p.id] = p; });
+      var offer = cartOffer(cart, byId);
 
       var subtotal = 0;
       var artworkSubtotal = 0;
@@ -3473,7 +3566,11 @@
         var variant = parsed.variantIndex != null && p.variants ? p.variants[parsed.variantIndex] : null;
         var qty = cart[id];
         var unit = variant ? variant.price : ((p.onSale && p.salePrice != null) ? p.salePrice : p.price);
-        var lineTotal = unit * qty;
+        var baseUnit = unit;
+        var off = offerOffFor(offer, p, unit);
+        unit = Math.round((unit - off) * 100) / 100;
+        offer.saved += off * qty;
+        var lineTotal = Math.round(unit * qty * 100) / 100;
         subtotal += lineTotal;
         if (p.category === '3D Artwork') artworkSubtotal += lineTotal;
         lastCashbackLines.push({ kind: cashbackKind(p), amount: lineTotal, qty: qty });
@@ -3499,6 +3596,7 @@
             '<div class="b3d-cart-item__visual">' + visual(p) + '</div>' +
             '<div>' +
               '<div class="b3d-cart-item__name">' + displayName + '</div>' +
+              (off ? '<div class="b3d-cart-item__offer">' + offerName(offer.kind) + ': ' + money(unit, p.currency) + (isAr() ? ' للبكرة' : ' each') + '</div>' : '') +
               '<div class="b3d-cart-item__cat">' + categoryLabel(p.category) + (p.preorder ? ' · <span class="b3d-cart-item__preorder">' + T('js_pre_order') + '</span>' : '') + '</div>' +
               bundleLineHtml +
               '<button class="b3d-cart-item__remove" data-remove-id="' + id + '">' + T('js_remove') + '</button>' +
@@ -3509,11 +3607,15 @@
               '<button data-qty-btn="plus" data-id="' + id + '" aria-label="' + T('js_qty_increase') + '"' + (maxQtyOf(id) != null && qty >= maxQtyOf(id) ? ' disabled' : '') + '>+</button>' +
             '</div>' +
             (maxQtyOf(id) != null && qty >= maxQtyOf(id) ? '<small class="b3d-qty__limit">' + T('js_only_n_in_stock').replace('{n}', maxQtyOf(id)) + '</small>' : '')+ '</div>' +
-            '<div class="b3d-cart-item__price">' + money(lineTotal, p.currency) + '</div>' +
+            '<div class="b3d-cart-item__price">' + (off ? '<s class="b3d-cart-item__was">' + money(baseUnit * qty, p.currency) + '</s>' : '') + money(lineTotal, p.currency) + '</div>' +
           '</div>';
       }).join('');
 
+      subtotal = Math.round(subtotal * 100) / 100;
       summaryEl.querySelector('[data-cart-subtotal]').innerHTML = money(subtotal, 'SAR');
+      offer.saved = Math.round(offer.saved * 100) / 100;
+      lastOffer = offer;
+      renderOfferBar(listEl, offer);
 
       var preorderNotice = document.querySelector('[data-b3d-preorder-notice]');
       if (preorderNotice) preorderNotice.hidden = !hasPreorder;
@@ -3554,7 +3656,9 @@
       var hasPrinter = Object.keys(cart).some(function (id) { var pp = __b3dProductsById[parseLineId(id).productId]; return !!pp && pp.category === '3D Printers'; });
       lastFreeShipping = hasPrinter || artworkSubtotal >= FREE_SHIP_ARTWORK_MIN || subtotal >= FREE_SHIP_PRINTER_MIN || memberFreeDelivery();
       updateFreeShippingUi(artworkSubtotal, subtotal);
-      lastOrderSummaryText = groupedSummary(summaryLines, function (p) { return L(p, 'name'); }) + '\nTotal: ' + subtotal.toLocaleString('en-US') + ' SAR';
+      lastOrderSummaryText = groupedSummary(summaryLines, function (p) { return L(p, 'name'); })
+        + (offer.kind && offer.saved ? '\nOffer: ' + ({ printer: 'Printer Starter Deal', pro: 'Pro Pack', maker: 'Maker Pack' })[offer.kind] + ' (' + (offer.kind === 'printer' ? offer.spools : offer.packSpools) + ' filament spools), saved ' + sarNum(offer.saved) + ' SAR, already in the prices above' : '')
+        + '\nTotal: ' + subtotal.toLocaleString('en-US') + ' SAR';
       if (summaryEl._recheckCoupon) summaryEl._recheckCoupon(); else updateOrderTotals();
 
       listEl.querySelectorAll('[data-remove-id]').forEach(function (btn) {
@@ -3978,6 +4082,7 @@
           '<div class="b3d-pd__price-row"><div class="b3d-pd__price" data-pd-price>' + initialPriceHtml + '</div><span data-pd-save>' + initialSaveHtml + '</span></div>' + vatNoteHtml(p) +
           productCashbackHtml(p, hasVariants ? initV.price : currentPrice(p)) +
           '<div data-pd-bnpl>' + (selectionOut() ? '' : bnplHtml(hasVariants ? initV.price : currentPrice(p), p.currency, p.category, p)) + '</div>' +
+          '<div data-pd-offer>' + offerBoxHtml(p, hasVariants ? initV.price : currentPrice(p)) + '</div>' +
           variantSelectorHtml +
           trustRowHtml(p) +
           '<div data-pd-eta>' + (p.preorder ? preorderEtaHtml(p) : selectionOut() ? '' : etaHtml(p)) + '</div>' +
@@ -4201,6 +4306,8 @@
         if (waBtn && hasVariants) waBtn.href = waHref(p, p.variants[selectedVariant]);
         var bnplWrap = container.querySelector('[data-pd-bnpl]');
         if (bnplWrap) bnplWrap.innerHTML = selectionOut() ? '' : bnplHtml(mainPrice(), p.currency, p.category, p);
+        var offerWrap = container.querySelector('[data-pd-offer]');
+        if (offerWrap) offerWrap.innerHTML = offerBoxHtml(p, mainPrice());
         refreshFbt();
       }
       if (fbtEl) {

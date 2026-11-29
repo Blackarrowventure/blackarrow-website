@@ -13,6 +13,7 @@
   var DICT = {
     en: {
       nav_home: 'Home',
+      nav_offers: 'Offers',
       nav_shop: 'Shop',
       nav_3d_printers: '3D Printers',
       nav_filaments: 'Filaments',
@@ -681,6 +682,7 @@
     },
     ar: {
       nav_home: 'الرئيسية',
+      nav_offers: 'العروض',
       nav_shop: 'المتجر',
       nav_3d_printers: 'طابعات ثلاثية الأبعاد',
       nav_filaments: 'خيوط الطباعة',

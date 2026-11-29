@@ -523,7 +523,7 @@ def localize_ar_hrefs(html, lang):
     html = re.sub(r'href="/3d/blog/([a-z0-9-]+)/"',
                   lambda m: 'href="/3d/ar/blog/' + m.group(1) + '/"'
                   if os.path.isfile(os.path.join(ROOT, '3d', 'ar', 'blog', m.group(1), 'index.html')) else m.group(0), html)
-    for _slug in ('3d-printing-service-saudi-arabia', 'shipping', 'quote'):
+    for _slug in ('3d-printing-service-saudi-arabia', 'shipping', 'quote', 'offers'):
         html = html.replace('href="/3d/' + _slug + '/"', 'href="/3d/ar/' + _slug + '/"')
     html = re.sub(r'href="/3d/product/([a-z0-9-]+)/"', r'href="/3d/ar/product/\1/"', html)
     html = html.replace('href="/3d/shop/"', 'href="/3d/ar/shop/"')
@@ -1777,6 +1777,40 @@ def apply_ar_meta(html, meta):
 WA_QUOTE = 'https://wa.me/966560224715?text=Hello%21%20I%27d%20like%20to%20get%20something%203D%20printed.'
 
 STATIC_PAGES = {
+    # Offers & bundles page (29 Nov 2026, Afzal). The offer rules live in api/_lib/pricing.js (OFFERS) and
+    # 3d-store.js (cartOffer); this page only explains them. Its price table is built from the catalogue.
+    'offers': {
+        'en': {
+            'title': 'Filament Offers and Bundles in Saudi Arabia | Black Arrow 3D',
+            'desc': 'Save on 3D printer filament in Saudi Arabia: 25 SAR off 10 spools, 75 SAR off 15 spools of any brands, or 5 SAR off every spool with any 3D printer.',
+            'h1': 'Offers and bundles',
+            'crumb': 'Offers',
+            'custom': 'offers',
+            'body': [],
+            'faq': [
+                ('Can I use two offers together?', 'No. If your order has a 3D printer, the Printer Starter Deal (5 SAR off every spool) applies. If it is filament only, the Maker Pack or Pro Pack applies once you reach 10 or 15 spools.'),
+                ('Do different brands count towards one pack?', 'Yes. Every filament spool in your cart counts, whatever the brand or colour. TPU is the only filament that does not count towards a pack.'),
+                ('Do I still get the bank transfer or cash saving?', 'Yes on Maker and Pro Packs. No on orders with a 3D printer: the Printer Starter Deal replaces it.'),
+                ('Can I pay with Tabby or Tamara?', 'Yes. The saving is taken off the spool prices before you pay, whichever way you pay.'),
+                ('What if a colour is out of stock?', 'Packs are built from the colours in stock. Pick another colour, or message us on WhatsApp and we will tell you when it is back.'),
+            ],
+        },
+        'ar': {
+            'title': 'عروض وباقات الفلمنت في السعودية | Black Arrow 3D',
+            'desc': 'وفّر على فلمنت الطباعة ثلاثية الأبعاد في السعودية: 25 ريالًا على 10 بكرات، و75 ريالًا على 15 بكرة من أي علامة، أو 5 ريالات على كل بكرة مع أي طابعة.',
+            'h1': 'العروض والباقات',
+            'crumb': 'العروض',
+            'custom': 'offers',
+            'body': [],
+            'faq': [
+                ('هل يمكنني استخدام عرضين معًا؟', 'لا. إذا كان طلبك يحتوي على طابعة ثلاثية الأبعاد فيُطبَّق عرض بداية الطابعة (5 ريالات على كل بكرة). وإذا كان فلمنت فقط فتُطبَّق باقة الصانع أو باقة المحترفين عند وصولك إلى 10 أو 15 بكرة.'),
+                ('هل تُحسب العلامات المختلفة في باقة واحدة؟', 'نعم. كل بكرة فلمنت في سلتك تُحسب مهما كانت العلامة أو اللون. فلمنت TPU وحده لا يُحسب في الباقات.'),
+                ('هل أحصل على خصم التحويل البنكي أو الدفع النقدي؟', 'نعم مع باقة الصانع وباقة المحترفين. ولا مع الطلبات التي تحتوي على طابعة، لأن عرض بداية الطابعة يحل محله.'),
+                ('هل يمكنني الدفع بتابي أو تمارا؟', 'نعم. يُخصم التوفير من أسعار البكرات قبل الدفع، أيًّا كانت طريقة الدفع.'),
+                ('ماذا لو كان اللون غير متوفر؟', 'تُكوَّن الباقات من الألوان المتوفرة. اختر لونًا آخر، أو راسلنا عبر واتساب وسنخبرك عند توفره.'),
+            ],
+        },
+    },
     '3d-printing-service-saudi-arabia': {
         'en': {
             'title': '3D Printing Service in Saudi Arabia | Black Arrow 3D',
@@ -2152,6 +2186,164 @@ def static_page_url(slug, lang):
     return ('/3d/ar' if lang == 'ar' else '/3d') + '/' + slug + '/'
 
 
+# ---- Offers page body (29 Nov 2026) ----
+OFFER_LOGOS = {'KINGROON': 'kingroon.png', 'eSUN': 'esun.png', 'SUNLU': 'sunlu.png', 'Bambu Lab': 'bambu-lab.svg'}
+OFFER_BRAND_ORDER = ['KINGROON', 'eSUN', 'SUNLU', 'Bambu Lab', 'Generic']
+
+
+def _offer_tpu(p):
+    return bool(re.search(r'(^|-)tpu(-|$)', p.get('id', ''), re.I) or re.search(r'\bTPU\b', p.get('name', '')))
+
+
+def _offer_num(x):
+    x = round(x, 2)
+    return ('%g' % x) if x != int(x) else str(int(x))
+
+
+def _offer_range(prices, minus=0.0):
+    lo, hi = min(prices) - minus, max(prices) - minus
+    return _offer_num(lo) if lo == hi else _offer_num(lo) + '–' + _offer_num(hi)
+
+
+def offer_rows():
+    """One table row per brand (Bambu Lab split into spool / refill, TPU on its own): the filament
+    names and every price they come at, from the catalogue."""
+    groups = {}
+    for p in PRODUCTS:
+        if p.get('category') != 'Filament' or p.get('available') is False:
+            continue
+        tpu = _offer_tpu(p)
+        short = re.sub(r'\s*Filament.*$', '', p['name'])
+        if p.get('brand') and short.lower().startswith(p['brand'].lower() + ' '):
+            short = short[len(p['brand']) + 1:]
+        variants = [v for v in (p.get('variants') or []) if v.get('available') is not False] or [{'label': '', 'price': p.get('price')}]
+        for v in variants:
+            refill = 'refill' in (v.get('label') or '').lower()
+            key = (p.get('brand') or 'Generic', 'tpu' if tpu else ('refill' if refill else 'spool'))
+            g_ = groups.setdefault(key, {'brand': key[0], 'kind': key[1], 'names': [], 'prices': []})
+            if short not in g_['names']:
+                g_['names'].append(short)
+            if v.get('price'):
+                g_['prices'].append(float(v['price']))
+    rows = [g_ for g_ in groups.values() if g_['prices']]
+    has_refill = {g_['brand'] for g_ in rows if g_['kind'] == 'refill'}
+    order = lambda g_: (g_['kind'] == 'tpu', OFFER_BRAND_ORDER.index(g_['brand']) if g_['brand'] in OFFER_BRAND_ORDER else 50, g_['kind'] == 'refill')
+    rows.sort(key=order)
+    for g_ in rows:
+        g_['split'] = g_['brand'] in has_refill and g_['kind'] != 'tpu'
+    return rows
+
+
+def _offer_logo(brand, lang, cls='b3d-of__logo'):
+    f = OFFER_LOGOS.get(brand)
+    if f:
+        return '<img class="' + cls + '" src="/3d/assets/images/brands/' + f + '" alt="' + esc(brand) + '" width="110" height="28" loading="lazy">'
+    return '<span class="' + cls + ' b3d-of__logo--text">' + ('عام' if lang == 'ar' and brand == 'Generic' else esc(brand)) + '</span>'
+
+
+def offers_main_html(lang):
+    ar = lang == 'ar'
+    S = 'ريال' if ar else 'SAR'
+    rows = offer_rows()
+    trs = []
+    for g_ in rows:
+        names = ', '.join(g_['names']) if not ar else '، '.join(g_['names'])
+        if g_['split']:
+            names += (' (مع بكرة)' if g_['kind'] == 'spool' else ' (عبوة إعادة تعبئة)') if ar else (' (with spool)' if g_['kind'] == 'spool' else ' (refill)')
+        pr = g_['prices']
+        na = '<span class="b3d-of__na">' + ('غير مشمول' if ar else 'not included') + '</span>'
+        tpu = g_['kind'] == 'tpu'
+        trs.append('<tr><td><div class="b3d-of__brand">' + _offer_logo(g_['brand'], lang) + '<span>' + esc(names) + '</span></div></td>'
+                   + '<td>' + _offer_range(pr) + '</td>'
+                   + '<td>' + (na if tpu else _offer_range(pr, 2.5)) + '</td>'
+                   + '<td>' + (na if tpu else '<strong>' + _offer_range(pr, 5) + '</strong>') + '</td>'
+                   + '<td class="b3d-of__printer"><strong>' + _offer_range(pr, 5) + '</strong></td></tr>')
+    th = (['الفلمنت', 'السعر العادي', 'باقة الصانع (10+)', 'باقة المحترفين (15+)', 'مع طابعة'] if ar
+          else ['Filament', 'Normal', 'Maker Pack (10+)', 'Pro Pack (15+)', 'With a printer'])
+    table = ('<div class="b3d-table-wrap b3d-of__table"><table><thead><tr>' + ''.join('<th>' + esc(h) + '</th>' for h in th)
+             + '</tr></thead><tbody>' + ''.join(trs) + '</tbody></table></div>')
+
+    # "Build your pack" tiles, one per brand with filament in stock.
+    tiles = []
+    for brand in ['KINGROON', 'eSUN', 'SUNLU', 'Bambu Lab']:
+        ps = [p for p in PRODUCTS if p.get('category') == 'Filament' and p.get('brand') == brand and p.get('available') is not False and not _offer_tpu(p)]
+        if not ps:
+            continue
+        prices = [float(v['price']) for p in ps for v in (p.get('variants') or [{'price': p.get('price')}]) if v.get('available') is not False and v.get('price')]
+        if not prices:
+            continue
+        img = (ps[0].get('images') or [''])[0]
+        small = img.replace('.webp', '-500w.webp')
+        if img and os.path.isfile(os.path.join(ROOT, small.lstrip('/'))):
+            img = small
+        href = ('/3d/shop/?brand=' + urllib.parse.quote(brand)) if brand != 'Bambu Lab' else '/3d/product/bambu-lab-pla-basic-filament/'
+        if ar:
+            href = href.replace('/3d/', '/3d/ar/', 1)
+        tiles.append('<a class="b3d-of__tile" href="' + href + '"><img src="' + esc(img) + '" alt="" width="500" height="375" loading="lazy">'
+                     + _offer_logo(brand, lang) + '<span class="b3d-of__from">' + ('من ' + _offer_num(min(prices) - 5) + ' ريال للبكرة' if ar else 'From ' + _offer_num(min(prices) - 5) + ' SAR a spool') + '</span>'
+                     + '<span class="b3d-of__shop">' + ('تسوّق ' + esc(brand) + ' ←' if ar else 'Shop ' + esc(brand) + ' →') + '</span></a>')
+
+    kr = next((float(p['price']) for p in PRODUCTS if p.get('id') == 'kingroon-pla-basic-filament'), 65.0)
+    printers = '/3d/ar/shop/3d-printers/' if ar else '/3d/shop/3d-printers/'
+    faq = STATIC_PAGES['offers'][lang]['faq']
+    if ar:
+        hero = ('<p class="b3d-of__eyebrow">العروض والباقات</p><h1>خزّن الفلمنت ووفّر 75 ريالًا على 15 بكرة</h1>'
+                '<p class="b3d-of__lead">طريقتان للتوفير في Black Arrow 3D. سلتك تطبّق التوفير تلقائيًا دون كود، ويعمل مع البطاقة وApple Pay وتابي وتمارا والتحويل البنكي والدفع نقدًا عند الاستلام.</p>')
+        printer_card = ('<article class="b3d-of__card"><p class="b3d-of__label">عرض بداية الطابعة</p>'
+                        '<p class="b3d-of__big">5 ريالات <span>خصم على كل بكرة</span></p>'
+                        '<p>اشترِ أي طابعة ثلاثية الأبعاد وتصبح كل بكرة فلمنت في الطلب نفسه أرخص بـ5 ريالات. أي علامة وأي لون وأي كمية، وفلمنت TPU مشمول.</p>'
+                        '<p class="b3d-of__example">فلمنت KINGROON PLA <s>' + _offer_num(kr) + '</s> <strong>' + _offer_num(kr - 5) + ' ريال</strong> للبكرة مع طابعتك</p>'
+                        '<p class="b3d-of__small">لا يُضاف خصم التحويل البنكي أو الدفع النقدي (حوالي 1%) على طلبات الطابعات.</p>'
+                        '<a class="btn btn-primary" href="' + printers + '">تسوّق الطابعات</a></article>')
+        packs_card = ('<article class="b3d-of__card"><p class="b3d-of__label">باقات الفلمنت · اخلط أي علامات</p><div class="b3d-of__packs">'
+                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">باقة الصانع</p><p class="b3d-of__pack-n">10 بكرات</p><p class="b3d-of__pack-save">وفّر 25 ريالًا</p><p class="b3d-of__pack-n">2.5 ريال على كل بكرة</p></div>'
+                      '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">الأفضل قيمة</span><p class="b3d-of__pack-name">باقة المحترفين</p><p class="b3d-of__pack-n">15 بكرة</p><p class="b3d-of__pack-save">وفّر 75 ريالًا</p><p class="b3d-of__pack-n">5 ريالات على كل بكرة</p></div></div>'
+                      '<p>اخلط أي علامات وألوان: كل بكرة فلمنت في سلتك تُحسب، وما زاد على 15 بكرة يبقى بخصم 5 ريالات للبكرة. مثال: 15 بكرة KINGROON PLA <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 5) * 15) + ' ريال</strong>.</p>'
+                      '<p class="b3d-of__small">فلمنت TPU لا يُحسب في الباقات. الألوان حسب التوفر.</p>'
+                      '<a class="btn btn-primary" href="#build">كوّن باقتك</a></article>')
+        how = ('<h2>كيف يعمل</h2><ol class="b3d-of__steps">'
+               '<li><strong>أضف الفلمنت</strong><span>اختر أي علامات وألوان، وأضف طابعة أيضًا إن كنت ستشتري واحدة.</span></li>'
+               '<li><strong>السلة توفّر لك</strong><span>تعدّ بكراتك وتعرض التوفير، وكم بكرة تحتاج للباقة التالية.</span></li>'
+               '<li><strong>ادفع كما تحب</strong><span>البطاقة أو Apple Pay أو تابي أو تمارا أو التحويل البنكي أو نقدًا عند الاستلام، مع التوصيل لكل مناطق السعودية.</span></li></ol>')
+        table_h = '<h2>سعر بكرة 1 كجم</h2><p class="b3d-of__note">بالريال شامل الضريبة. السلة تستخدم دائمًا أفضل سعر تستحقه.</p>'
+        build_h = '<h2 id="build">كوّن باقتك</h2>'
+        faq_h = 'الأسئلة والشروط'
+    else:
+        hero = ('<p class="b3d-of__eyebrow">Offers &amp; bundles</p><h1>Stock up on filament. Save 75 SAR on 15 spools.</h1>'
+                '<p class="b3d-of__lead">Two ways to save at Black Arrow 3D. Your cart applies the saving by itself, with no code to type, and it works with card, Apple Pay, Tabby, Tamara, bank transfer and cash at pickup.</p>')
+        printer_card = ('<article class="b3d-of__card"><p class="b3d-of__label">Printer Starter Deal</p>'
+                        '<p class="b3d-of__big">−5 SAR <span>on every spool</span></p>'
+                        '<p>Buy any 3D printer and every filament spool in the same order is 5 SAR cheaper. Any brand, any colour, any amount, TPU included.</p>'
+                        '<p class="b3d-of__example">KINGROON PLA <s>' + _offer_num(kr) + '</s> <strong>' + _offer_num(kr - 5) + ' SAR</strong> per spool with your printer</p>'
+                        '<p class="b3d-of__small">The bank transfer / cash saving (about 1%) is not added on printer orders.</p>'
+                        '<a class="btn btn-primary" href="' + printers + '">Shop 3D printers</a></article>')
+        packs_card = ('<article class="b3d-of__card"><p class="b3d-of__label">Filament packs · mix any brands</p><div class="b3d-of__packs">'
+                      '<div class="b3d-of__pack"><p class="b3d-of__pack-name">Maker Pack</p><p class="b3d-of__pack-n">10 spools</p><p class="b3d-of__pack-save">Save 25 SAR</p><p class="b3d-of__pack-n">2.5 SAR off every spool</p></div>'
+                      '<div class="b3d-of__pack b3d-of__pack--pro"><span class="b3d-of__badge">Best value</span><p class="b3d-of__pack-name">Pro Pack</p><p class="b3d-of__pack-n">15 spools</p><p class="b3d-of__pack-save">Save 75 SAR</p><p class="b3d-of__pack-n">5 SAR off every spool</p></div></div>'
+                      '<p>Mix any brands and colours: every filament spool in your cart counts, and more than 15 keeps saving 5 SAR a spool. Example: 15 KINGROON PLA, <s>' + _offer_num(kr * 15) + '</s> <strong>' + _offer_num((kr - 5) * 15) + ' SAR</strong>.</p>'
+                      '<p class="b3d-of__small">TPU is not counted in packs. Colours depend on stock.</p>'
+                      '<a class="btn btn-primary" href="#build">Build your pack</a></article>')
+        how = ('<h2>How it works</h2><ol class="b3d-of__steps">'
+               '<li><strong>Add your filament</strong><span>Pick any brands and colours. Add a printer too if you are buying one.</span></li>'
+               '<li><strong>The cart saves for you</strong><span>It counts your spools and shows the saving, and how many more spools unlock the next pack.</span></li>'
+               '<li><strong>Pay the way you like</strong><span>Card, Apple Pay, Tabby, Tamara, bank transfer or cash at pickup, delivered across Saudi Arabia.</span></li></ol>')
+        table_h = '<h2>Price per 1 kg spool</h2><p class="b3d-of__note">SAR, VAT included. The cart always uses the best price you qualify for.</p>'
+        build_h = '<h2 id="build">Build your pack</h2>'
+        faq_h = 'Questions and terms'
+    faq_html = ('<h2>' + faq_h + '</h2><div class="b3d-faq">' + ''.join(
+        '<details class="b3d-faq__item"><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>' for q, a in faq) + '</div>')
+    crumb = ('<nav class="breadcrumb" aria-label="Breadcrumb"><a href="' + home_url(lang) + '">' + esc(T('nav_black_arrow_3d_full', lang))
+             + '</a><span>›</span><span>' + esc(STATIC_PAGES['offers'][lang]['crumb']) + '</span></nav>')
+    return ('<div class="b3d-of"><section class="b3d-of__hero"><div class="container">' + crumb + hero + '</div></section>'
+            + '<div class="container b3d-of__body">'
+            + '<section class="b3d-of__cards" aria-label="' + ('العروض' if ar else 'Offers') + '">' + printer_card + packs_card + '</section>'
+            + '<section>' + table_h + table + '</section>'
+            + '<section>' + how + '</section>'
+            + '<section>' + build_h + '<div class="b3d-of__tiles">' + ''.join(tiles) + '</div></section>'
+            + '<section class="b3d-of__faq">' + faq_html + '</section>'
+            + '</div></div>')
+
+
 def build_static_page(slug, lang):
     cfg = STATIC_PAGES[slug][lang]
     with open(SHOP_TEMPLATE, encoding='utf-8') as f:
@@ -2243,6 +2435,10 @@ def build_static_page(slug, lang):
         out.append('<h2>' + faq_title + '</h2><div class="b3d-faq">' + ''.join(
             '<details class="b3d-faq__item"><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>' for q, a in cfg['faq']) + '</div>')
 
+    if cfg.get('custom') == 'offers':
+        html = re.sub(r'<main id="main"[^>]*>.*?</main>', lambda m: '<main id="main">' + offers_main_html(lang) + '</main>', html, count=1, flags=re.DOTALL)
+        write(os.path.join(ROOT, '3d', 'ar' if lang == 'ar' else '', slug, 'index.html'), html)
+        return
     main = (
         '<section class="section" style="padding-top:20px;"><div class="container">'
         '<nav class="breadcrumb" aria-label="Breadcrumb">'
