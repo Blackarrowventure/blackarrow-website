@@ -15,7 +15,8 @@ const PAYMENT_LABELS = {
   'Bank transfer': 'Bank transfer',
   Cash: 'Cash',
   Paymob: 'Card / mada / Apple Pay',
-  Tabby: 'Tabby / Tamara (pay later)',
+  Tabby: 'Tabby (pay later)',
+  Tamara: 'Tamara (pay later)',
 };
 
 // INVOICE_LINK_SECRET if set in Vercel; otherwise derived from the CRM key (changing that key

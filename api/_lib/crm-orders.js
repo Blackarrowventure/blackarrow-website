@@ -66,8 +66,8 @@ async function sendPaidOrder(table, order) {
       order_ref: d.order_number || order.order_ref,
       source: table,
       method_label: d.method || (table === 'tabby_orders' ? 'Tabby (Pay in 4)' : 'Paymob'),
-      // The CRM groups pay-later together: Tabby and Tamara (Tamara runs through Paymob).
-      payment_method: table === 'tabby_orders' || /^tamara/i.test(d.method || '') ? 'Tabby' : 'Paymob',
+      // Tamara runs through Paymob's intention flow (table is 'card_orders'), tagged by d.method.
+      payment_method: table === 'tabby_orders' ? 'Tabby' : /^tamara/i.test(d.method || '') ? 'Tamara' : 'Paymob',
       paid: true,
       paid_at: order.paid_at || null,
       ordered_at: order.created_at || null,
