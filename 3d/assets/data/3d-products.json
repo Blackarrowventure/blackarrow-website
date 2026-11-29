@@ -7492,12 +7492,12 @@
         "/3d/assets/images/products/esun-pla-basic-pink.webp",
         "/3d/assets/images/products/esun-pla-basic-purple.webp"
       ],
-      "shortDesc": "eSUN PLA Basic, 1.75 mm, 1 kg spool - an easy-printing, reliable everyday PLA in a wide range of colours.",
-      "description": "eSUN PLA Basic is a dependable, everyday PLA with consistent diameter, low warping and smooth, reliable printing straight out of the box - a solid choice for everyday models, prototypes and classroom or hobbyist printing. Prints at 210-230°C on a 45-60°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.",
+      "shortDesc": "eSUN PLA Basic, 1.75 mm, 1 kg spool: easy, reliable everyday PLA for fast printers (up to 300 mm/s), in 16 colours.",
+      "description": "eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.",
       "specs": [
         [
           "Material",
-          "PLA"
+          "PLA (eSUN Basic Series)"
         ],
         [
           "Filament Diameter",
@@ -7513,7 +7513,27 @@
         ],
         [
           "Bed Temperature",
-          "45-60°C"
+          "45-60°C (heated bed required)"
+        ],
+        [
+          "Part Cooling Fan",
+          "100%"
+        ],
+        [
+          "Print Speed",
+          "up to 300 mm/s"
+        ],
+        [
+          "Drying",
+          "50°C for 8-12 hours"
+        ],
+        [
+          "Density",
+          "1.24 g/cm³"
+        ],
+        [
+          "Heat Deflection Temperature",
+          "about 54°C"
         ],
         [
           "Colours",
@@ -7521,28 +7541,48 @@
         ]
       ],
       "name_ar": "فيلامنت eSUN PLA Basic بقطر 1.75 مم (1 كغ)",
-      "shortDesc_ar": "فيلامنت eSUN PLA Basic بقطر 1.75 مم، بكرة 1 كغ - فيلامنت PLA يومي سهل الطباعة وموثوق بمجموعة واسعة من الألوان.",
-      "description_ar": "فيلامنت eSUN PLA Basic هو فيلامنت PLA يومي موثوق بقطر ثابت وتقلص منخفض وطباعة سلسة وموثوقة مباشرة من العلبة - خيار ممتاز للمجسمات اليومية والنماذج الأولية والطباعة التعليمية أو الهوائية. يُطبع عند 210-230°C على سرير 45-60°C. جففه قبل الاستخدام واحفظه مغلقًا مع مادة مجففة للحفاظ على جودة الطباعة.",
+      "shortDesc_ar": "فلمنت eSUN PLA Basic بقطر 1.75 مم، بكرة 1 كجم: PLA يومي سهل وموثوق للطابعات السريعة (حتى 300 مم/ث)، بـ16 لونًا.",
+      "description_ar": "فلمنت eSUN PLA Basic هو فلمنت PLA اليومي من سلسلة Basic من eSUN: سهل الطباعة وصلب ونظيف، بألوان غنية وثابتة. تصنّفه eSUN للطباعة عالية السرعة حتى 300 مم/ث، فيناسب الطابعات السريعة مثل بامبو لاب A1 وA1 mini وP2S وSnapmaker U1، وتقول eSUN إن فلمنتاتها تعمل مع جميع طابعات بامبو لاب. الإعدادات الرسمية: حرارة الفوهة 210-230 درجة، والسرير 45-60 درجة، ومروحة التبريد 100%. خيار جيد للمجسمات والديكور والهدايا والنماذج الأولية والمشاريع المدرسية. أما القطع التي تتعرض للحرارة أو الصدمات فاختر eSUN PETG-Basic. جففه على 50 درجة لمدة 8-12 ساعة إذا امتص الرطوبة، واحفظ البكرات المفتوحة مغلقة مع مادة مجففة، خاصة في المدن الرطبة مثل جدة والدمام والخبر.",
       "specs_ar": [
         [
           "الخامة",
-          "PLA"
+          "PLA (سلسلة Basic من eSUN)"
         ],
         [
-          "قطر الفيلامنت",
+          "قطر الفلمنت",
           "1.75 مم"
         ],
         [
           "الوزن",
-          "1 كغ"
+          "1 كجم"
         ],
         [
           "درجة حرارة الفوهة",
-          "210-230°C"
+          "210-230 درجة"
         ],
         [
           "درجة حرارة السرير",
-          "45-60°C"
+          "45-60 درجة (سرير ساخن مطلوب)"
+        ],
+        [
+          "مروحة التبريد",
+          "100%"
+        ],
+        [
+          "سرعة الطباعة",
+          "حتى 300 مم/ث"
+        ],
+        [
+          "التجفيف",
+          "50 درجة لمدة 8-12 ساعة"
+        ],
+        [
+          "الكثافة",
+          "1.24 جم/سم³"
+        ],
+        [
+          "درجة الانحراف الحراري",
+          "حوالي 54 درجة"
         ],
         [
           "الألوان",
@@ -7662,7 +7702,71 @@
           "swatch": "#7c5cbf",
           "image": "/3d/assets/images/products/esun-pla-basic-purple.webp"
         }
-      ]
+      ],
+      "features": [
+        "Everyday PLA from eSUN's Basic Series: easy, clean printing with low warping",
+        "Rated by eSUN for high-speed printing up to 300 mm/s",
+        "Works with Bambu Lab printers: eSUN publishes Bambu Lab default settings",
+        "Stiff and strong for its price: 64 MPa tensile and 107 MPa flexural strength (XY) in eSUN's data",
+        "16 colours, from basics to Barbie Pink, RGB Red and Gold",
+        "60 SAR per 1 kg at Black Arrow 3D, about 0.06 SAR per gram"
+      ],
+      "features_ar": [
+        "فلمنت PLA يومي من سلسلة Basic من eSUN: طباعة سهلة ونظيفة مع تقوّس منخفض",
+        "مصنّف من eSUN للطباعة عالية السرعة حتى 300 مم/ث",
+        "يعمل مع طابعات بامبو لاب: تنشر eSUN إعدادات بامبو لاب الافتراضية",
+        "صلب وقوي بالنسبة لسعره: مقاومة شد 64 ميجاباسكال ومقاومة انحناء 107 ميجاباسكال (XY) حسب بيانات eSUN",
+        "16 لونًا، من الأساسية إلى الوردي باربي والأحمر RGB والذهبي",
+        "60 ريالًا للكيلو في Black Arrow 3D، أي حوالي 0.06 ريال للجرام"
+      ],
+      "faq": [
+        [
+          "What temperature should I print eSUN PLA Basic at?",
+          "eSUN recommends a nozzle temperature of 210-230°C, a heated bed at 45-60°C and the part cooling fan at 100%."
+        ],
+        [
+          "Does eSUN PLA Basic work on Bambu Lab printers?",
+          "Yes. eSUN says its filaments are compatible with the full Bambu Lab range and publishes Bambu Lab default settings. You can also start from a Generic PLA profile in Bambu Studio and set the temperatures above."
+        ],
+        [
+          "How fast can I print it?",
+          "eSUN rates PLA Basic for high-speed printing up to 300 mm/s."
+        ],
+        [
+          "Do I need to dry it?",
+          "Only if it has absorbed moisture (stringing, popping or a rough surface). eSUN recommends 50°C for 8-12 hours. Store opened spools sealed with desiccant."
+        ],
+        [
+          "PLA Basic or PETG-Basic?",
+          "PLA Basic for models, decor, gifts and prototypes: it is stiffer and easier to print. PETG-Basic for parts that get warm or take knocks."
+        ]
+      ],
+      "faq_ar": [
+        [
+          "ما درجة الحرارة المناسبة لطباعة eSUN PLA Basic؟",
+          "توصي eSUN بحرارة فوهة 210-230 درجة وسرير ساخن على 45-60 درجة ومروحة تبريد 100%."
+        ],
+        [
+          "هل يعمل eSUN PLA Basic على طابعات بامبو لاب؟",
+          "نعم. تقول eSUN إن فلمنتاتها متوافقة مع جميع طابعات بامبو لاب وتنشر إعدادات بامبو لاب الافتراضية. ويمكنك أيضًا البدء من ملف Generic PLA في Bambu Studio وضبط الحرارة أعلاه."
+        ],
+        [
+          "ما أقصى سرعة طباعة؟",
+          "تصنّف eSUN فلمنت PLA Basic للطباعة عالية السرعة حتى 300 مم/ث."
+        ],
+        [
+          "هل أحتاج إلى تجفيفه؟",
+          "فقط إذا امتص الرطوبة (خيوط أو فرقعة أو سطح خشن). توصي eSUN بـ50 درجة لمدة 8-12 ساعة. احفظ البكرات المفتوحة مغلقة مع مادة مجففة."
+        ],
+        [
+          "PLA Basic أم PETG-Basic؟",
+          "PLA Basic للمجسمات والديكور والهدايا والنماذج الأولية لأنه أصلب وأسهل طباعة. وPETG-Basic للقطع التي تسخن أو تتعرض للصدمات."
+        ]
+      ],
+      "seoTitle": "eSUN PLA Basic 1kg Filament Price in Saudi Arabia",
+      "seoDescription": "eSUN PLA Basic 1.75 mm, 1 kg: 60 SAR incl. VAT, 16 colours. Official settings 210-230°C, up to 300 mm/s, works on Bambu Lab. Fast delivery across Saudi Arabia.",
+      "seoTitle_ar": "فلمنت eSUN PLA Basic 1 كجم: السعر في السعودية",
+      "seoDescription_ar": "فلمنت eSUN PLA Basic بقطر 1.75 مم وبكرة 1 كجم بسعر 60 ريالًا شامل الضريبة و16 لونًا. حرارة 210-230 درجة وسرعة حتى 300 مم/ث ويعمل مع بامبو لاب. توصيل لكل السعودية."
     },
     {
       "id": "esun-petg-basic-filament",
@@ -7686,12 +7790,12 @@
         "/3d/assets/images/products/esun-petg-basic-white.webp",
         "/3d/assets/images/products/esun-petg-basic-black.webp"
       ],
-      "shortDesc": "eSUN PETG-Basic, 1.75 mm, 1 kg spool - tougher and more heat/impact-resistant than PLA, with easy printing.",
-      "description": "eSUN PETG-Basic combines PLA's easy printing with PETG's extra strength, flexibility and resistance to heat and impact - a good step up for functional parts, outdoor items and anything that needs more durability than PLA. Prints at 230-250°C on a 65-80°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.",
+      "shortDesc": "eSUN PETG-Basic, 1.75 mm, 1 kg spool: tough, glossy PETG that resists heat, water and UV better than PLA.",
+      "description": "eSUN PETG-Basic is the standard PETG from eSUN's Basic Series: tougher than PLA, with better resistance to heat, water and chemicals, a naturally glossy finish and strong layer adhesion. eSUN describes it as UV resistant and keeping its colour outdoors, and says it prints without warping or cracking and needs no heated enclosure. Use it for functional parts, brackets, clips, outdoor items and anything that sits somewhere warm. Official settings: nozzle 240-260°C, bed 75-90°C, part fan 100%, print speed under 150 mm/s. PETG absorbs moisture: eSUN recommends drying it at 60°C for 8 hours to prevent stringing and oozing, and opened spools should be stored sealed with desiccant. eSUN says its filaments work across the full Bambu Lab range.",
       "specs": [
         [
           "Material",
-          "PETG"
+          "PETG (eSUN Basic Series)"
         ],
         [
           "Filament Diameter",
@@ -7703,11 +7807,31 @@
         ],
         [
           "Nozzle Temperature",
-          "230-250°C"
+          "240-260°C"
         ],
         [
           "Bed Temperature",
-          "65-80°C"
+          "75-90°C (heated bed required)"
+        ],
+        [
+          "Part Cooling Fan",
+          "100%"
+        ],
+        [
+          "Print Speed",
+          "under 150 mm/s"
+        ],
+        [
+          "Drying",
+          "60°C for 8 hours"
+        ],
+        [
+          "Density",
+          "1.27 g/cm³"
+        ],
+        [
+          "Heat Deflection Temperature",
+          "about 64°C"
         ],
         [
           "Colours",
@@ -7715,28 +7839,48 @@
         ]
       ],
       "name_ar": "فيلامنت eSUN PETG-Basic بقطر 1.75 مم (1 كغ)",
-      "shortDesc_ar": "فيلامنت eSUN PETG-Basic بقطر 1.75 مم، بكرة 1 كغ - أقوى وأكثر مقاومة للحرارة والصدمات من PLA مع سهولة طباعة ممتازة.",
-      "description_ar": "فيلامنت eSUN PETG-Basic يجمع بين سهولة طباعة PLA وقوة ومرونة ومقاومة PETG للحرارة والصدمات - خيار ممتاز للقطع الوظيفية والعناصر الخارجية وأي شيء يحتاج متانة أعلى من PLA. يُطبع عند 230-250°C على سرير 65-80°C. جففه قبل الاستخدام واحفظه مغلقًا مع مادة مجففة للحفاظ على جودة الطباعة.",
+      "shortDesc_ar": "فلمنت eSUN PETG-Basic بقطر 1.75 مم، بكرة 1 كجم: PETG متين ولامع يقاوم الحرارة والماء والأشعة فوق البنفسجية أكثر من PLA.",
+      "description_ar": "فلمنت eSUN PETG-Basic هو فلمنت PETG القياسي من سلسلة Basic من eSUN: أمتن من PLA، ويقاوم الحرارة والماء والمواد الكيميائية أفضل منه، بلمعة طبيعية وترابط قوي بين الطبقات. تصفه eSUN بأنه مقاوم للأشعة فوق البنفسجية ويحافظ على لونه في الخارج، وتقول إنه يُطبع دون تقوّس أو تشقق ولا يحتاج إلى حجرة مغلقة ساخنة. استخدمه للقطع الوظيفية والحوامل والمشابك والأغراض الخارجية وأي شيء يوضع في مكان حار. الإعدادات الرسمية: حرارة الفوهة 240-260 درجة، والسرير 75-90 درجة، ومروحة التبريد 100%، وسرعة طباعة أقل من 150 مم/ث. يمتص PETG الرطوبة: توصي eSUN بتجفيفه على 60 درجة لمدة 8 ساعات لمنع الخيوط والتسريب، واحفظ البكرات المفتوحة مغلقة مع مادة مجففة. وتقول eSUN إن فلمنتاتها تعمل مع جميع طابعات بامبو لاب.",
       "specs_ar": [
         [
           "الخامة",
-          "PETG"
+          "PETG (سلسلة Basic من eSUN)"
         ],
         [
-          "قطر الفيلامنت",
+          "قطر الفلمنت",
           "1.75 مم"
         ],
         [
           "الوزن",
-          "1 كغ"
+          "1 كجم"
         ],
         [
           "درجة حرارة الفوهة",
-          "230-250°C"
+          "240-260 درجة"
         ],
         [
           "درجة حرارة السرير",
-          "65-80°C"
+          "75-90 درجة (سرير ساخن مطلوب)"
+        ],
+        [
+          "مروحة التبريد",
+          "100%"
+        ],
+        [
+          "سرعة الطباعة",
+          "أقل من 150 مم/ث"
+        ],
+        [
+          "التجفيف",
+          "60 درجة لمدة 8 ساعات"
+        ],
+        [
+          "الكثافة",
+          "1.27 جم/سم³"
+        ],
+        [
+          "درجة الانحراف الحراري",
+          "حوالي 64 درجة"
         ],
         [
           "الألوان",
@@ -7786,7 +7930,71 @@
           "swatch": "#1a1a1a",
           "image": "/3d/assets/images/products/esun-petg-basic-black.webp"
         }
-      ]
+      ],
+      "features": [
+        "Standard PETG from eSUN's Basic Series: tough, glossy and impact resistant",
+        "Takes more heat than PLA: about 64°C heat deflection in eSUN's data, against about 54°C for eSUN PLA Basic",
+        "Water, chemical and UV resistant, according to eSUN, so it suits outdoor parts",
+        "Prints without warping or cracking and needs no heated enclosure, according to eSUN",
+        "Works with Bambu Lab printers: eSUN publishes Bambu Lab default settings",
+        "60 SAR per 1 kg at Black Arrow 3D, in 6 solid colours"
+      ],
+      "features_ar": [
+        "فلمنت PETG قياسي من سلسلة Basic من eSUN: متين ولامع ومقاوم للصدمات",
+        "يتحمل حرارة أعلى من PLA: درجة انحراف حراري حوالي 64 درجة حسب بيانات eSUN، مقابل 54 درجة تقريبًا لـ eSUN PLA Basic",
+        "مقاوم للماء والمواد الكيميائية والأشعة فوق البنفسجية حسب eSUN، فيناسب القطع الخارجية",
+        "يُطبع دون تقوّس أو تشقق ولا يحتاج إلى حجرة مغلقة ساخنة حسب eSUN",
+        "يعمل مع طابعات بامبو لاب: تنشر eSUN إعدادات بامبو لاب الافتراضية",
+        "60 ريالًا للكيلو في Black Arrow 3D، بستة ألوان"
+      ],
+      "faq": [
+        [
+          "What temperature should I print eSUN PETG-Basic at?",
+          "eSUN recommends a nozzle temperature of 240-260°C, a heated bed at 75-90°C, the part fan at 100% and a print speed under 150 mm/s."
+        ],
+        [
+          "Does it work on Bambu Lab printers?",
+          "Yes. eSUN says its filaments are compatible with the full Bambu Lab range and publishes Bambu Lab default settings. You can also start from a Generic PETG profile in Bambu Studio and set the temperatures above."
+        ],
+        [
+          "Should I dry PETG before printing?",
+          "Yes, PETG absorbs moisture from the air. eSUN recommends drying at 60°C for 8 hours to prevent stringing, oozing and nozzle build-up."
+        ],
+        [
+          "Is PETG better than PLA in Saudi heat?",
+          "For heat, yes: in eSUN's data PETG-Basic deflects at about 64°C against about 54°C for PLA Basic. Keep any printed part out of direct sun on a car dashboard, which can get hotter than both."
+        ],
+        [
+          "Is eSUN PETG-Basic glossy?",
+          "Yes, eSUN describes it as having a naturally glossy finish with minimal visible layer lines."
+        ]
+      ],
+      "faq_ar": [
+        [
+          "ما درجة الحرارة المناسبة لطباعة eSUN PETG-Basic؟",
+          "توصي eSUN بحرارة فوهة 240-260 درجة وسرير ساخن على 75-90 درجة ومروحة تبريد 100% وسرعة طباعة أقل من 150 مم/ث."
+        ],
+        [
+          "هل يعمل على طابعات بامبو لاب؟",
+          "نعم. تقول eSUN إن فلمنتاتها متوافقة مع جميع طابعات بامبو لاب وتنشر إعدادات بامبو لاب الافتراضية. ويمكنك أيضًا البدء من ملف Generic PETG في Bambu Studio وضبط الحرارة أعلاه."
+        ],
+        [
+          "هل أجفف PETG قبل الطباعة؟",
+          "نعم، يمتص PETG الرطوبة من الهواء. توصي eSUN بتجفيفه على 60 درجة لمدة 8 ساعات لمنع الخيوط والتسريب وتراكم البلاستيك على الفوهة."
+        ],
+        [
+          "هل PETG أفضل من PLA في حرارة السعودية؟",
+          "في الحرارة نعم: حسب بيانات eSUN تبلغ درجة الانحراف الحراري لـ PETG-Basic حوالي 64 درجة مقابل 54 درجة تقريبًا لـ PLA Basic. وأبعد أي قطعة مطبوعة عن الشمس المباشرة على تابلوه السيارة، فقد يصبح أسخن من الاثنين."
+        ],
+        [
+          "هل eSUN PETG-Basic لامع؟",
+          "نعم، تصفه eSUN بأنه ذو لمعة طبيعية مع خطوط طبقات قليلة الظهور."
+        ]
+      ],
+      "seoTitle": "eSUN PETG-Basic 1kg Filament Price in Saudi Arabia",
+      "seoDescription": "eSUN PETG-Basic 1.75 mm, 1 kg: 60 SAR incl. VAT, 6 colours. Tough, heat and UV resistant. Official settings 240-260°C, bed 75-90°C. Delivery across Saudi Arabia.",
+      "seoTitle_ar": "فلمنت eSUN PETG-Basic 1 كجم: السعر في السعودية",
+      "seoDescription_ar": "فلمنت eSUN PETG-Basic بقطر 1.75 مم وبكرة 1 كجم بسعر 60 ريالًا شامل الضريبة و6 ألوان. متين ويقاوم الحرارة. حرارة 240-260 درجة وسرير 75-90 درجة. توصيل لكل السعودية."
     },
     {
       "id": "sports-duffel-bag-keychain",

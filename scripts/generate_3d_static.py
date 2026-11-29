@@ -1507,6 +1507,7 @@ CATEGORY_LINKS = {
         'title': {'en': 'Filament guides', 'ar': 'أدلة الفلمنت'},
         'posts': [
             ('which-filament-for-which-print', {'en': 'Which filament for which print', 'ar': 'أي فلمنت لأي طباعة'}),
+            ('esun-pla-basic-vs-petg-basic-filament-guide', {'en': 'eSUN PLA Basic vs PETG-Basic', 'ar': 'فلمنت eSUN PLA Basic مقابل PETG-Basic'}),
             ('pla-vs-petg-vs-abs-filament-guide', {'en': 'PLA vs PETG vs ABS', 'ar': 'مقارنة PLA وPETG وABS'}),
             ('3d-printer-filament-price-saudi-arabia', {'en': '3D printer filament prices in Saudi Arabia', 'ar': 'أسعار فلمنت الطباعة ثلاثية الأبعاد في السعودية'}),
             ('3d-printing-filament-saudi-heat-humidity', {'en': 'Storing filament in Saudi heat and humidity', 'ar': 'حفظ الفلمنت في حرارة السعودية ورطوبتها'}),

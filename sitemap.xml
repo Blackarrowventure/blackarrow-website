@@ -1337,7 +1337,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/blog/</loc>
-    <lastmod>2026-11-26</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/"/>
@@ -1345,7 +1345,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/blog/</loc>
-    <lastmod>2026-11-26</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/"/>
@@ -3472,6 +3472,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/elegoo-centauri-carbon-2-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/elegoo-centauri-carbon-2-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/blog/elegoo-centauri-carbon-2-review-saudi-arabia/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/blog/esun-pla-basic-vs-petg-basic-filament-guide/</loc>
+    <lastmod>2026-11-29</lastmod>    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/esun-pla-basic-vs-petg-basic-filament-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/esun-pla-basic-vs-petg-basic-filament-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/blog/esun-pla-basic-vs-petg-basic-filament-guide/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/ar/blog/esun-pla-basic-vs-petg-basic-filament-guide/</loc>
+    <lastmod>2026-11-29</lastmod>    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/esun-pla-basic-vs-petg-basic-filament-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/esun-pla-basic-vs-petg-basic-filament-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/blog/esun-pla-basic-vs-petg-basic-filament-guide/"/>
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/blog/kingroon-filament-pla-vs-petg-vs-petg-hs/</loc>
