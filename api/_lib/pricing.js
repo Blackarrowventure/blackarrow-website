@@ -13,9 +13,9 @@ const FREE_SHIP_ORDER_MIN = 500;
 // price, so every payment route, the emails and the CRM invoice carry the offer price. Never combined:
 //   Printer Starter Deal: an order with any 3D printer -> every filament spool 5 SAR off (TPU too).
 //   Filament packs (no printer, any brands): 5+ spools -> 2 SAR off each (Starter Pack), 10+ -> 4 SAR off
-//   each (Maker Pack), 15+ -> 6 SAR off each (Pro Pack); amounts changed 30 Nov 2026. TPU is not counted and gets no pack price.
+//   each (Maker Pack), 15+ -> 5 SAR off each (Pro Pack); amounts changed 30 Nov 2026. TPU is not counted and gets no pack price.
 // The cart page (3d-store.js cartOffer) works out the same.
-const OFFERS = { printerOffCents: 500, starterMin: 5, starterOffCents: 200, makerMin: 10, makerOffCents: 400, proMin: 15, proOffCents: 600 };
+const OFFERS = { printerOffCents: 500, starterMin: 5, starterOffCents: 200, makerMin: 10, makerOffCents: 400, proMin: 15, proOffCents: 500 };
 function isTpu(product) {
   return /(^|-)tpu(-|$)/i.test(product.id || '') || /\bTPU\b/.test(product.name || '');
 }

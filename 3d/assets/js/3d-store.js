@@ -2164,9 +2164,9 @@
 
   // ---- Offers (29 Nov 2026; page /3d/offers/). Same rules as api/_lib/pricing.js (OFFERS, offerFor):
   //   Printer Starter Deal: any 3D printer in the cart -> every filament spool 5 SAR off (TPU too).
-  //   Packs (no printer, any brands): Starter 5+ spools -> 2 SAR off each, Maker 10+ -> 4, Pro 15+ -> 6 (30 Nov 2026).
+  //   Packs (no printer, any brands): Starter 5+ spools -> 2 SAR off each, Maker 10+ -> 4, Pro 15+ -> 5 (30 Nov 2026).
   //   TPU is not counted in packs. Never combined. The offer price replaces the spool's unit price.
-  var OFFERS = { printerOff: 5, starterMin: 5, starterOff: 2, makerMin: 10, makerOff: 4, proMin: 15, proOff: 6 };
+  var OFFERS = { printerOff: 5, starterMin: 5, starterOff: 2, makerMin: 10, makerOff: 4, proMin: 15, proOff: 5 };
   var lastOffer = null;
   function isTpuProduct(p) { return /(^|-)tpu(-|$)/i.test(p.id || '') || /\bTPU\b/.test(p.name || ''); }
   function cartOffer(cart, byId) {
