@@ -3872,3 +3872,38 @@ html.b3d-pk-open, html.b3d-pk-open body { overflow: hidden; }
 
 /* Offers link in the main menu (29 Nov 2026). */
 .navbar__links a.navbar__offers { color: var(--clr-accent); font-weight: 800; }
+
+/* Phone/tablet overflow fixes (Nov 2026).
+   Offers page: let the grid tracks shrink so the price table scrolls inside its own box
+   instead of stretching the page to 860px (which made phones zoom out to a desktop view). */
+.b3d-of__body { grid-template-columns: minmax(0, 1fr); }
+.b3d-of__body > *, .b3d-of__cards > *, .b3d-of__packs > *, .b3d-of__steps > *, .b3d-of__tiles > * { min-width: 0; }
+.b3d-of__card p, .b3d-of__example { overflow-wrap: anywhere; }
+/* Shop page numbers wrap onto a second row instead of running off the screen. */
+.b3d-pagination { flex-wrap: wrap; }
+/* Product card photo area never wider than its card (gift pages cropped the photo). */
+.b3d-card__visual { min-width: 0; max-width: 100%; }
+/* Category guide (3D Printers, Filament pages): sections shrink to the screen. */
+.b3d-cat-guide { grid-template-columns: minmax(0, 1fr); }
+.b3d-cat-guide > *, .b3d-guide-grid > * { min-width: 0; }
+/* Very small phones (320-360px): smaller logo so the menu, AR, profile and bag fit. */
+@media (max-width: 360px) {
+  .navbar__brand-logo { height: 30px; }
+  .navbar__brand { max-width: 128px; overflow: hidden; }
+  .navbar__right { gap: 6px; }
+  .navbar__pill { min-width: 36px; width: 36px; height: 36px; padding: 0; }
+}
+@media (max-width: 360px) {
+  header .navbar__right { gap: 4px; }
+  header .navbar__right .navbar__pill { min-width: 34px; width: 34px; height: 34px; padding: 0; }
+  header .navbar__inner { gap: 6px; padding-inline: 8px; }
+}
+.b3d-cat-guide li, .b3d-cat-guide li a { overflow-wrap: anywhere; min-width: 0; }
+@media (max-width: 480px) { .b3d-cat-guide .b3d-guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 360px) { .b3d-cat-guide .b3d-guide-grid { grid-template-columns: minmax(0, 1fr); } }
+/* Long button labels wrap on phones instead of running past the edge. */
+@media (max-width: 480px) { main .btn { white-space: normal; text-align: center; max-width: 100%; } }
+.b3d-cat-guide .b3d-cat-links { grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+/* Offers page filament packs: only sit side by side when each box has room for its numbers. */
+.b3d-of__packs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
+.b3d-of__pack-save { white-space: normal; overflow-wrap: anywhere; }
