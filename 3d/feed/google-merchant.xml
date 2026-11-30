@@ -33,6 +33,29 @@
       </g:shipping>
     </item>
     <item>
+      <g:id>bambu-lab-p3c</g:id>
+      <g:title>Bambu Lab P3C Combo with AMS 3P</g:title>
+      <g:description>The Bambu Lab P3C brings the Swaptek tool changer from the H3C to a smaller, more affordable printer. Each PrintTool has its own nozzle and heating, so the printer swaps tools instead of purging between colours: a material change takes about 6 seconds and wastes far less filament. The Combo comes with five 0.4 mm PrintTools and two free slots, and the built-in AMS 3P keeps your spools in closed compartments, which helps in humid weather. With a 256 × 256 × 260 mm build volume, a 300 °C hardened-steel hot end, a 110 °C bed and HEPA H11 air filtration, it handles PLA, PETG, TPU and fibre-filled filaments. Pre-order now from Black Arrow 3D with delivery across Saudi Arabia.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-lab-p3c/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-01.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-02.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-03.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-04.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-05.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-06.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>7650.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; 3D Printers</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>0.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
       <g:id>bambu-lab-a1-mini-standalone-printer-only</g:id>
       <g:title>Bambu Lab A1 mini - Standalone (printer only)</g:title>
       <g:description>The Bambu Lab A1 mini is a compact FDM 3D printer built for speed and reliability, with an all-metal hot end, hardened steel extruder gears, and a stainless steel nozzle rated to 300°C. It supports automatic bed leveling, a filament run-out sensor, filament odometry, power-loss recovery, and filament tangle detection. Available on its own or as a combo bundled with the AMS lite unit for multi-color and multi-material printing.</g:description>
@@ -2994,6 +3017,209 @@
       </g:shipping>
     </item>
     <item>
+      <g:id>kingroon-petg-basic-filament-skin-tone</g:id>
+      <g:title>KINGROON PETG Basic Filament 1.75 mm (1 kg) - Skin Tone</g:title>
+      <g:description>KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-skin-tone.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-petg-basic-filament-cool-white</g:id>
+      <g:title>KINGROON PETG Basic Filament 1.75 mm (1 kg) - Cool White</g:title>
+      <g:description>KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-cool-white.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-petg-basic-filament-dark-green</g:id>
+      <g:title>KINGROON PETG Basic Filament 1.75 mm (1 kg) - Dark Green</g:title>
+      <g:description>KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-petg-basic-filament-wood-color</g:id>
+      <g:title>KINGROON PETG Basic Filament 1.75 mm (1 kg) - Wood Color</g:title>
+      <g:description>KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-wood-color.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-petg-basic-filament-gold</g:id>
+      <g:title>KINGROON PETG Basic Filament 1.75 mm (1 kg) - Gold</g:title>
+      <g:description>KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-gold.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-petg-basic-filament-purple</g:id>
+      <g:title>KINGROON PETG Basic Filament 1.75 mm (1 kg) - Purple</g:title>
+      <g:description>KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-purple.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-petg-basic-filament-brown</g:id>
+      <g:title>KINGROON PETG Basic Filament 1.75 mm (1 kg) - Brown</g:title>
+      <g:description>KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-petg-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-brown.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-basic-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-dark-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-petg-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
       <g:id>pillow-controller-stand-orange</g:id>
       <g:title>Pillow Controller Stand - Orange</g:title>
       <g:description>A soft, pillow-shaped controller stand designed and 3D printed in-house at Black Arrow 3D. Its cushioned cradle rests a game controller at a display angle, keeping it off the desk and within easy reach. Works with PS5 DualSense, Xbox controllers and most similarly shaped gamepads. Available in orange or grey.</g:description>
@@ -4009,6 +4235,122 @@
       <g:description>KINGROON PLA Basic is a 1.75 mm PLA filament on a 1 kg spool, available in a wide range of colours. It feeds smoothly and prints with consistent, reliable layers, making it a solid everyday choice for display models, prototypes, decorative pieces, and educational projects. Works with most FDM 3D printers that support 1.75 mm PLA. KINGROON recommends a nozzle temperature of 190–230°C on a 35–45°C bed, print speeds under 300 mm/s, and drying at 50°C for 8 hours before printing.</g:description>
       <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-basic-filament/</g:link>
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-retro-red.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-pla-basic-filament-cyan</g:id>
+      <g:title>KINGROON PLA Basic Filament 1.75 mm (1 kg) - Cyan</g:title>
+      <g:description>KINGROON PLA Basic is a 1.75 mm PLA filament on a 1 kg spool, available in a wide range of colours. It feeds smoothly and prints with consistent, reliable layers, making it a solid everyday choice for display models, prototypes, decorative pieces, and educational projects. Works with most FDM 3D printers that support 1.75 mm PLA. KINGROON recommends a nozzle temperature of 190–230°C on a 35–45°C bed, print speeds under 300 mm/s, and drying at 50°C for 8 hours before printing.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-cyan.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-pla-basic-filament-dark-blue</g:id>
+      <g:title>KINGROON PLA Basic Filament 1.75 mm (1 kg) - Dark Blue</g:title>
+      <g:description>KINGROON PLA Basic is a 1.75 mm PLA filament on a 1 kg spool, available in a wide range of colours. It feeds smoothly and prints with consistent, reliable layers, making it a solid everyday choice for display models, prototypes, decorative pieces, and educational projects. Works with most FDM 3D printers that support 1.75 mm PLA. KINGROON recommends a nozzle temperature of 190–230°C on a 35–45°C bed, print speeds under 300 mm/s, and drying at 50°C for 8 hours before printing.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-dark-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-pla-basic-filament-magenta</g:id>
+      <g:title>KINGROON PLA Basic Filament 1.75 mm (1 kg) - Magenta</g:title>
+      <g:description>KINGROON PLA Basic is a 1.75 mm PLA filament on a 1 kg spool, available in a wide range of colours. It feeds smoothly and prints with consistent, reliable layers, making it a solid everyday choice for display models, prototypes, decorative pieces, and educational projects. Works with most FDM 3D printers that support 1.75 mm PLA. KINGROON recommends a nozzle temperature of 190–230°C on a 35–45°C bed, print speeds under 300 mm/s, and drying at 50°C for 8 hours before printing.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-magenta.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-gray.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-orange.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-pla-basic-filament-pumpkin-orange</g:id>
+      <g:title>KINGROON PLA Basic Filament 1.75 mm (1 kg) - Pumpkin Orange</g:title>
+      <g:description>KINGROON PLA Basic is a 1.75 mm PLA filament on a 1 kg spool, available in a wide range of colours. It feeds smoothly and prints with consistent, reliable layers, making it a solid everyday choice for display models, prototypes, decorative pieces, and educational projects. Works with most FDM 3D printers that support 1.75 mm PLA. KINGROON recommends a nozzle temperature of 190–230°C on a 35–45°C bed, print speeds under 300 mm/s, and drying at 50°C for 8 hours before printing.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-pumpkin-orange.webp</g:image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-black.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-gray.webp</g:additional_image_link>

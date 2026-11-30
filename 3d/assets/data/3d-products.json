@@ -318,6 +318,227 @@
       ]
     },
     {
+      "id": "bambu-lab-p3c",
+      "officialSource": "https://blog.bambulab.com/bambu-lab-p3c-brings-home-its-h3c-technology-at-half-the-price/",
+      "inTheBox": [
+        "Bambu Lab P3C printer",
+        "AMS 3P (built-in filament system)",
+        "0.4 mm PrintTool ×5",
+        "Textured PEI build plate",
+        "Accessory box"
+      ],
+      "inTheBox_ar": [
+        "طابعة بامبو لاب P3C",
+        "وحدة AMS 3P (نظام الفيلامنت المدمج)",
+        "أداة طباعة PrintTool مقاس 0.4 مم ×5",
+        "لوح طباعة PEI محبّب",
+        "علبة الملحقات"
+      ],
+      "faq": [
+        [
+          "What comes in the P3C Combo?",
+          "The printer, the AMS 3P and five 0.4 mm PrintTools, with a textured PEI plate and an accessory box. Two of the seven tool slots stay free for extra PrintTools later."
+        ],
+        [
+          "How many colours can it print?",
+          "Five colours or materials out of the box, seven with two extra PrintTools. With Bambu Lab's optional buffer you can connect up to four external AMS units for up to 22 colours in one print."
+        ],
+        [
+          "Do I need any accessories?",
+          "No, you only need filament. The filament drying module, extra PrintTools, other nozzle sizes and the 2.85 mm PrintTool are optional extras."
+        ],
+        [
+          "When will my pre-order arrive?",
+          "We confirm the delivery date with you on WhatsApp after you order. Bambu Lab ships the printer and the AMS 3P in separate boxes, so they can arrive on different days."
+        ]
+      ],
+      "faq_ar": [
+        [
+          "ماذا تشمل باقة P3C Combo؟",
+          "الطابعة ووحدة AMS 3P وخمس أدوات طباعة PrintTool مقاس 0.4 مم، مع لوح PEI محبّب وعلبة ملحقات. وتبقى خانتان من الخانات السبع فارغتين لإضافة أدوات طباعة لاحقًا."
+        ],
+        [
+          "كم لونًا يمكنها أن تطبع؟",
+          "خمسة ألوان أو خامات مباشرة، وسبعة بإضافة أداتي طباعة. ومع وحدة Buffer الاختيارية من بامبو لاب يمكنك توصيل حتى أربع وحدات AMS خارجية للوصول إلى 22 لونًا في طباعة واحدة."
+        ],
+        [
+          "هل أحتاج إلى أي ملحقات؟",
+          "لا، تحتاج إلى الفيلامنت فقط. وحدة التجفيف وأدوات الطباعة الإضافية ومقاسات الفوهات الأخرى وأداة 2.85 مم كلها إضافات اختيارية."
+        ],
+        [
+          "متى يصل طلبي المسبق؟",
+          "نؤكد معك موعد التسليم عبر واتساب بعد الطلب. تشحن بامبو لاب الطابعة ووحدة AMS 3P في صندوقين منفصلين، لذا قد يصلان في يومين مختلفين."
+        ]
+      ],
+      "name": "Bambu Lab P3C Combo with AMS 3P",
+      "brand": "Bambu Lab",
+      "category": "3D Printers",
+      "printerType": "FDM",
+      "sku": "BAMBU-P3C-COMBO",
+      "price": 7650,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": true,
+      "preorder": true,
+      "noPayLater": true,
+      "preorderEta": "Pre-order now: we confirm the delivery date with you on WhatsApp",
+      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: نؤكد معك موعد التسليم عبر واتساب",
+      "featured": true,
+      "newArrival": true,
+      "boughtTogether": [
+        "bambu-lab-pla-basic-filament",
+        "bambu-lab-pla-matte-filament",
+        "kingroon-petg-hs-filament"
+      ],
+      "images": [
+        "/3d/assets/images/products/bambu-p3c-01.webp",
+        "/3d/assets/images/products/bambu-p3c-02.webp",
+        "/3d/assets/images/products/bambu-p3c-03.webp",
+        "/3d/assets/images/products/bambu-p3c-04.webp",
+        "/3d/assets/images/products/bambu-p3c-05.webp",
+        "/3d/assets/images/products/bambu-p3c-06.webp"
+      ],
+      "shortDesc": "The H3C's tool-changing technology at half the price: a 7-slot Swaptek tool changer with 5 PrintTools, a 6-second material switch and the built-in AMS 3P. Pre-order now.",
+      "description": "The Bambu Lab P3C brings the Swaptek tool changer from the H3C to a smaller, more affordable printer. Each PrintTool has its own nozzle and heating, so the printer swaps tools instead of purging between colours: a material change takes about 6 seconds and wastes far less filament. The Combo comes with five 0.4 mm PrintTools and two free slots, and the built-in AMS 3P keeps your spools in closed compartments, which helps in humid weather. With a 256 × 256 × 260 mm build volume, a 300 °C hardened-steel hot end, a 110 °C bed and HEPA H11 air filtration, it handles PLA, PETG, TPU and fibre-filled filaments. Pre-order now from Black Arrow 3D with delivery across Saudi Arabia.",
+      "features": [
+        "Swaptek tool changer: 7 slots with 5 PrintTools included, each with its own nozzle and heating",
+        "Material switch in about 6 seconds with much less purge waste, according to Bambu Lab",
+        "Built-in AMS 3P with closed spool compartments",
+        "Optional drying module: two slots at up to 75 °C",
+        "Hardened-steel nozzles (HRC 55+) and extruder gears for abrasive, fibre-filled filaments",
+        "0.4 mm included; 0.2, 0.6 and 0.8 mm nozzles available, and sizes can be mixed in one print",
+        "FlexFeed extruder: 1.75 mm filament, plus 2.85 mm through the bypass feed",
+        "Up to 22 colours by connecting external AMS units with the optional buffer",
+        "300 °C hot end, 110 °C bed and HEPA H11 air filtration",
+        "Retractable rack keeps the filament tubes away from the print area"
+      ],
+      "specs": [
+        [
+          "Build Volume",
+          "256 × 256 × 260 mm"
+        ],
+        [
+          "Tool System",
+          "7-slot Swaptek tool changer, 5 PrintTools included"
+        ],
+        [
+          "Material Switch",
+          "About 6 seconds (Bambu Lab)"
+        ],
+        [
+          "Max Hot End Temperature",
+          "300 °C"
+        ],
+        [
+          "Max Bed Temperature",
+          "110 °C"
+        ],
+        [
+          "Nozzle",
+          "Hardened steel, HRC 55+; 0.4 mm included, 0.2 / 0.6 / 0.8 mm optional"
+        ],
+        [
+          "Extruder Gears",
+          "Hardened steel"
+        ],
+        [
+          "Filament Diameter",
+          "1.75 mm; 2.85 mm through the bypass feed"
+        ],
+        [
+          "Filament System",
+          "Built-in AMS 3P with closed spool compartments; optional drying of 2 slots up to 75 °C"
+        ],
+        [
+          "Supported Filament",
+          "PLA, PETG, PCTG, TPU, ABS, ASA, HIPS, PA, PAHT, PC, PET, PPA, carbon/glass-fibre grades, PVA and BVOH supports"
+        ],
+        [
+          "Filtration",
+          "HEPA H11"
+        ],
+        [
+          "Dimensions",
+          "413 × 538 × 540 mm"
+        ],
+        [
+          "Weight",
+          "26.5 kg with the AMS 3P"
+        ]
+      ],
+      "seoTitle": "Bambu Lab P3C Combo in Saudi Arabia (Pre-Order)",
+      "seoDescription": "Pre-order the Bambu Lab P3C Combo with AMS 3P in Saudi Arabia: Swaptek tool changer with 5 PrintTools, 6-second colour change, 256 mm build. 7,650 SAR.",
+      "name_ar": "بامبو لاب P3C كومبو مع AMS 3P",
+      "shortDesc_ar": "تقنية تغيير الأدوات من H3C بنصف السعر: نظام Swaptek بسبع خانات وخمس أدوات طباعة، وتبديل المادة في 6 ثوانٍ، ووحدة AMS 3P مدمجة. متاحة للطلب المسبق.",
+      "description_ar": "تنقل بامبو لاب P3C نظام Swaptek لتغيير الأدوات من طابعة H3C إلى طابعة أصغر وبسعر أقل. لكل أداة طباعة فوهتها وتسخينها الخاص، فتبدّل الطابعة الأداة بدل تنظيف الفوهة بين الألوان: يستغرق تغيير المادة نحو 6 ثوانٍ مع هدر أقل بكثير. تأتي باقة Combo بخمس أدوات طباعة مقاس 0.4 مم وخانتين فارغتين، وتحفظ وحدة AMS 3P المدمجة البكرات في حجرات مغلقة، وهذا مفيد في الأجواء الرطبة. وبحجم طباعة 256 × 256 × 260 مم، وهوت إند من الفولاذ المقسّى حتى 300 °م، وسرير حتى 110 °م، وفلترة هواء HEPA H11، تطبع PLA وPETG وTPU والخامات المقوّاة بالألياف. اطلبها الآن مسبقًا من Black Arrow 3D مع التوصيل لجميع مناطق السعودية.",
+      "features_ar": [
+        "نظام Swaptek لتغيير الأدوات: سبع خانات مع خمس أدوات طباعة، لكل منها فوهة وتسخين خاص",
+        "تبديل المادة في نحو 6 ثوانٍ مع هدر أقل بكثير، بحسب بامبو لاب",
+        "وحدة AMS 3P مدمجة بحجرات مغلقة للبكرات",
+        "وحدة تجفيف اختيارية: خانتان حتى 75 °م",
+        "فوهات من الفولاذ المقسّى (HRC 55+) وتروس طارد مقسّاة للخامات المقوّاة بالألياف",
+        "فوهة 0.4 مم مرفقة، وتتوفر فوهات 0.2 و0.6 و0.8 مم مع إمكانية الجمع بينها في طباعة واحدة",
+        "طارد FlexFeed: فيلامنت 1.75 مم، و2.85 مم عبر التغذية الجانبية",
+        "حتى 22 لونًا بتوصيل وحدات AMS خارجية مع وحدة Buffer الاختيارية",
+        "هوت إند حتى 300 °م، وسرير حتى 110 °م، وفلترة هواء HEPA H11",
+        "حامل قابل للسحب يُبعد أنابيب الفيلامنت عن منطقة الطباعة"
+      ],
+      "specs_ar": [
+        [
+          "حجم الطباعة",
+          "256 × 256 × 260 مم"
+        ],
+        [
+          "نظام الأدوات",
+          "نظام Swaptek بسبع خانات، مع 5 أدوات طباعة"
+        ],
+        [
+          "تبديل المادة",
+          "نحو 6 ثوانٍ (بامبو لاب)"
+        ],
+        [
+          "حرارة الهوت إند",
+          "300 °م"
+        ],
+        [
+          "أقصى حرارة للسرير",
+          "110 °م"
+        ],
+        [
+          "الفوهة",
+          "فولاذ مقسّى HRC 55+؛ 0.4 مم مرفقة، و0.2 / 0.6 / 0.8 مم اختيارية"
+        ],
+        [
+          "تروس الطارد",
+          "فولاذ مقسّى"
+        ],
+        [
+          "قطر الفيلامنت",
+          "1.75 مم؛ و2.85 مم عبر التغذية الجانبية"
+        ],
+        [
+          "نظام الفيلامنت",
+          "وحدة AMS 3P مدمجة بحجرات مغلقة؛ تجفيف اختياري لخانتين حتى 75 °م"
+        ],
+        [
+          "الخامات المناسبة",
+          "PLA وPETG وPCTG وTPU وABS وASA وHIPS وPA وPAHT وPC وPET وPPA، والأنواع المقوّاة بألياف الكربون والزجاج، ودعامات PVA وBVOH"
+        ],
+        [
+          "الفلترة",
+          "HEPA H11"
+        ],
+        [
+          "الأبعاد",
+          "413 × 538 × 540 مم"
+        ],
+        [
+          "الوزن",
+          "26.5 كغ مع وحدة AMS 3P"
+        ]
+      ]
+    },
+    {
       "id": "bambu-lab-a1-mini",
       "officialSource": "https://us.store.bambulab.com/products/a1-mini",
       "inTheBox": [
