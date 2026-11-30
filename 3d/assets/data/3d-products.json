@@ -6140,6 +6140,62 @@
           "price": 65,
           "swatch": "#1a1a1a",
           "image": "/3d/assets/images/products/kingroon-petg-black.webp"
+        },
+        {
+          "label": "Skin Tone",
+          "label_ar": "بيج",
+          "price": 65,
+          "swatch": "#f2c3a0",
+          "image": "/3d/assets/images/products/kingroon-petg-skin-tone.webp",
+          "available": false
+        },
+        {
+          "label": "Cool White",
+          "label_ar": "أبيض بارد",
+          "price": 65,
+          "swatch": "#eef1f4",
+          "image": "/3d/assets/images/products/kingroon-petg-cool-white.webp",
+          "available": false
+        },
+        {
+          "label": "Dark Green",
+          "label_ar": "أخضر داكن",
+          "price": 65,
+          "swatch": "#1f5c3a",
+          "image": "/3d/assets/images/products/kingroon-petg-dark-green.webp",
+          "available": false
+        },
+        {
+          "label": "Wood Color",
+          "label_ar": "خشبي",
+          "price": 65,
+          "swatch": "#d8c7a8",
+          "image": "/3d/assets/images/products/kingroon-petg-wood-color.webp",
+          "available": false
+        },
+        {
+          "label": "Gold",
+          "label_ar": "ذهبي",
+          "price": 65,
+          "swatch": "#e0a81c",
+          "image": "/3d/assets/images/products/kingroon-pla-gold.webp",
+          "available": false
+        },
+        {
+          "label": "Purple",
+          "label_ar": "بنفسجي",
+          "price": 65,
+          "swatch": "#7e57c2",
+          "image": "/3d/assets/images/products/kingroon-pla-purple.webp",
+          "available": false
+        },
+        {
+          "label": "Brown",
+          "label_ar": "نحاسي",
+          "price": 65,
+          "swatch": "#c17a4e",
+          "image": "/3d/assets/images/products/kingroon-pla-brown.webp",
+          "available": false
         }
       ],
       "images": [
@@ -6160,7 +6216,11 @@
         "/3d/assets/images/products/kingroon-petg-transparent-green.webp",
         "/3d/assets/images/products/kingroon-petg-sky-blue.webp",
         "/3d/assets/images/products/kingroon-petg-white.webp",
-        "/3d/assets/images/products/kingroon-petg-black.webp"
+        "/3d/assets/images/products/kingroon-petg-black.webp",
+        "/3d/assets/images/products/kingroon-petg-skin-tone.webp",
+        "/3d/assets/images/products/kingroon-petg-cool-white.webp",
+        "/3d/assets/images/products/kingroon-petg-dark-green.webp",
+        "/3d/assets/images/products/kingroon-petg-wood-color.webp"
       ],
       "shortDesc": "KINGROON PETG Basic filament, 1.75 mm, 1 kg spool — low shrinkage and strong layer bonding for functional prints.",
       "description": "KINGROON PETG Basic is a 1.75 mm PETG filament on a 1 kg spool. Its diameter is held to ±0.03 mm by quality control, which helps keep feeding smooth and prints consistent. PETG offers low shrinkage and strong layer bonding, making it suitable for functional parts. It prints at 190–220°C on a 50–65°C bed. If the filament has absorbed moisture, dry it at 55°C for 8 hours before use, and store it in a dry place after use.",
@@ -7190,6 +7250,38 @@
           "price": 65,
           "swatch": "#5e1f24",
           "image": "/3d/assets/images/products/kingroon-pla-retro-red.webp"
+        },
+        {
+          "label": "Cyan",
+          "label_ar": "سماوي",
+          "price": 65,
+          "swatch": "#3bb9d6",
+          "image": "/3d/assets/images/products/kingroon-pla-cyan.webp",
+          "available": false
+        },
+        {
+          "label": "Dark Blue",
+          "label_ar": "أزرق داكن",
+          "price": 65,
+          "swatch": "#17328c",
+          "image": "/3d/assets/images/products/kingroon-pla-dark-blue.webp",
+          "available": false
+        },
+        {
+          "label": "Magenta",
+          "label_ar": "أرجواني",
+          "price": 65,
+          "swatch": "#d6287e",
+          "image": "/3d/assets/images/products/kingroon-pla-magenta.webp",
+          "available": false
+        },
+        {
+          "label": "Pumpkin Orange",
+          "label_ar": "برتقالي اليقطين",
+          "price": 65,
+          "swatch": "#e8600a",
+          "image": "/3d/assets/images/products/kingroon-pla-pumpkin-orange.webp",
+          "available": false
         }
       ],
       "images": [
@@ -7212,7 +7304,11 @@
         "/3d/assets/images/products/kingroon-pla-midnight-brown.webp",
         "/3d/assets/images/products/kingroon-pla-wood.webp",
         "/3d/assets/images/products/kingroon-pla-vibrant-orange.webp",
-        "/3d/assets/images/products/kingroon-pla-retro-red.webp"
+        "/3d/assets/images/products/kingroon-pla-retro-red.webp",
+        "/3d/assets/images/products/kingroon-pla-cyan.webp",
+        "/3d/assets/images/products/kingroon-pla-dark-blue.webp",
+        "/3d/assets/images/products/kingroon-pla-magenta.webp",
+        "/3d/assets/images/products/kingroon-pla-pumpkin-orange.webp"
       ],
       "shortDesc": "KINGROON PLA Basic filament, 1.75 mm, 1 kg spool — smooth feeding and consistent layers, in 20 colours.",
       "description": "KINGROON PLA Basic is a 1.75 mm PLA filament on a 1 kg spool, available in a wide range of colours. It feeds smoothly and prints with consistent, reliable layers, making it a solid everyday choice for display models, prototypes, decorative pieces, and educational projects. Works with most FDM 3D printers that support 1.75 mm PLA. KINGROON recommends a nozzle temperature of 190–230°C on a 35–45°C bed, print speeds under 300 mm/s, and drying at 50°C for 8 hours before printing.",
