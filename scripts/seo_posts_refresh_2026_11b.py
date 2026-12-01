@@ -72,7 +72,7 @@ POSTS = [
             <table>
               <thead><tr><th></th><th>Centauri Carbon 2</th><th>Bambu Lab P1S</th></tr></thead>
               <tbody>
-                <tr><td>Price (SAR)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-price="bambu-lab-p1s">3,499</span></td></tr>
+                <tr><td>Price (SAR)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td></tr>
                 <tr><td>Multi-color</td><td>CANVAS, 4 filaments (included)</td><td>AMS (sold separately)</td></tr>
                 <tr><td>Hot end / nozzle</td><td>350 &deg;C, hardened steel</td><td>300 &deg;C, stainless steel</td></tr>
                 <tr><td>Bed temperature</td><td>Up to 110 &deg;C</td><td>Up to 100 &deg;C</td></tr>
@@ -168,7 +168,7 @@ POSTS = [
             <table>
               <thead><tr><th></th><th>Centauri Carbon 2</th><th>Bambu Lab P1S</th></tr></thead>
               <tbody>
-                <tr><td>السعر (ريال)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-price="bambu-lab-p1s">3,499</span></td></tr>
+                <tr><td>السعر (ريال)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td></tr>
                 <tr><td>الألوان المتعددة</td><td>CANVAS، 4 خيوط (مرفق)</td><td>AMS (يُباع منفصلًا)</td></tr>
                 <tr><td>رأس الطباعة / الفوهة</td><td>350 °م، فولاذ مقسّى</td><td>300 °م، فولاذ مقاوم للصدأ</td></tr>
                 <tr><td>حرارة السرير</td><td>حتى 110 °م</td><td>حتى 100 °م</td></tr>
@@ -411,14 +411,14 @@ POSTS = [
             'card': ('Comparison', '6 min read', 'Bambu Lab P1S vs P2S in Saudi Arabia: prices, what changed, what stayed the same, and which enclosed printer to buy.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>Buy the <a href="/3d/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,499</span>&nbsp;SAR) if you want a proven enclosed printer for ABS, ASA, PLA and PETG at the lower price. Buy the <a href="/3d/product/bambu-lab-p2s/">P2S</a> if you want the newer hardened-steel toolhead, a touchscreen and the AMS 2 Pro: the Combo is <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR. Print size is the same on both, and reviewers like Hackster saw no major difference in print quality.</p>
+          <p>Buy the <a href="/3d/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,750</span>&nbsp;SAR) if you want a proven enclosed printer for ABS, ASA, PLA and PETG at the lower price. Buy the <a href="/3d/product/bambu-lab-p2s/">P2S</a> if you want the newer hardened-steel toolhead, a touchscreen and the AMS 2 Pro: the Combo is <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR. Print size is the same on both, and reviewers like Hackster saw no major difference in print quality.</p>
 
           <h2>Side by side</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th></th><th>Bambu Lab P1S</th><th>Bambu Lab P2S</th></tr></thead>
               <tbody>
-                <tr><td>Price (SAR)</td><td><span data-b3d-price="bambu-lab-p1s">3,499</span> (printer only)</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> printer / <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> Combo</td></tr>
+                <tr><td>Price (SAR)</td><td><span data-b3d-price="bambu-lab-p1s">3,750</span> (printer only)</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> printer / <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> Combo</td></tr>
                 <tr><td>Stock</td><td><span data-b3d-stock="bambu-lab-p1s">In stock</span></td><td>Printer: <span data-b3d-stock="bambu-lab-p2s|Standalone (printer only)">Out of stock</span> / Combo: <span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">In stock</span></td></tr>
                 <tr><td>Build volume</td><td>256 x 256 x 256 mm</td><td>256 x 256 x 256 mm</td></tr>
                 <tr><td>Speed / acceleration</td><td>500 mm/s / 20,000 mm/s&sup2;</td><td>500 mm/s / 20,000 mm/s&sup2;</td></tr>
@@ -464,7 +464,7 @@ POSTS = [
           <h3>Can the P1S print carbon-fiber filament?</h3>
           <p>Only after upgrading to a hardened-steel extruder and hot end, according to Bambu Lab. The P2S can print it out of the box.</p>
           <h3>How much are the P1S and P2S in Saudi Arabia?</h3>
-          <p>At Black Arrow 3D the P1S is <span data-b3d-price="bambu-lab-p1s">3,499</span>&nbsp;SAR and the P2S Combo is <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR, VAT included.</p>
+          <p>At Black Arrow 3D the P1S is <span data-b3d-price="bambu-lab-p1s">3,750</span>&nbsp;SAR and the P2S Combo is <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR, VAT included.</p>
 
           <div class="b3d-article__cta">
             <p>Compare prices and stock</p>
@@ -488,14 +488,14 @@ POSTS = [
             'card': ('مقارنة', '6 دقائق قراءة', 'Bambu Lab P1S مقابل P2S في السعودية: الأسعار وما الذي تغيّر وما بقي كما هو وأي طابعة مغلقة تشتري.'),
             'body': '''
           <h2>الإجابة السريعة</h2>
-          <p>اشترِ <a href="/3d/ar/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,499</span> ريال) إذا أردت طابعة مغلقة مجرّبة لـ ABS وASA وPLA وPETG بالسعر الأقل. واشترِ <a href="/3d/ar/product/bambu-lab-p2s/">P2S</a> إذا أردت رأس الطباعة الأحدث من الفولاذ المقسّى وشاشة اللمس ووحدة AMS 2 Pro: سعر الكومبو <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال. حجم الطباعة واحد في الطابعتين، ولم يجد مراجعون مثل Hackster فرقًا كبيرًا في جودة الطباعة.</p>
+          <p>اشترِ <a href="/3d/ar/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,750</span> ريال) إذا أردت طابعة مغلقة مجرّبة لـ ABS وASA وPLA وPETG بالسعر الأقل. واشترِ <a href="/3d/ar/product/bambu-lab-p2s/">P2S</a> إذا أردت رأس الطباعة الأحدث من الفولاذ المقسّى وشاشة اللمس ووحدة AMS 2 Pro: سعر الكومبو <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال. حجم الطباعة واحد في الطابعتين، ولم يجد مراجعون مثل Hackster فرقًا كبيرًا في جودة الطباعة.</p>
 
           <h2>مقارنة جنبًا إلى جنب</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th></th><th>Bambu Lab P1S</th><th>Bambu Lab P2S</th></tr></thead>
               <tbody>
-                <tr><td>السعر (ريال)</td><td><span data-b3d-price="bambu-lab-p1s">3,499</span> (الطابعة فقط)</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> الطابعة / <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> كومبو</td></tr>
+                <tr><td>السعر (ريال)</td><td><span data-b3d-price="bambu-lab-p1s">3,750</span> (الطابعة فقط)</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> الطابعة / <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> كومبو</td></tr>
                 <tr><td>التوفر</td><td><span data-b3d-stock="bambu-lab-p1s">متوفر</span></td><td>الطابعة: <span data-b3d-stock="bambu-lab-p2s|Standalone (printer only)">غير متوفر</span> / الكومبو: <span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">متوفر</span></td></tr>
                 <tr><td>حجم الطباعة</td><td>256×256×256 ملم</td><td>256×256×256 ملم</td></tr>
                 <tr><td>السرعة / التسارع</td><td>500 ملم/ث / 20,000 ملم/ث²</td><td>500 ملم/ث / 20,000 ملم/ث²</td></tr>
@@ -541,7 +541,7 @@ POSTS = [
           <h3>هل تطبع P1S خيوط ألياف الكربون؟</h3>
           <p>بحسب بامبو لاب، فقط بعد الترقية إلى وحدة بثق وهوت إند من الفولاذ المقسّى. أما P2S فتطبعها مباشرة.</p>
           <h3>كم سعر P1S وP2S في السعودية؟</h3>
-          <p>لدى بلاك آرو 3D سعر P1S هو <span data-b3d-price="bambu-lab-p1s">3,499</span> ريال، وP2S كومبو <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال، شاملة الضريبة.</p>
+          <p>لدى بلاك آرو 3D سعر P1S هو <span data-b3d-price="bambu-lab-p1s">3,750</span> ريال، وP2S كومبو <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال، شاملة الضريبة.</p>
 
           <div class="b3d-article__cta">
             <p>قارن الأسعار والتوفر</p>

@@ -104,6 +104,12 @@
    "preorder": false
   },
   {
+   "id": "bambu-lab-p3c",
+   "variant": "",
+   "available": true,
+   "preorder": true
+  },
+  {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Black",
    "available": true,
@@ -620,6 +626,102 @@
    "preorder": false
   },
   {
+   "id": "manual-kingroon-petg-basic-black-incoming",
+   "variant": "Black",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-brown-incoming",
+   "variant": "Brown",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-coolwhite-incoming",
+   "variant": "Cool White",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-darkblue-incoming",
+   "variant": "Dark Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-darkgreen-incoming",
+   "variant": "Dark Green",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-gold-incoming",
+   "variant": "Gold",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-gray-incoming",
+   "variant": "Gray",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-orange-incoming",
+   "variant": "Orange",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-pink-incoming",
+   "variant": "Pink",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-purple-incoming",
+   "variant": "Purple",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-red-incoming",
+   "variant": "Red",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-silver-incoming",
+   "variant": "Silver",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-skintone-incoming",
+   "variant": "Skin Tone",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-skyblue-incoming",
+   "variant": "Sky Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-woodcolor-incoming",
+   "variant": "Wood Color",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-petg-basic-yellow-incoming",
+   "variant": "Yellow",
+   "available": false,
+   "preorder": false
+  },
+  {
    "id": "manual-kingroon-petg-hs-filament-1-75mm-1kg-red",
    "variant": "RED",
    "available": false,
@@ -628,6 +730,96 @@
   {
    "id": "manual-kingroon-petg-hs-filament-1-75mm-1kg-sky-blue",
    "variant": "SKY BLUE",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-black-incoming",
+   "variant": "Black",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-blue-incoming",
+   "variant": "Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-brown-incoming",
+   "variant": "Brown",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-cyan-incoming",
+   "variant": "Cyan",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-darkblue-incoming",
+   "variant": "Dark Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-gold-incoming",
+   "variant": "Gold",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-gray-incoming",
+   "variant": "Gray",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-green-incoming",
+   "variant": "Green",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-magenta-incoming",
+   "variant": "Magenta",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-pink-incoming",
+   "variant": "Pink",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-pumpkinorange-incoming",
+   "variant": "Pumpkin Orange",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-retrored-incoming",
+   "variant": "Retro Red",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-skyblue-incoming",
+   "variant": "Sky Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-white-incoming",
+   "variant": "White",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-kingroon-pla-basic-yellow-incoming",
+   "variant": "Yellow",
    "available": false,
    "preorder": false
   },
