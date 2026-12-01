@@ -770,8 +770,8 @@
 
   /* Delivery estimate, counted in Saudi business days (Sun–Thu) in Riyadh time.
      Stock items: dispatched the same day if ordered before 4 pm on a business day,
-     otherwise the next business day; then standard shipping 4–5 business days.
-     3D printed items: made to order in 3–5 days, then 4–5 days (Shipping Policy). */
+     otherwise the next business day; then standard shipping 4–6 business days (Khobar / Dammam / Dhahran:
+     same day, free). 3D printed items: made to order in 3–5 days, then 4–6 days (Shipping Policy). */
   var ETA_CUTOFF_HOUR = 16;
   function riyadhNow() {
     var parts = {};
@@ -807,11 +807,11 @@
   }
   function etaHtml(p) {
     var art = p.category === '3D Artwork';
-    var lo = (art ? 3 : 0) + 4, hi = (art ? 5 : 0) + 5;
+    var lo = (art ? 3 : 0) + 4, hi = (art ? 5 : 0) + 6;
     var today = dispatchDate();
     return '<p class="b3d-eta"><span aria-hidden="true">&#128230;</span> <span>' + T('js_eta_by') + ' ' + T('js_eta_between') +
       ' <b>' + etaDate(addBusinessDays(today, lo)) + '</b> ' + T('js_eta_and') + ' <b>' + etaDate(addBusinessDays(today, hi)) + '</b> ' +
-      T('js_eta_std') + (art ? ' ' + T('js_eta_made') : '') + '</span></p>';
+      T('js_eta_std') + (art ? ' ' + T('js_eta_made') : ' ' + T('js_eta_local')) + '</span></p>';
   }
 
   var WA_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>';
@@ -1978,12 +1978,13 @@
     box.hidden = false;
   }
 
-  // Free Standard delivery to Khobar and Dammam (owner's rule, 6 Nov 2026; same test as
+  // Free Standard delivery, same day, to Khobar, Dammam and Dhahran (owner's rule, 6 Nov 2026; Dhahran
+  // and same-day added 1 Dec 2026; same test as
   // api/_lib/pricing.js freeCity). Read from the checkout's City field; Fast delivery stays paid.
   function isFreeCity(city) {
-    if (/khobar|khubar|dammam|damam|الخبر|خبر|الدمام|دمام/i.test(String(city || ''))) return true;
+    if (/khobar|khubar|dammam|damam|dhahran|dahran|zahran|الخبر|خبر|الدمام|دمام|الظهران|ظهران/i.test(String(city || ''))) return true;
     var c = matchKsaCity(city);
-    return !!c && (c[0] === 'Al Khobar' || c[0] === 'Dammam');
+    return !!c && (c[0] === 'Al Khobar' || c[0] === 'Dammam' || c[0] === 'Dhahran');
   }
   function freeCityNow() {
     var el = document.querySelector('#b3d-checkout-form [name="customer_city"]');
@@ -2071,6 +2072,10 @@
     priceEls.forEach(function (el) {
       if (el.dataset.originalHtml === undefined) el.dataset.originalHtml = el.innerHTML;
       el.innerHTML = regularFree() ? T('js_free_ship_label') : el.dataset.originalHtml;
+    });
+    // Khobar / Dammam / Dhahran: Regular delivery arrives the same day.
+    document.querySelectorAll('[data-i18n="checkout_shipping_regular_eta"]').forEach(function (el) {
+      el.textContent = freeCityNow() ? T('checkout_shipping_local_eta') : T('checkout_shipping_regular_eta');
     });
     var noteEl = document.querySelector('[data-b3d-shipping-note]');
     if (!noteEl) noteEl = document.createElement('p');
@@ -3142,7 +3147,7 @@
   function renderGoogleCustomerReviewsOptIn(orderId, email) {
     if (!orderId || !email) return;
     var deliveryDate = new Date();
-    deliveryDate.setDate(deliveryDate.getDate() + 5); // matches the site's "4-5 business days" shipping copy
+    deliveryDate.setDate(deliveryDate.getDate() + 6); // matches the site's "4-6 business days" shipping copy
     var yyyy = deliveryDate.getFullYear();
     var mm = String(deliveryDate.getMonth() + 1).padStart(2, '0');
     var dd = String(deliveryDate.getDate()).padStart(2, '0');
@@ -3793,7 +3798,7 @@
         'deliveryTime': { '@type': 'ShippingDeliveryTime', 'transitTime': { '@type': 'QuantitativeValue', 'minValue': lo, 'maxValue': hi, 'unitCode': 'DAY' } }
       };
     }
-    var shippingDetails = [shipOption('Standard shipping', 30, 4, 5), shipOption('Fast shipping', 50, 2, 3)];
+    var shippingDetails = [shipOption('Standard shipping', 30, 4, 6), shipOption('Fast shipping', 50, 2, 3)];
     var offers = (p.variants && p.variants.length)
       ? p.variants.map(function (v) {
           return {

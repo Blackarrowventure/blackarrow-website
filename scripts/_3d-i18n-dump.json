@@ -208,8 +208,8 @@
     "ar": "بياناتك"
   },
   "announce_1": {
-    "en": "New, pre-order now: Bambu Lab P3C Combo, the H3C tool changer at half the price, 7,650 SAR => /3d/product/bambu-lab-p3c/ · Pre-order now: Bambu Lab H3C, the 9-tool tool changer, delivery first week of December => /3d/product/bambu-lab-h3c/ · Now available: Bambu Lab PLA Basic & PLA Matte filament, limited stock => /3d/shop/filament/ · New KINGROON colours and PETG HS high-speed filament just arrived => /3d/product/kingroon-petg-hs-filament/ · Your favorite 3D items, your way: buy now and pay in instalments with Tabby or Tamara · Nationwide Saudi delivery · Free standard delivery in Khobar & Dammam · Free standard delivery on every 3D printer and on orders of 500 SAR or more · Send your custom design or a MakerWorld design to get it printed",
-    "ar": "جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 7,650 ريال => /3d/ar/product/bambu-lab-p3c/ · اطلبها الآن مسبقًا: بامبو لاب H3C بتسع أدوات طباعة، والتسليم في الأسبوع الأول من ديسمبر => /3d/ar/product/bambu-lab-h3c/ · متوفر الآن: فيلامنت Bambu Lab PLA Basic و PLA Matte، الكمية محدودة => /3d/ar/shop/filament/ · وصلت ألوان KINGROON جديدة وفيلامنت PETG HS عالي السرعة => /3d/ar/product/kingroon-petg-hs-filament/ · منتجاتك المفضلة بالتقسيط عبر تابي أو تمارا · توصيل لجميع مناطق المملكة · توصيل عادي مجاني داخل الخبر والدمام · توصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر · أرسل تصميمك الخاص أو تصميمًا من MakerWorld ليتم طباعته"
+    "en": "New, pre-order now: Bambu Lab P3C Combo, the H3C tool changer at half the price, 7,650 SAR => /3d/product/bambu-lab-p3c/ · Pre-order now: Bambu Lab H3C, the 9-tool tool changer, delivery first week of December => /3d/product/bambu-lab-h3c/ · Now available: Bambu Lab PLA Basic & PLA Matte filament, limited stock => /3d/shop/filament/ · New KINGROON colours and PETG HS high-speed filament just arrived => /3d/product/kingroon-petg-hs-filament/ · Your favorite 3D items, your way: buy now and pay in instalments with Tabby or Tamara · Nationwide Saudi delivery · Free same-day delivery in Khobar, Dammam & Dhahran · Free standard delivery on every 3D printer and on orders of 500 SAR or more · Send your custom design or a MakerWorld design to get it printed",
+    "ar": "جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 7,650 ريال => /3d/ar/product/bambu-lab-p3c/ · اطلبها الآن مسبقًا: بامبو لاب H3C بتسع أدوات طباعة، والتسليم في الأسبوع الأول من ديسمبر => /3d/ar/product/bambu-lab-h3c/ · متوفر الآن: فيلامنت Bambu Lab PLA Basic و PLA Matte، الكمية محدودة => /3d/ar/shop/filament/ · وصلت ألوان KINGROON جديدة وفيلامنت PETG HS عالي السرعة => /3d/ar/product/kingroon-petg-hs-filament/ · منتجاتك المفضلة بالتقسيط عبر تابي أو تمارا · توصيل لجميع مناطق المملكة · توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران · توصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر · أرسل تصميمك الخاص أو تصميمًا من MakerWorld ليتم طباعته"
   },
   "b3d_compare_printers": {
     "en": "Compare printers",
@@ -443,6 +443,10 @@
     "en": "Shipping Method",
     "ar": "طريقة الشحن"
   },
+  "checkout_shipping_local_eta": {
+    "en": "Same day, free in Khobar, Dammam & Dhahran",
+    "ar": "في اليوم نفسه، مجانًا داخل الخبر والدمام والظهران"
+  },
   "checkout_shipping_pickup": {
     "en": "Self pickup",
     "ar": "استلام ذاتي"
@@ -456,8 +460,8 @@
     "ar": "شحن عادي"
   },
   "checkout_shipping_regular_eta": {
-    "en": "4–5 business days",
-    "ar": "من 4 إلى 5 أيام عمل"
+    "en": "4–6 business days",
+    "ar": "من 4 إلى 6 أيام عمل"
   },
   "checkout_signed_in_as": {
     "en": "Signed in as",
@@ -484,8 +488,8 @@
     "ar": "طابعات ثلاثية الأبعاد بالتوصيل لكل مدن السعودية"
   },
   "cities_p": {
-    "en": "We ship from Dammam to every city in the Kingdom. In-stock orders placed before 4 pm (Sunday to Thursday) leave the same day. Standard delivery takes 4–5 business days and fast delivery 2–3.",
-    "ar": "نشحن من الدمام إلى كل مدن المملكة. الطلبات المتوفرة التي تصل قبل الساعة 4 مساءً (من الأحد إلى الخميس) تُشحن في اليوم نفسه. التوصيل العادي يستغرق 4–5 أيام عمل والسريع 2–3 أيام."
+    "en": "We ship from Dammam to every city in the Kingdom. In-stock orders placed before 4 pm (Sunday to Thursday) leave the same day, and arrive the same day in Khobar, Dammam and Dhahran, free. Elsewhere, standard delivery takes 4–6 business days and fast delivery 2–3.",
+    "ar": "نشحن من الدمام إلى كل مدن المملكة. الطلبات المتوفرة التي تصل قبل الساعة 4 مساءً (من الأحد إلى الخميس) تُشحن في اليوم نفسه، وتصل في اليوم نفسه مجانًا داخل الخبر والدمام والظهران. ولباقي المدن يستغرق التوصيل العادي 4–6 أيام عمل والسريع 2–3 أيام."
   },
   "city_abha_khamis_mushait": {
     "en": "Abha & Khamis Mushait",
@@ -748,8 +752,8 @@
     "ar": "تُجهَّز المنتجات المطبوعة ثلاثية الأبعاد عادةً خلال 3 إلى 5 أيام عمل، لأن معظمها يُصنع حسب الطلب. أما الطابعات والفلامنت والإكسسوارات فتظهر حالة التوفر (بما فيها الحجز المسبق) في صفحة كل منتج."
   },
   "faq_a6": {
-    "en": "Standard shipping 30 SAR (4–5 business days) or fast shipping 50 SAR (2–3 business days), across Saudi Arabia.",
-    "ar": "الشحن القياسي 30 ريالًا (4 إلى 5 أيام عمل) أو الشحن السريع 50 ريالًا (2 إلى 3 أيام عمل)، إلى جميع مناطق المملكة العربية السعودية."
+    "en": "Free same-day delivery in Khobar, Dammam and Dhahran. Everywhere else in Saudi Arabia: standard shipping 30 SAR (4–6 business days) or fast shipping 50 SAR (2–3 business days).",
+    "ar": "توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران. ولباقي مناطق المملكة: الشحن القياسي 30 ريالًا (4 إلى 6 أيام عمل) أو الشحن السريع 50 ريالًا (2 إلى 3 أيام عمل)."
   },
   "faq_a7": {
     "en": "Yes, a tracking number will be provided once your order has shipped, so you can easily monitor its status.",
@@ -984,8 +988,8 @@
     "ar": "التوصيل"
   },
   "glance_delivery_v": {
-    "en": "All cities in Saudi Arabia: standard 4–5 business days (30 SAR), fast 2–3 business days (50 SAR). We also deliver across the GCC: UAE, Kuwait, Qatar, Bahrain and Oman.",
-    "ar": "لكل مدن السعودية: العادي 4–5 أيام عمل (30 ريالًا)، والسريع 2–3 أيام عمل (50 ريالًا). ونوصّل أيضًا إلى جميع دول الخليج: الإمارات والكويت وقطر والبحرين وعُمان."
+    "en": "Khobar, Dammam and Dhahran: free same-day delivery. All other cities in Saudi Arabia: standard 4–6 business days (30 SAR), fast 2–3 business days (50 SAR). We also deliver across the GCC: UAE, Kuwait, Qatar, Bahrain and Oman.",
+    "ar": "الخبر والدمام والظهران: توصيل مجاني في اليوم نفسه. ولباقي مدن السعودية: العادي 4–6 أيام عمل (30 ريالًا)، والسريع 2–3 أيام عمل (50 ريالًا). ونوصّل أيضًا إلى جميع دول الخليج: الإمارات والكويت وقطر والبحرين وعُمان."
   },
   "glance_h3": {
     "en": "Black Arrow 3D at a glance",
@@ -1196,8 +1200,8 @@
     "ar": "ضمان الشركة المصنّعة لمدة سنة على كل طابعة ثلاثية الأبعاد، من جميع العلامات التي نبيعها"
   },
   "hub_why_li5": {
-    "en": "Delivery across Saudi Arabia, with free standard delivery to Khobar and Dammam, on every 3D printer and on orders of 500 SAR or more",
-    "ar": "توصيل لجميع مناطق المملكة، مع توصيل عادي مجاني إلى الخبر والدمام، ولكل طابعة ثلاثية الأبعاد، وللطلبات من 500 ريال فأكثر"
+    "en": "Delivery across Saudi Arabia, with free same-day delivery in Khobar, Dammam and Dhahran, and free standard delivery on every 3D printer and on orders of 500 SAR or more",
+    "ar": "توصيل لجميع مناطق المملكة، مع توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران، وتوصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر"
   },
   "hub_why_li6": {
     "en": "Pay by bank transfer, mada, Visa, Mastercard or Apple Pay, or in instalments with Tabby or Tamara (any pay-later fee is shown before you pay)",
@@ -1455,6 +1459,10 @@
     "en": "Order today, get it",
     "ar": "اطلب اليوم واستلمه"
   },
+  "js_eta_local": {
+    "en": "Free same-day delivery in Khobar, Dammam and Dhahran.",
+    "ar": "توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران."
+  },
   "js_eta_made": {
     "en": "Made to order: ready to ship in 3–5 business days.",
     "ar": "يُصنع حسب الطلب: جاهز للشحن خلال 3–5 أيام عمل."
@@ -1492,8 +1500,8 @@
     "ar": "إجمالي المحدد"
   },
   "js_free_ship_city": {
-    "en": "Free standard delivery to Khobar & Dammam. (Fast shipping still has a fee.)",
-    "ar": "توصيل عادي مجاني إلى الخبر والدمام. (الشحن السريع لا يزال برسوم)."
+    "en": "Free same-day delivery in Khobar, Dammam & Dhahran.",
+    "ar": "توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران."
   },
   "js_free_ship_label": {
     "en": "Free",
@@ -1700,8 +1708,8 @@
     "ar": "شاهدها أثناء العمل"
   },
   "js_shipping_desc": {
-    "en": "Standard shipping 30 SAR (4–5 business days) or fast shipping 50 SAR (2–3 business days), across Saudi Arabia. Standard shipping is free to Khobar and Dammam, on any order with a 3D printer, on 3D Artwork from 100 SAR and on orders of 500 SAR or more. Self pickup is free. Delivery to Bahrain: 200 SAR.",
-    "ar": "شحن عادي 30 ريال (من 4 إلى 5 أيام عمل) أو شحن سريع 50 ريال (من 2 إلى 3 أيام عمل)، لجميع مناطق المملكة العربية السعودية. الشحن العادي مجاني إلى الخبر والدمام، ولأي طلب يتضمن طابعة ثلاثية الأبعاد، ولمنتجات الفن ثلاثي الأبعاد من 100 ريال، وللطلبات من 500 ريال فأكثر. الاستلام الذاتي مجاني. التوصيل إلى البحرين: 200 ريال."
+    "en": "Free same-day delivery in Khobar, Dammam and Dhahran. Elsewhere in Saudi Arabia: standard shipping 30 SAR (4–6 business days) or fast shipping 50 SAR (2–3 business days). Standard shipping is also free on any order with a 3D printer, on 3D Artwork from 100 SAR and on orders of 500 SAR or more. Self pickup is free. Delivery to Bahrain: 200 SAR.",
+    "ar": "توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران. ولباقي مناطق المملكة: شحن عادي 30 ريال (من 4 إلى 6 أيام عمل) أو شحن سريع 50 ريال (من 2 إلى 3 أيام عمل). والشحن العادي مجاني أيضًا لأي طلب يتضمن طابعة ثلاثية الأبعاد، ولمنتجات الفن ثلاثي الأبعاد من 100 ريال، وللطلبات من 500 ريال فأكثر. الاستلام الذاتي مجاني. التوصيل إلى البحرين: 200 ريال."
   },
   "js_shipping_heading": {
     "en": "Shipping",
@@ -1868,8 +1876,8 @@
     "ar": "هل يمكنني الدفع بالتقسيط؟"
   },
   "pfaq_delivery_a_other": {
-    "en": "Standard delivery is free in Khobar and Dammam, on orders of 500 SAR or more, and on any order that includes a 3D printer. Self pickup is always free. Any other delivery fee is shown at checkout before you pay.",
-    "ar": "التوصيل العادي مجاني في الخبر والدمام، وللطلبات بقيمة 500 ريال فأكثر، ولأي طلب يتضمن طابعة ثلاثية الأبعاد. والاستلام الذاتي مجاني دائمًا. وتظهر أي رسوم توصيل أخرى عند إتمام الطلب قبل الدفع."
+    "en": "Delivery is free and same day in Khobar, Dammam and Dhahran. Standard delivery is also free on orders of 500 SAR or more, and on any order that includes a 3D printer. Self pickup is always free. Any other delivery fee is shown at checkout before you pay.",
+    "ar": "التوصيل مجاني وفي اليوم نفسه داخل الخبر والدمام والظهران. والتوصيل العادي مجاني أيضًا للطلبات بقيمة 500 ريال فأكثر، ولأي طلب يتضمن طابعة ثلاثية الأبعاد. والاستلام الذاتي مجاني دائمًا. وتظهر أي رسوم توصيل أخرى عند إتمام الطلب قبل الدفع."
   },
   "pfaq_delivery_a_printer": {
     "en": "Standard delivery is free on every 3D printer, anywhere in Saudi Arabia. Fast delivery is available for a fee, and self pickup is free.",

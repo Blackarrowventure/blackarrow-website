@@ -118,11 +118,11 @@ function bnplFeeCents(baseCents) {
 //   products: the catalog with the CRM's stock and prices applied
 //   (crm-catalog.liveProducts); defaults to the plain catalog file.
 //   city: the customer's City field (Khobar / Dammam get free Standard delivery).
-// Free Standard delivery to Khobar and Dammam (owner's rule, 6 Nov 2026). Matched on the
+// Free Standard delivery to Khobar, Dammam and Dhahran (owner's rule, 6 Nov 2026; Dhahran added 1 Dec 2026). Matched on the
 // customer's City field, English or Arabic; same test as isFreeCity() in 3d-store.js.
 // Free Standard delivery to Khobar / Dammam. Same test as the checkout (3d-store.js isFreeCity):
 // the usual spellings, plus small typos ("Kobar", "Damam", "الدمامم") via edit distance.
-const FREE_CITY_NAMES = ['khobar', 'khubar', 'alkhobar', 'khober', 'dammam', 'damam', 'خبر', 'دمام'];
+const FREE_CITY_NAMES = ['khobar', 'khubar', 'alkhobar', 'khober', 'dammam', 'damam', 'dhahran', 'dahran', 'خبر', 'دمام', 'ظهران'];
 function cityNorm(s) {
   s = String(s || '').toLowerCase().trim()
     .replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
@@ -141,7 +141,7 @@ function cityDist(a, b, max) {
   return prev[b.length];
 }
 function freeCity(city) {
-  if (/khobar|khubar|dammam|damam|الخبر|خبر|الدمام|دمام/i.test(String(city || ''))) return true;
+  if (/khobar|khubar|dammam|damam|dhahran|dahran|zahran|الخبر|خبر|الدمام|دمام|الظهران|ظهران/i.test(String(city || ''))) return true;
   const q = cityNorm(city);
   if (q.length < 4) return false;
   const max = q.length >= 7 ? 2 : 1;

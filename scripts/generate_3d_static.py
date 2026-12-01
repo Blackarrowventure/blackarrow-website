@@ -568,7 +568,7 @@ def _ship(label, price, lo, hi):
     }
 
 
-SHIPPING_DETAILS = [_ship('Standard shipping', 30, 4, 5), _ship('Fast shipping', 50, 2, 3)]
+SHIPPING_DETAILS = [_ship('Standard shipping', 30, 4, 6), _ship('Fast shipping', 50, 2, 3)]
 
 
 # Unused printers and filament can be returned within 7 days (see /3d/returns/);
@@ -1713,8 +1713,8 @@ def build_category_page(cat, lang, products_in_cat, brand=None):
     else:
         grid = ('<div class="b3d-grid" ' + ('data-b3d-brand-grid="' + esc(brand) + '"' if brand else 'data-b3d-cat-grid="' + esc(cat) + '"')
                 + '><!--b3d-prerender-->' + ''.join(cards) + '<!--/b3d-prerender--></div>')
-    trust = (['توصيل لجميع مدن المملكة', 'توصيل مجاني للخبر والدمام', 'ادفع بالتقسيط مع تابي وتمارا'] if ar
-             else ['Delivery across Saudi Arabia', 'Free delivery in Khobar & Dammam', 'Pay in instalments with Tabby or Tamara'])
+    trust = (['توصيل لجميع مدن المملكة', 'توصيل مجاني في اليوم نفسه للخبر والدمام والظهران', 'ادفع بالتقسيط مع تابي وتمارا'] if ar
+             else ['Delivery across Saudi Arabia', 'Free same-day delivery in Khobar, Dammam & Dhahran', 'Pay in instalments with Tabby or Tamara'])
     side = ('<aside class="b3d-cat-side" aria-label="' + ('عن هذه الفئة' if ar else 'About this range') + '">'
             + '<div class="b3d-cat-side__head"><span class="b3d-cat-side__eyebrow">' + ('عن هذه الفئة' if ar else 'About this range') + '</span>'
             + '<span class="b3d-cat-side__name">' + esc(label) + '</span></div>'
@@ -1853,10 +1853,10 @@ STATIC_PAGES = {
                     "Send us your design, MakerWorld link or idea on WhatsApp and ask for a quote.",
                     "We confirm all the details with you before production begins, including the file, material, colour, size and timing for your order.",
                     "We print your order. 3D printed items are typically prepared within 3 to 5 business days, as most are made to order.",
-                    "We deliver across Saudi Arabia: standard shipping 30 SAR (4-5 business days) or fast shipping 50 SAR (2-3 business days). You receive a tracking number once your order has shipped.",
+                    "We deliver across Saudi Arabia: standard shipping 30 SAR (4-6 business days) or fast shipping 50 SAR (2-3 business days). You receive a tracking number once your order has shipped.",
                 ]),
                 ('h2', '3D printing in Riyadh, Jeddah, Dammam and across Saudi Arabia'),
-                ('p', "We print in-house and ship from Dammam to every city in the Kingdom, so you get the same service whether you are in Riyadh, Jeddah, Makkah, Madinah, Dammam, Khobar or anywhere else in Saudi Arabia. Standard delivery takes 4-5 business days and fast delivery 2-3, with a tracking number for every order."),
+                ('p', "We print in-house and ship from Dammam to every city in the Kingdom, so you get the same service whether you are in Riyadh, Jeddah, Makkah, Madinah, Dammam, Khobar or anywhere else in Saudi Arabia. Standard delivery takes 4-6 business days and fast delivery 2-3, with a tracking number for every order."),
                 ('h2', 'Good to know'),
                 ('ul', [
                     "Cancellation is possible only before production begins.",
@@ -1869,13 +1869,13 @@ STATIC_PAGES = {
             ],
             'faq': [
                 ("How do I get a price for a custom print?", "Send your design, MakerWorld link or idea on WhatsApp and ask for a 3D printing quote. We confirm the details with you before production."),
-                ("How long does a custom order take?", "3D printed items are typically prepared within 3 to 5 business days, then shipped: standard shipping takes 4-5 business days and fast shipping 2-3 business days."),
+                ("How long does a custom order take?", "3D printed items are typically prepared within 3 to 5 business days, then shipped: standard shipping takes 4-6 business days and fast shipping 2-3 business days."),
                 ("Do you deliver outside Saudi Arabia?", "No. We deliver across Saudi Arabia only."),
                 ("Can I cancel a custom order?", "Only before production begins. Once production has started, cancellation is not available."),
                 ("How much does 3D printing cost in Saudi Arabia?", "With us it depends on the filament your model uses: about 0.5 SAR per gram for PLA+, 0.6 for PETG and 0.9 for TPU, with a minimum of 15 SAR per piece and a 15 SAR setup fee per order. Upload an STL to the instant quote for an estimate; we confirm the final price on WhatsApp."),
                 ("What is the largest size you can print?", "Our build plate is about 32 cm. Larger models can be scaled down or printed in parts."),
                 ("Which file types do you accept?", "STL for the instant quote. OBJ, 3MF and STEP files are quoted by hand on WhatsApp, and you can also send a photo, drawing or idea."),
-                ("Do you print in Riyadh and Jeddah?", "We print in-house in Dammam and deliver to Riyadh, Jeddah and every other city in Saudi Arabia: standard delivery 4-5 business days, fast delivery 2-3."),
+                ("Do you print in Riyadh and Jeddah?", "We print in-house in Dammam and deliver to Riyadh, Jeddah and every other city in Saudi Arabia: standard delivery 4-6 business days, fast delivery 2-3."),
                 ("Do you provide a VAT invoice?", "Yes. Business and bulk orders get a VAT invoice in your company's name."),
             ],
             'service_name': '3D Printing Service',
@@ -1919,10 +1919,10 @@ STATIC_PAGES = {
                     "أرسل لنا تصميمك أو رابط MakerWorld أو فكرتك عبر واتساب واطلب عرض سعر.",
                     "نؤكد معك جميع التفاصيل قبل بدء الإنتاج، بما فيها الملف والخامة واللون والحجم والمدة لطلبك.",
                     "نطبع طلبك. تُجهَّز المنتجات المطبوعة ثلاثية الأبعاد عادةً خلال 3 إلى 5 أيام عمل، لأن معظمها يُصنع حسب الطلب.",
-                    "نوصّل لجميع مناطق المملكة: شحن عادي 30 ريال (4-5 أيام عمل) أو شحن سريع 50 ريال (2-3 أيام عمل). ويصلك رقم تتبع بعد شحن الطلب.",
+                    "نوصّل لجميع مناطق المملكة: شحن عادي 30 ريال (4-6 أيام عمل) أو شحن سريع 50 ريال (2-3 أيام عمل). ويصلك رقم تتبع بعد شحن الطلب.",
                 ]),
                 ('h2', 'الطباعة ثلاثية الأبعاد في الرياض وجدة والدمام وكل مدن السعودية'),
-                ('p', "نطبع داخلياً ونشحن من الدمام إلى كل مدن المملكة، فتحصل على الخدمة نفسها سواء كنت في الرياض أو جدة أو مكة أو المدينة أو الدمام أو الخبر أو أي مدينة أخرى في السعودية. التوصيل العادي يستغرق 4-5 أيام عمل والسريع 2-3 أيام، مع رقم تتبع لكل طلب."),
+                ('p', "نطبع داخلياً ونشحن من الدمام إلى كل مدن المملكة، فتحصل على الخدمة نفسها سواء كنت في الرياض أو جدة أو مكة أو المدينة أو الدمام أو الخبر أو أي مدينة أخرى في السعودية. التوصيل العادي يستغرق 4-6 أيام عمل والسريع 2-3 أيام، مع رقم تتبع لكل طلب."),
                 ('h2', 'من المفيد أن تعرف'),
                 ('ul', [
                     "يمكن الإلغاء فقط قبل بدء الإنتاج.",
@@ -1935,13 +1935,13 @@ STATIC_PAGES = {
             ],
             'faq': [
                 ("كيف أحصل على سعر للطباعة المخصصة؟", "أرسل تصميمك أو رابط MakerWorld أو فكرتك عبر واتساب واطلب عرض سعر للطباعة ثلاثية الأبعاد. نؤكد معك التفاصيل قبل بدء الإنتاج."),
-                ("كم يستغرق الطلب المخصص؟", "تُجهَّز المنتجات المطبوعة ثلاثية الأبعاد عادةً خلال 3 إلى 5 أيام عمل ثم تُشحن: الشحن العادي 4-5 أيام عمل والسريع 2-3 أيام عمل."),
+                ("كم يستغرق الطلب المخصص؟", "تُجهَّز المنتجات المطبوعة ثلاثية الأبعاد عادةً خلال 3 إلى 5 أيام عمل ثم تُشحن: الشحن العادي 4-6 أيام عمل والسريع 2-3 أيام عمل."),
                 ("هل تشحنون خارج السعودية؟", "لا. نوصّل داخل المملكة العربية السعودية فقط."),
                 ("هل يمكنني إلغاء طلب مخصص؟", "فقط قبل بدء الإنتاج. وبعد بدئه لا يتوفر الإلغاء."),
                 ("كم تكلفة الطباعة ثلاثية الأبعاد في السعودية؟", "لدينا تعتمد على الفلمنت الذي يستهلكه نموذجك: حوالي 0.5 ريال لكل جرام لخامة PLA+ و0.6 لـ PETG و0.9 لـ TPU، بحد أدنى 15 ريال للقطعة ورسوم تجهيز 15 ريال لكل طلب. ارفع ملف STL في عرض السعر الفوري للحصول على تقدير، ونؤكد السعر النهائي عبر واتساب."),
                 ("ما أكبر مقاس يمكنكم طباعته؟", "سرير الطباعة لدينا حوالي 32 سم. ويمكن تصغير النماذج الأكبر أو طباعتها على أجزاء."),
                 ("ما أنواع الملفات التي تقبلونها؟", "ملفات STL لعرض السعر الفوري. أما ملفات OBJ و3MF وSTEP فنسعّرها يدوياً عبر واتساب، ويمكنك أيضاً إرسال صورة أو رسمة أو فكرة."),
-                ("هل تطبعون في الرياض وجدة؟", "نطبع داخلياً في الدمام ونوصّل إلى الرياض وجدة وكل مدن السعودية: التوصيل العادي 4-5 أيام عمل والسريع 2-3 أيام."),
+                ("هل تطبعون في الرياض وجدة؟", "نطبع داخلياً في الدمام ونوصّل إلى الرياض وجدة وكل مدن السعودية: التوصيل العادي 4-6 أيام عمل والسريع 2-3 أيام."),
                 ("هل تصدرون فاتورة ضريبية؟", "نعم. تحصل طلبات الشركات والجملة على فاتورة ضريبية باسم شركتك."),
             ],
             'service_name': 'خدمة الطباعة ثلاثية الأبعاد',
@@ -1958,7 +1958,7 @@ STATIC_PAGES = {
                 ('h2', '1. Where we deliver'),
                 ('p', "We deliver across Saudi Arabia. We do not ship internationally."),
                 ('h2', '2. Shipping options and costs'),
-                ('ul', ["Standard shipping: 30 SAR, delivered in 4-5 business days.", "Fast shipping: 50 SAR, delivered in 2-3 business days."]),
+                ('ul', ["Khobar, Dammam and Dhahran: free delivery, the same day.", "Standard shipping: 30 SAR, delivered in 4-6 business days.", "Fast shipping: 50 SAR, delivered in 2-3 business days."]),
                 ('p', "You choose the shipping option at checkout. Delivery times count from the day your order ships."),
                 ('h2', '3. Order preparation'),
                 ('p', "3D printed items (artwork, keychains, gifts and custom prints) are typically prepared within 3 to 5 business days, as most are made to order. In-stock printers, filament and accessories ordered before 4 pm (Saudi time) on a business day (Sunday to Thursday) are dispatched the same day; later orders are dispatched the next business day. Availability, including pre-order status, is shown on each product page."),
@@ -1985,7 +1985,7 @@ STATIC_PAGES = {
                 ('h2', '1. أين نوصّل'),
                 ('p', "نوصّل لجميع مناطق المملكة العربية السعودية. ولا نشحن خارج المملكة."),
                 ('h2', '2. خيارات الشحن وتكلفتها'),
-                ('ul', ["الشحن العادي: 30 ريال، يصل خلال 4-5 أيام عمل.", "الشحن السريع: 50 ريال، يصل خلال 2-3 أيام عمل."]),
+                ('ul', ["الخبر والدمام والظهران: توصيل مجاني في اليوم نفسه.", "الشحن العادي: 30 ريال، يصل خلال 4-6 أيام عمل.", "الشحن السريع: 50 ريال، يصل خلال 2-3 أيام عمل."]),
                 ('p', "تختار خيار الشحن عند إتمام الطلب. وتُحتسب مدة التوصيل من يوم شحن طلبك."),
                 ('h2', '3. تجهيز الطلب'),
                 ('p', "تُجهَّز المنتجات المطبوعة ثلاثية الأبعاد (الأعمال الفنية وميدالِيات المفاتيح والهدايا والطباعة المخصصة) عادةً خلال 3 إلى 5 أيام عمل، لأن معظمها يُصنع حسب الطلب. أما الطابعات وخيوط الطباعة والإكسسوارات المتوفرة فتُشحن في اليوم نفسه إذا طُلبت قبل الساعة 4 مساءً بتوقيت السعودية في يوم عمل (من الأحد إلى الخميس)، وتُشحن الطلبات بعد ذلك في يوم العمل التالي. وتظهر حالة التوفر، بما فيها الحجز المسبق، في صفحة كل منتج."),
