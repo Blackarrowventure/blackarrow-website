@@ -4751,6 +4751,8 @@
       picks.forEach(function (p) {
         var img = primaryImage(p);
         if (!img) return;
+        // A product that already has a hand-made promo slide is not added twice.
+        if (track.querySelector('a[href$="/product/' + p.id + '/"]')) return;
         var slide = document.createElement('div');
         slide.className = 'b3d-slide b3d-slide--img-only';
         slide.setAttribute('data-slide', '');

@@ -81,7 +81,7 @@ POSTS = [
           <h3>How much is the Bambu Lab P3C in Saudi Arabia?</h3>
           <p>The P3C Combo with the AMS 3P and five PrintTools is 7,650&nbsp;SAR at Black Arrow 3D, VAT included.</p>
           <h3>When will it arrive?</h3>
-          <p>It is on pre-order. After you order we confirm the delivery date with you on WhatsApp. Bambu Lab ships the printer and the AMS 3P in separate boxes, so they can arrive on different days.</p>
+          <p>It is on pre-order, with delivery expected in the first week of February 2027. We confirm the exact date with you on WhatsApp. Bambu Lab ships the printer and the AMS 3P in separate boxes, so they can arrive on different days.</p>
           <h3>How many colours can it print?</h3>
           <p>Five out of the box, seven with two extra PrintTools. With Bambu Lab's optional buffer and up to four external AMS units it can reach 22 colours in one print.</p>
           <h3>Does filament get cheaper with the printer?</h3>
@@ -157,7 +157,7 @@ POSTS = [
           <h3>كم سعر بامبو لاب P3C في السعودية؟</h3>
           <p>سعر P3C كومبو مع وحدة AMS 3P وخمس أدوات طباعة هو 7,650 ريال في Black Arrow 3D شامل الضريبة.</p>
           <h3>متى تصل؟</h3>
-          <p>متاحة بالطلب المسبق، ونؤكد معك موعد التسليم عبر واتساب بعد الطلب. تشحن بامبو لاب الطابعة ووحدة AMS 3P في صندوقين منفصلين، لذا قد يصلان في يومين مختلفين.</p>
+          <p>متاحة بالطلب المسبق، والتسليم المتوقع في الأسبوع الأول من فبراير 2027، ونؤكد معك الموعد الدقيق عبر واتساب. تشحن بامبو لاب الطابعة ووحدة AMS 3P في صندوقين منفصلين، لذا قد يصلان في يومين مختلفين.</p>
           <h3>كم لونًا يمكنها أن تطبع؟</h3>
           <p>خمسة ألوان مباشرة، وسبعة بإضافة أداتي طباعة. ومع وحدة Buffer الاختيارية وحتى أربع وحدات AMS خارجية تصل إلى 22 لونًا في طباعة واحدة.</p>
           <h3>هل يرخص الفلمنت مع الطابعة؟</h3>
@@ -236,7 +236,7 @@ POSTS = [
           <h3>Can I add tools to the P3C later?</h3>
           <p>Yes. It has seven slots and the Combo fills five, so two more PrintTools can be added.</p>
           <h3>When do they arrive?</h3>
-          <p>H3C delivery is expected in the first week of December 2026. For the P3C we confirm the date with you on WhatsApp after you order.</p>
+          <p>H3C delivery is expected in the first week of December 2026. P3C delivery is expected in the first week of February 2027.</p>
 
           <div class="b3d-article__cta">
             <p>Both tool changers are on pre-order now.</p>
@@ -307,7 +307,7 @@ POSTS = [
           <h3>هل يمكنني إضافة أدوات إلى P3C لاحقًا؟</h3>
           <p>نعم، فيها سبع خانات وتملأ باقة Combo خمسًا منها، فيمكن إضافة أداتي طباعة.</p>
           <h3>متى تصلان؟</h3>
-          <p>التسليم المتوقع لطابعة H3C في الأسبوع الأول من ديسمبر 2026. أما P3C فنؤكد معك موعدها عبر واتساب بعد الطلب.</p>
+          <p>التسليم المتوقع لطابعة H3C في الأسبوع الأول من ديسمبر 2026. أما P3C فالتسليم المتوقع في الأسبوع الأول من فبراير 2027.</p>
 
           <div class="b3d-article__cta">
             <p>طابعتا تغيير الأدوات متاحتان للطلب المسبق الآن.</p>
