@@ -2419,6 +2419,14 @@
     "en": "Top quality",
     "ar": "الأعلى جودة"
   },
+  "slide_a1gift_text": {
+    "en": "Buy the A1 Combo and get a 1 kg eSUN spool free, PLA or PETG, in the colour you choose.",
+    "ar": "اشترِ A1 كومبو واحصل على بكرة eSUN وزن 1 كجم مجانًا، PLA أو PETG باللون الذي تختاره."
+  },
+  "slide_a1gift_title": {
+    "en": "Bambu Lab A1 Combo + free filament",
+    "ar": "بامبو لاب A1 كومبو + فلمنت مجانًا"
+  },
   "slide_bambu_text": {
     "en": "10 official Bambu Lab colours in stock. Limited quantity.",
     "ar": "10 ألوان أصلية من Bambu Lab متوفرة. الكمية محدودة."
@@ -2463,6 +2471,14 @@
     "en": "Bambu Lab P3C Combo",
     "ar": "بامبو لاب P3C كومبو"
   },
+  "slide_sp_text": {
+    "en": "A sparkly red and black fidget clicker. Press the mask and it clicks. 15 SAR.",
+    "ar": "كليكر للتحريك باللون الأحمر والأسود اللامع. اضغط على القناع فيصدر نقرة. 15 ريال."
+  },
+  "slide_sp_title": {
+    "en": "Spider-Man Mask Clicker",
+    "ar": "كليكر قناع سبايدرمان"
+  },
   "slide_tag_new": {
     "en": "Just arrived",
     "ar": "وصل حديثًا"
@@ -2470,6 +2486,10 @@
   "slide_tag_now": {
     "en": "Now available",
     "ar": "متوفر الآن"
+  },
+  "slide_tag_offer": {
+    "en": "New offer",
+    "ar": "عرض جديد"
   },
   "slide_tag_p3c": {
     "en": "Pre-order · delivery first week of February",
