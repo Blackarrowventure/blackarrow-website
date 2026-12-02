@@ -3724,6 +3724,22 @@ html[dir="rtl"] .b3d-ord__track li::before { left: auto; right: -50%; }
 .b3d-pd-offer__title { margin: 0; font-weight: 800; }
 .b3d-pd-offer ul { margin: 0; padding-inline-start: 18px; display: grid; gap: 4px; font-size: .92rem; line-height: 1.5; }
 .b3d-pd-offer a { font-weight: 700; font-size: .9rem; }
+/* A1 Combo gift (2 Dec 2026): card badge, product-page box, cart line note and colour picker. */
+.b3d-corner-badge--gift { top: 10px; left: 10px; background: rgba(124,58,237,.94); color: #fff; }
+html[dir="rtl"] .b3d-corner-badge--gift { left: auto; right: 10px; }
+main.b3d-light .b3d-corner-badge--gift, main.b3d-light .b3d-corner-badge--gift * { color: #fff !important; }
+.b3d-pd-gift { border-color: #8b5cf6; }
+.b3d-pd-gift p { margin: 0; font-size: .95rem; line-height: 1.55; }
+.b3d-pd-gift .b3d-pd-offer__title svg, .b3d-gift-pick__title svg, .b3d-cart-item__gift svg { vertical-align: -3px; margin-inline-end: 6px; }
+.b3d-cart-item__gift { font-size: .8rem; font-weight: 700; color: #a78bfa; margin-top: 2px; }
+main.b3d-light .b3d-cart-item__gift { color: #6d28d9; }
+.b3d-cart-item__free { font-weight: 800; color: #34d399; }
+main.b3d-light .b3d-cart-item__free { color: #047857; }
+.b3d-gift-pick { border: 2px solid #8b5cf6; border-radius: 12px; padding: 12px 14px; margin: 0 0 14px; display: grid; gap: 10px; background: rgba(139,92,246,.10); }
+.b3d-gift-pick__title { margin: 0; font-size: .95rem; line-height: 1.5; }
+.b3d-gift-pick__row { display: flex; flex-wrap: wrap; gap: 8px; }
+.b3d-gift-pick__row select { flex: 1 1 200px; min-width: 0; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(127,127,127,.5); background: #fff; color: #1a1a1a; font: inherit; }
+.b3d-gift-pick__row .btn { flex: 0 0 auto; }
 
 /* Offers page (/3d/offers/, 29 Nov 2026): light body like the shop, dark hero. */
 .b3d-of { background: #f4f1ea; color: #1a1a1a; padding-bottom: 64px; }
@@ -3907,3 +3923,12 @@ html.b3d-pk-open, html.b3d-pk-open body { overflow: hidden; }
 /* Offers page filament packs: only sit side by side when each box has room for its numbers. */
 .b3d-of__packs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
 .b3d-of__pack-save { white-space: normal; overflow-wrap: anywhere; }
+
+/* Offers page: A1 Combo gift card (2 Dec 2026), full width above the two offer cards. */
+.b3d-of__giftwrap { margin-top: -48px; position: relative; z-index: 1; }
+.b3d-of__giftwrap + .b3d-of__cards { margin-top: 20px; }
+.b3d-of__gift { display: grid; grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 24px; align-items: center; border: 2px solid #8b5cf6; }
+.b3d-of__gift img { width: 100%; height: auto; border-radius: 14px; background: #f4f1ea; }
+.b3d-of__gift > div { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.b3d-of__gift > div > p { margin: 0; }
+@media (max-width: 640px) { .b3d-of__gift { grid-template-columns: minmax(0, 1fr); } .b3d-of__gift img { max-width: 260px; } }

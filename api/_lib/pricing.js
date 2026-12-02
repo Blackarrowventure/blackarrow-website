@@ -16,11 +16,33 @@ const FREE_SHIP_ORDER_MIN = 500;
 //   each (Maker Pack), 15+ -> 5 SAR off each (Pro Pack); amounts changed 30 Nov 2026. TPU is not counted and gets no pack price.
 // The cart page (3d-store.js cartOffer) works out the same.
 const OFFERS = { printerOffCents: 500, starterMin: 5, starterOffCents: 200, makerMin: 10, makerOffCents: 400, proMin: 15, proOffCents: 500 };
+// Gift (2 Dec 2026, Afzal; shown on /3d/offers/ and the A1 page): every Bambu Lab A1 Combo in the order makes
+// one 1 kg eSUN spool (PLA or PETG, any colour in stock) free. The customer adds the spool they want; the first
+// eSUN spools in the cart, up to one per A1 Combo, go to 0 SAR as their own "free gift" line. Gift spools take no
+// other offer and do not count towards packs or the Printer Starter Deal. 3d-store.js (giftPlan) works out the same.
+const GIFT = { printerId: 'bambu-lab-a1', variant: /^combo/i, brand: 'eSUN' };
+function isGiftPrinter(l) { return l.id === GIFT.printerId && GIFT.variant.test(l.variantLabel || ''); }
+function isGiftSpool(l) { return l.category === 'Filament' && l.brand === GIFT.brand; }
+function applyGift(lines) {
+  let left = lines.filter(isGiftPrinter).reduce((a, l) => a + l.qty, 0);
+  if (!left) return null;
+  let spools = 0, savedCents = 0;
+  for (let i = 0; i < lines.length && left > 0; i++) {
+    const l = lines[i];
+    if (l.gift || !isGiftSpool(l)) continue;
+    const free = Math.min(left, l.qty);
+    const giftLine = Object.assign({}, l, { qty: free, unitCents: 0, gift: true, name: l.name + ' (free gift with A1 Combo)' });
+    savedCents += l.unitCents * free;
+    if (free === l.qty) lines[i] = giftLine; else { l.qty -= free; lines.splice(i + 1, 0, giftLine); i++; }
+    left -= free; spools += free;
+  }
+  return spools ? { name: 'Bambu Lab A1 Combo gift: 1 kg eSUN filament free', spools, savedCents } : null;
+}
 function isTpu(product) {
   return /(^|-)tpu(-|$)/i.test(product.id || '') || /\bTPU\b/.test(product.name || '');
 }
 function offerFor(lines) {
-  const filament = lines.filter((l) => l.category === 'Filament');
+  const filament = lines.filter((l) => l.category === 'Filament' && !l.gift);
   if (!filament.length) return null;
   if (lines.some((l) => l.category === '3D Printers')) {
     return { kind: 'printer', name: 'Printer Starter Deal', offCents: OFFERS.printerOffCents, applies: () => true,
@@ -65,13 +87,15 @@ function priceCart(items, products) {
     if (product.category === '3D Artwork') artworkCents += unitCents * qty;
     categories.add(product.category);
   }
-  // Offer price on qualifying filament lines (see OFFERS above), then the items total.
+  // The A1 Combo gift first (free spools take no other offer), then the offer price on qualifying
+  // filament lines (see OFFERS above), then the items total.
+  const gift = applyGift(lines);
   const found = offerFor(lines);
   let offer = null;
   if (found) {
     let savedCents = 0;
     for (const l of lines) {
-      if (l.category !== 'Filament' || !found.applies(l)) continue;
+      if (l.category !== 'Filament' || l.gift || !found.applies(l)) continue;
       const off = Math.min(found.offCents, l.unitCents);
       l.unitCents -= off;
       savedCents += off * l.qty;
@@ -81,7 +105,7 @@ function priceCart(items, products) {
   for (const l of lines) itemsCents += l.unitCents * l.qty;
   // Free Regular delivery: any order with a 3D printer, 3D artwork from 100 SAR, anything from 500 SAR.
   const freeShipping = categories.has('3D Printers') || artworkCents >= FREE_SHIP_ARTWORK_MIN * 100 || itemsCents >= FREE_SHIP_ORDER_MIN * 100;
-  return { lines, itemsCents, freeShipping, categories, offer };
+  return { lines, itemsCents, freeShipping, categories, offer, gift };
 }
 
 // The first cart line asking for more than is in hand (the CRM's max_qty, see crm-catalog.js),
@@ -176,7 +200,7 @@ function groupedSummary(lines, sar) {
       return;
     }
     out.push(head);
-    for (const l of g.items) out.push('   • ' + (l.variantLabel ? l.variantLabel + ' ' : '') + '×' + l.qty + ' — ' + sar(l.unitCents * l.qty));
+    for (const l of g.items) out.push('   • ' + (l.variantLabel ? l.variantLabel + ' ' : '') + '×' + l.qty + ' — ' + (l.gift ? 'FREE GIFT with A1 Combo' : sar(l.unitCents * l.qty)));
   });
   out.push('');
   out.push(itemCountLine(lines));
@@ -228,6 +252,7 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
 
   const sar = (c) => (c / 100).toLocaleString('en-US') + ' SAR';
   const summary = groupedSummary(priced.lines, sar);
+  if (priced.gift) summary.push('Gift: ' + priced.gift.spools + ' x 1 kg eSUN filament free with the Bambu Lab A1 Combo, saved ' + sar(priced.gift.savedCents) + ', already in the prices above');
   if (priced.offer) summary.push('Offer: ' + priced.offer.name + ' (' + priced.offer.spools + ' filament spools), saved ' + sar(priced.offer.savedCents) + ', already in the prices above');
   if (discountCents) summary.push('Black Arrow Loyalty Rewards balance used: -' + sar(discountCents));
   if (feeCents) summary.push('Pay-later service fee: ' + sar(feeCents));
@@ -237,4 +262,4 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
   return Object.assign({}, priced, { shippingCents, shippingLabel, feeCents, discountCents, totalCents, summary });
 }
 
-module.exports = { buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN, OFFERS };
+module.exports = { GIFT, buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN, OFFERS };

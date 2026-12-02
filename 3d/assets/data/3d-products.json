@@ -9574,6 +9574,62 @@
           "سلسلة معدنية مع حلقة مفاتيح"
         ]
       ]
+    },
+    {
+      "id": "spiderman-mask-clicker",
+      "name": "Spider-Man Mask Clicker | Fidget Toy",
+      "brand": "Black Arrow",
+      "category": "3D Artwork",
+      "price": 15,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": true,
+      "newArrival": true,
+      "images": [
+        "/3d/assets/images/products/spiderman-mask-clicker-01.webp",
+        "/3d/assets/images/products/spiderman-mask-clicker-02.webp"
+      ],
+      "shortDesc": "3D printed Spider-Man mask clicker in sparkly red and black. Press the mask and it clicks.",
+      "description": "A fidget clicker with a Spider-Man mask on top. The mask is printed in sparkly red with a black web pattern and white eyes, and it sits in a red base. Press the mask down and it clicks back up, again and again, so it is hard to put down. Every colour is printed as its own layer, so the design stays sharp with no paint to chip or fade. Small enough for a desk, a school bag or a pocket. A fun little gift for Spider-Man fans of any age. Printed in-house at Black Arrow 3D in PLA.",
+      "specs": [
+        [
+          "Design",
+          "Spider-Man mask, red and black web with white eyes"
+        ],
+        [
+          "Finish",
+          "Sparkle (glitter) red and black"
+        ],
+        [
+          "Use",
+          "Fidget clicker: press the mask to click"
+        ],
+        [
+          "Material",
+          "PLA"
+        ]
+      ],
+      "name_ar": "كليكر قناع سبايدرمان | لعبة تحريك",
+      "shortDesc_ar": "كليكر بقناع سبايدرمان مطبوع ثلاثي الأبعاد باللون الأحمر والأسود اللامع. اضغط على القناع فيصدر نقرة.",
+      "description_ar": "كليكر للتحريك عليه قناع سبايدرمان. القناع مطبوع باللون الأحمر اللامع مع نقش شبكة العنكبوت بالأسود وعيون بيضاء، ومثبت على قاعدة حمراء. اضغط على القناع فيصدر نقرة ويرجع لمكانه، مرة بعد مرة، ويصعب أن تتركه من يدك. كل لون مطبوع كطبقة مستقلة، فيبقى التصميم واضحًا دون طلاء يتقشر أو يبهت. صغير يناسب المكتب أو الشنطة المدرسية أو الجيب. هدية صغيرة ممتعة لمحبي سبايدرمان من كل الأعمار. مطبوع داخليًا لدى Black Arrow 3D من خامة PLA.",
+      "specs_ar": [
+        [
+          "التصميم",
+          "قناع سبايدرمان، شبكة حمراء وسوداء مع عيون بيضاء"
+        ],
+        [
+          "اللمسة النهائية",
+          "أحمر وأسود لامع (جليتر)"
+        ],
+        [
+          "الاستخدام",
+          "كليكر للتحريك: اضغط على القناع لتسمع النقرة"
+        ],
+        [
+          "الخامة",
+          "PLA"
+        ]
+      ]
     }
   ]
 }

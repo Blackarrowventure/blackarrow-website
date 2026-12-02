@@ -132,6 +132,7 @@ module.exports = async (req, res) => {
   const notes = [];
   if (couponCents) notes.push('Coupon ' + couponCode + ': -' + couponCents / 100 + ' SAR');
   if (rewardsCents) notes.push('Loyalty Rewards used: -' + rewardsCents / 100 + ' SAR');
+  if (order.gift) notes.push('Gift: ' + order.gift.spools + ' x 1 kg eSUN filament free with the Bambu Lab A1 Combo (' + order.gift.savedCents / 100 + ' SAR)');
   if (order.offer) notes.push('Offer: ' + order.offer.name + ' (' + order.offer.spools + ' spools): -' + order.offer.savedCents / 100 + ' SAR, already in the item prices');
   if (savingCents) notes.push((cash ? 'Cash payment saving (about 1%, rounded to an even total): -' : 'Bank transfer saving (about 1%, rounded to an even total): -') + (savingCents / 100) + ' SAR');
   checks.forEach((c) => notes.push('CHECK: ' + c));
