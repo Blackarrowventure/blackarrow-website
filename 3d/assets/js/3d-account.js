@@ -602,14 +602,10 @@
         err.hidden = true;
         success.hidden = true;
         var resetEmail = document.getElementById('reset-email').value;
-        var blocked = mailBlockedMessage(resetEmail, 'reset');
-        if (blocked) {
-          err.textContent = blocked;
-          err.hidden = false;
-          return Promise.resolve();
-        }
+        // No site-side limit on password resets (Afzal, 3 Dec 2026): a customer locked out must
+        // always be able to ask again. Supabase's own ~60 s per-address cooldown still applies
+        // and shows as the short countdown in showError().
         return window.BlackArrow3DAuth.resetPassword(resetEmail).then(function () {
-          recordMailSent(resetEmail, 'reset');
           success.hidden = false;
         }).catch(function (error) { showError(err, error); throw error; });
       });
