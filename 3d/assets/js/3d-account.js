@@ -47,8 +47,8 @@
     if ((error && error.code === 'over_email_send_rate_limit') || /email rate limit/i.test(message)) {
       var ar = document.documentElement.lang === 'ar';
       errEl.textContent = ar
-        ? 'لم نتمكن من إرسال بريد التأكيد الآن بسبب ضغط مؤقت. يرجى المحاولة بعد قليل، أو راسلنا عبر واتساب على ‎+966 56 022 4715 وسننشئ حسابك.'
-        : "We couldn't send your confirmation email right now (our email service is busy). Please try again a little later, or message us on WhatsApp at +966 56 022 4715 and we'll set up your account.";
+        ? 'لم نتمكن من إرسال الرسالة الآن بسبب ضغط مؤقت على خدمة البريد. يرجى المحاولة بعد قليل، أو راسلنا عبر واتساب على ‎+966 56 022 4715 وسنساعدك في الدخول إلى حسابك.'
+        : "We couldn't send the email right now (our email service is busy). Please try again a little later, or message us on WhatsApp at +966 56 022 4715 and we'll help you into your account.";
       errEl.hidden = false;
       return;
     }
@@ -83,24 +83,35 @@
     } catch (e) { return []; }
   }
 
-  function recordMailSent(email) {
+  // kind: 'confirm' (sign-up / resend confirmation) or 'reset' (forgot password). The 10-minute
+  // wait only applies to the SAME kind: a customer who just confirmed their email and then forgot
+  // the password must still be able to get a reset link (3 Dec 2026: a new customer was stuck
+  // on "we already sent an email" because the confirmation email blocked every reset).
+  function recordMailSent(email, kind) {
     var log = mailLog();
-    log.push({ email: String(email || '').trim().toLowerCase(), at: Date.now() });
+    log.push({ email: String(email || '').trim().toLowerCase(), kind: kind || 'confirm', at: Date.now() });
     try { localStorage.setItem(MAIL_KEY, JSON.stringify(log)); } catch (e) {}
   }
 
   // Returns a message to show instead of sending, or '' when an email may be sent.
-  function mailBlockedMessage(email) {
+  function mailBlockedMessage(email, kind) {
     var ar = document.documentElement.lang === 'ar';
     var addr = String(email || '').trim().toLowerCase();
+    kind = kind || 'confirm';
     var log = mailLog();
     var now = Date.now();
-    var last = log.filter(function (e) { return e.email === addr; }).pop();
+    var last = log.filter(function (e) { return e.email === addr && (e.kind || 'confirm') === kind; }).pop();
     if (last && now - last.at < MAIL_SAME_ADDRESS_MS) {
       var mins = Math.max(1, Math.ceil((MAIL_SAME_ADDRESS_MS - (now - last.at)) / 60000));
+      var ago = Math.max(1, Math.round((now - last.at) / 60000));
+      if (kind === 'reset') {
+        return ar
+          ? 'أرسلنا رابط إعادة تعيين كلمة المرور إلى ' + addr + ' قبل ' + ago + ' دقيقة. افتح أحدث رسالة منا (تحقق من مجلد Junk أو Spam أيضًا) واضغط على الرابط لاختيار كلمة مرور جديدة. إذا لم تصلك، يمكنك طلب رابط جديد بعد ' + mins + ' دقيقة، أو راسلنا عبر واتساب على ‎+966 56 022 4715.'
+          : 'We sent a password reset link to ' + addr + ' ' + ago + ' min ago. Open the newest email from us (check Junk or Spam too) and tap the link to choose a new password. If it hasn\'t arrived, you can ask for a new link in ' + mins + ' min, or message us on WhatsApp at +966 56 022 4715.';
+      }
       return ar
-        ? 'أرسلنا رسالة إلى هذا البريد قبل قليل. يرجى التحقق من صندوق الوارد ومجلد Junk أو Spam (قد تستغرق بضع دقائق). يمكنك طلب رسالة جديدة بعد ' + mins + ' دقيقة.'
-        : 'We already sent an email to this address a few minutes ago. Please check your inbox and the Junk or Spam folder (it can take a few minutes). You can ask for another one in ' + mins + ' min.';
+        ? 'أرسلنا رسالة تأكيد إلى ' + addr + ' قبل ' + ago + ' دقيقة. افتحها واضغط على الرابط لتفعيل حسابك (تحقق من مجلد Junk أو Spam أيضًا). يمكنك طلب رسالة جديدة بعد ' + mins + ' دقيقة. نسيت كلمة المرور؟ استخدم "نسيت كلمة المرور" في صفحة تسجيل الدخول.'
+        : 'We sent a confirmation email to ' + addr + ' ' + ago + ' min ago. Open it and tap the link to activate your account (check Junk or Spam too). You can ask for another one in ' + mins + ' min. Forgot your password? Use Forgot password on the Sign In screen.';
     }
     if (log.length >= MAIL_PER_HOUR) {
       return ar
@@ -445,6 +456,34 @@
         });
       });
 
+      // Opens the "Forgot password" form with a message above it (used when an email link failed).
+      function showResetWithMessage(text) {
+        isRecovery = false;
+        newpassForm.hidden = true;
+        signedIn.hidden = true;
+        signedOut.hidden = false;
+        signinForm.hidden = true;
+        signupForm.hidden = true;
+        resetForm.hidden = false;
+        var err = document.getElementById('reset-error');
+        err.textContent = text;
+        err.hidden = false;
+      }
+
+      function linkFailedText() {
+        return document.documentElement.lang === 'ar'
+          ? 'انتهت صلاحية هذا الرابط أو تم استخدامه من قبل (بعض برامج البريد تفتح الروابط تلقائيًا). لتعيين كلمة مرور جديدة، أدخل بريدك أدناه وسنرسل لك رابطًا جديدًا، ثم افتح أحدث رسالة. إذا كنت تؤكد حسابًا جديدًا، جرّب تسجيل الدخول أولًا فقد يكون مؤكدًا بالفعل.'
+          : 'This email link has expired or was already used (some email apps open links automatically). To set a new password, enter your email below and we\'ll send a fresh link, then open the newest email. If you were confirming a new account, try signing in first: it may already be confirmed.';
+      }
+
+      // Supabase sends a failed link back as #error=...&error_code=otp_expired (or ?error=...).
+      // Before this, the page ignored it and just showed Sign In, so the reset seemed to do nothing.
+      var linkError = /(?:^|[#&?])error_code=|(?:^|[#&?])error=/.test(location.hash + '&' + location.search.slice(1));
+      if (linkError) {
+        try { history.replaceState(null, '', location.pathname); } catch (e) {}
+        showResetWithMessage(linkFailedText());
+      }
+
       guardedSubmit(signinForm, function () {
         var err = document.getElementById('signin-error');
         err.hidden = true;
@@ -563,14 +602,14 @@
         err.hidden = true;
         success.hidden = true;
         var resetEmail = document.getElementById('reset-email').value;
-        var blocked = mailBlockedMessage(resetEmail);
+        var blocked = mailBlockedMessage(resetEmail, 'reset');
         if (blocked) {
           err.textContent = blocked;
           err.hidden = false;
           return Promise.resolve();
         }
         return window.BlackArrow3DAuth.resetPassword(resetEmail).then(function () {
-          recordMailSent(resetEmail);
+          recordMailSent(resetEmail, 'reset');
           success.hidden = false;
         }).catch(function (error) { showError(err, error); throw error; });
       });
@@ -581,7 +620,16 @@
         return window.BlackArrow3DAuth.updatePassword(document.getElementById('newpass-password').value).then(function () {
           location.hash = '';
           location.reload();
-        }).catch(function (error) { showError(err, error); throw error; });
+        }).catch(function (error) {
+          // The reset link did not sign them in (expired / already used / opened in another
+          // browser): send them to request a new link instead of showing "Auth session missing".
+          if (!currentUser || /session missing|session_not_found|not authenticated|jwt/i.test((error && error.message) || '')) {
+            showResetWithMessage(linkFailedText());
+            return;
+          }
+          showError(err, error);
+          throw error;
+        });
       });
 
       var detailsForm = document.getElementById('b3d-details-form');
