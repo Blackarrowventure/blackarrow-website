@@ -2778,14 +2778,43 @@
     var form = root.querySelector('#b3d-checkout-form');
     var currentUser = null;
 
+    /* "Please log in first" box (Afzal, 3 Dec 2026): visitors who are not signed in are asked
+       to log in or create an account before the order form appears, so orders land in an
+       account. "Continue as guest" still opens the form (remembered for this tab). The login
+       links store the cart as the page to come back to after signing in (3d-account.js). */
+    var gate = root.querySelector('[data-b3d-checkout-gate]');
+    var GUEST_KEY = 'b3d_guest_checkout';
+    function guestChosen() { try { return sessionStorage.getItem(GUEST_KEY) === '1'; } catch (e) { return false; } }
+    function setGate(on) {
+      if (gate) gate.hidden = !on;
+      document.body.classList.toggle('b3d-login-gate', !!on);
+    }
+    root.querySelectorAll('[data-b3d-login-next]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { localStorage.setItem('b3d_after_login', JSON.stringify({ to: location.pathname, at: Date.now() })); } catch (e) {}
+      });
+    });
+    var guestBtn = root.querySelector('[data-b3d-guest-continue]');
+    if (guestBtn) {
+      guestBtn.addEventListener('click', function () {
+        try { sessionStorage.setItem(GUEST_KEY, '1'); } catch (e) {}
+        setGate(false);
+        if (loginRow) loginRow.hidden = false;
+        if (rewardsPromo) rewardsPromo.hidden = false;
+        if (form) form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+
     window.BlackArrow3DAuth.init(function (ok) {
       if (!ok) return;
       window.BlackArrow3DAuth.onAuthChange(function (user) {
         currentUser = user;
         if (user) loadCartRewards();
         else { rewardsState = null; updateOrderTotals(); }
-        if (loginRow) loginRow.hidden = !!user;
-        if (rewardsPromo) rewardsPromo.hidden = !!user;
+        var gated = !user && !guestChosen();
+        setGate(gated);
+        if (loginRow) loginRow.hidden = !!user || gated;
+        if (rewardsPromo) rewardsPromo.hidden = !!user || gated;
         if (signedInRow) signedInRow.hidden = !user;
         if (user && emailEl) emailEl.textContent = user.email;
         if (user) {

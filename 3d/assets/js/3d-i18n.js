@@ -325,6 +325,11 @@
       pm_bank_iban: 'IBAN',
       pm_bank_iban_note: 'IBAN is all you need for a domestic transfer within Saudi Arabia.',
 
+      checkout_gate_title: 'Please log in first',
+      checkout_gate_text: 'Log in or create a free account before you order. Your order is saved to your account so you can track it, and you earn Rewards points on it.',
+      checkout_gate_login: 'Log in',
+      checkout_gate_signup: 'Create free account',
+      checkout_gate_guest: 'Continue as guest',
       checkout_guest_label: 'Checking out as a guest - this order won’t be saved to an account.',
       checkout_login_prompt: 'Already have an account? Log in',
       checkout_rewards_h: 'Get your Rewards account for more benefits',
@@ -1005,6 +1010,11 @@
       pm_bank_iban: 'رقم الآيبان (IBAN)',
       pm_bank_iban_note: 'رقم الآيبان وحده كافٍ لإتمام التحويل داخل المملكة العربية السعودية.',
 
+      checkout_gate_title: 'يرجى تسجيل الدخول أولاً',
+      checkout_gate_text: 'سجّل الدخول أو أنشئ حساباً مجانياً قبل الطلب. يُحفظ طلبك في حسابك لتتمكن من متابعته، وتحصل على نقاط المكافآت عليه.',
+      checkout_gate_login: 'تسجيل الدخول',
+      checkout_gate_signup: 'إنشاء حساب مجاني',
+      checkout_gate_guest: 'المتابعة كزائر',
       checkout_guest_label: 'أنت تُتمّ الطلب كزائر - لن يُحفظ هذا الطلب ضمن حساب.',
       checkout_login_prompt: 'لديك حساب بالفعل؟ سجّل الدخول',
       checkout_rewards_h: 'أنشئ حساب المكافآت واحصل على مزايا أكثر',

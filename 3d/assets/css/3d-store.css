@@ -1645,6 +1645,16 @@ main.b3d-light .b3d-vat-note { color: rgba(0,0,0,.5); }
 }
 .b3d-checkout__login[hidden] { display: none; }
 .b3d-checkout__login a { color: var(--clr-accent); font-weight: 700; }
+/* "Please log in first" box at checkout; the order form and sticky Place Order bar wait behind it */
+.b3d-checkout-gate { display: grid; gap: 10px; justify-items: start; margin-bottom: 18px; padding: 18px 18px 16px; border-radius: var(--radius-md); border: 1px solid rgba(245,158,11,.45); background: linear-gradient(135deg, rgba(245,158,11,.12), rgba(245,158,11,.03)); color: rgba(255,255,255,.8); }
+.b3d-checkout-gate[hidden] { display: none; }
+.b3d-checkout-gate__title { margin: 0; font-size: 1.15rem; color: #fff; }
+.b3d-checkout-gate__text { margin: 0; font-size: .9rem; line-height: 1.55; max-width: 60ch; }
+.b3d-checkout-gate__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.b3d-checkout-gate__guest { background: none; border: 0; padding: 4px 0; color: rgba(255,255,255,.6); font: inherit; font-size: .85rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.b3d-checkout-gate__guest:hover, .b3d-checkout-gate__guest:focus-visible { color: #fff; }
+body.b3d-login-gate #b3d-checkout-form,
+body.b3d-login-gate [data-b3d-co-bar] { display: none !important; }
 .b3d-checkout__signedin { color: rgba(255,255,255,.7); }
 .b3d-checkout__signedin strong { color: #fff; }
 

@@ -385,6 +385,16 @@
           return;
         }
         if (user) {
+          // Came from checkout's "Please log in first" box: go back to the cart once signed in
+          // (also after confirming a new account by email in the same browser, within 2 hours).
+          try {
+            var back = JSON.parse(localStorage.getItem('b3d_after_login') || 'null');
+            localStorage.removeItem('b3d_after_login');
+            if (back && back.to && /^\/3d\/[\w\/-]*$/.test(back.to) && Date.now() - back.at < 2 * 60 * 60 * 1000) {
+              location.replace(back.to);
+              return;
+            }
+          } catch (e) {}
           signedOut.hidden = true;
           signedIn.hidden = false;
           document.getElementById('b3d-account-email').textContent = user.email;
@@ -455,6 +465,11 @@
           resetForm.hidden = true;
         });
       });
+      // /3d/account/?tab=signup (checkout's "Create free account" button) opens Create Account.
+      if (/(?:^|[?&])tab=signup(?:&|$)/.test(location.search)) {
+        var signupTab = document.querySelector('[data-auth-tab="signup"]');
+        if (signupTab) signupTab.click();
+      }
 
       // Opens the "Forgot password" form with a message above it (used when an email link failed).
       function showResetWithMessage(text) {
