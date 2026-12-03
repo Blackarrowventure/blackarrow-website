@@ -46,7 +46,7 @@
   {
    "id": "bambu-lab-a1-mini",
    "variant": "Combo (printer + AMS lite)",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -58,7 +58,7 @@
   {
    "id": "bambu-lab-a2l",
    "variant": "Combo (printer + AMS lite)",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -88,8 +88,8 @@
   {
    "id": "bambu-lab-h3c",
    "variant": "",
-   "available": true,
-   "preorder": true
+   "available": false,
+   "preorder": false
   },
   {
    "id": "bambu-lab-p1s",
