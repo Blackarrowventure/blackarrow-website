@@ -124,7 +124,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Cyan",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -136,13 +136,13 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Marble",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Purple",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -160,7 +160,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Solar Breeze",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -184,7 +184,7 @@
   {
    "id": "bambu-lab-tpu-95a-hf-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -418,7 +418,7 @@
   {
    "id": "kingroon-petg-hs-filament",
    "variant": "Red",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -598,7 +598,7 @@
   {
    "id": "kingroon-pla-matte-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
