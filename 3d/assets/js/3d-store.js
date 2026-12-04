@@ -3317,26 +3317,43 @@
       // account, since a pickup order paid by bank transfer or cash has no Email box.
       var tokenP = window.BlackArrow3DAuth && window.BlackArrow3DAuth.getAccessToken
         ? Promise.resolve(window.BlackArrow3DAuth.getAccessToken()).catch(function () { return null; }) : Promise.resolve(null);
-      tokenP.then(function (token) { return fetch('/api/bank-order/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        keepalive: true,
-        body: JSON.stringify({
-          orderId: orderId,
-          authToken: token || undefined,
-          couponRedemption: appliedCoupon && appliedCoupon.redemption ? appliedCoupon.redemption : '',
-          items: items,
-          shipping: shipping ? shipping.value : 'regular',
-          shippingPrice: shipPrice,
-          couponCode: appliedCoupon ? appliedCoupon.code : '',
-          couponDiscount: couponDiscountAmount,
-          rewardsUsed: rewardsUsedAmount,
-          bankSaving: bankSavingAmount,
-          payment: payment,
-          receiptUrl: receiptUrl || undefined,
-          transferRef: transferRef || undefined,
-          billing: billing
-        })
+      // A transient failure here (dropped connection, a brief 502/503 from the CRM) must not be the
+      // only chance the order gets: retry a couple of times before giving up. If every attempt
+      // reaches the server and it still can't reach the CRM, the server itself saves the order (see
+      // api/bank-order.js + supabase/3d-failed-bank-orders.sql) and alerts the shop - so this being
+      // fire-and-forget (the customer's email already went out) no longer means silently lost.
+      var postBankOrder = function (payload, attempt) {
+        attempt = attempt || 1;
+        return fetch('/api/bank-order/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          keepalive: true,
+          body: JSON.stringify(payload)
+        }).then(function (res) {
+          if (res.ok || attempt >= 3) return res;
+          return new Promise(function (resolve) { setTimeout(resolve, attempt * 2000); })
+            .then(function () { return postBankOrder(payload, attempt + 1); });
+        }, function (err) {
+          if (attempt >= 3) throw err;
+          return new Promise(function (resolve) { setTimeout(resolve, attempt * 2000); })
+            .then(function () { return postBankOrder(payload, attempt + 1); });
+        });
+      };
+      tokenP.then(function (token) { return postBankOrder({
+        orderId: orderId,
+        authToken: token || undefined,
+        couponRedemption: appliedCoupon && appliedCoupon.redemption ? appliedCoupon.redemption : '',
+        items: items,
+        shipping: shipping ? shipping.value : 'regular',
+        shippingPrice: shipPrice,
+        couponCode: appliedCoupon ? appliedCoupon.code : '',
+        couponDiscount: couponDiscountAmount,
+        rewardsUsed: rewardsUsedAmount,
+        bankSaving: bankSavingAmount,
+        payment: payment,
+        receiptUrl: receiptUrl || undefined,
+        transferRef: transferRef || undefined,
+        billing: billing
       }); }).catch(function () {});
     } catch (e) { /* never block the order */ }
   }

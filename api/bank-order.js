@@ -255,6 +255,17 @@ module.exports = async (req, res) => {
     }
   } catch (e) {
     console.error('bank-order: CRM inbox failed', orderId, e.message, e.detail || '');
+    // Never lose the order: save it so it can be recovered even though the customer already has
+    // their confirmation email and nothing here can hold up the response any further.
+    try {
+      await db('POST', 'failed_bank_orders', {
+        order_ref: orderId,
+        reason: (e.message || 'unknown') + (e.detail ? ' - ' + e.detail : ''),
+        payload: order_,
+      }, 'return=minimal');
+    } catch (e2) {
+      console.error('bank-order: failed_bank_orders insert ALSO failed', orderId, e2.message);
+    }
     return res.status(502).json({ error: 'crm_unavailable' });
   }
   return res.status(200).json({ ok: true });
