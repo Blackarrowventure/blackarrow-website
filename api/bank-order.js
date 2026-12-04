@@ -11,6 +11,87 @@ const { crmDetails, sendBankOrder } = require('./_lib/crm-orders');
 const rewards = require('./_lib/rewards');
 const { db, rateHit, clientIp, websiteUser } = require('./_lib/db');
 
+// ---- Bank transfer receipt (Afzal, 4 Dec 2026) ----
+// A bank-transfer customer must attach a screenshot or PDF of the transfer before the order can be
+// placed. The cart sends it here first ({ action: 'receipt' }), as base64 (images already shrunk to a
+// JPEG in the browser; PDFs up to 3 MB, inside Vercel's 4.5 MB request limit). It is saved in the
+// PRIVATE Supabase Storage bucket "bank-receipts" (made on first use) and a signed link valid for a
+// year comes back; the link goes into the shop's order email and the CRM order notes. This lives in
+// bank-order.js because the site is at Vercel's 12-function limit.
+const RECEIPT_BUCKET = 'bank-receipts';
+const RECEIPT_MAX = 3 * 1024 * 1024;
+const RECEIPT_LINK_SECONDS = 365 * 24 * 3600;
+const RECEIPT_TYPES = { jpg: 'image/jpeg', png: 'image/png', webp: 'image/webp', pdf: 'application/pdf' };
+
+// What the file really is, from its first bytes (not what the browser claims).
+function receiptKind(buf) {
+  if (buf.length > 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) return 'jpg';
+  if (buf.length > 8 && buf.slice(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) return 'png';
+  if (buf.length > 12 && buf.slice(0, 4).toString('latin1') === 'RIFF' && buf.slice(8, 12).toString('latin1') === 'WEBP') return 'webp';
+  if (buf.length > 5 && buf.slice(0, 5).toString('latin1') === '%PDF-') return 'pdf';
+  return null;
+}
+
+async function storage(method, path, body, contentType) {
+  const url = process.env.SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) throw new Error('supabase_not_configured');
+  const r = await fetch(url + '/storage/v1/' + path, {
+    method,
+    headers: { apikey: key, Authorization: 'Bearer ' + key, 'Content-Type': contentType || 'application/json' },
+    body: body == null ? undefined : (Buffer.isBuffer(body) ? body : JSON.stringify(body)),
+  });
+  const text = await r.text();
+  if (!r.ok) {
+    const e = new Error('storage_' + r.status);
+    e.body = text.slice(0, 300);
+    throw e;
+  }
+  return text ? JSON.parse(text) : null;
+}
+
+async function saveReceipt(req, res, body) {
+  if (!(await rateHit('bank-receipt:' + clientIp(req), 10, '1 hour')) || !(await rateHit('bank-receipt:all', 200, '1 day'))) {
+    return res.status(429).json({ error: 'too_many_uploads' });
+  }
+  const orderId = String(body.orderId || '').trim();
+  if (!/^[A-Za-z0-9-]{3,40}$/.test(orderId)) return res.status(400).json({ error: 'invalid_order_id' });
+  const b64 = String(body.data || '');
+  if (!b64 || b64.length > Math.ceil(RECEIPT_MAX / 3) * 4 + 8) return res.status(413).json({ error: 'receipt_too_large' });
+  const buf = Buffer.from(b64, 'base64');
+  if (!buf.length || buf.length > RECEIPT_MAX) return res.status(413).json({ error: 'receipt_too_large' });
+  const kind = receiptKind(buf);
+  if (!kind) return res.status(400).json({ error: 'receipt_type' });
+
+  const path = orderId + '-' + Date.now().toString(36) + '-' + require('crypto').randomBytes(6).toString('hex') + '.' + kind;
+  const upload = () => storage('POST', 'object/' + RECEIPT_BUCKET + '/' + path, buf, RECEIPT_TYPES[kind]);
+  try {
+    try {
+      await upload();
+    } catch (e) {
+      // First receipt ever: make the private bucket, then try again.
+      if (!/not.?found/i.test(e.body || '') && e.message !== 'storage_404') throw e;
+      await storage('POST', 'bucket', { id: RECEIPT_BUCKET, name: RECEIPT_BUCKET, public: false, file_size_limit: RECEIPT_MAX, allowed_mime_types: Object.values(RECEIPT_TYPES) })
+        .catch((err) => { if (!/exists|duplicate/i.test(err.body || '')) throw err; });
+      await upload();
+    }
+    const signed = await storage('POST', 'object/sign/' + RECEIPT_BUCKET + '/' + path, { expiresIn: RECEIPT_LINK_SECONDS });
+    const rel = signed && (signed.signedURL || signed.signedUrl);
+    if (!rel) throw new Error('no_signed_url');
+    return res.status(200).json({ ok: true, url: process.env.SUPABASE_URL + '/storage/v1' + (rel.startsWith('/') ? rel : '/' + rel) });
+  } catch (e) {
+    console.error('bank-order: receipt upload failed', orderId, e.message, e.body || '');
+    return res.status(502).json({ error: 'receipt_upload_failed' });
+  }
+}
+
+// Only a link this endpoint made is trusted into the order notes.
+function receiptLink(v) {
+  const u = String(v || '').trim();
+  const base = String(process.env.SUPABASE_URL || '') + '/storage/v1/object/sign/' + RECEIPT_BUCKET + '/';
+  return base.length > 40 && u.startsWith(base) && u.length < 1200 && !/\s/.test(u) ? u : '';
+}
+
 module.exports = async (req, res) => {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
@@ -22,6 +103,7 @@ module.exports = async (req, res) => {
   } catch (e) {
     return res.status(400).json({ error: 'invalid_json' });
   }
+  if (body.action === 'receipt') return saveReceipt(req, res, body);
 
   const orderId = String(body.orderId || '').trim();
   if (!/^[A-Za-z0-9-]{3,40}$/.test(orderId)) return res.status(400).json({ error: 'invalid_order_id' });
@@ -136,6 +218,13 @@ module.exports = async (req, res) => {
   if (order.offer) notes.push('Offer: ' + order.offer.name + ' (' + order.offer.spools + ' spools): -' + order.offer.savedCents / 100 + ' SAR, already in the item prices');
   if (savingCents) notes.push((cash ? 'Cash payment saving (about 1%, rounded to an even total): -' : 'Bank transfer saving (about 1%, rounded to an even total): -') + (savingCents / 100) + ' SAR');
   checks.forEach((c) => notes.push('CHECK: ' + c));
+  const discountNote = discountCents + savingCents ? notes.join(' · ') : null;
+  if (!cash) {
+    const receipt = receiptLink(body.receiptUrl);
+    const ref = s(body.transferRef, 40).replace(/[^\w\s\-/#.]/g, '');
+    notes.push(receipt ? 'TRANSFER RECEIPT: ' + receipt : 'CHECK: no transfer receipt was attached');
+    if (ref) notes.push('Transfer reference: ' + ref);
+  }
   notes.push(cash
     ? 'CASH AT PICKUP: collect ' + totalCents / 100 + ' SAR in cash when the customer picks up, then mark the invoice Paid.'
     : 'Bank transfer: check the amount reached the bank before marking the invoice Paid.');
@@ -151,7 +240,7 @@ module.exports = async (req, res) => {
     customer_email: s(b.email, 120) || accountEmail,
     customer_city: s(b.city, 60),
     customer_address: [s(b.street, 120), s(b.building, 20), s(b.apartment, 40), s(b.postalCode, 20)].filter(Boolean).join(', '),
-    discount_note: discountCents + savingCents ? notes.slice(0, -1).join(' · ') : null,
+    discount_note: discountNote,
     notes: notes.join(' · '),
   });
   try {

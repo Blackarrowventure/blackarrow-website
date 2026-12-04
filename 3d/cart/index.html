@@ -18,7 +18,7 @@
   <link rel="preload" href="/api/availability/" as="fetch" crossorigin>
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261126">
   <link rel="stylesheet" href="/assets/css/styles-3d.min.css?v=20261115">
-  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261169">
+  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261170">
 
   <style>
     :root{--clr-red:#1a1a1a;--clr-navy:#1a1a1a;--clr-navy-dark:#1a1a1a;--nav-h:104px;}
@@ -262,7 +262,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                       </div>
                     </div>
                     <p class="b3d-co__pickup" data-b3d-co-pickup hidden data-i18n="co_pickup_box">No address needed. Collect your order from our pickup point in Al Khobar, Saudi Arabia. We'll message you when it's ready.</p>
-                    <label class="b3d-co__notes"><span data-i18n="checkout_notes">Notes (optional)</span><textarea name="customer_notes" placeholder="Transfer reference, delivery instructions, etc." data-i18n-placeholder="checkout_notes_placeholder"></textarea></label>
+                    <label class="b3d-co__notes"><span data-i18n="checkout_notes">Notes (optional)</span><textarea name="customer_notes" placeholder="Delivery instructions, etc." data-i18n-placeholder="checkout_notes_placeholder"></textarea></label>
                     <label class="b3d-checkout__save"><input type="checkbox" data-b3d-save-info><span data-i18n="checkout_save_info">Save this information for next time</span></label>
                   </section>
                   <section class="b3d-step" data-b3d-step="4">
@@ -312,6 +312,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <p class="b3d-sa-only" style="color:rgba(255,255,255,.45);font-size:.78rem;margin-top:2px;" data-i18n="pm_bank_iban_note">IBAN is all you need for a domestic transfer within Saudi Arabia.</p>
                     <p class="b3d-bh-only" style="color:rgba(255,255,255,.45);font-size:.78rem;margin-top:2px;" data-i18n="pm_bank_bh_note">From Bahrain, send an international transfer in SAR using the IBAN and SWIFT code.</p>
+                    <div class="b3d-receipt" data-b3d-receipt>
+                      <p class="b3d-receipt__h"><span data-i18n="rc_h">Upload your transfer receipt</span> <span class="b3d-receipt__req" data-i18n="rc_req">Required</span></p>
+                      <label class="b3d-receipt__drop" data-b3d-receipt-drop>
+                        <input type="file" accept="image/*,application/pdf,.pdf" data-b3d-receipt-input>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        <b data-i18n="rc_drop">Tap to choose a file, or drop it here</b>
+                        <small data-i18n="rc_types">Screenshot (JPG, PNG) or PDF from your bank app</small>
+                      </label>
+                      <div class="b3d-receipt__file" data-b3d-receipt-file hidden>
+                        <span class="b3d-receipt__thumb" data-b3d-receipt-thumb></span>
+                        <span class="b3d-receipt__meta"><b data-b3d-receipt-name></b><small data-i18n="rc_attached">Receipt attached</small></span>
+                        <button type="button" class="b3d-receipt__change" data-b3d-receipt-change data-i18n="rc_change">Change</button>
+                      </div>
+                      <p class="b3d-receipt__err" data-b3d-receipt-err hidden role="alert"></p>
+                      <label class="b3d-receipt__ref"><span data-i18n="rc_ref">Transfer reference number (optional)</span><input type="text" name="transfer_reference" maxlength="40" autocomplete="off" data-b3d-receipt-ref></label>
+                      <input type="hidden" name="payment_receipt" value="" data-b3d-receipt-url>
+                    </div>
                   </div>
                   <div class="b3d-preorder-notice" data-b3d-preorder-notice hidden>
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
@@ -414,9 +431,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <script src="/3d/assets/js/3d-supabase-config.js" defer></script>
   <script src="/3d/assets/js/3d-emailjs-config.js" defer></script>
   <script src="/assets/js/app.min.js?v=20261110" defer></script>
-  <script src="/3d/assets/js/3d-i18n.min.js?v=20261165" defer></script>
+  <script src="/3d/assets/js/3d-i18n.min.js?v=20261166" defer></script>
   <script src="/3d/assets/js/3d-brands.js?v=20261065" defer></script>
-  <script src="/3d/assets/js/3d-store.min.js?v=20261177" defer></script>
+  <script src="/3d/assets/js/3d-store.min.js?v=20261178" defer></script>
   <script src="/3d/assets/js/3d-auth.js?v=20261115" defer></script>
   <script src="/3d/assets/js/3d-rewards.js?v=20261126" defer></script>
 

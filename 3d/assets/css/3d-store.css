@@ -3942,3 +3942,26 @@ html.b3d-pk-open, html.b3d-pk-open body { overflow: hidden; }
 .b3d-of__gift > div { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .b3d-of__gift > div > p { margin: 0; }
 @media (max-width: 640px) { .b3d-of__gift { grid-template-columns: minmax(0, 1fr); } .b3d-of__gift img { max-width: 260px; } }
+
+/* Bank transfer receipt upload (4 Dec 2026): required before a Bank Transfer order is placed. */
+.b3d-receipt { display: flex; flex-direction: column; gap: 12px; margin-top: 14px; padding: 16px; border: 1.5px solid var(--clr-accent); border-radius: 12px; background: rgba(245,158,11,.04); }
+.b3d-pm-detail p.b3d-receipt__h { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0; color: #fff; font-size: .95rem; font-weight: 700; }
+.b3d-receipt__req { color: var(--clr-accent); font-size: .75rem; font-weight: 700; }
+.b3d-pm-detail .b3d-receipt__drop { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 0; padding: 22px 16px; border: 2px dashed rgba(255,255,255,.22); border-radius: 12px; text-align: center; text-transform: none; font-size: inherit; color: #fff; cursor: pointer; transition: border-color .15s, background .15s; }
+.b3d-receipt__drop:hover, .b3d-receipt__drop.is-over { border-color: var(--clr-accent); background: rgba(245,158,11,.08); }
+.b3d-receipt__drop:focus-within { outline: 2px solid var(--clr-accent); outline-offset: 2px; }
+.b3d-receipt__drop[hidden], .b3d-receipt__file[hidden], .b3d-receipt__err[hidden] { display: none; }
+.b3d-pm-detail .b3d-receipt__drop input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; padding: 0; border: 0; }
+.b3d-receipt__drop svg { width: 32px; height: 32px; color: var(--clr-accent); }
+.b3d-receipt__drop b { font-size: .92rem; }
+.b3d-receipt__drop small { color: rgba(255,255,255,.5); font-size: .78rem; }
+.b3d-receipt__file { display: flex; align-items: center; gap: 12px; padding: 10px; border: 1px solid rgba(34,197,94,.4); border-radius: 10px; background: rgba(34,197,94,.1); }
+.b3d-receipt__thumb { width: 56px; height: 56px; flex: none; display: grid; place-items: center; border-radius: 8px; border: 1px solid rgba(255,255,255,.12); background: #26272b center / cover no-repeat; color: #f87171; font-size: .72rem; font-weight: 800; }
+.b3d-receipt__meta { flex: 1; min-width: 0; }
+.b3d-receipt__meta b { display: block; color: #fff; font-size: .88rem; overflow-wrap: anywhere; }
+.b3d-receipt__meta small { color: #22c55e; font-size: .78rem; font-weight: 600; }
+.b3d-receipt__change { flex: none; background: none; border: 0; padding: 8px; color: rgba(255,255,255,.7); font: inherit; font-size: .82rem; text-decoration: underline; cursor: pointer; }
+.b3d-pm-detail p.b3d-receipt__err { margin: 0; color: #f87171; font-size: .84rem; }
+.b3d-pm-detail .b3d-receipt__ref { margin: 0; text-transform: none; font-size: .8rem; display: flex; flex-direction: column; gap: 4px; }
+.b3d-pm-detail .b3d-receipt__ref input { font-size: 16px; padding: 10px 12px; }
+@media (prefers-reduced-motion: reduce) { .b3d-receipt__drop { transition: none; } }

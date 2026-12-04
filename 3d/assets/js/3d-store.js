@@ -2606,6 +2606,7 @@
     var purchasable = method === 'bank' || method === 'cash' || method === 'card' || method === 'applepay' || method === 'tabby' || method === 'tamara';
     // The form is always shown: payment is the last of the 4 steps, so no method may be picked yet.
     currentPayMethod = purchasable ? method : '';
+    syncReceiptFields();
     var payRequired = document.querySelector('[data-b3d-pay-required]');
     if (payRequired && purchasable) payRequired.hidden = true;
     var payFieldNone = checkout.querySelector('[data-b3d-order-payment]');
@@ -3308,6 +3309,9 @@
       // Customer details read now too, not after the token lookup below.
       var billing = checkoutBilling(get);
       var payment = currentPayMethod === 'cash' ? 'cash' : 'bank';
+      var receiptUrl = payment === 'bank' ? receipt.url : '';
+      var refEl = form.querySelector('[data-b3d-receipt-ref]');
+      var transferRef = payment === 'bank' && refEl ? refEl.value : '';
       // The server checks the coupon, rewards and member delivery itself (by account and redemption).
       // Sent for every signed-in customer (not only rewards members): it also links the order to their
       // account, since a pickup order paid by bank transfer or cash has no Email box.
@@ -3329,6 +3333,8 @@
           rewardsUsed: rewardsUsedAmount,
           bankSaving: bankSavingAmount,
           payment: payment,
+          receiptUrl: receiptUrl || undefined,
+          transferRef: transferRef || undefined,
           billing: billing
         })
       }); }).catch(function () {});
@@ -3529,8 +3535,150 @@
     return function () { rules.forEach(function (r) { var el = form.querySelector('[name="' + r.name + '"]'); if (el && el._b3dCheck) el._b3dCheck(); }); };
   }
 
+  // ---- Bank transfer receipt (Afzal, 4 Dec 2026) ----
+  // Bank Transfer needs a screenshot or PDF of the transfer before Place Order goes through, so the
+  // shop knows the customer has paid without checking the bank first. Photos and screenshots are
+  // shrunk to a JPEG here (max 2000 px); PDFs up to 3 MB are sent as they are. On Place Order the
+  // file is uploaded first (api/bank-order.js, action 'receipt', private storage) and its link goes
+  // into the shop's order email (payment_receipt) and the CRM order notes.
+  var RECEIPT_PDF_MAX = 3 * 1024 * 1024;
+  var receipt = { blob: null, name: '', url: '', thumb: '' };
+  function receiptEls() {
+    var box = document.querySelector('[data-b3d-receipt]');
+    if (!box) return null;
+    return {
+      box: box,
+      input: box.querySelector('[data-b3d-receipt-input]'),
+      drop: box.querySelector('[data-b3d-receipt-drop]'),
+      file: box.querySelector('[data-b3d-receipt-file]'),
+      thumb: box.querySelector('[data-b3d-receipt-thumb]'),
+      name: box.querySelector('[data-b3d-receipt-name]'),
+      err: box.querySelector('[data-b3d-receipt-err]'),
+      ref: box.querySelector('[data-b3d-receipt-ref]'),
+      urlField: box.querySelector('[data-b3d-receipt-url]')
+    };
+  }
+  function receiptError(key) {
+    var e = receiptEls();
+    if (!e || !e.err) return;
+    e.err.textContent = key ? T(key) : '';
+    e.err.hidden = !key;
+  }
+  // The receipt's own fields are only sent with a Bank Transfer order.
+  function syncReceiptFields() {
+    var e = receiptEls();
+    if (!e) return;
+    var on = currentPayMethod === 'bank';
+    if (e.ref) e.ref.disabled = !on;
+    if (e.urlField) e.urlField.disabled = !on;
+  }
+  function resetReceipt() {
+    var e = receiptEls();
+    if (receipt.thumb) { try { URL.revokeObjectURL(receipt.thumb); } catch (x) {} }
+    receipt = { blob: null, name: '', url: '', thumb: '' };
+    if (!e) return;
+    if (e.input) e.input.value = '';
+    if (e.urlField) e.urlField.value = '';
+    if (e.thumb) { e.thumb.style.backgroundImage = ''; e.thumb.textContent = ''; }
+    if (e.file) e.file.hidden = true;
+    if (e.drop) e.drop.hidden = false;
+  }
+  function shrinkImage(file) {
+    return new Promise(function (resolve, reject) {
+      var src = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var w = img.naturalWidth, h = img.naturalHeight, s = Math.min(1, 2000 / Math.max(w, h));
+          if (!w || !h) throw new Error('empty');
+          var c = document.createElement('canvas');
+          c.width = Math.round(w * s); c.height = Math.round(h * s);
+          var ctx = c.getContext('2d');
+          ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+          ctx.drawImage(img, 0, 0, c.width, c.height);
+          URL.revokeObjectURL(src);
+          c.toBlob(function (b) { if (b) resolve(b); else reject(new Error('blob')); }, 'image/jpeg', 0.85);
+        } catch (err) { URL.revokeObjectURL(src); reject(err); }
+      };
+      img.onerror = function () { URL.revokeObjectURL(src); reject(new Error('decode')); };
+      img.src = src;
+    });
+  }
+  function takeReceipt(file) {
+    if (!file) return;
+    var e = receiptEls();
+    var isPdf = file.type === 'application/pdf' || /\.pdf$/i.test(file.name || '');
+    var ready;
+    if (isPdf) {
+      if (file.size > RECEIPT_PDF_MAX) { receiptError('rc_too_big'); return; }
+      ready = Promise.resolve(file);
+    } else if (/^image\//.test(file.type) || /\.(jpe?g|png|webp|heic|heif|gif)$/i.test(file.name || '')) {
+      ready = shrinkImage(file);
+    } else {
+      receiptError('rc_bad_type');
+      return;
+    }
+    ready.then(function (blob) {
+      resetReceipt();
+      receiptError('');
+      receipt.blob = blob;
+      receipt.name = file.name || (isPdf ? 'receipt.pdf' : 'receipt.jpg');
+      if (!e) return;
+      if (isPdf) { e.thumb.textContent = 'PDF'; }
+      else { receipt.thumb = URL.createObjectURL(blob); e.thumb.style.backgroundImage = 'url("' + receipt.thumb + '")'; }
+      var kb = blob.size / 1024;
+      e.name.textContent = receipt.name + ' · ' + (kb > 1024 ? (kb / 1024).toFixed(1) + ' MB' : Math.max(1, Math.round(kb)) + ' KB');
+      e.drop.hidden = true;
+      e.file.hidden = false;
+      showCoProblem(document.getElementById('b3d-checkout-form'), '', false);
+    }, function () {
+      receiptError('rc_bad_type');
+    });
+  }
+  function initReceipt() {
+    var e = receiptEls();
+    if (!e || !e.input) return;
+    e.input.addEventListener('change', function () { takeReceipt(e.input.files && e.input.files[0]); });
+    ['dragenter', 'dragover'].forEach(function (ev) {
+      e.drop.addEventListener(ev, function (x) { x.preventDefault(); e.drop.classList.add('is-over'); });
+    });
+    ['dragleave', 'drop'].forEach(function (ev) {
+      e.drop.addEventListener(ev, function (x) { x.preventDefault(); e.drop.classList.remove('is-over'); });
+    });
+    e.drop.addEventListener('drop', function (x) { takeReceipt(x.dataTransfer && x.dataTransfer.files && x.dataTransfer.files[0]); });
+    var change = e.box.querySelector('[data-b3d-receipt-change]');
+    if (change) change.addEventListener('click', function () { resetReceipt(); e.input.click(); });
+    syncReceiptFields();
+  }
+  // Uploads the receipt for this order (once; a retry of the same order reuses the link).
+  function uploadReceipt(orderId) {
+    if (receipt.url && receipt.forOrder === orderId) return Promise.resolve(receipt.url);
+    return new Promise(function (resolve, reject) {
+      var r = new FileReader();
+      r.onload = function () { resolve(String(r.result).split(',')[1] || ''); };
+      r.onerror = function () { reject(new Error('read')); };
+      r.readAsDataURL(receipt.blob);
+    }).then(function (data) {
+      return fetch('/api/bank-order/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ action: 'receipt', orderId: orderId, data: data })
+      });
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (d) {
+        if (!res.ok || !d.url) throw new Error('receipt');
+        receipt.url = d.url;
+        receipt.forOrder = orderId;
+        var e = receiptEls();
+        if (e && e.urlField) e.urlField.value = d.url;
+        return d.url;
+      });
+    }).catch(function () { throw new Error('receipt'); });
+  }
+
   function initCheckoutSubmit(form) {
     if (!form) return;
+    initReceipt();
     // The browser's own check stops the submit before this code runs and shows only a small bubble
     // (easy to miss, and hidden on some iPhones). reportCheckoutFields() says what is wrong instead.
     form.noValidate = true;
@@ -3572,6 +3720,14 @@
       if (payField && payField.value === 'Tabby (Pay in 4)') { startCardPayment(form, submitBtn, errorEl, '/api/tabby/create-session'); return; }
       if (payField && payField.value === 'Apple Pay (Paymob)') { startCardPayment(form, submitBtn, errorEl, '/api/paymob/create-intention', { channel: 'applepay' }); return; }
       if (payField && payField.value === 'Tamara (Pay Later)') { startCardPayment(form, submitBtn, errorEl, '/api/paymob/create-intention', { channel: 'tamara' }); return; }
+      var needsReceipt = currentPayMethod === 'bank' && !!receiptEls();
+      if (needsReceipt && !receipt.blob) {
+        showCoProblem(form, T('rc_missing'), false);
+        receiptError('rc_missing');
+        var rbox = receiptEls().box;
+        rbox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
 
       var label = submitBtn ? submitBtn.textContent : '';
       if (submitBtn) { submitBtn.textContent = '...'; submitBtn.disabled = true; }
@@ -3587,6 +3743,9 @@
         orderId = id;
         var orderIdField = form.querySelector('[data-b3d-order-id]');
         if (orderIdField) orderIdField.value = orderId;
+        // The receipt goes up first, before any coupon or rewards are spent on this order.
+        return needsReceipt ? uploadReceipt(orderId) : null;
+      }).then(function () {
         return redeemAppliedCoupon();
       }).then(function (r) {
         if (!r.ok) {
@@ -3629,12 +3788,18 @@
           showThankYou(form, mailOn);
           sendCustomerConfirmation(form);
           saveCart({});
+          resetReceipt();
           if (rewardsState && rewardsState.redeemed) {
             rewardsState.member.balance = Math.max(0, rewardsState.member.balance - rewardsState.redeemed.used);
             rewardsState.redeemed = null;
           }
         });
       }).catch(function (err) {
+        if (err && err.message === 'receipt') {
+          receiptError('rc_upload_failed');
+          showCoProblem(form, T('rc_upload_failed'));
+          return;
+        }
         if (errorEl && !(err && err.message === 'coupon')) errorEl.hidden = false;
       }).then(function () {
         if (submitBtn) { submitBtn.textContent = label; submitBtn.disabled = false; }
