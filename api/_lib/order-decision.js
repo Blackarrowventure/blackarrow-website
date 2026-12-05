@@ -103,6 +103,8 @@ module.exports = async (req, res) => {
   const ref = String(body.order_ref || '');
   const resend = body.resend === true;
   const cancelled = body.cancelled === true;
+  // Less than the order total when the CRM kept a cancellation fee; null/undefined = full refund.
+  const refundAmount = body.refund_amount === null || body.refund_amount === undefined ? null : Number(body.refund_amount);
   if (!token) return res.status(401).json({ error: 'sign_in_required' });
   if (!/^[A-Za-z0-9_-]{4,64}$/.test(ref)) return res.status(400).json({ error: 'bad_order_ref' });
 
@@ -144,6 +146,7 @@ module.exports = async (req, res) => {
     const copy = emailCopy(kind, {
       ref, name: o.customer_name || '', paid: !!o.paid, cash, afterConfirm: o.status === 'confirmed',
       reason, delivery: o.delivery_label, invoiceUrl,
+      refundAmount: kind === 'rejected' && refundAmount !== null ? refundAmount : null, orderTotal: o.total,
     });
     await sendEmailJs(Object.assign({
       to_email: email,

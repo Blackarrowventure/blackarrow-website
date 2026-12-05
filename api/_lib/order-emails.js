@@ -93,9 +93,15 @@ function emailCopy(kind, o) {
   }
   if (kind === 'rejected') {
     const reasonAr = REASONS_AR[o.reason] || o.reason;
+    const sar = (n) => (Math.round(Number(n || 0) * 100) / 100).toLocaleString('en-US') + ' SAR';
+    // A cancellation fee was kept when refundAmount is set and comes in under the order total.
+    const partial = o.paid && o.refundAmount != null && o.orderTotal != null && o.refundAmount < o.orderTotal - 0.01;
     let refund = '';
     let refundAr = '';
-    if (o.paid) {
+    if (partial) {
+      refund = 'A refund of ' + sar(o.refundAmount) + ' will be made to your original payment method within 24 to 48 hours (a cancellation fee of ' + sar(o.orderTotal - o.refundAmount) + ' was deducted from your ' + sar(o.orderTotal) + ' payment).';
+      refundAr = 'سيتم استرداد مبلغ ' + sar(o.refundAmount) + ' إلى وسيلة الدفع الأصلية خلال 24 إلى 48 ساعة (تم خصم رسوم إلغاء قدرها ' + sar(o.orderTotal - o.refundAmount) + ' من إجمالي المبلغ المدفوع ' + sar(o.orderTotal) + ').';
+    } else if (o.paid) {
       refund = 'Your payment will be refunded in full to your original payment method within 24 to 48 hours.';
       refundAr = 'سيتم استرداد المبلغ كاملًا إلى وسيلة الدفع الأصلية خلال 24 إلى 48 ساعة.';
     } else if (o.cash) {
