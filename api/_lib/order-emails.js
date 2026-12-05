@@ -58,6 +58,12 @@ const REASONS_AR = {
   'Cancelled at your request': 'تم الإلغاء بناءً على طلبك',
   'Order cancelled': 'تم إلغاء الطلب',
 };
+// What a kept deduction is for (picked in the CRM's cancel dialog) - Arabic for the standard options,
+// a free-typed "Other" reason is shown in English only.
+const DEDUCTION_REASONS_AR = {
+  'Shipping cost': 'تكلفة الشحن',
+  'Cancellation fee': 'رسوم الإلغاء',
+};
 // Rejections that never email the customer (the CRM's internal reasons).
 const SILENT_REASONS = ['Dummy / test order'];
 
@@ -99,8 +105,13 @@ function emailCopy(kind, o) {
     let refund = '';
     let refundAr = '';
     if (partial) {
-      refund = 'A refund of ' + sar(o.refundAmount) + ' will be made to your original payment method within 24 to 48 hours (a cancellation fee of ' + sar(o.orderTotal - o.refundAmount) + ' was deducted from your ' + sar(o.orderTotal) + ' payment).';
-      refundAr = 'سيتم استرداد مبلغ ' + sar(o.refundAmount) + ' إلى وسيلة الدفع الأصلية خلال 24 إلى 48 ساعة (تم خصم رسوم إلغاء قدرها ' + sar(o.orderTotal - o.refundAmount) + ' من إجمالي المبلغ المدفوع ' + sar(o.orderTotal) + ').';
+      const deductionLabel = o.deductionReason || 'Cancellation fee';
+      const deductionLabelAr = DEDUCTION_REASONS_AR[deductionLabel] || deductionLabel;
+      const kept = sar(o.orderTotal - o.refundAmount);
+      refund = 'Your payment was ' + sar(o.orderTotal) + '. ' + kept + ' was withheld for: ' + deductionLabel + '. ' +
+        'The remaining ' + sar(o.refundAmount) + ' will be refunded to your original payment method within 24 to 48 hours.';
+      refundAr = 'كان إجمالي دفعتك ' + sar(o.orderTotal) + '. تم خصم ' + kept + ' مقابل: ' + deductionLabelAr + '. ' +
+        'وسيتم استرداد المبلغ المتبقي وقدره ' + sar(o.refundAmount) + ' إلى وسيلة الدفع الأصلية خلال 24 إلى 48 ساعة.';
     } else if (o.paid) {
       refund = 'Your payment will be refunded in full to your original payment method within 24 to 48 hours.';
       refundAr = 'سيتم استرداد المبلغ كاملًا إلى وسيلة الدفع الأصلية خلال 24 إلى 48 ساعة.';
