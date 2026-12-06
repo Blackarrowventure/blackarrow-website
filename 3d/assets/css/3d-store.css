@@ -3965,3 +3965,20 @@ html.b3d-pk-open, html.b3d-pk-open body { overflow: hidden; }
 .b3d-pm-detail .b3d-receipt__ref { margin: 0; text-transform: none; font-size: .8rem; display: flex; flex-direction: column; gap: 4px; }
 .b3d-pm-detail .b3d-receipt__ref input { font-size: 16px; padding: 10px 12px; }
 @media (prefers-reduced-motion: reduce) { .b3d-receipt__drop { transition: none; } }
+
+/* Phones: product-card badges cover less of the photo.
+   - smaller, tighter badges
+   - "In Stock" is left off (the Add to Cart button already says it); Pre-Order / Out of stock / Coming soon stay
+   - at most two badges, by priority: stock status > Sale > Top pick / Best seller > Gift > Featured */
+@media (max-width: 600px) {
+  .b3d-badges { top: 6px; left: 6px; right: 6px; gap: 4px; }
+  .b3d-badges > .b3d-corner-badge,
+  .b3d-badges > .b3d-stock-badge { font-size: 10px; line-height: 1.2; letter-spacing: .02em; padding: 3px 7px; border-radius: 999px; box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+  .b3d-badges > .b3d-stock-badge--in { display: none; }
+  .b3d-badges:has(.b3d-corner-badge--bestseller, .b3d-corner-badge--sale, .b3d-corner-badge--gift, .b3d-stock-badge--pre, .b3d-stock-badge--out, .b3d-stock-badge--soon) > .b3d-corner-badge--featured { display: none; }
+  .b3d-badges:has(.b3d-corner-badge--sale):has(.b3d-stock-badge--pre, .b3d-stock-badge--out, .b3d-stock-badge--soon) > .b3d-corner-badge--bestseller,
+  .b3d-badges:has(.b3d-corner-badge--sale):has(.b3d-stock-badge--pre, .b3d-stock-badge--out, .b3d-stock-badge--soon) > .b3d-corner-badge--gift,
+  .b3d-badges:has(.b3d-corner-badge--bestseller):has(.b3d-stock-badge--pre, .b3d-stock-badge--out, .b3d-stock-badge--soon) > .b3d-corner-badge--gift { display: none; }
+  .b3d-badges:has(.b3d-corner-badge--sale):has(.b3d-corner-badge--bestseller) > .b3d-corner-badge--gift { display: none; }
+  .b3d-badges > .b3d-stock-badge { margin-inline-start: 0; }
+}
