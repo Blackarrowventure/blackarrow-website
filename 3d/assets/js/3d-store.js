@@ -1993,6 +1993,58 @@
   }
   function regularFree() { return lastFreeShipping || freeCityNow(); }
 
+  // Delivery (step 2) comes before the address, so customers in Khobar, Dammam and Dhahran
+  // couldn't see their free same-day delivery until they typed the city in step 3. This notice
+  // sits above the delivery options with one-tap city buttons that fill the City field.
+  var LOCAL_CITIES = [['Al Khobar', 'الخبر'], ['Dammam', 'الدمام'], ['Dhahran', 'الظهران']];
+  function syncLocalDeliveryNotice(checkout) {
+    var methods = checkout && checkout.querySelector('[data-b3d-shipping-methods]');
+    if (!methods) return;
+    var box = checkout.querySelector('[data-b3d-local-delivery]');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'b3d-local-delivery';
+      box.setAttribute('data-b3d-local-delivery', '');
+      methods.parentNode.insertBefore(box, methods);
+      box.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-b3d-local-city]');
+        if (!btn) return;
+        var cityEl = document.querySelector('#b3d-checkout-form [name="customer_city"]');
+        if (!cityEl || cityEl.disabled) return;
+        cityEl.value = btn.getAttribute('data-b3d-local-city');
+        cityEl.dispatchEvent(new Event('input', { bubbles: true }));
+        cityEl.dispatchEvent(new Event('change', { bubbles: true }));
+        var regular = checkout.querySelector('input[name="shipping_choice"][value="regular"]');
+        if (regular && !regular.disabled && !(regular.closest('label') || {}).hidden && !regular.checked) {
+          regular.checked = true;
+          regular.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+        updateOrderTotals();
+      });
+    }
+    var ar = isAr();
+    if (isBahrainOrder() || currentPayMethod === 'cash') { box.hidden = true; return; }
+    box.hidden = false;
+    var cityEl = document.querySelector('#b3d-checkout-form [name="customer_city"]');
+    var state = freeCityNow() ? 'on' : 'off';
+    var key = state + '|' + (cityEl ? cityEl.value : '') + '|' + (ar ? 'ar' : 'en');
+    if (box.getAttribute('data-key') === key) return;
+    box.setAttribute('data-key', key);
+    box.classList.toggle('is-on', state === 'on');
+    if (state === 'on') {
+      box.innerHTML = '<p>' + (ar ? '✓ توصيل مجاني في اليوم نفسه إلى ' : '✓ Free same-day delivery to ') + '<strong></strong>' + (ar ? ' مع الشحن العادي.' : ' with Regular shipping.') + '</p>';
+      box.querySelector('strong').textContent = cityEl.value;
+      return;
+    }
+    box.innerHTML = '<p><span aria-hidden="true">📍 </span>' + (ar
+      ? 'في الخبر أو الدمام أو الظهران؟ التوصيل <strong>مجاني ويصل في اليوم نفسه</strong>. اختر مدينتك:'
+      : 'In Khobar, Dammam or Dhahran? Delivery is <strong>free and arrives the same day</strong>. Pick your city:') + '</p>' +
+      '<div class="b3d-local-delivery__cities">' + LOCAL_CITIES.map(function (c) {
+        var label = ar ? c[1] : c[0];
+        return '<button type="button" class="b3d-local-delivery__city" data-b3d-local-city="' + label + '">' + label + '</button>';
+      }).join('') + '</div>';
+  }
+
   // KSA city list for the checkout City field: dropdown suggestions while typing, plus
   // auto-correction of spelling variants and small typos ("Kobar" -> "Al Khobar", "جده" -> "جدة")
   // when the field loses focus. Free text that matches nothing is left exactly as typed.
@@ -2522,6 +2574,7 @@
     // Self pickup: the "add X more for free delivery" messages and bars don't apply (CSS hides them).
     document.body.classList.toggle('b3d-is-pickup', !!(checkedRadio && checkedRadio.value === 'pickup'));
     syncPickupFields(checkout, !!(checkedRadio && checkedRadio.value === 'pickup'));
+    syncLocalDeliveryNotice(checkout);
     // Tabby / Tamara: not for Bahrain; Cash: self pickup only (see syncPayButtons).
     syncPayButtons();
     document.querySelectorAll('[data-ship-price-display="regular"]').forEach(function (el) {
