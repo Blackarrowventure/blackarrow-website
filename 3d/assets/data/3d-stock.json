@@ -58,7 +58,7 @@
   {
    "id": "bambu-lab-a2l",
    "variant": "Combo (printer + AMS lite)",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -191,7 +191,7 @@
    "id": "bambu-lab-x1e-combo",
    "variant": "",
    "available": true,
-   "preorder": false
+   "preorder": true
   },
   {
    "id": "bambu-lab-x2d-combo",
