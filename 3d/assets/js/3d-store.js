@@ -5385,6 +5385,34 @@
     if (langPill) langPill.classList.add('navbar__pill--lang');
   }
 
+  // First-time visitors (no saved sign-in and never signed in on this browser) see a bold
+  // "Create account" button instead of the Profile icon (Afzal, 8 Dec 2026).
+  function markJoinPill() {
+    var pill = document.querySelector('.navbar__right a.navbar__pill[href$="/3d/account/"]');
+    if (!pill) return;
+    try {
+      if (localStorage.getItem('b3d_has_account') === '1') return;
+      for (var i = 0; i < localStorage.length; i++) {
+        if (/^sb-.*-auth-token$/.test(localStorage.key(i) || '')) return;
+      }
+    } catch (e) { return; }
+    var I = window.BlackArrow3DI18n;
+    var tx = function (k, f) { var v = I && I.t ? I.t(k) : ''; return v && v !== k ? v : f; };
+    pill.classList.add('navbar__pill--join');
+    pill.setAttribute('href', '/3d/account/?tab=signup');
+    pill.setAttribute('aria-label', tx('nav_join', 'Create account'));
+    var label = pill.querySelector('.navbar__pill-label');
+    if (label) {
+      label.setAttribute('data-i18n', 'nav_join');
+      label.textContent = tx('nav_join', 'Create account');
+      var short = document.createElement('span');
+      short.className = 'navbar__pill-short';
+      short.setAttribute('data-i18n', 'nav_join_short');
+      short.textContent = tx('nav_join_short', 'Sign up');
+      label.after(short);
+    }
+  }
+
   function initBrandNavMenu() {
     var menu = document.querySelector('[data-b3d-brand-menu]');
     if (!menu) return;
@@ -5665,6 +5693,7 @@
     initBrandNavMenu();
     initMobileNav();
     markLangPill();
+    markJoinPill();
 
     var livePrices = document.querySelectorAll('[data-b3d-price]');
     if (livePrices.length) fetchProducts().then(function () { paintLivePrices(livePrices); });

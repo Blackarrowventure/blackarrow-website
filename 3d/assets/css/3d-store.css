@@ -4003,3 +4003,40 @@ html.b3d-pk-open, html.b3d-pk-open body { overflow: hidden; }
 .b3d-staff-invoice input { width: 100%; padding: 7px 9px; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .18); background: rgba(0, 0, 0, .25); color: inherit; font: inherit; font-size: .88rem; }
 .b3d-staff-invoice input:focus { outline: 2px solid rgba(245, 158, 11, .6); outline-offset: 1px; }
 .b3d-staff-invoice small { color: rgba(255, 255, 255, .6); font-size: .78rem; line-height: 1.4; }
+
+/* "Create account" header button for first-time visitors (markJoinPill in 3d-store.js) */
+.navbar__pill--join { background: var(--clr-accent); color: #111; font-weight: 800; font-size: .82rem; }
+.navbar__pill--join:hover { background: #fbbf24; color: #111; }
+.navbar__pill--join .navbar__pill-short { display: none; }
+@media (max-width: 560px) {
+  .navbar__pill--join svg { display: none; }
+  .navbar__pill--join .navbar__pill-short { display: inline; }
+  .navbar__right .navbar__pill--join { padding: 8px 12px; font-size: .76rem; }
+}
+
+/* Simple Create Account form (8 Dec 2026) */
+.b3d-account__join-head { text-align: center; margin-bottom: 4px; }
+.b3d-account__join-head h2 { color: #fff; font-size: clamp(1.5rem, 4vw, 1.9rem); font-weight: 800; line-height: 1.2; margin: 0 0 6px; text-wrap: balance; }
+.b3d-account__join-head p { color: rgba(255,255,255,.65); font-size: .92rem; margin: 0; }
+.b3d-account__join-btn { width: 100%; justify-content: center; font-size: 1.05rem; font-weight: 800; padding-block: 14px; }
+.b3d-account__switch { text-align: center; color: rgba(255,255,255,.6); font-size: .88rem; margin: 2px 0 0; }
+.b3d-account__switch .b3d-account__link-btn { font-weight: 700; }
+.b3d-account__pw { position: relative; display: block; }
+.b3d-account__pw input { padding-inline-end: 44px; }
+.b3d-account__eye { position: absolute; inset-inline-end: 6px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; background: none; border: 0; border-radius: 6px; color: rgba(255,255,255,.6); cursor: pointer; }
+.b3d-account__eye:hover, .b3d-account__eye[aria-pressed="true"] { color: var(--clr-accent); }
+.b3d-account__eye:focus-visible { outline: 2px solid var(--clr-accent); }
+.b3d-account__eye svg { width: 18px; height: 18px; }
+header .navbar__right .navbar__pill--join,
+.navbar__right .navbar__pill--join { background: var(--clr-accent); color: #111; border: 1px solid var(--clr-accent); }
+header .navbar__right .navbar__pill--join:hover,
+.navbar__right .navbar__pill--join:hover { background: #fbbf24; border-color: #fbbf24; color: #111; }
+@media (max-width: 768px) {
+  header .navbar__right .navbar__pill--join,
+  .navbar__right .navbar__pill--join { width: auto; min-width: 0; padding: 0 12px; }
+}
+@media (max-width: 420px) {
+  header .navbar__right .navbar__pill--join,
+  .navbar__right .navbar__pill--join { width: auto; min-width: 0; padding: 0 8px; font-size: .68rem; letter-spacing: -.01em; }
+  body:has(.navbar__pill--join) .navbar__brand { max-width: 104px; }
+}

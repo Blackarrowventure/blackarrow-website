@@ -385,6 +385,7 @@
           return;
         }
         if (user) {
+          try { localStorage.setItem('b3d_has_account', '1'); } catch (e) {}
           // Came from checkout's "Please log in first" box: go back to the cart once signed in
           // (also after confirming a new account by email in the same browser, within 2 hours).
           try {
@@ -465,11 +466,30 @@
           resetForm.hidden = true;
         });
       });
-      // /3d/account/?tab=signup (checkout's "Create free account" button) opens Create Account.
-      if (/(?:^|[?&])tab=signup(?:&|$)/.test(location.search)) {
-        var signupTab = document.querySelector('[data-auth-tab="signup"]');
-        if (signupTab) signupTab.click();
-      }
+      // Create Account is the default for first-time visitors (Afzal, 8 Dec 2026). Sign In opens
+      // instead for anyone who signed in on this browser before, or via /3d/account/?tab=signin.
+      var returning = false;
+      try { returning = localStorage.getItem('b3d_has_account') === '1'; } catch (e) {}
+      var wantTab = /(?:^|[?&])tab=signup(?:&|$)/.test(location.search) ? 'signup'
+        : (/(?:^|[?&])tab=signin(?:&|$)/.test(location.search) || returning) ? 'signin' : 'signup';
+      var startTab = document.querySelector('[data-auth-tab="' + wantTab + '"]');
+      if (startTab) startTab.click();
+      [].forEach.call(document.querySelectorAll('[data-auth-go]'), function (btn) {
+        btn.addEventListener('click', function () {
+          var tab = document.querySelector('[data-auth-tab="' + btn.getAttribute('data-auth-go') + '"]');
+          if (tab) { tab.click(); tab.focus(); }
+        });
+      });
+      [].forEach.call(document.querySelectorAll('[data-pw-toggle]'), function (btn) {
+        btn.addEventListener('click', function () {
+          var inp = document.getElementById(btn.getAttribute('data-pw-toggle'));
+          if (!inp) return;
+          var show = inp.type === 'password';
+          inp.type = show ? 'text' : 'password';
+          btn.setAttribute('aria-pressed', show ? 'true' : 'false');
+          btn.setAttribute('aria-label', show ? tr('account_hide_password', 'Hide password') : tr('account_show_password', 'Show password'));
+        });
+      });
 
       // Opens the "Forgot password" form with a message above it (used when an email link failed).
       function showResetWithMessage(text) {
@@ -508,18 +528,11 @@
         ).catch(function (error) { showError(err, error); throw error; });
       });
 
-      // Date of birth: 1920 up to 10 years ago (the same range the rewards server accepts).
-      var dobInput = document.getElementById('signup-dob');
-      if (dobInput) {
-        var maxDob = new Date();
-        maxDob.setFullYear(maxDob.getFullYear() - 10);
-        dobInput.max = maxDob.toISOString().slice(0, 10);
-      }
-      var tr = function (key, fallback) {
+      function tr(key, fallback) {
         var I = window.BlackArrow3DI18n;
         var v = I && I.t ? I.t(key) : '';
         return v && v !== key ? v : fallback;
-      };
+      }
 
       guardedSubmit(signupForm, function () {
         var err = document.getElementById('signup-error');
@@ -527,16 +540,10 @@
         err.hidden = true;
         success.hidden = true;
         var phone = document.getElementById('signup-phone').value.trim();
-        var dob = dobInput ? dobInput.value : '';
         if (!window.BlackArrow3DAuth.validPhone(phone)) {
           err.textContent = tr('account_phone_invalid', 'Please enter a Saudi mobile number (05XXXXXXXX), or a number from another country with its country code, e.g. +973 3XXX XXXX.');
           err.hidden = false;
           return Promise.reject(new Error('phone'));
-        }
-        if (!dob || (dobInput.min && dob < dobInput.min) || (dobInput.max && dob > dobInput.max)) {
-          err.textContent = tr('account_dob_invalid', 'Please enter your date of birth.');
-          err.hidden = false;
-          return Promise.reject(new Error('dob'));
         }
         var signupEmail = document.getElementById('signup-email').value;
         var blocked = mailBlockedMessage(signupEmail);
@@ -550,8 +557,7 @@
           document.getElementById('signup-password').value,
           {
             name: document.getElementById('signup-name').value.trim(),
-            phone: phone,
-            dob: dob
+            phone: phone
           }
         ).then(function (res) {
           // Email confirmation is on by default: a successful signUp() call

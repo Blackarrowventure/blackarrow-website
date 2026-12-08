@@ -15,7 +15,7 @@
 
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261126">
   <link rel="stylesheet" href="/assets/css/styles-3d.min.css?v=20261115">
-  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261174">
+  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261176">
 
   <style>
     :root{--clr-red:#1a1a1a;--clr-navy:#1a1a1a;--clr-navy-dark:#1a1a1a;--nav-h:104px;}
@@ -103,11 +103,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
           <div id="b3d-auth-signedout" hidden>
             <div class="b3d-account__tabs">
-              <button type="button" data-auth-tab="signin" aria-pressed="true" data-i18n="account_signin_tab">Sign In</button>
-              <button type="button" data-auth-tab="signup" aria-pressed="false" data-i18n="account_signup_tab">Create Account</button>
+              <button type="button" data-auth-tab="signup" aria-pressed="true" data-i18n="account_signup_tab">Create Account</button>
+              <button type="button" data-auth-tab="signin" aria-pressed="false" data-i18n="account_signin_tab">Sign In</button>
             </div>
 
-            <form class="b3d-account__form" id="b3d-signin-form">
+            <form class="b3d-account__form" id="b3d-signin-form" hidden>
               <label><span data-i18n="account_email">Email</span><input type="email" id="signin-email" required autocomplete="email"></label>
               <label><span data-i18n="account_password">Password</span><input type="password" id="signin-password" required autocomplete="current-password"></label>
               <p class="b3d-account__error" id="signin-error" hidden></p>
@@ -115,6 +115,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <button type="button" class="b3d-account__link-btn" id="b3d-forgot-link" data-i18n="account_forgot_password">Forgot password?</button>
               <button type="button" class="b3d-account__link-btn" id="b3d-resend-link" data-i18n="account_resend_link">Didn't get the confirmation email?</button>
               <p class="b3d-account__success" id="resend-msg" hidden></p>
+              <p class="b3d-account__switch"><span data-i18n="account_new_here">New here?</span> <button type="button" class="b3d-account__link-btn" data-auth-go="signup" data-i18n="account_create_free">Create a free account</button></p>
             </form>
 
             <form class="b3d-account__form" id="b3d-reset-form" hidden>
@@ -126,15 +127,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <button type="button" class="b3d-account__link-btn" id="b3d-reset-cancel" data-i18n="account_back_to_signin">Back to Sign In</button>
             </form>
 
-            <form class="b3d-account__form" id="b3d-signup-form" hidden>
+            <form class="b3d-account__form" id="b3d-signup-form">
+              <div class="b3d-account__join-head">
+                <h2 data-i18n="account_join_title">Create your free account</h2>
+                <p data-i18n="account_join_sub">Just your name, mobile and email. Takes 30 seconds.</p>
+              </div>
               <label><span data-i18n="account_name">Full name</span><input type="text" id="signup-name" required autocomplete="name"></label>
-              <label><span data-i18n="account_phone">Phone</span><input type="tel" id="signup-phone" required autocomplete="tel" inputmode="tel" placeholder="05XXXXXXXX"><small class="b3d-account__hint" data-i18n="account_phone_hint">Outside Saudi Arabia? Add your country code, e.g. +973.</small></label>
+              <label><span data-i18n="account_mobile">Mobile number</span><input type="tel" id="signup-phone" required autocomplete="tel" inputmode="tel" placeholder="05XXXXXXXX"><small class="b3d-account__hint" data-i18n="account_phone_hint">Outside Saudi Arabia? Add your country code, e.g. +973.</small></label>
               <label><span data-i18n="account_email">Email</span><input type="email" id="signup-email" required autocomplete="email"></label>
-              <label><span data-i18n="account_dob">Date of birth</span><input type="date" id="signup-dob" required autocomplete="bday" min="1920-01-01"><small class="b3d-account__hint" data-i18n="account_dob_hint">For your yearly birthday reward.</small></label>
-              <label><span data-i18n="account_password_min">Password (min. 6 characters)</span><input type="password" id="signup-password" required minlength="6" autocomplete="new-password"></label>
+              <label><span data-i18n="account_password_min">Password (min. 6 characters)</span><span class="b3d-account__pw"><input type="password" id="signup-password" required minlength="6" autocomplete="new-password"><button type="button" class="b3d-account__eye" data-pw-toggle="signup-password" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></span></label>
               <p class="b3d-account__error" id="signup-error" hidden></p>
               <p class="b3d-account__success" id="signup-success" hidden data-i18n="account_signup_confirm_email">Account created — check your email to confirm it before signing in. If you don't see it within a few minutes, check your Junk or Spam folder.</p>
-              <button type="submit" class="btn btn-primary" data-i18n="account_signup_tab">Create Account</button>
+              <button type="submit" class="btn btn-primary b3d-account__join-btn" data-i18n="account_signup_tab">Create Account</button>
+              <p class="b3d-account__switch"><span data-i18n="account_have_account">Already have an account?</span> <button type="button" class="b3d-account__link-btn" data-auth-go="signin" data-i18n="account_signin_tab">Sign In</button></p>
             </form>
 
             <p style="color:rgba(255,255,255,.45);font-size:.78rem;margin-top:18px;">
@@ -253,10 +258,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <script src="/3d/assets/js/3d-supabase-config.js" defer></script>
   <script src="/assets/js/app.min.js?v=20261110" defer></script>
-  <script src="/3d/assets/js/3d-i18n.min.js?v=20261166" defer></script>
+  <script src="/3d/assets/js/3d-i18n.min.js?v=20261167" defer></script>
   <script src="/3d/assets/js/3d-brands.js?v=20261065" defer></script>
-  <script src="/3d/assets/js/3d-store.min.js?v=20261182" defer></script>
+  <script src="/3d/assets/js/3d-store.min.js?v=20261183" defer></script>
   <script src="/3d/assets/js/3d-auth.js?v=20261115" defer></script>
-  <script src="/3d/assets/js/3d-account.js?v=20261203c" defer></script>
+  <script src="/3d/assets/js/3d-account.js?v=20261208a" defer></script>
 </body>
 </html>
