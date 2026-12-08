@@ -611,6 +611,10 @@ def build_product_page(p, lang):
                 return c
         return cands[-1]
 
+    def _iso_dt(d):
+        """Google wants a date-time with a timezone for VideoObject.uploadDate."""
+        return d if 'T' in d else d + 'T12:00:00+03:00'
+
     def _clip(text, room):
         """The first sentence of text, or its first clause, if it fits whole; never a cut-off phrase."""
         text = (text or '').split('. ')[0].strip().rstrip('.')
@@ -772,7 +776,7 @@ def build_product_page(p, lang):
             'name': name + ': ' + cap, 'description': cap,
             'thumbnailUrl': abs_url(v['poster']) if v.get('poster') else None,
             'contentUrl': abs_url(v['src']),
-            'uploadDate': v.get('uploadDate') or p.get('videoDate') or '2026-11-04',
+            'uploadDate': _iso_dt(v.get('uploadDate') or p.get('videoDate') or '2026-11-04'),
         }, ensure_ascii=False) + '</script>\n'
     html = html.replace('</head>',
                          _pre
