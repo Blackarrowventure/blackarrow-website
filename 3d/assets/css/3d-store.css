@@ -3998,4 +3998,8 @@ html.b3d-pk-open, html.b3d-pk-open body { overflow: hidden; }
 .b3d-staff-invoice[hidden] { display: none; }
 .b3d-staff-invoice__tag { justify-self: start; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #f59e0b; }
 .b3d-staff-invoice__btn { width: 100%; justify-content: center; text-align: center; }
+.b3d-staff-invoice label { display: grid; gap: 3px; font-size: .78rem; color: rgba(255, 255, 255, .75); }
+.b3d-staff-invoice label em { font-style: normal; color: rgba(255, 255, 255, .45); }
+.b3d-staff-invoice input { width: 100%; padding: 7px 9px; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .18); background: rgba(0, 0, 0, .25); color: inherit; font: inherit; font-size: .88rem; }
+.b3d-staff-invoice input:focus { outline: 2px solid rgba(245, 158, 11, .6); outline-offset: 1px; }
 .b3d-staff-invoice small { color: rgba(255, 255, 255, .6); font-size: .78rem; line-height: 1.4; }

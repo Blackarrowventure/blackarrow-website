@@ -3898,6 +3898,18 @@
     if (!user || !auth || !auth.reviewAdminInfo) { staffState = false; renderStaffInvoiceButton(summaryEl); return; }
     auth.reviewAdminInfo().then(function (info) { staffState = !!(info && info.isAdmin); renderStaffInvoiceButton(summaryEl); });
   }
+  var STAFF_CUST_KEY = 'b3d_staff_invoice_customer';
+  function staffCustomer() {
+    try { return JSON.parse(sessionStorage.getItem(STAFF_CUST_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function staffInvoiceHref() {
+    var c = staffCustomer();
+    var data = Object.assign({}, lastStaffCart);
+    var n = (c.n || '').trim(), m = (c.m || '').trim(), e = (c.e || '').trim();
+    if (m) data.c = { n: n.slice(0, 120), m: m.slice(0, 30), e: e.slice(0, 120) };
+    return CRM_INVOICE_URL + '?webcart=' + b64url(JSON.stringify(data)) + '#bav-3d-accounting/orders';
+  }
+
   function renderStaffInvoiceButton(summaryEl) {
     if (!summaryEl) return;
     var box = summaryEl.querySelector('[data-b3d-staff-invoice]');
@@ -3908,12 +3920,25 @@
       box.className = 'b3d-staff-invoice';
       box.setAttribute('data-b3d-staff-invoice', '');
       box.innerHTML = '<span class="b3d-staff-invoice__tag">Staff only</span>' +
+        '<label>Customer name<input type="text" id="b3d-staff-cust-name" data-k="n" autocomplete="off" maxlength="120"></label>' +
+        '<label>Mobile<input type="tel" id="b3d-staff-cust-mobile" data-k="m" autocomplete="off" maxlength="30" placeholder="05xxxxxxxx"></label>' +
+        '<label><span>Email <em>(optional)</em></span><input type="email" id="b3d-staff-cust-email" data-k="e" autocomplete="off" maxlength="120"></label>' +
         '<a class="btn btn-outline b3d-staff-invoice__btn" target="_blank" rel="noopener">Make CRM invoice →</a>' +
-        '<small>Opens a new invoice in the CRM with these items and prices. Pick the customer and payment there.</small>';
+        '<small>Opens a new invoice in the CRM with these items, prices and customer. A new mobile number is saved as a new customer.</small>';
       summaryEl.appendChild(box);
+      var saved = staffCustomer();
+      Array.prototype.forEach.call(box.querySelectorAll('input[data-k]'), function (inp) {
+        inp.value = saved[inp.getAttribute('data-k')] || '';
+        inp.addEventListener('input', function () {
+          var c = staffCustomer();
+          c[inp.getAttribute('data-k')] = inp.value;
+          try { sessionStorage.setItem(STAFF_CUST_KEY, JSON.stringify(c)); } catch (e) {}
+          box.querySelector('a').href = staffInvoiceHref();
+        });
+      });
     }
     box.hidden = false;
-    box.querySelector('a').href = CRM_INVOICE_URL + '?webcart=' + b64url(JSON.stringify(lastStaffCart)) + '#bav-3d-accounting/orders';
+    box.querySelector('a').href = staffInvoiceHref();
   }
 
   function renderCartPage(listEl, summaryEl, emptyEl) {
