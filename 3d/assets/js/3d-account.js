@@ -400,6 +400,7 @@
           signedIn.hidden = false;
           document.getElementById('b3d-account-email').textContent = user.email;
 
+          showWelcome();
           var verifyNotice = document.getElementById('b3d-verify-notice');
           if (verifyNotice) verifyNotice.hidden = !!user.email_confirmed_at;
 
@@ -527,6 +528,26 @@
           document.getElementById('signin-password').value
         ).catch(function (error) { showError(err, error); throw error; });
       });
+
+      // "Your account has been created" + the Rewards welcome credit, once, right after sign-up.
+      function showWelcome(detail) {
+        var box = document.getElementById('b3d-welcome-box');
+        if (!box) return;
+        var w = detail;
+        if (!w) {
+          try { w = JSON.parse(sessionStorage.getItem('b3d_welcome') || 'null'); } catch (e) { w = null; }
+        }
+        if (!w) return;
+        try { sessionStorage.removeItem('b3d_welcome'); } catch (e) {}
+        box.hidden = false;
+        var m = w.member;
+        var rwd = document.getElementById('b3d-welcome-reward');
+        if (m && m.balance > 0) {
+          document.getElementById('b3d-welcome-amount').textContent = (isAr() ? m.balance + ' ر.س' : m.balance + ' SAR');
+          rwd.hidden = false;
+        }
+      }
+      window.addEventListener('b3d:welcome', function (e) { showWelcome(e.detail); });
 
       function tr(key, fallback) {
         var I = window.BlackArrow3DI18n;

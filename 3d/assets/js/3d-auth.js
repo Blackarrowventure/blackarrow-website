@@ -99,16 +99,24 @@
       return client.from('customers').upsert(row);
     }).then(function (res) {
       if (res && res.error) throw res.error;
-      if (!meta.dob) return null;
+      // New accounts join Black Arrow Rewards straight away (5 SAR welcome credit), and the
+      // account page says so (Afzal, 8 Dec 2026). Older sign-ups also send their date of birth.
       return getAccessToken().then(function (token) {
         if (!token) return null;
-        return fetch('/api/rewards/me/', {
-          method: 'POST',
-          headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
-          body: JSON.stringify({ dob: meta.dob })
-        }).catch(function () { return null; });
+        var opts = { headers: { Authorization: 'Bearer ' + token }, cache: 'no-store' };
+        if (meta.dob) {
+          opts.method = 'POST';
+          opts.headers['Content-Type'] = 'application/json';
+          opts.body = JSON.stringify({ dob: meta.dob });
+        }
+        return fetch('/api/rewards/me/', opts)
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .catch(function () { return null; });
       });
-    }).then(function () {
+    }).then(function (rw) {
+      var welcome = { member: rw && rw.member ? rw.member : null };
+      try { sessionStorage.setItem('b3d_welcome', JSON.stringify(welcome)); } catch (e) {}
+      try { window.dispatchEvent(new CustomEvent('b3d:welcome', { detail: welcome })); } catch (e) {}
       return client.auth.updateUser({ data: { profile_saved: true } });
     }).catch(function (e) {
       console.warn('Black Arrow 3D: could not save sign-up details yet', e);
