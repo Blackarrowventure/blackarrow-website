@@ -48,6 +48,7 @@ with open(I18N_JSON, encoding='utf-8') as f:
 # Catalog with tonight's CRM stock applied, so Google's in-stock data matches the live store.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from crm_stock import load_products  # noqa: E402
+import seo_product_extras as extras  # noqa: E402
 PRODUCTS = load_products()
 # Photo sizes + small copies (scripts/build_3d_image_sizes.py).
 _SIZES_JSON = os.path.join(ROOT, '3d', 'assets', 'data', '3d-image-sizes.json')
@@ -616,9 +617,7 @@ def build_product_page(p, lang):
             part = text.split(sep)[0].strip()
             if 25 < len(part) <= room:
                 return part
-        if room < 45:
-            return ''
-        return text[:room - 1].rsplit(' ', 1)[0].rstrip(',;:—–- ') + '…'
+        return ''  # never a phrase cut off with '…' (it read as broken in search results)
 
     # "from" when the options cost different amounts; stock as the store shows it tonight.
     prices = sorted({v['price'] for v in (p.get('variants') or []) if v.get('available') is not False})
@@ -665,8 +664,13 @@ def build_product_page(p, lang):
             tail = (' Free delivery across Saudi Arabia.' if printer and p.get('noPayLater')
                     else ' Free delivery across Saudi Arabia, or split it with Tabby or Tamara.' if printer
                     else ' Fast delivery across Saudi Arabia.')
-    hook = _clip(desc, LIMIT - len(head) - len(tail) - 1)
-    seo_desc = head + ((hook if hook.endswith('…') else hook + '.') if len(hook) > 25 else '') + tail
+    room = LIMIT - len(head) - len(tail) - 1
+    hook = extras.meta_hook(p, lang)
+    if hook and len(hook) > room:
+        hook = re.split(r', up to |، وسرعة حتى ', hook)[0]
+    if not hook or len(hook) > room:
+        hook = _clip(desc, room)
+    seo_desc = head + (hook + '.' if len(hook) > 25 else '') + tail
     seo_desc = seo_desc.replace('..', '.').replace('  ', ' ').strip()
     # Hand-written overrides from the catalog win (seoTitle / seoDescription, + _ar).
     sfx = '_ar' if lang == 'ar' else ''
@@ -718,6 +722,7 @@ def build_product_page(p, lang):
         'image': [abs_url(i) for i in (p.get('images') or [])],
         'offers': offer,
     }
+    faq_ld = extras.product_jsonld(p, lang, json_ld)
     breadcrumb_ld = {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
@@ -750,6 +755,7 @@ def build_product_page(p, lang):
                          + video_ld
                          + '  <script type="application/ld+json">' + json.dumps(json_ld, ensure_ascii=False) + '</script>\n'
                          + '  <script type="application/ld+json">' + json.dumps(breadcrumb_ld, ensure_ascii=False) + '</script>\n'
+                         + faq_ld
                          + '</head>')
 
     html = translate_static_chrome(html, lang)
@@ -768,7 +774,8 @@ def build_product_page(p, lang):
     )
     html = re.sub(
         r'<div class="b3d-pd" data-b3d-product>.*?</div>\s*\n\s*(<div data-b3d-related></div>)',
-        lambda m: '<div class="b3d-pd" data-b3d-product>' + detail_html + '</div>\n\n        ' + related_products_html(p, lang),
+        lambda m: ('<div class="b3d-pd" data-b3d-product>' + detail_html + '</div>\n\n        '
+                   + extras.product_block(p, lang) + '\n\n        ' + related_products_html(p, lang)),
         html, count=1, flags=re.DOTALL
     )
 
@@ -1677,7 +1684,7 @@ def build_category_page(cat, lang, products_in_cat, brand=None):
             for i, p in enumerate(products_in_cat)
         ],
     }
-    faq_rows = [] if brand else category_faq(cat, lang, {x['id']: x for x in PRODUCTS})
+    faq_rows = extras.brand_faq(brand, products_in_cat, lang) if brand else category_faq(cat, lang, {x['id']: x for x in PRODUCTS})
     faq_ld = ('  <script type="application/ld+json">' + json.dumps({
         '@context': 'https://schema.org', '@type': 'FAQPage',
         'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq_rows],
@@ -1727,7 +1734,10 @@ def build_category_page(cat, lang, products_in_cat, brand=None):
         '<section class="section" style="padding-top:20px;">'
         + '<div class="container">'
         + crumbs + top
+        + (extras.printers_compare_html([x for x in products_in_cat if x.get('category') == '3D Printers'], lang, brand)
+           if (brand or cat == '3D Printers') else '')
         + category_guide_html(guide_key, lang, by_id)
+        + (extras.brand_faq_html(brand, faq_rows, lang) if brand else '')
         + '</div></section>'
     )
     html = re.sub(r'<main id="main"[^>]*>.*?</main>', '<main id="main" class="b3d-light">' + landing_block + '</main>', html, count=1, flags=re.DOTALL)
@@ -2546,6 +2556,7 @@ def build_ar_shop_index():
 
 
 def main():
+    extras.init(globals())
     prerender_english_pages()
     by_cat = {}
     for p in PRODUCTS:
@@ -2589,6 +2600,8 @@ def main():
     build_ar_home()
     build_ar_shop_index()
     print('generated AR home + shop index')
+
+    print('blog shop boxes:', extras.refresh_blog_buyboxes(), 'posts')
 
     write_lite_catalog()
 
