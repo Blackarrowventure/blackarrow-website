@@ -566,7 +566,9 @@ def _ship(label, price, lo, hi):
         'shippingLabel': label,
         'shippingRate': {'@type': 'MonetaryAmount', 'value': price, 'currency': 'SAR'},
         'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': 'SA'},
+        # Orders are dispatched the next day at the latest (Afzal, 9 Dec 2026); delivery is 7 working days max.
         'deliveryTime': {'@type': 'ShippingDeliveryTime',
+                         'handlingTime': {'@type': 'QuantitativeValue', 'minValue': 0, 'maxValue': 1, 'unitCode': 'DAY'},
                          'transitTime': {'@type': 'QuantitativeValue', 'minValue': lo, 'maxValue': hi, 'unitCode': 'DAY'}},
     }
 
@@ -588,7 +590,8 @@ def merchant_return_policy(p):
         'merchantReturnDays': 7 if seven else 3,
         'merchantReturnLink': SITE + '/3d/returns/',
         'returnMethod': 'https://schema.org/ReturnByMail',
-        'returnFees': 'https://schema.org/ReturnShippingFees' if seven else 'https://schema.org/FreeReturn',
+        # Change-of-mind returns: the customer arranges and pays the return shipping (returns policy, section 7).
+        'returnFees': 'https://schema.org/ReturnFeesCustomerResponsibility' if seven else 'https://schema.org/FreeReturn',
     }
 
 
@@ -630,6 +633,7 @@ def build_product_page(p, lang):
     printer = p.get('category') == '3D Printers'
     # Search results show about 155 characters of a description.
     LIMIT = 155
+    combo_named = printer and 'combo' not in name.lower() and extras.combo_pair(p)[1] is not None
     if lang == 'ar':
         price_ar = ('ابتداءً من ' if from_price else '') + price_txt + ' ريال'
         lead = ('طابعة ' + name if printer and not name.startswith('طابعة') else name)
@@ -639,6 +643,8 @@ def build_product_page(p, lang):
             tail = ' نطبعها في السعودية، والتوصيل مجاني للطلبات فوق 100 ريال.'
         else:
             short = re.sub(r'\s*بقطر 1\.75 مم \(1 كغ\)', '', lead)  # filament: keep "في السعودية" inside 60 characters
+            if combo_named:  # Saudi buyers search "... combo" (GSC, Dec 2026): name it in the title
+                lead = short = lead + ' كومبو'
             seo_title = _fit('سعر ' + lead + ' في السعودية | Black Arrow 3D', lead + ' في السعودية | Black Arrow 3D',
                              'سعر ' + short + ' في السعودية | Black Arrow 3D', 'سعر ' + short + ' في السعودية', lead + ' | Black Arrow 3D', name)
             fem = 'ة' if printer else ''
@@ -656,7 +662,8 @@ def build_product_page(p, lang):
             tail = ' Made in Saudi Arabia. Free delivery on gift orders over 100 SAR.'
         else:
             short = name.replace(' 1.75 mm (1 kg)', ' 1kg')  # filament: keep "Saudi Arabia" inside 60 characters
-            seo_title = _fit(name + ' Price in Saudi Arabia | Black Arrow 3D', name + ' Price in Saudi Arabia',
+            tname = name + ' Combo' if combo_named else name  # Saudi buyers search "... combo" (GSC, Dec 2026)
+            seo_title = _fit(tname + ' Price in Saudi Arabia | Black Arrow 3D', tname + ' Price in Saudi Arabia',
                              lead + ' in Saudi Arabia | Black Arrow 3D', short + ' Price in Saudi Arabia',
                              short + ' in Saudi Arabia', short + ' in KSA', name + ' | Black Arrow 3D', name)
             stock = ', in stock' if available and not preorder else (', available to pre-order' if preorder else '')
@@ -753,7 +760,7 @@ def build_product_page(p, lang):
     html = html.replace('</head>',
                          _pre
                          + video_ld
-                         + '  <script type="application/ld+json">' + json.dumps(json_ld, ensure_ascii=False) + '</script>\n'
+                         + '  <script type="application/ld+json" data-b3d-static-ld>' + json.dumps(json_ld, ensure_ascii=False) + '</script>\n'
                          + '  <script type="application/ld+json">' + json.dumps(breadcrumb_ld, ensure_ascii=False) + '</script>\n'
                          + faq_ld
                          + '</head>')

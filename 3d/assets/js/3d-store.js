@@ -4208,7 +4208,7 @@
       'merchantReturnDays': sevenDay ? 7 : 3,
       'merchantReturnLink': 'https://www.blackarrowksa.com/3d/returns/',
       'returnMethod': 'https://schema.org/ReturnByMail',
-      'returnFees': sevenDay ? 'https://schema.org/ReturnShippingFees' : 'https://schema.org/FreeReturn'
+      'returnFees': sevenDay ? 'https://schema.org/ReturnFeesCustomerResponsibility' : 'https://schema.org/FreeReturn'
     };
     var stockUrl = function (unavailable) {
       return unavailable ? 'https://schema.org/OutOfStock' : (p.preorder ? 'https://schema.org/PreOrder' : 'https://schema.org/InStock');
@@ -4219,7 +4219,7 @@
         'shippingLabel': label,
         'shippingRate': { '@type': 'MonetaryAmount', 'value': price, 'currency': 'SAR' },
         'shippingDestination': { '@type': 'DefinedRegion', 'addressCountry': 'SA' },
-        'deliveryTime': { '@type': 'ShippingDeliveryTime', 'transitTime': { '@type': 'QuantitativeValue', 'minValue': lo, 'maxValue': hi, 'unitCode': 'DAY' } }
+        'deliveryTime': { '@type': 'ShippingDeliveryTime', 'handlingTime': { '@type': 'QuantitativeValue', 'minValue': 0, 'maxValue': 1, 'unitCode': 'DAY' }, 'transitTime': { '@type': 'QuantitativeValue', 'minValue': lo, 'maxValue': hi, 'unitCode': 'DAY' } }
       };
     }
     var shippingDetails = [shipOption('Standard shipping', 30, 4, 6), shipOption('Fast shipping', 50, 2, 3)];
@@ -4247,6 +4247,9 @@
           'shippingDetails': shippingDetails
         };
 
+    // Pre-built product pages already carry the full Product + breadcrumb JSON-LD; a second copy made
+    // Search Console list every product twice (Dec 2026).
+    if (document.querySelector('script[data-b3d-static-ld]')) return;
     var jsonLd = {
       '@context': 'https://schema.org',
       '@type': 'Product',
