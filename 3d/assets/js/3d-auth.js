@@ -145,7 +145,9 @@
     if (extra && extra.name) meta.full_name = extra.name;
     if (extra && extra.phone) meta.phone = extra.phone;
     if (extra && extra.dob) meta.dob = extra.dob;
-    return client.auth.signUp({ email: email, password: password, options: { data: meta } }).then(function (res) {
+    // The confirm link must come back to the 3D account page; without this Supabase used its
+    // Site URL (the main blackarrowksa.com home page) (Afzal, 8 Dec 2026).
+    return client.auth.signUp({ email: email, password: password, options: { data: meta, emailRedirectTo: window.location.origin + '/3d/account/' } }).then(function (res) {
       if (res.error) throw res.error;
       var user = res.data && res.data.user;
       // Supabase hides "this email already has an account": it answers with a user that has no
