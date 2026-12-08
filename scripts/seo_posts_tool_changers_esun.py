@@ -2,7 +2,7 @@
 
 Data only, same schema as scripts/seo_posts_products.py.
 Sources: P3C facts from Bambu Lab's launch post (blog.bambulab.com, 24 Nov 2026, technical specification and
-prices); P3C price in Saudi Arabia (7,650 SAR) matches Tajseem's guide (tajseem.sa, 30 Nov 2026); H3C facts,
+prices); P3C price at Black Arrow 3D 7,949 SAR (confirmed by Afzal 9 Dec 2026); H3C facts,
 prices, colours and eSUN settings from the live store (3d/assets/data/3d-products.json) and the eSUN post
 (scripts/seo_posts_esun.py, eSUN's official pages). Pack offers from api/_lib/pricing.js (Starter 5 spools 2 SAR off
 each, Maker 10 spools 4 SAR off, Pro 15 spools 5 SAR off).
@@ -29,13 +29,13 @@ POSTS = [
         'en': {
             'headline': 'Bambu Lab P3C in Saudi Arabia: Price, Specs and Pre-Order',
             'title': 'Bambu Lab P3C Price in Saudi Arabia (KSA) | Black Arrow 3D',
-            'desc': 'Bambu Lab P3C Combo in Saudi Arabia: 7,650 SAR pre-order, 7-slot Swaptek tool changer with 5 PrintTools, 6-second colour change, AMS 3P, full specs.',
+            'desc': 'Bambu Lab P3C Combo in Saudi Arabia: 7,949 SAR pre-order, 7-slot Swaptek tool changer with 5 PrintTools, 6-second colour change, AMS 3P, full specs.',
             'meta_line': 'Printer guide &middot; ' + EN_DATE + ' &middot; 5 min read',
             'lead': 'The Bambu Lab P3C takes the tool changer from the H3C and puts it in a smaller, cheaper printer. Here is what it is, what it costs in Saudi Arabia, the full specs, and who should buy it.',
             'card': ('Printer guide', '5 min read', 'Bambu Lab P3C in Saudi Arabia: price, specs, what is in the box and who it is for.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>The <a href="''' + P3C + '''">Bambu Lab P3C Combo</a> is <strong>7,650&nbsp;SAR</strong> at Black Arrow 3D, VAT included, and is open for pre-order with delivery across Saudi Arabia. It is a multi-colour printer that <strong>changes tools instead of purging</strong>: five PrintTools come in the box, a colour change takes about 6 seconds, and far less filament ends up in the bin. Bambu Lab launched it on 24 November 2026 as the H3C's technology at about half the price.</p>
+          <p>The <a href="''' + P3C + '''">Bambu Lab P3C Combo</a> is <strong>7,949&nbsp;SAR</strong> at Black Arrow 3D, VAT included, and is open for pre-order with delivery across Saudi Arabia. It is a multi-colour printer that <strong>changes tools instead of purging</strong>: five PrintTools come in the box, a colour change takes about 6 seconds, and far less filament ends up in the bin. Bambu Lab launched it on 24 November 2026 as the H3C's technology at about half the price.</p>
 
           <h2>What makes it different</h2>
           <p>Most multi-colour printers have one nozzle. To switch colour they cut the filament, load the next one and push the old colour out as waste, which is slow and uses a lot of plastic. The P3C uses Bambu Lab's <strong>Swaptek</strong> system instead: each colour sits in its own PrintTool with its own nozzle and heater, and the printer simply picks up the next tool. That is why a material change takes about 6 seconds and why multi-colour prints waste much less filament.</p>
@@ -79,7 +79,7 @@ POSTS = [
 
           <h2>Frequently asked questions</h2>
           <h3>How much is the Bambu Lab P3C in Saudi Arabia?</h3>
-          <p>The P3C Combo with the AMS 3P and five PrintTools is 7,650&nbsp;SAR at Black Arrow 3D, VAT included.</p>
+          <p>The P3C Combo with the AMS 3P and five PrintTools is 7,949&nbsp;SAR at Black Arrow 3D, VAT included.</p>
           <h3>When will it arrive?</h3>
           <p>It is on pre-order, with delivery expected in the first week of February 2027. We confirm the exact date with you on WhatsApp. Bambu Lab ships the printer and the AMS 3P in separate boxes, so they can arrive on different days.</p>
           <h3>How many colours can it print?</h3>
@@ -88,7 +88,7 @@ POSTS = [
           <p>Yes. With our <a href="''' + OFFERS + '''">Printer Starter Deal</a>, every filament spool in the same order as the printer is 5&nbsp;SAR off.</p>
 
           <div class="b3d-article__cta">
-            <p>Bambu Lab P3C Combo, 7,650 SAR, pre-order now.</p>
+            <p>Bambu Lab P3C Combo, 7,949 SAR, pre-order now.</p>
             <a href="''' + P3C + '''" class="btn btn-primary">Pre-order the P3C</a>
             <a href="''' + OFFERS + '''" class="btn btn-outline">Filament offers</a>
           </div>
@@ -105,13 +105,13 @@ POSTS = [
         'ar': {
             'headline': 'بامبو لاب P3C في السعودية: السعر والمواصفات والطلب المسبق',
             'title': 'سعر طابعة بامبو لاب P3C في السعودية | Black Arrow 3D',
-            'desc': 'بامبو لاب P3C كومبو في السعودية: 7,650 ريال بالطلب المسبق، نظام Swaptek بسبع خانات وخمس أدوات طباعة، وتبديل اللون في 6 ثوانٍ، ووحدة AMS 3P.',
+            'desc': 'بامبو لاب P3C كومبو في السعودية: 7,949 ريال بالطلب المسبق، نظام Swaptek بسبع خانات وخمس أدوات طباعة، وتبديل اللون في 6 ثوانٍ، ووحدة AMS 3P.',
             'meta_line': 'دليل الطابعات &middot; ' + AR_DATE + ' &middot; 5 دقائق قراءة',
             'lead': 'تأخذ بامبو لاب P3C نظام تغيير الأدوات من طابعة H3C وتضعه في طابعة أصغر وأرخص. إليك ما هي، وكم سعرها في السعودية، ومواصفاتها الكاملة، ولمن تناسب.',
             'card': ('دليل الطابعات', '5 دقائق قراءة', 'بامبو لاب P3C في السعودية: السعر والمواصفات ومحتويات العلبة ولمن تناسب.'),
             'body': '''
           <h2>الإجابة السريعة</h2>
-          <p>سعر <a href="''' + P3C_AR + '''">بامبو لاب P3C كومبو</a> في Black Arrow 3D هو <strong>7,650 ريال</strong> شامل الضريبة، ومتاحة للطلب المسبق مع التوصيل لجميع مناطق السعودية. هي طابعة متعددة الألوان <strong>تبدّل الأدوات بدل تنظيف الفوهة</strong>: خمس أدوات طباعة في العلبة، وتغيير اللون في نحو 6 ثوانٍ، وهدر أقل بكثير من الفلمنت. أطلقتها بامبو لاب في 24 نوفمبر 2026 كتقنية H3C بنحو نصف السعر.</p>
+          <p>سعر <a href="''' + P3C_AR + '''">بامبو لاب P3C كومبو</a> في Black Arrow 3D هو <strong>7,949 ريال</strong> شامل الضريبة، ومتاحة للطلب المسبق مع التوصيل لجميع مناطق السعودية. هي طابعة متعددة الألوان <strong>تبدّل الأدوات بدل تنظيف الفوهة</strong>: خمس أدوات طباعة في العلبة، وتغيير اللون في نحو 6 ثوانٍ، وهدر أقل بكثير من الفلمنت. أطلقتها بامبو لاب في 24 نوفمبر 2026 كتقنية H3C بنحو نصف السعر.</p>
 
           <h2>ما الذي يميزها</h2>
           <p>معظم الطابعات متعددة الألوان فيها فوهة واحدة؛ ولتبديل اللون تقطع الفلمنت وتحمّل اللون التالي وتُخرج اللون القديم كهدر، وهذا بطيء ويستهلك كثيرًا من البلاستيك. أما P3C فتستخدم نظام <strong>Swaptek</strong> من بامبو لاب: كل لون في أداة طباعة PrintTool خاصة بفوهتها وسخانها، والطابعة تلتقط الأداة التالية فقط. لهذا يستغرق تبديل المادة نحو 6 ثوانٍ ويقل الهدر كثيرًا.</p>
@@ -155,7 +155,7 @@ POSTS = [
 
           <h2>أسئلة شائعة</h2>
           <h3>كم سعر بامبو لاب P3C في السعودية؟</h3>
-          <p>سعر P3C كومبو مع وحدة AMS 3P وخمس أدوات طباعة هو 7,650 ريال في Black Arrow 3D شامل الضريبة.</p>
+          <p>سعر P3C كومبو مع وحدة AMS 3P وخمس أدوات طباعة هو 7,949 ريال في Black Arrow 3D شامل الضريبة.</p>
           <h3>متى تصل؟</h3>
           <p>متاحة بالطلب المسبق، والتسليم المتوقع في الأسبوع الأول من فبراير 2027، ونؤكد معك الموعد الدقيق عبر واتساب. تشحن بامبو لاب الطابعة ووحدة AMS 3P في صندوقين منفصلين، لذا قد يصلان في يومين مختلفين.</p>
           <h3>كم لونًا يمكنها أن تطبع؟</h3>
@@ -164,7 +164,7 @@ POSTS = [
           <p>نعم. مع <a href="''' + OFFERS_AR + '''">عرض بداية الطابعة</a> تصبح كل بكرة فلمنت في طلب الطابعة نفسه أرخص بـ5 ريالات.</p>
 
           <div class="b3d-article__cta">
-            <p>بامبو لاب P3C كومبو، 7,650 ريال، اطلبها الآن مسبقًا.</p>
+            <p>بامبو لاب P3C كومبو، 7,949 ريال، اطلبها الآن مسبقًا.</p>
             <a href="''' + P3C_AR + '''" class="btn btn-primary">اطلب P3C مسبقًا</a>
             <a href="''' + OFFERS_AR + '''" class="btn btn-outline">عروض الفلمنت</a>
           </div>
@@ -185,20 +185,20 @@ POSTS = [
         'en': {
             'headline': 'Bambu Lab H3C vs P3C: Which Tool Changer Should You Buy?',
             'title': 'Bambu Lab H3C vs P3C: Which to Buy in Saudi Arabia | Black Arrow 3D',
-            'desc': 'Bambu Lab H3C vs P3C compared for Saudi buyers: price (17,899 vs 7,650 SAR), build volume, tools, temperatures, drying, size and which tool changer to choose.',
+            'desc': 'Bambu Lab H3C vs P3C compared for Saudi buyers: price (17,899 vs 7,949 SAR), build volume, tools, temperatures, drying, size and which tool changer to choose.',
             'meta_line': 'Comparison &middot; ' + EN_DATE + ' &middot; 5 min read',
             'lead': 'Bambu Lab now makes two tool-changing printers. Both swap PrintTools in about 6 seconds instead of purging, but they are built for different buyers. Here is the difference in plain terms.',
             'card': ('Comparison', '5 min read', 'Bambu Lab H3C vs P3C: price, size, tools, temperatures and which tool changer to buy.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>Buy the <a href="''' + P3C + '''">P3C</a> (7,650&nbsp;SAR) if you want fast, low-waste multi-colour printing in PLA, PETG and TPU at a sensible price. Buy the <a href="''' + H3C + '''">H3C</a> (17,899&nbsp;SAR) if you need bigger parts, nine tools, a heated chamber and higher temperatures for engineering materials. Both are on pre-order at Black Arrow 3D with delivery across Saudi Arabia.</p>
+          <p>Buy the <a href="''' + P3C + '''">P3C</a> (7,949&nbsp;SAR) if you want fast, low-waste multi-colour printing in PLA, PETG and TPU at a sensible price. Buy the <a href="''' + H3C + '''">H3C</a> (17,899&nbsp;SAR) if you need bigger parts, nine tools, a heated chamber and higher temperatures for engineering materials. Both are on pre-order at Black Arrow 3D with delivery across Saudi Arabia.</p>
 
           <h2>Side by side</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th></th><th>H3C</th><th>P3C</th></tr></thead>
               <tbody>
-                <tr><td>Price at Black Arrow 3D</td><td>17,899&nbsp;SAR</td><td>7,650&nbsp;SAR</td></tr>
+                <tr><td>Price at Black Arrow 3D</td><td>17,899&nbsp;SAR</td><td>7,949&nbsp;SAR</td></tr>
                 <tr><td>Build volume</td><td>330 × 320 × 325&nbsp;mm</td><td>256 × 256 × 260&nbsp;mm</td></tr>
                 <tr><td>PrintTools</td><td>9 included</td><td>7 slots, 5 included</td></tr>
                 <tr><td>Material change</td><td>About 6 seconds</td><td>About 6 seconds</td></tr>
@@ -240,7 +240,7 @@ POSTS = [
 
           <div class="b3d-article__cta">
             <p>Both tool changers are on pre-order now.</p>
-            <a href="''' + P3C + '''" class="btn btn-primary">Bambu Lab P3C, 7,650 SAR</a>
+            <a href="''' + P3C + '''" class="btn btn-primary">Bambu Lab P3C, 7,949 SAR</a>
             <a href="''' + H3C + '''" class="btn btn-outline">Bambu Lab H3C, 17,899 SAR</a>
           </div>
 
@@ -256,20 +256,20 @@ POSTS = [
         'ar': {
             'headline': 'بامبو لاب H3C مقابل P3C: أي طابعة لتغيير الأدوات تشتري؟',
             'title': 'مقارنة بامبو لاب H3C وP3C: أيهما تشتري في السعودية | Black Arrow 3D',
-            'desc': 'مقارنة بامبو لاب H3C وP3C للمشترين في السعودية: السعر (17,899 مقابل 7,650 ريال)، وحجم الطباعة، والأدوات، والحرارة، والتجفيف، وأيهما تختار.',
+            'desc': 'مقارنة بامبو لاب H3C وP3C للمشترين في السعودية: السعر (17,899 مقابل 7,949 ريال)، وحجم الطباعة، والأدوات، والحرارة، والتجفيف، وأيهما تختار.',
             'meta_line': 'مقارنة &middot; ' + AR_DATE + ' &middot; 5 دقائق قراءة',
             'lead': 'أصبحت لدى بامبو لاب طابعتان لتغيير الأدوات. كلتاهما تبدّل أدوات الطباعة في نحو 6 ثوانٍ بدل التنظيف، لكن كل واحدة مصممة لمشترٍ مختلف. إليك الفرق بوضوح.',
             'card': ('مقارنة', '5 دقائق قراءة', 'بامبو لاب H3C مقابل P3C: السعر والحجم والأدوات والحرارة وأيهما تشتري.'),
             'body': '''
           <h2>الإجابة السريعة</h2>
-          <p>اشترِ <a href="''' + P3C_AR + '''">P3C</a> (7,650 ريال) إن كنت تريد طباعة متعددة الألوان سريعة وقليلة الهدر بخامات PLA وPETG وTPU بسعر معقول. واشترِ <a href="''' + H3C_AR + '''">H3C</a> (17,899 ريال) إن كنت تحتاج إلى قطع أكبر وتسع أدوات وحجرة مسخّنة وحرارة أعلى للخامات الهندسية. كلتاهما متاحة للطلب المسبق في Black Arrow 3D مع التوصيل لجميع مناطق السعودية.</p>
+          <p>اشترِ <a href="''' + P3C_AR + '''">P3C</a> (7,949 ريال) إن كنت تريد طباعة متعددة الألوان سريعة وقليلة الهدر بخامات PLA وPETG وTPU بسعر معقول. واشترِ <a href="''' + H3C_AR + '''">H3C</a> (17,899 ريال) إن كنت تحتاج إلى قطع أكبر وتسع أدوات وحجرة مسخّنة وحرارة أعلى للخامات الهندسية. كلتاهما متاحة للطلب المسبق في Black Arrow 3D مع التوصيل لجميع مناطق السعودية.</p>
 
           <h2>جنبًا إلى جنب</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th></th><th>H3C</th><th>P3C</th></tr></thead>
               <tbody>
-                <tr><td>السعر في Black Arrow 3D</td><td>17,899 ريال</td><td>7,650 ريال</td></tr>
+                <tr><td>السعر في Black Arrow 3D</td><td>17,899 ريال</td><td>7,949 ريال</td></tr>
                 <tr><td>حجم الطباعة</td><td>330 × 320 × 325 مم</td><td>256 × 256 × 260 مم</td></tr>
                 <tr><td>أدوات الطباعة</td><td>9 مرفقة</td><td>7 خانات، 5 مرفقة</td></tr>
                 <tr><td>تبديل المادة</td><td>نحو 6 ثوانٍ</td><td>نحو 6 ثوانٍ</td></tr>
@@ -311,7 +311,7 @@ POSTS = [
 
           <div class="b3d-article__cta">
             <p>طابعتا تغيير الأدوات متاحتان للطلب المسبق الآن.</p>
-            <a href="''' + P3C_AR + '''" class="btn btn-primary">بامبو لاب P3C، 7,650 ريال</a>
+            <a href="''' + P3C_AR + '''" class="btn btn-primary">بامبو لاب P3C، 7,949 ريال</a>
             <a href="''' + H3C_AR + '''" class="btn btn-outline">بامبو لاب H3C، 17,899 ريال</a>
           </div>
 
