@@ -344,6 +344,18 @@
    "preorder": false
   },
   {
+   "id": "flashforge-adventurer-5m",
+   "variant": "",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "flashforge-creator-5-pro",
+   "variant": "",
+   "available": true,
+   "preorder": false
+  },
+  {
    "id": "kingroon-petg-basic-filament",
    "variant": "Black",
    "available": false,
