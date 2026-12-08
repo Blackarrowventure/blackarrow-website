@@ -145,6 +145,52 @@ OVERRIDES = {
     '3d/ar/blog/buy-3d-printer-riyadh/index.html': (
         'طابعات 3D في الرياض: الأسعار والتوصيل | Black Arrow 3D',
         'تبحث عن طابعة ثلاثية الأبعاد في الرياض؟ الأسعار الحالية بالريال، والطابعة المناسبة للحرارة والغبار، ونصائح الفلمنت، والتوصيل وطرق الدفع في السعودية.'),
+    # ---- 3D: descriptions over ~160 characters trimmed so Google shows them whole (9 Dec 2026) ----
+    '3d/blog/anycubic-kobra-3-max-review-saudi-arabia/index.html': (
+        'Anycubic Kobra 3 Max Review & Price in Saudi Arabia',
+        'Anycubic Kobra 3 Max review for Saudi buyers: 420 x 420 x 500 mm build volume, SAR prices for the printer and Combo, specs, and how it compares with the A2L.'),
+    '3d/blog/bambu-lab-a1-combo-review-saudi/index.html': (
+        'Bambu Lab A1 Combo Review and Price in KSA | Black Arrow 3D',
+        'Bambu Lab A1 Combo review for Saudi Arabia: 256 mm build volume, AMS lite for four colours, A1 vs A1 mini, setup tips and who should buy it.'),
+    '3d/blog/bambu-lab-a1-mini-combo-review/index.html': (
+        'Bambu Lab A1 mini Combo Review & Price in Saudi Arabia',
+        'Bambu Lab A1 mini Combo review for Saudi buyers: SAR price, what is in the box, AMS lite 4-colour printing, specs, limits and how it compares with rivals.'),
+    '3d/blog/bambu-lab-h2s-vs-h2d-vs-h2c-saudi-arabia/index.html': (
+        'Bambu Lab H2S vs H2D vs H2C: Differences & Prices in Saudi Arabia',
+        'Bambu Lab H2S, H2D and H2C compared for Saudi buyers: single nozzle, dual nozzle or hotend changer, build volume, materials and prices in SAR.'),
+    '3d/blog/bambu-lab-p1s-vs-p2s-saudi-arabia/index.html': (
+        'Bambu Lab P1S vs P2S: Differences & Prices in Saudi Arabia',
+        'Bambu Lab P1S vs P2S for Saudi buyers: SAR prices, what changed (hardened-steel nozzle, touchscreen, 110 °C bed, AMS 2 Pro) and which one to buy.'),
+    '3d/blog/creality-sparkx-i7-review-saudi-arabia/index.html': (
+        'Creality SparkX i7 Review & Price in Saudi Arabia (2026)',
+        'Creality SparkX i7 review for Saudi buyers: SAR price, the Combo with CFS Lite, full specs, strengths and weak points, and how it compares with the A1 mini.'),
+    '3d/blog/elegoo-centauri-carbon-2-review-saudi-arabia/index.html': (
+        'Elegoo Centauri Carbon 2 Review & Price in Saudi Arabia',
+        'Elegoo Centauri Carbon 2 review for Saudi buyers: SAR price, CANVAS 4-colour system, 350 °C hardened-steel nozzle, specs and how it compares with the P1S.'),
+    '3d/blog/kingroon-pla-basic-filament-review/index.html': (
+        'KINGROON PLA Basic Filament Review (KSA) | Black Arrow 3D',
+        'KINGROON PLA Basic 1.75 mm, 1 kg in Saudi Arabia: print settings, colours, how it runs on the Bambu Lab A1 and A1 mini, humidity storage and cost per print.'),
+    '3d/ar/blog/anycubic-kobra-3-max-review-saudi-arabia/index.html': (
+        'مراجعة Anycubic Kobra 3 Max وسعرها في السعودية',
+        'مراجعة Anycubic Kobra 3 Max للمشترين في السعودية: حجم طباعة 420×420×500 ملم، والسعر بالريال للطابعة والكومبو، والمواصفات، ومقارنتها مع Bambu Lab A2L.'),
+    '3d/ar/blog/bambu-a1-hotend-replacement-guide/index.html': (
+        'دليل رأس الطباعة والفوهة لـ بامبو A1 وA1 ميني | Black Arrow 3D',
+        'متى تغيّر رأس الطباعة في بامبو لاب A1 أو A1 ميني، وكيف تبدّله دون أدوات، وأي فوهة تختار: 0.2 أو 0.4 أو 0.6 أو 0.8 مم، مع رؤوس طباعة احتياطية في السعودية.'),
+    '3d/ar/blog/bambu-lab-p1s-vs-p2s-saudi-arabia/index.html': (
+        'Bambu Lab P1S مقابل P2S: الفروقات والأسعار في السعودية',
+        'مقارنة Bambu Lab P1S وP2S للمشترين في السعودية: الأسعار بالريال، وما الذي تغيّر (فوهة فولاذ مقسّى، شاشة لمس، سرير 110 °م، AMS 2 Pro)، وأيهما تشتري.'),
+    '3d/ar/blog/bambu-lab-pla-basic-vs-pla-matte-filament/index.html': (
+        'فلمنت بامبو لاب PLA Basic وPLA Matte في السعودية | Black Arrow 3D',
+        'فلمنت بامبو لاب PLA Basic وPLA Matte في السعودية: إعدادات الطباعة الرسمية وRFID ونظام AMS والألوان، والفرق بين البكرة والتعبئة، وتكلفة الطبعة.'),
+    '3d/ar/blog/creality-sparkx-i7-review-saudi-arabia/index.html': (
+        'مراجعة Creality SparkX i7 وسعرها في السعودية 2026',
+        'مراجعة Creality SparkX i7 للمشترين في السعودية: السعر بالريال، وباقة الكومبو مع CFS Lite، والمواصفات، والمميزات والملاحظات، ومقارنتها مع A1 mini.'),
+    '3d/ar/blog/elegoo-centauri-carbon-2-review-saudi-arabia/index.html': (
+        'مراجعة Elegoo Centauri Carbon 2 وسعرها في السعودية',
+        'مراجعة Elegoo Centauri Carbon 2 للمشترين في السعودية: السعر بالريال، ونظام CANVAS بأربعة ألوان، وفوهة فولاذ مقسّى حتى 350 °م، ومقارنتها مع Bambu Lab P1S.'),
+    '3d/ar/shop/3d-printers/index.html': (
+        'طابعات 3D ثلاثية الأبعاد في السعودية | Black Arrow 3D',
+        'اشترِ طابعات 3D أونلاين في السعودية: بامبو لاب Bambu Lab وCreality وElegoo وAnycubic وSnapmaker وFlashforge. الأسعار بالريال مع التوصيل لكل مناطق المملكة.'),
 }
 
 

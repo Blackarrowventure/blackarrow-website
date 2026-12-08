@@ -512,7 +512,7 @@ POSTS = [
           <p><strong>Who it is for:</strong> workshops, retailers and engineering users who need higher output and advanced materials. It is listed at 15,990&nbsp;SAR; check the product page for availability.</p>
 
           <h2>Bambu Lab H3C: the tool changer (pre-order)</h2>
-          <p>The <a href="/3d/product/bambu-lab-h3c/">H3C</a> is Bambu Lab’s tool-changing printer: 9 PrintTools on a Swaptek tool changer, a material switch of about 6 seconds (Bambu Lab figure), a 330 x 320 x 325&nbsp;mm build volume, a 350&nbsp;°C hot end, a 120&nbsp;°C bed and active chamber heating up to 65&nbsp;°C. It comes with the AMS 3H, which holds 9 spools and dries filament at up to 85&nbsp;°C. It is on pre-order at <span data-b3d-price="bambu-lab-h3c">17,899</span>&nbsp;SAR, with delivery expected in the first week of December 2026; read the full <a href="/3d/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">H3C guide</a>.</p>
+          <p>The <a href="/3d/product/bambu-lab-h3c/">H3C</a> is Bambu Lab’s tool-changing printer: 9 PrintTools on a Swaptek tool changer, a material switch of about 6 seconds (Bambu Lab figure), a 330 x 320 x 325&nbsp;mm build volume, a 350&nbsp;°C hot end, a 120&nbsp;°C bed and active chamber heating up to 65&nbsp;°C. It comes with the AMS 3H, which holds 9 spools and dries filament at up to 85&nbsp;°C. It is on pre-order at <span data-b3d-price="bambu-lab-h3c">17,899</span>&nbsp;SAR, with delivery expected in mid-February 2027; read the full <a href="/3d/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">H3C guide</a>.</p>
           <p><strong>Who it is for:</strong> studios and engineering users who print many colours or materials in one job and want less purge waste than a single-nozzle printer.</p>
 
           <h2>Combo vs standalone</h2>
@@ -629,7 +629,7 @@ POSTS = [
           <p><strong>لمن تناسب:</strong> الورش وتجار التجزئة والمستخدمون الهندسيون الذين يحتاجون إنتاجًا أعلى وخامات متقدمة. سعرها 15,990 ريالًا، وتحقق من التوفر في صفحة المنتج.</p>
 
           <h2>Bambu Lab H3C: طابعة تغيير الأدوات (طلب مسبق)</h2>
-          <p><a href="/3d/ar/product/bambu-lab-h3c/">H3C</a> هي طابعة تغيير الأدوات من Bambu Lab: تسع أدوات طباعة بنظام Swaptek، وتبديل المادة في نحو 6 ثوانٍ (بحسب Bambu Lab)، وحجم طباعة 330 x 320 x 325 مم، وهوت إند حتى 350 °م، وسرير حتى 120 °م، وتسخين نشط للحجرة حتى 65 °م. وتأتي مع AMS 3H الذي يحمل 9 بكرات ويجفف الفلمنت حتى 85 °م. متاحة للطلب المسبق بسعر <span data-b3d-price="bambu-lab-h3c">17,899</span> ريالًا، والتسليم المتوقع في الأسبوع الأول من ديسمبر 2026، واقرأ <a href="/3d/ar/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">دليل H3C</a> الكامل.</p>
+          <p><a href="/3d/ar/product/bambu-lab-h3c/">H3C</a> هي طابعة تغيير الأدوات من Bambu Lab: تسع أدوات طباعة بنظام Swaptek، وتبديل المادة في نحو 6 ثوانٍ (بحسب Bambu Lab)، وحجم طباعة 330 x 320 x 325 مم، وهوت إند حتى 350 °م، وسرير حتى 120 °م، وتسخين نشط للحجرة حتى 65 °م. وتأتي مع AMS 3H الذي يحمل 9 بكرات ويجفف الفلمنت حتى 85 °م. متاحة للطلب المسبق بسعر <span data-b3d-price="bambu-lab-h3c">17,899</span> ريالًا، والتسليم المتوقع في منتصف فبراير 2027، واقرأ <a href="/3d/ar/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">دليل H3C</a> الكامل.</p>
           <p><strong>لمن تناسب:</strong> الاستوديوهات والمستخدمين الهندسيين الذين يطبعون ألواناً أو خامات كثيرة في مهمة واحدة ويريدون هدراً أقل من الطابعات أحادية الفوهة.</p>
 
           <h2>الكومبو أم المنفردة</h2>

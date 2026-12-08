@@ -104,8 +104,8 @@
       "available": true,
       "preorder": true,
       "noPayLater": true,
-      "preorderEta": "Pre-order now: expected delivery in the first week of December 2026",
-      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: التسليم المتوقع في الأسبوع الأول من ديسمبر 2026",
+      "preorderEta": "Pre-order now: expected delivery in mid-February 2027",
+      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: التسليم المتوقع في منتصف فبراير 2027",
       "featured": true,
       "boughtTogether": [
         "bambu-lab-pla-basic-filament",
@@ -153,8 +153,8 @@
           "caption_ar": "تسع أدوات طباعة في محطاتها، ورأس طباعة ومحور X أخف بنسبة 40%"
         }
       ],
-      "shortDesc": "Bambu Lab's first tool changer: nine PrintTools, a 6-second material switch and the AMS 3H with built-in drying. Pre-order now, delivery expected in the first week of December 2026.",
-      "description": "The Bambu Lab H3C is Bambu Lab's first third-generation printer and its first true tool changer. Instead of one nozzle that purges between colours, it has nine independent PrintTools on the Swaptek system, each with its own filament path and heating, so it switches material in about 6 seconds with very little waste. The integrated AMS 3H keeps nine spools in a sealed chamber, reads them by RFID and dries two at a time at up to 85 °C, and the FlexFeed extruder takes both 1.75 mm and 2.85 mm filament, including soft TPU down to 75A. With a 330 × 320 × 325 mm build volume, 350 °C tools, a 120 °C bed and active chamber heating to 65 °C, it prints everything from multi-colour PLA to carbon-fibre nylon. Now on pre-order at Black Arrow 3D, with delivery across Saudi Arabia expected in the first week of December 2026. Pay by bank transfer, card (mada, Visa, Mastercard) or Apple Pay.",
+      "shortDesc": "Bambu Lab's first tool changer: nine PrintTools, a 6-second material switch and the AMS 3H with built-in drying. Pre-order now, delivery expected in mid-February 2027.",
+      "description": "The Bambu Lab H3C is Bambu Lab's first third-generation printer and its first true tool changer. Instead of one nozzle that purges between colours, it has nine independent PrintTools on the Swaptek system, each with its own filament path and heating, so it switches material in about 6 seconds with very little waste. The integrated AMS 3H keeps nine spools in a sealed chamber, reads them by RFID and dries two at a time at up to 85 °C, and the FlexFeed extruder takes both 1.75 mm and 2.85 mm filament, including soft TPU down to 75A. With a 330 × 320 × 325 mm build volume, 350 °C tools, a 120 °C bed and active chamber heating to 65 °C, it prints everything from multi-colour PLA to carbon-fibre nylon. Now on pre-order at Black Arrow 3D, with delivery across Saudi Arabia expected in mid-February 2027. Pay by bank transfer, card (mada, Visa, Mastercard) or Apple Pay.",
       "features": [
         "Swaptek tool changer with nine independent PrintTools, each with its own filament path and heating",
         "Material switch in about 6 seconds with very little purge, according to Bambu Lab",
@@ -230,14 +230,14 @@
         ],
         [
           "Availability",
-          "Pre-order: expected delivery in the first week of December 2026"
+          "Pre-order: expected delivery in mid-February 2027"
         ]
       ],
       "seoTitle": "Bambu Lab H3C 9-Tool 3D Printer in Saudi Arabia (Pre-Order)",
-      "seoDescription": "Pre-order the Bambu Lab H3C with AMS 3H in Saudi Arabia, delivery first week of December: 9-tool Swaptek tool changer, 6-second material switch, 85 °C filament drying, TPU 75A. 17,899 SAR.",
+      "seoDescription": "Pre-order the Bambu Lab H3C with AMS 3H in Saudi Arabia: 9-tool Swaptek tool changer, 6-second material switch, 85 °C filament drying, TPU 75A. 17,899 SAR.",
       "name_ar": "بامبو لاب H3C مع AMS 3H",
-      "shortDesc_ar": "أول طابعة من بامبو لاب بتغيير الأدوات: تسع أدوات طباعة، وتبديل المادة في 6 ثوانٍ، ونظام AMS 3H مع تجفيف مدمج. متاحة للطلب المسبق، والتسليم المتوقع في الأسبوع الأول من ديسمبر 2026.",
-      "description_ar": "بامبو لاب H3C هي أول طابعة من الجيل الثالث لدى بامبو لاب وأول طابعة لديها بتغيير الأدوات الحقيقي. فبدلًا من فوهة واحدة تُفرغ المادة بين كل لون وآخر، تضم تسع أدوات طباعة مستقلة على نظام Swaptek، لكل منها مسار فيلامنت وتسخين خاص، فتبدّل المادة في نحو 6 ثوانٍ بهدر قليل جدًا. ويحفظ نظام AMS 3H المدمج تسع بكرات في حجرة محكمة الإغلاق، ويتعرف عليها عبر RFID، ويجفف بكرتين في الوقت نفسه على حرارة تصل إلى 85 درجة، بينما يقبل طارد FlexFeed فيلامنت 1.75 مم و2.85 مم، ومنه TPU المرن حتى 75A. وبمساحة طباعة 330 × 320 × 325 مم وأدوات تصل إلى 350 درجة وسرير حتى 120 درجة وتسخين نشط للحجرة حتى 65 درجة، تطبع كل شيء من PLA متعدد الألوان إلى النايلون المقوّى بألياف الكربون. متاحة الآن للطلب المسبق في Black Arrow 3D، والتسليم لجميع مناطق السعودية متوقع في الأسبوع الأول من ديسمبر 2026. الدفع بالتحويل البنكي أو البطاقة (مدى، فيزا، ماستركارد) أو Apple Pay.",
+      "shortDesc_ar": "أول طابعة من بامبو لاب بتغيير الأدوات: تسع أدوات طباعة، وتبديل المادة في 6 ثوانٍ، ونظام AMS 3H مع تجفيف مدمج. متاحة للطلب المسبق، والتسليم المتوقع في منتصف فبراير 2027.",
+      "description_ar": "بامبو لاب H3C هي أول طابعة من الجيل الثالث لدى بامبو لاب وأول طابعة لديها بتغيير الأدوات الحقيقي. فبدلًا من فوهة واحدة تُفرغ المادة بين كل لون وآخر، تضم تسع أدوات طباعة مستقلة على نظام Swaptek، لكل منها مسار فيلامنت وتسخين خاص، فتبدّل المادة في نحو 6 ثوانٍ بهدر قليل جدًا. ويحفظ نظام AMS 3H المدمج تسع بكرات في حجرة محكمة الإغلاق، ويتعرف عليها عبر RFID، ويجفف بكرتين في الوقت نفسه على حرارة تصل إلى 85 درجة، بينما يقبل طارد FlexFeed فيلامنت 1.75 مم و2.85 مم، ومنه TPU المرن حتى 75A. وبمساحة طباعة 330 × 320 × 325 مم وأدوات تصل إلى 350 درجة وسرير حتى 120 درجة وتسخين نشط للحجرة حتى 65 درجة، تطبع كل شيء من PLA متعدد الألوان إلى النايلون المقوّى بألياف الكربون. متاحة الآن للطلب المسبق في Black Arrow 3D، والتسليم لجميع مناطق السعودية متوقع في منتصف فبراير 2027. الدفع بالتحويل البنكي أو البطاقة (مدى، فيزا، ماستركارد) أو Apple Pay.",
       "features_ar": [
         "نظام Swaptek لتغيير الأدوات مع تسع أدوات طباعة مستقلة، لكل منها مسار فيلامنت وتسخين خاص",
         "تبديل المادة في نحو 6 ثوانٍ بهدر قليل جدًا، حسب بامبو لاب",
@@ -313,7 +313,7 @@
         ],
         [
           "التوفر",
-          "طلب مسبق: التسليم المتوقع في الأسبوع الأول من ديسمبر 2026"
+          "طلب مسبق: التسليم المتوقع في منتصف فبراير 2027"
         ]
       ]
     },
@@ -8083,7 +8083,7 @@
       "seoTitle": "eSUN PLA Basic 1kg Filament Price in Saudi Arabia",
       "seoDescription": "eSUN PLA Basic 1.75 mm, 1 kg: 60 SAR incl. VAT, 16 colours. Official settings 210-230°C, up to 300 mm/s, works on Bambu Lab. Fast delivery across Saudi Arabia.",
       "seoTitle_ar": "فلمنت eSUN PLA Basic 1 كجم: السعر في السعودية",
-      "seoDescription_ar": "فلمنت eSUN PLA Basic بقطر 1.75 مم وبكرة 1 كجم بسعر 60 ريالًا شامل الضريبة و16 لونًا. حرارة 210-230 درجة وسرعة حتى 300 مم/ث ويعمل مع بامبو لاب. توصيل لكل السعودية."
+      "seoDescription_ar": "فلمنت eSUN PLA Basic بقطر 1.75 مم وبكرة 1 كجم بسعر 60 ريالًا شامل الضريبة و16 لونًا. حرارة 210-230 درجة وسرعة حتى 300 مم/ث، ويعمل مع بامبو لاب. توصيل للسعودية."
     },
     {
       "id": "esun-petg-basic-filament",
@@ -8309,9 +8309,9 @@
         ]
       ],
       "seoTitle": "eSUN PETG-Basic 1kg Filament Price in Saudi Arabia",
-      "seoDescription": "eSUN PETG-Basic 1.75 mm, 1 kg: 60 SAR incl. VAT, 6 colours. Tough, heat and UV resistant. Official settings 240-260°C, bed 75-90°C. Delivery across Saudi Arabia.",
+      "seoDescription": "eSUN PETG-Basic 1.75 mm, 1 kg: 60 SAR incl. VAT, 6 colours. Tough, heat and UV resistant. Prints at 240-260°C, bed 75-90°C. Delivery across Saudi Arabia.",
       "seoTitle_ar": "فلمنت eSUN PETG-Basic 1 كجم: السعر في السعودية",
-      "seoDescription_ar": "فلمنت eSUN PETG-Basic بقطر 1.75 مم وبكرة 1 كجم بسعر 60 ريالًا شامل الضريبة و6 ألوان. متين ويقاوم الحرارة. حرارة 240-260 درجة وسرير 75-90 درجة. توصيل لكل السعودية."
+      "seoDescription_ar": "فلمنت eSUN PETG-Basic بقطر 1.75 مم وبكرة 1 كجم بسعر 60 ريالًا شامل الضريبة و6 ألوان. متين ويقاوم الحرارة. حرارة 240-260 وسرير 75-90 درجة. توصيل لكل السعودية."
     },
     {
       "id": "sports-duffel-bag-keychain",

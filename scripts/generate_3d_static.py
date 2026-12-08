@@ -671,13 +671,30 @@ def build_product_page(p, lang):
             tail = (' Free delivery across Saudi Arabia.' if printer and p.get('noPayLater')
                     else ' Free delivery across Saudi Arabia, or split it with Tabby or Tamara.' if printer
                     else ' Fast delivery across Saudi Arabia.')
+    if p.get('category') == 'Filament':  # "... 1.75 mm (1 kg)" in the name leaves no room for colours and temperature
+        dname = re.sub(r'\s*بقطر 1\.75 مم \(1 كغ\)', ' 1 كغ', name) if lang == 'ar' else name.replace(' 1.75 mm (1 kg)', ' 1 kg')
+        head = head.replace(name, dname, 1)
     room = LIMIT - len(head) - len(tail) - 1
-    hook = extras.meta_hook(p, lang)
-    if hook and len(hook) > room:
-        hook = re.split(r', up to |، وسرعة حتى ', hook)[0]
-    if not hook or len(hook) > room:
-        hook = _clip(desc, room)
+    hooks = [h for h in extras.meta_hook(p, lang).split('\n') if h]
+    if hooks and len(hooks[0]) > room:
+        hooks.insert(1, re.split(r', up to |، وسرعة حتى ', hooks[0])[0])
+    hook = next((h for h in hooks if 25 < len(h) <= room), '')
+    if not hook and lang != 'ar' and tail == ' Fast delivery across Saudi Arabia.':  # a shorter tail makes room for the product's own line
+        tail = ' Delivery across Saudi Arabia.'
+        hook = next((h for h in hooks if 25 < len(h) <= room + 5), '')
+    hook = hook or _clip(desc, room)
     seo_desc = head + (hook + '.' if len(hook) > 25 else '') + tail
+    if art:  # gift pages: name, the piece's own one-liner, price, then delivery
+        cands = []
+        for sd in extras.short_desc_options(p, lang):
+            if lang == 'ar':
+                cands += [name + ': ' + sd + '. السعر ' + price_ar + '، نطبعها في السعودية والتوصيل مجاني من 100 ريال.',
+                          name + ': ' + sd + '. السعر ' + price_ar + '.']
+            else:
+                pe = price_en[0].upper() + price_en[1:]
+                cands += [name + ': ' + sd + '. ' + pe + ', printed in Saudi Arabia. Free delivery from 100 SAR.',
+                          name + ': ' + sd + '. ' + pe + ', printed in Saudi Arabia.']
+        seo_desc = next((c for c in cands if len(c) <= 160), seo_desc)
     seo_desc = seo_desc.replace('..', '.').replace('  ', ' ').strip()
     # Hand-written overrides from the catalog win (seoTitle / seoDescription, + _ar).
     sfx = '_ar' if lang == 'ar' else ''

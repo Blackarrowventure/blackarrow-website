@@ -236,7 +236,7 @@ POSTS = [
           <h3>Can I add tools to the P3C later?</h3>
           <p>Yes. It has seven slots and the Combo fills five, so two more PrintTools can be added.</p>
           <h3>When do they arrive?</h3>
-          <p>H3C delivery is expected in the first week of December 2026. P3C delivery is expected in the first week of February 2027.</p>
+          <p>H3C delivery is expected in mid-February 2027. P3C delivery is expected in the first week of February 2027.</p>
 
           <div class="b3d-article__cta">
             <p>Both tool changers are on pre-order now.</p>
@@ -307,7 +307,7 @@ POSTS = [
           <h3>هل يمكنني إضافة أدوات إلى P3C لاحقًا؟</h3>
           <p>نعم، فيها سبع خانات وتملأ باقة Combo خمسًا منها، فيمكن إضافة أداتي طباعة.</p>
           <h3>متى تصلان؟</h3>
-          <p>التسليم المتوقع لطابعة H3C في الأسبوع الأول من ديسمبر 2026. أما P3C فالتسليم المتوقع في الأسبوع الأول من فبراير 2027.</p>
+          <p>التسليم المتوقع لطابعة H3C في منتصف فبراير 2027. أما P3C فالتسليم المتوقع في الأسبوع الأول من فبراير 2027.</p>
 
           <div class="b3d-article__cta">
             <p>طابعتا تغيير الأدوات متاحتان للطلب المسبق الآن.</p>

@@ -221,8 +221,29 @@ def tx(lang, en, ar):
     return ar if lang == 'ar' else en
 
 
+def is_art(p):
+    return p.get('category') == '3D Artwork'
+
+
 def delivery_text(p, lang):
+    if is_art(p):
+        return _g('T')('js_shipping_desc', lang)
     return _g('T')('pfaq_delivery_a_printer' if is_printer(p) else 'pfaq_delivery_a_other', lang)
+
+
+def short_desc(p, lang):
+    return (_g('L')(p, 'shortDesc', lang) or '').strip().rstrip('.')
+
+
+def short_desc_options(p, lang):
+    """The one-liner whole, then shorter versions cut at a clause break (never mid-phrase)."""
+    sd = short_desc(p, lang)
+    out = [sd] if sd else []
+    for sep in (' — ', ' – ', '; ', '، ', ', ', ' with ', ' مع ', ' that ', ' which '):
+        head = sd.split(sep)[0].strip()
+        if head and head != sd and len(head) >= 20 and head not in out:
+            out.append(head)
+    return out
 
 
 def warranty_text(p, lang):
@@ -280,6 +301,13 @@ def lead_text(p, lang):
             s += tx(lang, ' Choose from ' + str(n) + ' options below; the stock shown is live.',
                     ' اختر من ' + str(n) + ' خيارات أدناه، وحالة التوفر محدّثة مباشرة.')
         return s
+    if is_art(p):
+        sd = short_desc(p, lang)
+        s = (sd + '. ' if sd else '') + tx(lang, 'It costs ' + pr + ' at Black Arrow 3D, VAT included',
+                                               'سعره لدى Black Arrow 3D ' + pr + ' شامل ضريبة القيمة المضافة')
+        if 'in-house' in (p.get('description') or ''):
+            s += tx(lang, ', and is designed and 3D printed in-house in Saudi Arabia', '، ونصممه ونطبعه بأنفسنا في السعودية')
+        return s + '.'
     fits = spec(p, r'^compatib|^compatible printers$', lang)
     s = tx(lang, 'The ' + name + ' costs ' + pr + ' at Black Arrow 3D, VAT included, with delivery across Saudi Arabia.',
            'سعر ' + name + ' لدى Black Arrow 3D هو ' + pr + ' شامل ضريبة القيمة المضافة، مع التوصيل لكل مدن المملكة.')
@@ -337,6 +365,19 @@ def buyer_faq(p, lang):
             out.append((tx(lang, 'What temperature should I print the ' + name + ' at?', 'ما درجة حرارة طباعة ' + name + '؟'),
                         tx(lang, 'Nozzle: ' + noz + (('. Bed: ' + bed) if bed else '') + '. Start in the middle of the range and adjust after a test print.',
                            'الفوهة: ' + noz + (('. السرير: ' + bed) if bed else '') + '. ابدأ من منتصف المدى، ثم عدّل بعد طباعة تجريبية.')))
+    elif is_art(p):
+        mat, fin = spec(p, r'^material$', lang), spec(p, r'^finish$', lang)
+        if mat:
+            out.append((tx(lang, 'What is the ' + name + ' made of?', 'من أي مادة ' + name + '؟'),
+                        tx(lang, 'It is 3D printed in ' + mat + (' (' + fin + ')' if fin else '') + '.',
+                           'مطبوع بتقنية ثلاثية الأبعاد من ' + mat + (' (' + fin + ')' if fin else '') + '.')))
+        fits = spec(p, r'^compatib', lang)
+        if fits:
+            out.append((tx(lang, 'What does the ' + name + ' fit?', 'ما الذي يناسبه ' + name + '؟'),
+                        tx(lang, 'It is made for: ' + fits + '.', 'مصمم لـ: ' + fits + '.')))
+        out.append((tx(lang, 'Can I order a custom design, colour or size?', 'هل يمكنني طلب تصميم أو لون أو مقاس مخصص؟'),
+                    tx(lang, 'Yes. We design and 3D print custom pieces: send your idea or a reference photo through our quote page or on WhatsApp and we will price it.',
+                       'نعم. نصمم ونطبع قطعًا مخصصة: أرسل فكرتك أو صورة مرجعية عبر صفحة عرض السعر أو واتساب وسنرسل لك السعر.')))
     else:
         fits = spec(p, r'^compatib|^compatible printers$', lang)
         if fits:
@@ -421,12 +462,11 @@ PG_CSS = (
 
 
 def product_block(p, lang):
-    if p.get('category') == '3D Artwork':
-        return ''
     name = name_of(p, lang)
     T = _g('T')
     out = ['<section class="b3d-pg" aria-label="' + esc(tx(lang, 'Buying guide', 'دليل الشراء')) + '">', PG_CSS]
-    out.append('<h2>' + esc(tx(lang, 'Buy the ' + name + ' in Saudi Arabia', 'شراء ' + name + ' في السعودية')) + '</h2>')
+    out.append('<h2>' + esc(tx(lang, ('Order the ' if is_art(p) else 'Buy the ') + name + ' in Saudi Arabia',
+                               ('اطلب ' if is_art(p) else 'شراء ') + name + ' في السعودية')) + '</h2>')
     out.append('<p>' + esc(lead_text(p, lang)) + '</p>')
     vs = p.get('variants') or []
     rows = ([(_g('L_variant')(v, lang) or name, v.get('price'), v) for v in vs] if vs else [(name, price_of(p), None)])
@@ -436,8 +476,9 @@ def product_block(p, lang):
                + ''.join('<tr><th scope="row">' + esc(lbl) + '</th><td>' + (sar(pr, lang) if isinstance(pr, (int, float)) else '—')
                          + '</td><td>' + stock_span(p, v, lang) + '</td></tr>' for lbl, pr, v in rows)
                + '</tbody></table></div>')
-    facts = [(tx(lang, 'Delivery', 'التوصيل'), delivery_text(p, lang)),
-             (tx(lang, 'Warranty', 'الضمان'), warranty_text(p, lang))]
+    facts = [(tx(lang, 'Delivery', 'التوصيل'), delivery_text(p, lang))]
+    if not is_art(p):
+        facts.append((tx(lang, 'Warranty', 'الضمان'), warranty_text(p, lang)))
     pay = payment_text(p, lang)
     if pay:
         facts.append((tx(lang, 'Instalments', 'التقسيط'), pay))
@@ -453,7 +494,8 @@ def product_block(p, lang):
 
     guides = guides_for(p, lang)
     if guides:
-        out.append('<h2>' + esc(tx(lang, 'Guides and reviews for the ' + name, 'أدلة ومراجعات ' + name)) + '</h2>')
+        out.append('<h2>' + esc(tx(lang, ('Gift ideas and guides with the ' if is_art(p) else 'Guides and reviews for the ') + name,
+                                   ('أفكار هدايا وأدلة تضم ' if is_art(p) else 'أدلة ومراجعات ') + name)) + '</h2>')
         out.append('<ul class="b3d-pg__guides">' + ''.join('<li><a href="' + blog_url(s, lang) + '">' + esc(t) + '</a></li>' for s, t, _ in guides) + '</ul>')
 
     faq = buyer_faq(p, lang)
@@ -493,10 +535,26 @@ def product_jsonld(p, lang, product_ld):
     }, ensure_ascii=False) + '</script>\n')
 
 
+def ar_colours(n):
+    return 'لونان' if n == 2 else (str(n) + ' ألوان' if n <= 10 else str(n) + ' لونًا')
+
+
 def meta_hook(p, lang):
-    """A short spec phrase for the meta description of a printer: '180 x 180 x 180 mm build, 500 mm/s'."""
+    """The detail after price in a meta description: printer size + speed, filament colours + temperature,
+    or the product's own one-line summary."""
+    if is_filament(p):
+        cols = {re.sub(r'\s*[—-]\s*Refill$', '', v.get('label') or '') for v in p.get('variants') or []} - {''}
+        noz = spec(p, r'^nozzle temp', lang)
+        bits = [tx(lang, '1.75 mm', 'قطر 1.75 مم')]
+        if len(cols) > 1:
+            bits.append(tx(lang, str(len(cols)) + ' colours', ar_colours(len(cols))))
+        if noz:
+            bits.append(tx(lang, 'prints at ' + noz, 'حرارة ' + noz))
+        fits = tx(lang, (str(len(cols)) + ' colours, ' if len(cols) > 1 else '') + 'fits any 1.75 mm 3D printer',
+                  (ar_colours(len(cols)) + '، ' if len(cols) > 1 else '') + 'يناسب أي طابعة بقطر 1.75 مم')
+        return '\n'.join([tx(lang, ', ', '، ').join(bits), fits] + short_desc_options(p, lang))  # colours/temps first, then the product's own line
     if not is_printer(p):
-        return ''
+        return '\n'.join(short_desc_options(p, lang))  # the generator takes the longest that fits
     bv = spec(p, r'^build volume$', lang)
     bv = re.sub(r'\s*\(.*?\)', '', bv)
     sp = spec(p, r'^max speed$', lang)
