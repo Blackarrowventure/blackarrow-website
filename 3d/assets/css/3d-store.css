@@ -3992,3 +3992,10 @@ html.b3d-pk-open, html.b3d-pk-open body { overflow: hidden; }
 .b3d-local-delivery__city:hover { background: #065f46; }
 .b3d-local-delivery__city:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; }
 .b3d-local-delivery.is-on { padding: 10px 14px; }
+
+/* Staff only: "Make CRM invoice" under the cart summary (shown to the staff account only) */
+.b3d-staff-invoice { display: grid; gap: 6px; margin-top: 14px; padding: 12px; border: 1px dashed rgba(245, 158, 11, .55); border-radius: 10px; background: rgba(245, 158, 11, .06); }
+.b3d-staff-invoice[hidden] { display: none; }
+.b3d-staff-invoice__tag { justify-self: start; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #f59e0b; }
+.b3d-staff-invoice__btn { width: 100%; justify-content: center; text-align: center; }
+.b3d-staff-invoice small { color: rgba(255, 255, 255, .6); font-size: .78rem; line-height: 1.4; }

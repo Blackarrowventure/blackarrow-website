@@ -2863,6 +2863,7 @@
       if (!ok) return;
       window.BlackArrow3DAuth.onAuthChange(function (user) {
         currentUser = user;
+        setStaffUser(user);
         if (user) loadCartRewards();
         else { rewardsState = null; updateOrderTotals(); }
         var gated = !user && !guestChosen();
@@ -3877,6 +3878,44 @@
     });
   }
 
+  // ---- Staff only: turn this cart into a CRM invoice (Afzal, 8 Dec 2026) ----
+  // For customers who did not order on the website: staff fill the cart like a customer, then
+  // "Make CRM invoice" opens CRM > BAV 3D Accounting > Invoices > New invoice with these lines.
+  // Shown only to an account the database lists as staff (is_review_admin); nothing is sent anywhere,
+  // the cart travels in the CRM link and the CRM still needs its own sign-in.
+  var CRM_INVOICE_URL = 'https://crm.blackarrowksa.com/';
+  var lastStaffCart = null;
+  var staffState = null; // null = not checked yet, true / false
+  function b64url(str) {
+    var bytes = new TextEncoder().encode(str), bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  // Called from the checkout sign-in watcher (initCheckoutAuth) with the signed-in user or null.
+  function setStaffUser(user) {
+    var summaryEl = document.querySelector('[data-b3d-cart-summary]');
+    var auth = window.BlackArrow3DAuth;
+    if (!user || !auth || !auth.reviewAdminInfo) { staffState = false; renderStaffInvoiceButton(summaryEl); return; }
+    auth.reviewAdminInfo().then(function (info) { staffState = !!(info && info.isAdmin); renderStaffInvoiceButton(summaryEl); });
+  }
+  function renderStaffInvoiceButton(summaryEl) {
+    if (!summaryEl) return;
+    var box = summaryEl.querySelector('[data-b3d-staff-invoice]');
+    var show = staffState === true && lastStaffCart && lastStaffCart.lines.length;
+    if (!show) { if (box) box.hidden = true; return; }
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'b3d-staff-invoice';
+      box.setAttribute('data-b3d-staff-invoice', '');
+      box.innerHTML = '<span class="b3d-staff-invoice__tag">Staff only</span>' +
+        '<a class="btn btn-outline b3d-staff-invoice__btn" target="_blank" rel="noopener">Make CRM invoice →</a>' +
+        '<small>Opens a new invoice in the CRM with these items and prices. Pick the customer and payment there.</small>';
+      summaryEl.appendChild(box);
+    }
+    box.hidden = false;
+    box.querySelector('a').href = CRM_INVOICE_URL + '?webcart=' + b64url(JSON.stringify(lastStaffCart)) + '#bav-3d-accounting/orders';
+  }
+
   function renderCartPage(listEl, summaryEl, emptyEl) {
     fetchProducts().then(function (products) {
       var cart = getCart();
@@ -3914,6 +3953,7 @@
       var summaryLines = [];
       var hasPreorder = false;
       var noPayLater = false;
+      var staffLines = [];
       listEl.innerHTML = ids.map(function (id) {
         var parsed = parseLineId(id);
         var p = byId[parsed.productId];
@@ -3949,6 +3989,12 @@
           bundleLineHtml += '<a class="b3d-cart-item__bundle-edit" href="' + productUrl(p) + '">' + T('js_cart_bundle_edit') + '</a>';
         }
         summaryLines.push({ p: p, variant: variant ? LVariant(variant) : '', qty: qty, total: lineTotal, picks: pickNames });
+        // Staff "Make CRM invoice": the same lines at the price this cart charges (offer price per unit,
+        // A1 Combo gift spools as their own 0 SAR line). English names, like the CRM catalog.
+        var staffBase = { s: p.id, n: p.name, l: variant ? (variant.label || '') : '' };
+        if (pickNames) staffBase.x = getBundlePicks(p.id).map(function (pid) { var bp = byId[pid]; return bp ? bp.name : pid; }).join(', ');
+        if (paidN) staffLines.push(Object.assign({ q: paidN, p: unit }, staffBase));
+        if (freeN) staffLines.push(Object.assign({ q: freeN, p: 0, g: 1 }, staffBase));
         var giftNote = freeN ? '<div class="b3d-cart-item__gift">' + GIFT_ICON + (isAr()
           ? (freeN === qty ? 'هدية مجانية مع A1 كومبو' : freeN + ' مجانًا كهدية مع A1 كومبو')
           : (freeN === qty ? 'Free gift with your A1 Combo' : freeN + ' free as your A1 Combo gift')) + '</div>' : '';
@@ -4015,6 +4061,8 @@
 
       lastSubtotal = subtotal;
       lastArtworkSubtotal = artworkSubtotal;
+      lastStaffCart = { v: 1, lines: staffLines, offer: offer.kind && offer.saved ? { kind: offer.kind, saved: offer.saved } : null, gift: offer.gift.total ? { spools: offer.gift.total, saved: Math.round(offer.gift.saved * 100) / 100 } : null };
+      renderStaffInvoiceButton(summaryEl);
       // Free Regular delivery with any 3D printer in the order (same rule as api/_lib/pricing.js).
       var hasPrinter = Object.keys(cart).some(function (id) { var pp = __b3dProductsById[parseLineId(id).productId]; return !!pp && pp.category === '3D Printers'; });
       lastFreeShipping = hasPrinter || artworkSubtotal >= FREE_SHIP_ARTWORK_MIN || subtotal >= FREE_SHIP_PRINTER_MIN || memberFreeDelivery();
