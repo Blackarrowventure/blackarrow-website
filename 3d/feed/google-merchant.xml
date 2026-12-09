@@ -278,7 +278,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p1s-03.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p1s-04.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p1s-05.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>3750.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -479,7 +479,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/snapmaker-u1-10.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/snapmaker-u1-11.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>5599.00 SAR</g:price>
+      <g:price>5499.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Snapmaker</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -4844,7 +4844,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>60.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -5896,7 +5896,7 @@
       <g:description>Bambu TPU 95A HF is a Shore 95A flexible filament engineered for high-flow, high-speed printing, so flexible parts no longer mean long print times. It keeps the durability and elasticity expected of TPU - resistant to abrasion, impact and repeated bending - while its high-flow formulation supports fast printing speeds other flexible filaments can't match. Note: TPU 95A HF is a direct-feed filament and is not compatible with the AMS or AMS Lite - feed it directly from the spool holder. Prints at 220-260°C on a 30-36°C bed. Dry before use and store sealed with desiccant to keep print quality consistent.</g:description>
       <g:link>https://www.blackarrowksa.com/3d/product/bambu-lab-tpu-95a-hf-filament/</g:link>
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-tpu-95a-hf-white-51102.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>220.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>

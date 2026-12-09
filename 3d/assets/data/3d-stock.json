@@ -94,7 +94,7 @@
   {
    "id": "bambu-lab-p1s",
    "variant": "",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -184,7 +184,7 @@
   {
    "id": "bambu-lab-tpu-95a-hf-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -328,7 +328,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
