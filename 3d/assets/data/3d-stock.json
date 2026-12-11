@@ -100,7 +100,7 @@
   {
    "id": "bambu-lab-p2s",
    "variant": "Combo (printer + AMS 2 Pro)",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -322,7 +322,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "RGB Red",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -334,7 +334,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Yellow",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {

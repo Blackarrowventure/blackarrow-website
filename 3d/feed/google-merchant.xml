@@ -255,7 +255,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-02.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-03.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-05.jpg</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>6299.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -4757,7 +4757,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>60.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -5018,7 +5018,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>60.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
