@@ -4049,3 +4049,9 @@ header .navbar__right .navbar__pill--join:hover,
 .b3d-account__welcome-title::before { content: "✓ "; color: #34d399; }
 .b3d-account__welcome strong { color: var(--clr-accent); }
 .b3d-account__welcome a { color: var(--clr-accent); font-weight: 700; }
+
+/* Coming-soon teaser strip above the homepage hero (Saudi-made filament) */
+.b3d-teaser { padding: 18px 0 0; }
+.b3d-teaser picture, .b3d-teaser img { display: block; width: 100%; height: auto; }
+.b3d-teaser img { border-radius: 18px; box-shadow: 0 10px 28px rgba(0, 120, 60, .22); }
+@media (max-width: 700px) { .b3d-teaser { padding-top: 12px; } .b3d-teaser img { border-radius: 14px; } }
