@@ -2671,6 +2671,10 @@
     "en": "How custom printing works",
     "ar": "كيف تتم الطباعة حسب الطلب"
   },
+  "swipe_more": {
+    "en": "Swipe to see more",
+    "ar": "اسحب لرؤية المزيد"
+  },
   "thanks_contact_note": {
     "en": "A member of our team will personally contact you shortly to confirm every detail of your order, so you can be sure everything is exactly right before it ships.",
     "ar": "سيتواصل معك أحد أعضاء فريقنا شخصيًا قريبًا لتأكيد جميع تفاصيل طلبك، لنضمن معًا أن كل شيء مطابق تمامًا لرغبتك قبل شحنه."

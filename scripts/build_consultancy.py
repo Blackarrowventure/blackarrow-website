@@ -114,7 +114,7 @@ def head(url, title, desc, extra_ld):
             '  <meta property="og:image" content="%s/assets/images/black-arrow-og.png">\n'
             '  <meta name="twitter:card" content="summary_large_image">\n\n%s\n\n  %s\n'
             '  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261126">\n'
-            '  <link rel="stylesheet" href="/assets/css/styles.min.css?v=20261213">\n\n  %s\n%s\n</head>\n'
+            '  <link rel="stylesheet" href="/assets/css/styles.min.css?v=20261214">\n\n  %s\n%s\n</head>\n'
             % (H.escape(desc), canon, canon, ar, canon, H.escape(title), H.escape(title), H.escape(desc), canon, SITE,
                extra_ld[0], STYLES[0], STYLES[1], CSS_EXTRA))
 

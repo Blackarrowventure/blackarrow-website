@@ -4092,3 +4092,44 @@ header .navbar__right .navbar__pill--join:hover,
 .b3d-pd__buynow:focus-visible { outline: 3px solid var(--clr-accent); outline-offset: 2px; }
 .b3d-pd__buynow:disabled { background: #8a9096; border-color: #8a9096; cursor: not-allowed; }
 .b3d-pd__buynow[hidden] { display: none; }
+
+/* ===== MOBILE TIGHTEN (14 Dec 2026) =====
+   Phones only. The 3D home was ~33 screens long: categories, brands and guides stacked one per row.
+   Categories and brands now share rows, printer picker and guides become swipe rows (next card
+   peeks in + hint), and the shop page reaches products a full screen sooner. */
+.b3d-swipe-hint { display: none; }
+@media (max-width: 600px) {
+  .b3d-cats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+  .b3d-cat-tile { padding: 12px 10px 14px; }
+  .b3d-cat-tile__photo { margin: 0 0 8px !important; }
+  .b3d-cat-tile h3 { font-size: .95rem; margin-bottom: 2px; }
+  .b3d-cat-tile p { font-size: .78rem; line-height: 1.35; }
+
+  .b3d-brands { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 22px; }
+  .b3d-brand-tile { min-height: 62px; padding: 14px 10px; }
+  .b3d-brand-tile img { height: 22px; max-width: 120px; }
+
+  .b3d-picker-grid, .b3d-hub-blog .b3d-blog-grid {
+    display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 82%;
+    gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    padding: 4px 2px 14px; min-height: 0; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .b3d-picker-grid::-webkit-scrollbar, .b3d-hub-blog .b3d-blog-grid::-webkit-scrollbar { display: none; }
+  .b3d-picker-grid > *, .b3d-hub-blog .b3d-blog-grid > * { scroll-snap-align: start; min-width: 0; }
+  .b3d-swipe-hint { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 2px 0 8px; font-size: .8rem; font-weight: 700; color: var(--clr-accent); }
+  main.b3d-light .b3d-swipe-hint { color: #b45309; }
+
+  /* shop page: one swipeable row of category chips, compact controls */
+  .b3d-shop-toolbar { padding: 12px; margin-bottom: 14px; }
+  .b3d-shop-toolbar .b3d-cat-tabs, .b3d-chip-rows .b3d-cat-tabs {
+    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -12px 10px; padding: 0 12px 2px;
+  }
+  .b3d-shop-toolbar .b3d-cat-tabs::-webkit-scrollbar, .b3d-chip-rows .b3d-cat-tabs::-webkit-scrollbar { display: none; }
+  .b3d-shop-toolbar .b3d-cat-tabs > *, .b3d-chip-rows .b3d-cat-tabs > * { flex: 0 0 auto; white-space: nowrap; }
+  .b3d-shop-toolbar__row { gap: 10px; }
+  .b3d-shop-toolbar__row--controls { margin-top: 10px; padding-top: 10px; }
+  .b3d-trust-strip { padding: 8px 12px; margin-bottom: 12px; gap: 4px 12px; }
+  .b3d-trust-strip__item { font-size: .78rem; }
+
+  html body header .navbar__right .navbar__pill--join { font-size: 12px; }
+}

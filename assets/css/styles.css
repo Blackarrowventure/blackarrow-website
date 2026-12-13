@@ -4634,3 +4634,38 @@ input, select, textarea { font-family: inherit; }
 .hero__profile-link { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 600px) { .hero__content > .hero__profile-link { order: 8; } }
 @media (min-width: 601px) { .hero__content { padding-bottom: 96px; } .hero__profile-link { margin-inline-start: 14px; } }
+
+.swipe-hint { display: none; align-items: center; justify-content: center; gap: 6px; margin: 0 0 10px; font-size: .8rem; font-weight: 600; color: var(--clr-accent); }
+/* ===== MOBILE TIGHTEN (14 Dec 2026) =====
+   The home page was ~29 phone screens long because every card stacked one per row.
+   Phones only: long card lists become swipe rows (next card peeks in), small cards
+   share a row, footer links use two columns. Desktop is unchanged. */
+@media (max-width: 600px) {
+  .services-grid, .seg__grid, .cert-grid {
+    display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 84%;
+    gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    padding: 4px 2px 16px; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .services-grid::-webkit-scrollbar, .seg__grid::-webkit-scrollbar, .cert-grid::-webkit-scrollbar { display: none; }
+  .services-grid > *, .seg__grid > *, .cert-grid > * { scroll-snap-align: start; min-width: 0; }
+  .services-grid .reveal, .seg__grid .reveal, .cert-grid .reveal { opacity: 1; transform: none; }
+  .services-grid .svc-card--wide { grid-column: auto; }
+  .services-grid .svc-card__benefits { display: none; }
+  .swipe-hint { display: flex; }
+  .segmentation .swipe-hint { color: #b45309; }
+
+  .trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .trust-card { padding: 14px 6px; }
+  .trust-icon { font-size: 22px; margin-bottom: 6px; }
+  .trust-value { font-size: 1.7rem; margin-bottom: 4px; }
+  .trust-label { font-size: .75rem; line-height: 1.3; }
+
+  .why-grid, .guarantee-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .why-card, .guarantee-item { padding: 18px 12px; }
+  .why-card__icon { font-size: 30px; }
+  .why-card h3, .guarantee-item h3 { font-size: 1rem; }
+  .why-card p, .guarantee-item p { font-size: .85rem; line-height: 1.45; }
+
+  .footer__col ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; }
+  .footer__col ul li { margin-bottom: 0; }
+}

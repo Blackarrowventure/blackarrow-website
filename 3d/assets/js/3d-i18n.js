@@ -554,6 +554,7 @@
 
       js_add_to_cart: 'Add to Cart',
       js_buy_now: 'Buy now',
+      swipe_more: 'Swipe to see more',
       js_in_stock: 'In Stock',
       js_options: 'Options',
       js_you_save: 'You save',
@@ -1264,6 +1265,7 @@
 
       js_add_to_cart: 'أضف إلى السلة',
       js_buy_now: 'اشترِ الآن',
+      swipe_more: 'اسحب لرؤية المزيد',
       js_in_stock: 'متوفر',
       js_options: 'الخيارات',
       js_you_save: 'توفّر',
