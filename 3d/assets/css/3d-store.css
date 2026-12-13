@@ -4133,3 +4133,14 @@ header .navbar__right .navbar__pill--join:hover,
 
   html body header .navbar__right .navbar__pill--join { font-size: 12px; }
 }
+/* 3D home product sections (printers, featured, gifts under 50) as swipe rows on phones:
+   two cards visible plus the edge of the third. Shop and category grids are unchanged. */
+@media (max-width: 600px) {
+  .b3d-grid:is([data-b3d-printers-grid], [data-b3d-featured-grid], [data-b3d-gifts-grid]) {
+    display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 44%;
+    gap: 12px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+    padding: 4px 2px 14px; min-height: 0; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .b3d-grid:is([data-b3d-printers-grid], [data-b3d-featured-grid], [data-b3d-gifts-grid])::-webkit-scrollbar { display: none; }
+  .b3d-grid:is([data-b3d-printers-grid], [data-b3d-featured-grid], [data-b3d-gifts-grid]) > * { scroll-snap-align: start; min-width: 0; }
+}
