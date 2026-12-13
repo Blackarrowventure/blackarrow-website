@@ -124,7 +124,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Cyan",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -160,7 +160,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Solar Breeze",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -256,7 +256,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Black",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -532,7 +532,7 @@
   {
    "id": "kingroon-pla-basic-filament",
    "variant": "Transparent",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -610,7 +610,7 @@
   {
    "id": "kingroon-pla-matte-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
