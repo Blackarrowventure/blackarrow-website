@@ -397,7 +397,8 @@
           if (row && row.maxQty != null) v.maxQty = row.maxQty;
           if (row && row.price != null) {
             v.price = row.price;
-            if (row.oldPrice != null && row.oldPrice > row.price) v.oldPrice = row.oldPrice;
+            // A 'was' price under 1% above the price (e.g. 3,400 vs 3,399) is not shown as an offer.
+            if (row.oldPrice != null && row.oldPrice >= row.price * 1.01) v.oldPrice = row.oldPrice;
             else delete v.oldPrice;
           }
         });
@@ -415,7 +416,7 @@
         if (whole && whole.preorder) p.preorder = true;
         if (whole && whole.maxQty != null) p.maxQty = whole.maxQty;
         if (whole && whole.price != null) {
-          if (whole.oldPrice != null && whole.oldPrice > whole.price) {
+          if (whole.oldPrice != null && whole.oldPrice >= whole.price * 1.01) {
             p.price = whole.oldPrice; p.onSale = true; p.salePrice = whole.price;
           } else {
             p.price = whole.price; p.onSale = false; delete p.salePrice;
@@ -4483,13 +4484,13 @@
           '<h2>' + T('js_fbt_title') + '</h2>' +
           '<ul class="b3d-fbt__list">' +
             '<li><label class="b3d-fbt__item"><input type="checkbox" data-fbt-main' + (selectionOut() ? ' disabled' : ' checked') + '>' +
-              (primaryImage(p) ? '<img src="' + primaryImage(p) + '" alt="" loading="lazy" width="56" height="56">' : '') +
+              (primaryImage(p) ? '<img src="' + thumbSrc(primaryImage(p)) + '" alt="" loading="lazy" width="56" height="56">' : '') +
               '<span class="b3d-fbt__name"><small>' + T('js_fbt_this') + '</small>' + L(p, 'name') + '</span>' +
               '<span class="b3d-fbt__price" data-fbt-main-price>' + money(mainPrice(), p.currency) + '</span></label></li>' +
             fbtItems.map(function (it, i) {
               var img = (it.vi != null && it.p.variants[it.vi].image) || primaryImage(it.p);
               return '<li><label class="b3d-fbt__item"><input type="checkbox" data-fbt-idx="' + i + '" checked>' +
-                (img ? '<img src="' + img + '" alt="" loading="lazy" width="56" height="56">' : '') +
+                (img ? '<img src="' + thumbSrc(img) + '" alt="" loading="lazy" width="56" height="56">' : '') +
                 '<span class="b3d-fbt__name"><a href="' + productUrl(it.p) + '">' + L(it.p, 'name') + '</a>' +
                 (it.vi != null ? '<small>' + LVariant(it.p.variants[it.vi]) + '</small>' : '') + '</span>' +
                 '<span class="b3d-fbt__price">' + money(it.price, it.p.currency) + '</span></label></li>';
@@ -4505,6 +4506,27 @@
       var initialSaveHtml = hasVariants
         ? (initV.oldPrice ? saveAmountHtml(initV.oldPrice, initV.price, p.currency) : '')
         : ((p.onSale && p.salePrice != null) ? saveAmountHtml(p.price, p.salePrice, p.currency) : '');
+
+      // Quantity, Add to Cart, Buy now and WhatsApp sit right under the price and options on
+      // ordinary products (audit 13 Dec 2026: on phones they used to come after the whole
+      // description). Bundle-pick products keep them after the picker, which must be filled first.
+      var pdActionsHtml = '' +
+          '<div class="b3d-pd__actions">' +
+            '<div class="b3d-qty">' +
+              '<button type="button" data-pd-qty="minus" aria-label="' + T('js_qty_decrease') + '">−</button>' +
+              '<input type="text" readonly value="1" data-pd-qty-val aria-label="' + T('js_qty_label') + '">' +
+              '<button type="button" data-pd-qty="plus" aria-label="' + T('js_qty_increase') + '">+</button>' +
+            '</div>' +
+            '<button class="btn btn-primary b3d-pd__buy" data-pd-add ' + ((p.bundlePick ? bundleSelected.length < bundleMin : initBuy.disabled) ? 'disabled' : '') + '>' + (p.bundlePick ? T('js_add_to_cart') : initBuy.label) + '</button>' +
+            (p.preorder || p.bundlePick ? '' : '<button type="button" class="btn b3d-pd__buynow" data-pd-buynow' + (initBuy.disabled ? ' hidden' : '') + '>' + T('js_buy_now') + '</button>') +
+          '</div>' +
+          (p.bundlePick ? '<p class="b3d-bundle-pick__disabled-hint" data-bundle-hint' + (bundleSelected.length >= bundleMin ? ' hidden' : '') + '>' + T('js_bundle_pick_disabled_hint') + '</p>' : '') +
+          restockHtml +
+          '<a class="b3d-pd__wa" data-pd-wa href="' + waHref(p, hasVariants ? initV : null) + '" target="_blank" rel="noopener noreferrer">' + WA_ICON + '<span>' + waLabel(p) + '</span></a>' +
+          '<div class="b3d-pd__contact-actions">' +
+            '<a href="/3d/cart/">' + T('js_view_cart') + '</a>' +
+            (p.category === '3D Artwork' ? '' : '<button type="button" data-pd-compare="' + p.id + '">' + T('js_compare_btn') + '</button>') +
+          '</div>';
 
       container.innerHTML = '' +
         '<div>' +
@@ -4524,6 +4546,7 @@
           '<div data-pd-bnpl>' + (selectionOut() ? '' : bnplHtml(hasVariants ? initV.price : currentPrice(p), p.currency, p.category, p)) + '</div>' +
           '<div data-pd-offer>' + offerBoxHtml(p, hasVariants ? initV.price : currentPrice(p)) + '</div>' +
           variantSelectorHtml +
+          (p.bundlePick ? '' : pdActionsHtml) +
           trustRowHtml(p) +
           '<div data-pd-eta>' + (p.preorder ? preorderEtaHtml(p) : selectionOut() ? '' : etaHtml(p)) + '</div>' +
           '<p class="b3d-pd__desc">' + (L(p, 'description') || '') + '</p>' +
@@ -4531,21 +4554,7 @@
           kitBoxHtml(p) +
           kitUpsellHtml(p, products) +
           bundlePickHtml +
-          '<div class="b3d-pd__actions">' +
-            '<div class="b3d-qty">' +
-              '<button type="button" data-pd-qty="minus" aria-label="' + T('js_qty_decrease') + '">−</button>' +
-              '<input type="text" readonly value="1" data-pd-qty-val aria-label="' + T('js_qty_label') + '">' +
-              '<button type="button" data-pd-qty="plus" aria-label="' + T('js_qty_increase') + '">+</button>' +
-            '</div>' +
-            '<button class="btn btn-primary b3d-pd__buy" data-pd-add ' + ((p.bundlePick ? bundleSelected.length < bundleMin : initBuy.disabled) ? 'disabled' : '') + '>' + (p.bundlePick ? T('js_add_to_cart') : initBuy.label) + '</button>' +
-          '</div>' +
-          (p.bundlePick ? '<p class="b3d-bundle-pick__disabled-hint" data-bundle-hint' + (bundleSelected.length >= bundleMin ? ' hidden' : '') + '>' + T('js_bundle_pick_disabled_hint') + '</p>' : '') +
-          restockHtml +
-          '<a class="b3d-pd__wa" data-pd-wa href="' + waHref(p, hasVariants ? initV : null) + '" target="_blank" rel="noopener noreferrer">' + WA_ICON + '<span>' + waLabel(p) + '</span></a>' +
-          '<div class="b3d-pd__contact-actions">' +
-            '<a href="/3d/cart/">' + T('js_view_cart') + '</a>' +
-            (p.category === '3D Artwork' ? '' : '<button type="button" data-pd-compare="' + p.id + '">' + T('js_compare_btn') + '</button>') +
-          '</div>' +
+          (p.bundlePick ? pdActionsHtml : '') +
           videosHtml(p) +
           (specsHtml ? '<div class="b3d-pd__specs"><h2>' + T('js_specs_heading') + '</h2><table class="b3d-spec-table"><tbody>' + specsHtml + '</tbody></table></div>' : '') +
           inTheBoxHtml(p) +
@@ -4800,6 +4809,21 @@
       var addBtn = container.querySelector('[data-pd-add]');
       initStickyAtc(container, p, addBtn);
       if (addBtn) {
+        // "Buy now" adds the item with the same rules as Add to Cart, then opens the cart. It is
+        // hidden whenever the Add to Cart button is disabled (option out of stock, etc.).
+        var buyNow = false;
+        var buyNowBtn = container.querySelector('[data-pd-buynow]');
+        if (buyNowBtn) {
+          buyNowBtn.addEventListener('click', function () {
+            if (addBtn.disabled) return;
+            buyNow = true;
+            addBtn.click();
+            buyNow = false;
+          });
+          // Shown only when the item can be bought: a second grey button next to "Out of stock" is noise.
+          new MutationObserver(function () { buyNowBtn.hidden = addBtn.disabled; })
+            .observe(addBtn, { attributes: true, attributeFilter: ['disabled'] });
+        }
         addBtn.addEventListener('click', function () {
           if (addBtn.disabled) return;
           if (p.bundlePick) {
@@ -4817,7 +4841,8 @@
             setTimeout(function () { if (!addBtn.disabled) addBtn.textContent = was; }, 2200);
             if (!added) return;
           }
-          if (p.preorder) {
+          if (p.preorder || buyNow) {
+            buyNow = false;
             location.href = '/3d/cart/';
             return;
           }
@@ -4920,7 +4945,7 @@
         var img = primaryImage(p);
         return '' +
           '<div class="b3d-picker-card">' +
-            (img ? '<div class="b3d-picker-card__visual"><img src="' + img + '" alt="' + L(p, 'name') + '" loading="lazy" width="300" height="300"></div>' : '') +
+            (img ? '<div class="b3d-picker-card__visual"><img src="' + img + '"' + (imgSrcset(img) ? ' srcset="' + imgSrcset(img) + '" sizes="(max-width: 700px) 90vw, 340px"' : '') + ' alt="' + L(p, 'name') + '" loading="lazy" width="300" height="300"></div>' : '') +
             '<div class="b3d-picker-card__body">' +
               '<span class="b3d-picker-card__tag">' + T(item.tagKey) + '</span>' +
               '<h3>' + L(p, 'name') + '</h3>' +
@@ -5052,61 +5077,76 @@
     if (!bar) return;
     var track = bar.querySelector('[data-b3d-announce-track]');
     if (!track) return;
-    // Running ticker: the messages repeat end to end and the track slides by
-    // exactly half its length, so the loop never shows a gap or a jump.
+    // One message at a time (audit 13 Dec 2026): a ticker of 8+ moving links was hard to read
+    // and to tap on phones. Messages rotate every 5 s, pause while pointed at or focused, and
+    // the visitor can pause them with the button. The site's Motion toggle also pauses them.
     var msg = T('announce_1');
-    if (msg && msg !== 'announce_1') {
-      var parts = msg.split(' · ');
-      track.textContent = '';
-      track.classList.add('b3d-announce__track--run');
-      for (var c = 0; c < 12; c++) {
-        parts.forEach(function (text) {
-          // "Message => /path" makes that message a link.
-          var bits = text.split(' => ');
-          var item = document.createElement('span');
-          if (bits.length === 2 && bits[1].charAt(0) === '/') {
-            var a = document.createElement('a');
-            a.href = bits[1];
-            a.textContent = bits[0];
-            // Only the first copy is reachable by keyboard / read by screen readers; the
-            // other 11 copies exist only so the ticker loops without a gap.
-            if (c > 0) a.tabIndex = -1;
-            item.appendChild(a);
-          } else {
-            item.textContent = text;
-          }
-          if (c > 0) item.setAttribute('aria-hidden', 'true');
-          track.appendChild(item);
-        });
+    if (!msg || msg === 'announce_1') return;
+    var AR = document.documentElement.getAttribute('dir') === 'rtl';
+    var parts = msg.split(' · ');
+    track.textContent = '';
+    track.classList.add('b3d-announce__track--rotate');
+    var items = parts.map(function (text) {
+      var bits = text.split(' => ');
+      var item = document.createElement('span');
+      item.className = 'b3d-announce__item';
+      if (bits.length === 2 && bits[1].charAt(0) === '/') {
+        var a = document.createElement('a');
+        a.href = bits[1];
+        a.textContent = bits[0];
+        item.appendChild(a);
+      } else {
+        item.textContent = text;
       }
+      track.appendChild(item);
+      return item;
+    });
+    var index = 0, timer = null, hold = false, userPaused = false;
+    function show(i) {
+      items.forEach(function (it, k) {
+        var on = k === i;
+        it.classList.toggle('is-active', on);
+        if (on) { it.removeAttribute('aria-hidden'); it.inert = false; }
+        else { it.setAttribute('aria-hidden', 'true'); it.inert = true; }
+      });
     }
-    // The ticker keeps running even when the OS asks for reduced motion; it
-    // only stops if the visitor switches the site's own Motion toggle off.
-    var tickerOff = false;
-    try { tickerOff = localStorage.getItem(MOTION_KEY) === 'off'; } catch (e) {}
-    if (tickerOff) { bar.setAttribute('data-paused', 'true'); }
-    // The slide is driven from script rather than a CSS animation, so no
-    // browser/OS "reduce animations" setting or extension can freeze it.
-    if (track.classList.contains('b3d-announce__track--run')) {
-      var rtl = document.documentElement.getAttribute('dir') === 'rtl';
-      var pos = 0, last = null, speed = 70;
-      var step = function (now) {
-        if (last === null) last = now;
-        var dt = Math.min((now - last) / 1000, 0.1);
-        last = now;
-        if (bar.getAttribute('data-paused') !== 'true') {
-          var half = track.scrollWidth / 2;
-          pos += (rtl ? 1 : -1) * speed * dt;
-          if (half > 0 && Math.abs(pos) >= half) pos += (rtl ? -half : half);
-          track.style.transform = 'translateX(' + pos + 'px)';
-        }
-        window.requestAnimationFrame(step);
-      };
-      window.requestAnimationFrame(step);
+    show(0);
+    if (items.length < 2) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'b3d-announce__pause';
+    bar.appendChild(btn);
+    function paused() { return hold || userPaused || bar.getAttribute('data-paused') === 'true'; }
+    function label() {
+      var off = userPaused || bar.getAttribute('data-paused') === 'true';
+      btn.setAttribute('aria-label', off ? (AR ? 'تشغيل الإعلانات' : 'Play announcements') : (AR ? 'إيقاف الإعلانات مؤقتًا' : 'Pause announcements'));
+      btn.setAttribute('aria-pressed', off ? 'true' : 'false');
+      btn.innerHTML = off
+        ? '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>'
+        : '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg>';
     }
+    function tick() {
+      timer = setTimeout(function () {
+        if (!paused()) { index = (index + 1) % items.length; show(index); }
+        tick();
+      }, 5000);
+    }
+    try { if (localStorage.getItem(MOTION_KEY) === 'off') bar.setAttribute('data-paused', 'true'); } catch (e) {}
+    label();
+    tick();
+    btn.addEventListener('click', function () {
+      if (bar.getAttribute('data-paused') === 'true') { bar.setAttribute('data-paused', 'false'); userPaused = false; }
+      else userPaused = !userPaused;
+      label();
+    });
+    bar.addEventListener('mouseenter', function () { hold = true; });
+    bar.addEventListener('mouseleave', function () { hold = false; });
+    bar.addEventListener('focusin', function () { hold = true; });
+    bar.addEventListener('focusout', function () { hold = false; });
     document.addEventListener('click', function (e) {
       if (e.target.closest && e.target.closest('[data-motion-toggle]')) {
         bar.setAttribute('data-paused', motionEnabled() ? 'false' : 'true');
+        label();
       }
     });
   }
@@ -5172,8 +5212,12 @@
     if (!slider) return Promise.resolve();
     var track = slider.querySelector('[data-slider-track]');
     return fetchProducts().then(function (products) {
+      // Items built on other companies' characters or brands (Spider-Man, One Piece, Naruto, GTA,
+      // Mario, ...) stay in the shop but are not promoted in the hero slider (trademark risk,
+      // audit 13 Dec 2026).
+      var THIRD_PARTY = /spider-?man|one piece|luffy|zoro|sanji|naruto|gta|rockstar|mario|question block|demon slayer|oni mask|straw hat|leonidas/i;
       var picks = products.filter(function (p) {
-        return p.newArrival && p.available !== false;
+        return p.newArrival && p.available !== false && !THIRD_PARTY.test((p.id || '') + ' ' + (p.name || ''));
       }).reverse().slice(0, 7);
       picks.forEach(function (p) {
         var img = primaryImage(p);
@@ -5840,6 +5884,6 @@
 /* Announcement popup (3d-announce.js): loaded after the page, kept out of the critical path. */
 (function () {
   var s = document.createElement('script');
-  s.src = '/3d/assets/js/3d-announce.min.js?v=20261128'; s.defer = true;
+  s.src = '/3d/assets/js/3d-announce.min.js?v=20261213'; s.defer = true;
   (document.head || document.documentElement).appendChild(s);
 })();

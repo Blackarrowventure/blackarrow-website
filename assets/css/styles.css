@@ -4584,3 +4584,53 @@ header .navbar__logo img { width: 270px; height: auto; filter: none; }
 /* Form fields use the site font everywhere. Safari does not inherit it into inputs and selects, so
    "Search products", "Sort: Featured", "ENTER CODE" and the newsletter box showed in a Times-style serif. */
 input, select, textarea { font-family: inherit; }
+
+/* ==============================================
+   AUDIT 13 DEC 2026: homepage first screen on phones
+   ============================================== */
+/* Services as line icons instead of emoji. Emoji came from a different font, so the line
+   re-wrapped when the web fonts arrived and shifted the hero (CLS 0.10). */
+.hero__services { list-style: none; margin: 0 auto 20px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 10px; max-width: 820px; }
+.hero__services li { display: inline-flex; align-items: center; gap: 7px; padding: 6px 13px; border: 1px solid rgba(245,158,11,.4); border-radius: 999px; background: rgba(0,0,0,.28); color: #F59E0B; font-size: .95rem; font-weight: 600; line-height: 1.25; white-space: nowrap; }
+.hero__services svg { width: 16px; height: 16px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+@media (max-width: 600px) {
+  /* Order on a phone: headline, then the quote buttons, then the details, so the main
+     action is on the first screen instead of below five lines of services. */
+  .hero__content { display: flex; flex-direction: column; align-items: center; padding-block: 28px 36px; }
+  .hero__content > .hero__eyebrow { order: 0; font-size: .7rem; letter-spacing: .14em; margin-bottom: 10px; }
+  .hero__content > h1 { order: 1; margin-bottom: 16px; }
+  .hero__content > .hero__cta { order: 2; width: 100%; margin-bottom: 20px; }
+  .hero__content > .hero__cta .btn { flex: 1 1 100%; justify-content: center; }
+  .hero__content > .hero__services { order: 3; gap: 6px; margin-bottom: 16px; }
+  .hero__content > .hero__sub { order: 4; font-size: .98rem !important; }
+  .hero__content > .hero__trust-badges { order: 5; }
+  .hero__content > .hero__stat-line { order: 6; }
+  .hero__content > .hero__solutions-link { order: 7; }
+  .hero__services li { font-size: .8rem; padding: 5px 10px; gap: 5px; }
+  .hero__services svg { width: 14px; height: 14px; }
+  .hero { min-height: 0; }
+
+  /* Compact header: logo and actions on one row, links on a second (was four rows, ~430px).
+     Explore 3D shows as a short "3D" pill. "Get a Quote" is left to the fixed Call / WhatsApp
+     bar and the hero button on pages that have that bar; staff open the CRM from its app. */
+  header .navbar__inner { grid-template-areas: "logo actions" "links links"; grid-template-columns: auto minmax(0, 1fr); gap: 6px 8px; padding: 8px 12px; }
+  body header .navbar .navbar__logo { justify-content: flex-start; padding: 0; margin: 0; }
+  header .navbar__logo img { width: min(150px, 40vw); height: auto; }
+  header .navbar__logo-text { display: none; }
+  body header .navbar .navbar__actions { flex-wrap: nowrap; justify-content: flex-end; gap: 6px; padding: 0; }
+  header .navbar__actions .btn-employee-login { display: none; }
+  body:has(.mobile-cta-sticky) header .navbar__actions .btn-primary { display: none; }
+  header .navbar__actions .btn { padding: 8px 12px; font-size: 13px; min-height: 38px; }
+  header .btn-3d-explore > span { display: none; }
+  header .btn-3d-explore::after { content: "3D"; font-weight: 800; }
+  header .lang-switcher .lang-btn { padding: 6px 10px; font-size: 12px; min-height: 34px; }
+  :root { --nav-h: 96px; }
+}
+@media (max-width: 370px) {
+  header .navbar__logo img { width: 128px; }
+}
+
+.hero__profile-link { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) { .hero__content > .hero__profile-link { order: 8; } }
+@media (min-width: 601px) { .hero__content { padding-bottom: 96px; } .hero__profile-link { margin-inline-start: 14px; } }

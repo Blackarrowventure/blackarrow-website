@@ -46,7 +46,7 @@
     .b3d-strip__link:hover{color:var(--clr-accent);}
   </style>
 
-  <link rel="stylesheet" href="/assets/css/styles.min.css?v=20261115">
+  <link rel="stylesheet" href="/assets/css/styles.min.css?v=20261213">
 
   <!-- Schema.org JSON-LD for Local Business -->
   <script type="application/ld+json">
@@ -373,17 +373,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="hero__eyebrow">Black Arrow Venture company | شركة السهم الأسود ڤنتشر</p>
         <h1 data-i18n="saudi_premier">Critical Infrastructure &amp; Healthcare Engineering Solutions Across Saudi Arabia</h1>
 
-        <!-- Services Breakdown -->
-        <p class="hero__sub" style="font-size: 1.2rem; margin-bottom: 16px; color: #F59E0B;">
-          <span>🔌 <span data-i18n="ipp_service">Isolated Power Panels</span></span> •
-          <span>⚡ <span data-i18n="ev_service">EV Charging</span></span> •
-          <span>🔋 <span data-i18n="ups_service">UPS &amp; Critical Power</span></span> •
-          <span>💡 <span data-i18n="lighting_service">Lighting</span></span> •
-          <span>🔥 <span data-i18n="firefighting_service">Firefighting</span></span> •
-          <span>❄️ <span data-i18n="hvac_service">HVAC</span></span> •
-          <span>🏗️ <span data-i18n="or_rooms_service">Modular Operating Rooms</span></span> •
-          <span>☢️ <span data-i18n="lead_shielding_service">Radiation Shielding</span></span>
-        </p>
+        <!-- Services Breakdown: line icons (were emoji, which also re-wrapped when the web fonts loaded and shifted the page) -->
+        <ul class="hero__services" role="list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0zM12 17v5"/></svg><span data-i18n="ipp_service">Isolated Power Panels</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span data-i18n="ev_service">EV Charging</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h16v10H3zM19 10h2v4h-2M7 10v4M11 10v4"/></svg><span data-i18n="ups_service">UPS &amp; Critical Power</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg><span data-i18n="lighting_service">Lighting</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-9-1 2-2 3-3 3 0-2-1-5-3-7 0 4-4 7-4 13a7 7 0 0 0 7 7z"/></svg><span data-i18n="firefighting_service">Firefighting</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2v20M4 6l16 12M20 6 4 18M9 3l3 3 3-3M9 21l3-3 3 3"/></svg><span data-i18n="hvac_service">HVAC</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 21V4h16v17M9 21v-4h6v4M12 7v6M9 10h6"/></svg><span data-i18n="or_rooms_service">Modular Operating Rooms</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5zM8 12h8"/></svg><span data-i18n="lead_shielding_service">Radiation Shielding</span></li>
+        </ul>
         <p class="hero__sub" style="font-size: 1.05rem; margin-bottom: 20px; color: rgba(255,255,255,.82); max-width: 62ch;" data-i18n="hero_positioning_p">Critical power, hospital systems, electrical infrastructure and building technologies — engineered, supplied, installed, tested and supported by one Saudi partner.</p>
 
         <!-- Trust Badges -->
@@ -398,6 +398,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <p class="hero__stat-line" data-i18n="hero_stat_line" style="margin-top:16px;color:rgba(255,255,255,.6);font-size:.88rem;letter-spacing:.01em;">60 Projects &middot; 40 Clients &middot; ISO 9001 / 14001 / 45001 &middot; Saudi LLC</p>
         <a href="/services.html" class="hero__solutions-link" data-i18n="view_solutions" style="display:inline-block;margin-top:10px;color:rgba(255,255,255,.75);font-size:.92rem;">View All Solutions →</a>
+        <a href="/downloads/profile.pdf" class="hero__solutions-link hero__profile-link" download="Black-Arrow-Venture-Company-Profile.pdf" data-i18n="res_hub_dl_pdf" style="display:inline-block;margin-top:6px;color:rgba(255,255,255,.75);font-size:.92rem;">Download the company profile (PDF)</a>
       </div>
       <div class="scroll-indicator" aria-hidden="true">
         <span data-i18n="scroll">Scroll</span>

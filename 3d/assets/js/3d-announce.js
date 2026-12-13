@@ -1,7 +1,10 @@
 /* Black Arrow 3D announcement popup ("SUNLU PLA Classic is now available").
    Loaded by 3d-store.js on every 3D page. Shown once per visitor: closing it (x, "Maybe later",
-   Esc, backdrop) or opening the product remembers the choice on this device. Not shown on the
-   product page itself, cart/checkout, account, invoice, admin or returns pages, nor after END.
+   Esc, backdrop) or opening the product remembers the choice on this device. Not shown on ANY
+   product page (a shopper who came for a product must see that product first, and Google ranks
+   pages lower on mobile when a popup covers them on arrival), cart/checkout, account, invoice,
+   admin or returns pages, nor after END. It waits until the visitor has been on the page for
+   15 s or scrolled half of it, and never opens while the cookie bar is still showing.
    To announce something else later: change ID (so everyone sees the new one once) and the text. */
 (function () {
   var A = {
@@ -34,7 +37,7 @@
   var KEY = 'b3dAnnounceSeen:' + A.id;
   var path = location.pathname;
   if (/\/(cart|checkout|account|invoice|review-admin|returns)(\/|$)/.test(path)) return;
-  if (path.indexOf('/product/sunlu-pla-classic-filament') !== -1) return;
+  if (/\/product\//.test(path)) return;
   if (new Date() > new Date(A.end + 'T23:59:59+03:00')) return;
   try { if (localStorage.getItem(KEY)) return; } catch (e) { return; } // no storage: don't nag on every page
 
@@ -135,7 +138,18 @@
     if (window.dataLayer) window.dataLayer.push({ event: 'announcement_view', announcement_id: A.id });
   }
 
-  // Wait until the page has loaded, then a short pause so the visitor sees the page first.
-  function go() { setTimeout(show, 1500); }
+  // Let the visitor see the page first: open after 15 s on the page or once they have scrolled
+  // half of it, whichever comes first, and only when the cookie bar is not on screen.
+  var fired = false, timer = 0;
+  function tryShow() {
+    if (fired) return;
+    if (document.querySelector('.b3d-consent')) { clearTimeout(timer); timer = setTimeout(tryShow, 2000); return; }
+    fired = true; window.removeEventListener('scroll', onScroll); show();
+  }
+  function onScroll() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if (max > 0 && window.scrollY / max >= 0.5) tryShow();
+  }
+  function go() { timer = setTimeout(tryShow, 15000); window.addEventListener('scroll', onScroll, { passive: true }); }
   if (document.readyState === 'complete') go(); else window.addEventListener('load', go, { once: true });
 })();
