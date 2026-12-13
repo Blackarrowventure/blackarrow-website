@@ -874,7 +874,7 @@
         {
           "label": "Combo (printer + AMS Lite)",
           "label_ar": "باقة (الطابعة + AMS Lite)",
-          "price": 3449,
+          "price": 3399,
           "available": false,
           "image": "/3d/assets/images/products/bambu-a1-02.webp"
         }
@@ -7910,112 +7910,112 @@
         {
           "label": "Black",
           "label_ar": "أسود",
-          "price": 60,
+          "price": 65,
           "swatch": "#1a1a1a",
           "image": "/3d/assets/images/products/esun-pla-basic-black.webp"
         },
         {
           "label": "Aqua",
           "label_ar": "أزرق مائي",
-          "price": 60,
+          "price": 65,
           "swatch": "#3dd6c8",
           "image": "/3d/assets/images/products/esun-pla-basic-aqua.webp"
         },
         {
           "label": "Peak Green",
           "label_ar": "أخضر فاتح",
-          "price": 60,
+          "price": 65,
           "swatch": "#6fd33c",
           "image": "/3d/assets/images/products/esun-pla-basic-peak-green.webp"
         },
         {
           "label": "RGB Red",
           "label_ar": "أحمر RGB",
-          "price": 60,
+          "price": 65,
           "swatch": "#e8402f",
           "image": "/3d/assets/images/products/esun-pla-basic-rgb-red.webp"
         },
         {
           "label": "Barbie Pink",
           "label_ar": "باربي وردي",
-          "price": 60,
+          "price": 65,
           "swatch": "#f78da7",
           "image": "/3d/assets/images/products/esun-pla-basic-barbie-pink.webp"
         },
         {
           "label": "Brown",
           "label_ar": "بني",
-          "price": 60,
+          "price": 65,
           "swatch": "#7a4a2b",
           "image": "/3d/assets/images/products/esun-pla-basic-brown.webp"
         },
         {
           "label": "White",
           "label_ar": "أبيض",
-          "price": 60,
+          "price": 65,
           "swatch": "#f4f3ef",
           "image": "/3d/assets/images/products/esun-pla-basic-white.webp"
         },
         {
           "label": "Grey",
           "label_ar": "رمادي",
-          "price": 60,
+          "price": 65,
           "swatch": "#9aabae",
           "image": "/3d/assets/images/products/esun-pla-basic-grey.webp"
         },
         {
           "label": "Gold",
           "label_ar": "ذهبي",
-          "price": 60,
+          "price": 65,
           "swatch": "#d4a017",
           "image": "/3d/assets/images/products/esun-pla-basic-gold.webp"
         },
         {
           "label": "Blue",
           "label_ar": "أزرق",
-          "price": 60,
+          "price": 65,
           "swatch": "#2a5fae",
           "image": "/3d/assets/images/products/esun-pla-basic-blue.webp"
         },
         {
           "label": "Dark Blue",
           "label_ar": "أزرق داكن",
-          "price": 60,
+          "price": 65,
           "swatch": "#27324f",
           "image": "/3d/assets/images/products/esun-pla-basic-dark-blue.webp"
         },
         {
           "label": "Green",
           "label_ar": "أخضر",
-          "price": 60,
+          "price": 65,
           "swatch": "#3d9140",
           "image": "/3d/assets/images/products/esun-pla-basic-green.webp"
         },
         {
           "label": "Yellow",
           "label_ar": "أصفر",
-          "price": 60,
+          "price": 65,
           "swatch": "#f3d535",
           "image": "/3d/assets/images/products/esun-pla-basic-yellow.webp"
         },
         {
           "label": "Orange",
           "label_ar": "برتقالي",
-          "price": 60,
+          "price": 65,
           "swatch": "#f0932e",
           "image": "/3d/assets/images/products/esun-pla-basic-orange.webp"
         },
         {
           "label": "Pink",
           "label_ar": "وردي",
-          "price": 60,
+          "price": 65,
           "swatch": "#ec8fa3",
           "image": "/3d/assets/images/products/esun-pla-basic-pink.webp"
         },
         {
           "label": "Purple",
           "label_ar": "بنفسجي",
-          "price": 60,
+          "price": 65,
           "swatch": "#7c5cbf",
           "image": "/3d/assets/images/products/esun-pla-basic-purple.webp"
         }
@@ -8893,7 +8893,7 @@
         {
           "label": "Solar Breeze",
           "label_ar": "Solar Breeze (متدرّج)",
-          "price": 140,
+          "price": 135,
           "swatch": "linear-gradient(135deg, #FFFFFF, #E94B3C)",
           "image": "/3d/assets/images/products/bambu-pla-basic-gradient-solar-breeze-10901.webp",
           "color": "Solar Breeze",
@@ -8903,7 +8903,7 @@
         {
           "label": "Cyan",
           "label_ar": "سماوي",
-          "price": 140,
+          "price": 135,
           "swatch": "#0086D6",
           "image": "/3d/assets/images/products/bambu-pla-basic-cyan-10603.webp",
           "color": "Cyan",
@@ -8923,7 +8923,7 @@
         {
           "label": "Purple",
           "label_ar": "بنفسجي",
-          "price": 140,
+          "price": 135,
           "swatch": "#5E43B7",
           "image": "/3d/assets/images/products/bambu-pla-basic-purple-10700.webp",
           "color": "Purple",
@@ -8933,7 +8933,7 @@
         {
           "label": "Yellow",
           "label_ar": "أصفر",
-          "price": 140,
+          "price": 135,
           "swatch": "#F4EE2A",
           "image": "/3d/assets/images/products/bambu-pla-basic-yellow-10400.webp",
           "color": "Yellow",
@@ -8953,7 +8953,7 @@
         {
           "label": "Gray",
           "label_ar": "رمادي",
-          "price": 140,
+          "price": 135,
           "swatch": "#8E9089",
           "image": "/3d/assets/images/products/bambu-pla-basic-gray-10103.webp",
           "color": "Gray",
@@ -8963,7 +8963,7 @@
         {
           "label": "Silver",
           "label_ar": "فضي",
-          "price": 140,
+          "price": 135,
           "swatch": "#A6A9AA",
           "image": "/3d/assets/images/products/bambu-pla-basic-silver-10102.webp",
           "color": "Silver",
@@ -8973,7 +8973,7 @@
         {
           "label": "Black",
           "label_ar": "أسود",
-          "price": 140,
+          "price": 135,
           "swatch": "#000000",
           "image": "/3d/assets/images/products/bambu-pla-basic-black-10101.webp",
           "color": "Black",
@@ -8983,7 +8983,7 @@
         {
           "label": "Marble",
           "label_ar": "رخامي",
-          "price": 140,
+          "price": 155,
           "swatch": "linear-gradient(135deg, #F2F0EA, #B8B2A8 50%, #3A3A3A)",
           "image": "/3d/assets/images/products/bambu-pla-basic-marble.png",
           "color": "Marble",
@@ -9282,49 +9282,49 @@
         {
           "label": "White",
           "label_ar": "أبيض",
-          "price": 75,
+          "price": 70,
           "swatch": "#f2f2ec",
           "image": "/3d/assets/images/products/sunlu-pla-classic-white.webp"
         },
         {
           "label": "Black",
           "label_ar": "أسود",
-          "price": 75,
+          "price": 70,
           "swatch": "#1a1a1a",
           "image": "/3d/assets/images/products/sunlu-pla-classic-black.webp"
         },
         {
           "label": "Grey",
           "label_ar": "رمادي",
-          "price": 75,
+          "price": 70,
           "swatch": "#8a8d90",
           "image": "/3d/assets/images/products/sunlu-pla-classic-grey.webp"
         },
         {
           "label": "Mint Green",
           "label_ar": "أخضر نعناعي",
-          "price": 75,
+          "price": 70,
           "swatch": "#3fcf9e",
           "image": "/3d/assets/images/products/sunlu-pla-classic-mint-green.webp"
         },
         {
           "label": "Cherry Red",
           "label_ar": "أحمر كرزي",
-          "price": 75,
+          "price": 70,
           "swatch": "#e4564f",
           "image": "/3d/assets/images/products/sunlu-pla-classic-cherry-red.webp"
         },
         {
           "label": "Sakura Pink",
           "label_ar": "وردي ساكورا",
-          "price": 75,
+          "price": 70,
           "swatch": "#f3c9d4",
           "image": "/3d/assets/images/products/sunlu-pla-classic-sakura-pink.webp"
         },
         {
           "label": "Sky Blue",
           "label_ar": "أزرق سماوي",
-          "price": 75,
+          "price": 70,
           "swatch": "#8fd3ea",
           "image": "/3d/assets/images/products/sunlu-pla-classic-sky-blue.webp"
         }

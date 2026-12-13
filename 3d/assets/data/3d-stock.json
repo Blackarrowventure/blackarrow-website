@@ -160,7 +160,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Solar Breeze",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {

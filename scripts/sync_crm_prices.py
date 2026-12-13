@@ -79,12 +79,19 @@ def apply_crm_prices(raw, products, rows):
             v = next((v for v in p.get('variants') or [] if v['label'].strip().lower() == label.lower()), None)
             if not v or v['price'] == r['price']:
                 continue
-            lines = blk.split('\n')
-            for k, line in enumerate(lines):
-                if line.lstrip().startswith('{ ') and ('"label": %s' % json.dumps(v['label'], ensure_ascii=False)) in line:
-                    lines[k] = re.sub(r'"price": [0-9.]+', '"price": ' + num_text(r['price']), line, count=1)
-                    break
-            new = '\n'.join(lines)
+            # The variant object may sit on one line ({ "label": ..., "price": ... }) or span several
+            # lines. Find its "label" and rewrite the first "price" before the object closes.
+            # (Until 14 Dec 2026 only the one-line form was handled, so multi-line products such as
+            # the eSUN, SUNLU and Bambu Lab filaments silently kept their old prices.)
+            needle = '"label": %s' % json.dumps(v['label'], ensure_ascii=False)
+            i = blk.find(needle)
+            if i < 0:
+                continue
+            start = blk.rindex('{', 0, i)
+            end = blk.index('}', i)
+            obj = blk[start:end]
+            obj2 = re.sub(r'"price": [0-9.]+', '"price": ' + num_text(r['price']), obj, count=1)
+            new = blk[:start] + obj2 + blk[end:]
         elif not p.get('variants'):
             price, old = r['price'], r.get('oldPrice')
             on_sale = old is not None and old > price

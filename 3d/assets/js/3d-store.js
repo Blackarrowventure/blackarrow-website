@@ -1322,6 +1322,10 @@
         options: brands.map(function (b) { return [b, b === 'Generic' && ar ? 'عام' : b, BRAND_LOGOS[b]]; }),
         test: function (p, v) { return (p.brand || '').toLowerCase() === v.toLowerCase(); } });
     }
+    // Brand row above the material row (Afzal, 14 Dec 2026): shoppers pick a brand first.
+    var bi = -1, mi = -1;
+    facets.forEach(function (f, i) { if (f.key === 'brand') bi = i; if (f.key === 'material') mi = i; });
+    if (bi > -1 && mi > -1 && bi > mi) facets.splice(mi, 0, facets.splice(bi, 1)[0]);
     return facets;
   }
 

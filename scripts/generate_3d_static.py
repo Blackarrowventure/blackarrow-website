@@ -2331,6 +2331,7 @@ def offers_main_html(lang):
     # A1 Combo gift (2 Dec 2026, Afzal): 1 kg eSUN spool free with every A1 Combo (api/_lib/pricing.js GIFT).
     a1 = next((p for p in PRODUCTS if p.get('id') == 'bambu-lab-a1'), None)
     combo = next((v for v in ((a1 or {}).get('variants') or []) if str(v.get('label', '')).lower().startswith('combo')), None)
+    esun_max = max([float(v['price']) for p in PRODUCTS if p.get('category') == 'Filament' and p.get('brand') == 'eSUN' for v in (p.get('variants') or []) if v.get('available') is not False and v.get('price')] or [60.0])
     esun_n = sum(1 for p in PRODUCTS if p.get('category') == 'Filament' and p.get('brand') == 'eSUN' for v in (p.get('variants') or []) if v.get('available') is not False)
     gift_card = ''
     if a1 and combo:
@@ -2339,14 +2340,14 @@ def offers_main_html(lang):
         if ar:
             gift_card = ('<article class="b3d-of__card b3d-of__gift"><img src="' + img + '" alt="طابعة بامبو لاب A1 كومبو مع AMS لايت" width="500" height="500" loading="lazy">'
                          '<div><p class="b3d-of__label">هدية مع الطابعة</p>'
-                         '<p class="b3d-of__big">بكرة مجانًا <span>eSUN 1 كجم بقيمة 60 ريال</span></p>'
+                         '<p class="b3d-of__big">بكرة مجانًا <span>eSUN 1 كجم بقيمة حتى ' + _offer_num(esun_max) + ' ريال</span></p>'
                          '<p>اشترِ <strong>بامبو لاب A1 كومبو</strong> (الطابعة مع AMS لايت) بسعر <strong>' + '{:,}'.format(int(float(combo['price']))) + ' ريال</strong> واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا. أنت تختار PLA أو PETG، واللون من ' + str(esun_n) + ' لونًا متوفرًا.</p>'
                          '<p class="b3d-of__small">هدية واحدة لكل طابعة A1 كومبو. بعد إضافة الطابعة للسلة اختر لون الهدية، أو أضف أي بكرة eSUN وتصبح مجانية تلقائيًا. البكرات الإضافية تحصل على عرض بداية الطابعة (5 ريالات على كل بكرة).</p>'
                          '<a class="btn btn-primary" href="' + a1_url + '">تسوّق A1 كومبو</a></div></article>')
         else:
             gift_card = ('<article class="b3d-of__card b3d-of__gift"><img src="' + img + '" alt="Bambu Lab A1 Combo with AMS lite" width="500" height="500" loading="lazy">'
                          '<div><p class="b3d-of__label">Printer gift</p>'
-                         '<p class="b3d-of__big">1 kg free <span>eSUN filament worth 60 SAR</span></p>'
+                         '<p class="b3d-of__big">1 kg free <span>eSUN filament worth up to ' + _offer_num(esun_max) + ' SAR</span></p>'
                          '<p>Buy the <strong>Bambu Lab A1 Combo</strong> (printer + AMS lite) for <strong>' + '{:,}'.format(int(float(combo['price']))) + ' SAR</strong> and get a 1 kg eSUN filament spool free. You choose PLA or PETG, and the colour from ' + str(esun_n) + ' colours in stock.</p>'
                          '<p class="b3d-of__small">One free spool with every A1 Combo. Add the printer to your cart and pick your gift colour there, or add any eSUN spool and it turns free by itself. Extra spools get the Printer Starter Deal (5 SAR off each).</p>'
                          '<a class="btn btn-primary" href="' + a1_url + '">Shop the A1 Combo</a></div></article>')
