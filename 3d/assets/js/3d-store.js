@@ -1297,13 +1297,18 @@
   // more series; material and brand when it is all filament. Each facet is
   // { key, label, options: [[value, text]], test(p, value) }.
   var MATERIAL_ORDER = ['PLA', 'PLA+', 'PETG'];
-  function chipFacets(list) {
+  // current: the chosen values ({ brand }); the series row only shows once Bambu Lab is the
+  // chosen brand, or when the list is all Bambu Lab (Afzal, 14 Dec 2026: brand first, then
+  // that brand's own series).
+  function chipFacets(list, current) {
     var ar = isAr(), facets = [];
+    var pickedBrand = String((current && current.brand) || 'All').toLowerCase();
     function distinct(values) {
       return values.filter(function (v, i) { return v && values.indexOf(v) === i; });
     }
+    var manyBrands = list.some(function (p) { return p.brand !== list[0].brand; });
     var series = SERIES_ORDER.filter(function (s) { return list.some(function (p) { return seriesOf(p) === s; }); });
-    if (series.length > 1) facets.push({ key: 'series', label: ar ? 'سلاسل Bambu Lab' : 'Bambu Lab series',
+    if (series.length > 1 && (!manyBrands || pickedBrand === 'bambu lab')) facets.push({ key: 'series', label: ar ? 'سلاسل Bambu Lab' : 'Bambu Lab series',
       options: series.map(function (s) { return [s, ar ? 'سلسلة ' + s : s + ' Series']; }),
       test: function (p, v) { return seriesOf(p) === v; } });
     if (list.length && list.every(function (p) { return p.category === 'Filament'; })) {
@@ -1322,11 +1327,9 @@
         options: brands.map(function (b) { return [b, b === 'Generic' && ar ? 'عام' : b, BRAND_LOGOS[b]]; }),
         test: function (p, v) { return (p.brand || '').toLowerCase() === v.toLowerCase(); } });
     }
-    // Brand row above the material row (Afzal, 14 Dec 2026): shoppers pick a brand first.
-    var bi = -1, mi = -1;
-    facets.forEach(function (f, i) { if (f.key === 'brand') bi = i; if (f.key === 'material') mi = i; });
-    if (bi > -1 && mi > -1 && bi > mi) facets.splice(mi, 0, facets.splice(bi, 1)[0]);
-    return facets;
+    // Brand row first (Afzal, 14 Dec 2026): shoppers pick a brand, then its series or material.
+    return facets.filter(function (f) { return f.key === 'brand'; })
+      .concat(facets.filter(function (f) { return f.key !== 'brand'; }));
   }
 
   // One "Label: All · A · B" chip row per facet; null when there are none.
@@ -1363,15 +1366,28 @@
 
   // A grid with its chip rows above it (brand and category pages).
   function renderGridWithChips(list, grid) {
-    var facets = chipFacets(list), picked = {};
+    var facets, picked = {}, rows = null;
     function draw() {
       renderGrid(list.filter(function (p) {
         return facets.every(function (f) { return !picked[f.key] || picked[f.key] === 'All' || f.test(p, picked[f.key]); });
       }), grid);
     }
-    var rows = chipRows(facets, picked, function (key, v) { picked[key] = v; draw(); });
-    if (rows) grid.parentNode.insertBefore(rows, grid);
-    draw();
+    // Rebuilt on each pick, so choosing a brand brings up (or hides) its series row.
+    function build() {
+      facets = chipFacets(list, picked);
+      Object.keys(picked).forEach(function (k) {
+        if (!facets.some(function (f) { return f.key === k; })) delete picked[k];
+      });
+      if (rows) rows.remove();
+      rows = chipRows(facets, picked, function (key, v) {
+        picked[key] = v;
+        if (key === 'brand') delete picked.series;
+        build();
+      });
+      if (rows) grid.parentNode.insertBefore(rows, grid);
+      draw();
+    }
+    build();
   }
 
 
@@ -1464,13 +1480,13 @@
       if (state.priceMax != null) list = list.filter(function (p) { return currentPrice(p) <= state.priceMax; });
 
       // Chip rows come from the whole category, so picking one value keeps the others on show.
-      var facets = chipFacets(products.filter(function (p) { return state.cat === 'All' || p.category === state.cat; }));
+      var facets = chipFacets(products.filter(function (p) { return state.cat === 'All' || p.category === state.cat; }), { brand: state.brand });
       if (!facets.some(function (f) { return f.key === 'series'; })) state.series = 'All';
       if (seriesEl) seriesEl.remove();
       seriesEl = chipRows(facets, { series: state.series, material: state.filamentMaterial, brand: state.brand }, function (key, v) {
         if (key === 'series') state.series = v;
         if (key === 'material') { state.filamentMaterial = v; if (els.filamentMaterialSelect) els.filamentMaterialSelect.value = v; }
-        if (key === 'brand') { state.brand = v; if (els.brandSelect) els.brandSelect.value = v; }
+        if (key === 'brand') { state.brand = v; state.series = 'All'; if (els.brandSelect) els.brandSelect.value = v; }
         state.page = 1;
         apply();
       });
