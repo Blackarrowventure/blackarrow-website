@@ -614,14 +614,16 @@
       "category": "3D Printers",
       "printerType": "FDM",
       "sku": "FLASHFORGE-AD5X",
-      "price": 1999,
+      "price": 2399,
+      "salePrice": 1999,
+      "onSale": true,
       "currency": "SAR",
       "vatIncluded": true,
       "available": true,
       "preorder": true,
       "noPayLater": true,
-      "preorderEta": "Pre-order now: delivery expected about 2 weeks after order confirmation",
-      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: التسليم المتوقع خلال أسبوعين تقريبًا من تأكيد الطلب",
+      "preorderEta": "Pre-order price 1,999 SAR instead of 2,399. Delivery expected about 2 weeks after order confirmation",
+      "preorderEta_ar": "سعر الطلب المسبق 1,999 ريال بدلًا من 2,399. التسليم المتوقع خلال أسبوعين تقريبًا من تأكيد الطلب",
       "featured": true,
       "newArrival": true,
       "boughtTogether": [
@@ -637,7 +639,7 @@
         "/3d/assets/images/products/flashforge-ad5x-05.webp",
         "/3d/assets/images/products/flashforge-ad5x-06.webp"
       ],
-      "shortDesc": "Affordable 4-colour 3D printer with the IFS filament system built in: CoreXY, up to 600 mm/s, 220 mm build and 300 °C nozzle. Pre-order now.",
+      "shortDesc": "Affordable 4-colour 3D printer with the IFS filament system built in: CoreXY, up to 600 mm/s, 220 mm build and 300 °C nozzle. Pre-order price 1,999 SAR (was 2,399).",
       "description": "The Flashforge AD5X is one of the most affordable ways to print in colour. The IFS intelligent filament system is built into the printer, so it prints four colours or materials with no external box to buy. A CoreXY frame keeps it steady at up to 600 mm/s travel and 20,000 mm/s² acceleration, and the nozzle is wiped at every colour change for clean edges without bleeding. It reaches 300 °C at the nozzle and 110 °C on the bed, prints PLA, PETG, carbon-fibre PLA and PETG, and even multi-colour TPU 64D. Setup takes about 10 minutes, the bed levels itself, and it resumes after a power cut. In single-colour jobs it moves to the next spool when one runs out. Pre-order now from Black Arrow 3D with delivery across Saudi Arabia, about 2 weeks after your order is confirmed.",
       "features": [
         "4-colour printing with the IFS filament system built in, no external box needed",
@@ -718,9 +720,9 @@
         ]
       ],
       "seoTitle": "Flashforge AD5X Price in Saudi Arabia (Pre-Order) | 4-Colour",
-      "seoDescription": "Pre-order the Flashforge AD5X 4-colour 3D printer in Saudi Arabia: built-in IFS, CoreXY up to 600 mm/s, 220 mm build, 300 °C nozzle. 1,999 SAR, 1-year warranty.",
+      "seoDescription": "Pre-order the Flashforge AD5X 4-colour 3D printer in Saudi Arabia: built-in IFS, CoreXY up to 600 mm/s, 220 mm build, 300 °C nozzle. Pre-order 1,999 SAR (was 2,399), 1-year warranty.",
       "name_ar": "فلاش فورج Flashforge AD5X",
-      "shortDesc_ar": "طابعة ثلاثية الأبعاد بأربعة ألوان بسعر مناسب، مع نظام الفيلامنت IFS المدمج: CoreXY وسرعة حتى 600 مم/ث وحجم طباعة 220 مم وفوهة حتى 300 °م. متاحة للطلب المسبق.",
+      "shortDesc_ar": "طابعة ثلاثية الأبعاد بأربعة ألوان بسعر مناسب، مع نظام الفيلامنت IFS المدمج: CoreXY وسرعة حتى 600 مم/ث وحجم طباعة 220 مم وفوهة حتى 300 °م. سعر الطلب المسبق 1,999 ريال بدلًا من 2,399.",
       "description_ar": "تعد Flashforge AD5X من أوفر الطرق للطباعة بالألوان. نظام الفيلامنت الذكي IFS مدمج داخل الطابعة، فتطبع أربعة ألوان أو خامات دون شراء صندوق خارجي. هيكل CoreXY يحافظ على ثباتها بسرعة تنقل حتى 600 مم/ث وتسارع 20,000 مم/ث²، وتُنظَّف الفوهة عند كل تغيير لون لحواف نظيفة دون تداخل الألوان. تصل حرارة الفوهة إلى 300 °م والسرير إلى 110 °م، وتطبع PLA وPETG وPLA وPETG المقوّاة بألياف الكربون، وحتى TPU 64D بعدة ألوان. التركيب في نحو 10 دقائق، والسرير يُعاير نفسه، وتستأنف الطباعة بعد انقطاع الكهرباء، وفي الطباعة بلون واحد تنتقل إلى البكرة التالية عند نفاد البكرة. اطلبها الآن مسبقًا من Black Arrow 3D مع التوصيل لجميع مناطق السعودية خلال أسبوعين تقريبًا من تأكيد طلبك.",
       "features_ar": [
         "طباعة بأربعة ألوان مع نظام الفيلامنت IFS المدمج، دون صندوق خارجي",

@@ -29,7 +29,7 @@ POSTS = [
             'card': ('Printer guide', '6 min read', 'The 4-colour CoreXY printer with the filament system built in: specs, comparison and its 1,999 SAR Saudi price.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>The <a href="''' + AD5X + '''">Flashforge AD5X</a> is a fast CoreXY 3D printer that prints in <strong>four colours or materials</strong> out of the box. Flashforge's <strong>IFS (Intelligent Filament System)</strong> is built into the frame, so you do not buy a separate multi-colour unit. It prints up to <strong>600&nbsp;mm/s</strong> travel with a <strong>220 × 220 × 220&nbsp;mm</strong> build volume and a <strong>300&nbsp;°C</strong> nozzle. At Black Arrow 3D it costs <strong>1,999&nbsp;SAR</strong> (VAT included) on pre-order, with delivery across Saudi Arabia about 2 weeks after your order is confirmed.</p>
+          <p>The <a href="''' + AD5X + '''">Flashforge AD5X</a> is a fast CoreXY 3D printer that prints in <strong>four colours or materials</strong> out of the box. Flashforge's <strong>IFS (Intelligent Filament System)</strong> is built into the frame, so you do not buy a separate multi-colour unit. It prints up to <strong>600&nbsp;mm/s</strong> travel with a <strong>220 × 220 × 220&nbsp;mm</strong> build volume and a <strong>300&nbsp;°C</strong> nozzle. At Black Arrow 3D the pre-order price is <strong>1,999&nbsp;SAR instead of 2,399&nbsp;SAR</strong> (VAT included), with delivery across Saudi Arabia about 2 weeks after your order is confirmed.</p>
 
           <h2>What makes the AD5X different</h2>
           <ul>
@@ -71,7 +71,7 @@ POSTS = [
                 <tr><td>Build volume (mm)</td><td>220 × 220 × 220</td><td>260 × 260 × 255</td><td>180 × 180 × 180</td></tr>
                 <tr><td>Max speed / acceleration</td><td>600&nbsp;mm/s / 20,000&nbsp;mm/s²</td><td>500&nbsp;mm/s / 10,000&nbsp;mm/s²</td><td>500&nbsp;mm/s / 10,000&nbsp;mm/s²</td></tr>
                 <tr><td>Max bed temperature</td><td>110&nbsp;°C</td><td>100&nbsp;°C</td><td>80&nbsp;°C</td></tr>
-                <tr><td>Price at Black Arrow 3D</td><td>1,999&nbsp;SAR (pre-order)</td><td>2,650&nbsp;SAR</td><td>1,699 + 1,499&nbsp;SAR</td></tr>
+                <tr><td>Price at Black Arrow 3D</td><td>1,999&nbsp;SAR pre-order (was 2,399)</td><td>2,650&nbsp;SAR</td><td>1,699 + 1,499&nbsp;SAR</td></tr>
               </tbody>
             </table>
           </div>
@@ -86,11 +86,11 @@ POSTS = [
           <p>It is an open-frame printer, so it is best for PLA, PETG and TPU. Choose an enclosed printer if you mainly print ABS or ASA.</p>
 
           <h2>Price and availability in Saudi Arabia</h2>
-          <p>The Flashforge AD5X is <strong>1,999&nbsp;SAR including VAT</strong> at Black Arrow 3D, with a 1-year warranty. It is on <strong>pre-order</strong>: delivery is expected about <strong>2 weeks after we confirm your order</strong>, to every city in the Kingdom, including Riyadh, Jeddah, Dammam and Khobar. Add filament to the same order: our <a href="/3d/shop/filament/">PLA and PETG spools</a> start from 60&nbsp;SAR.</p>
+          <p>The Flashforge AD5X is <strong>2,399&nbsp;SAR</strong>, and on pre-order it is <strong>1,999&nbsp;SAR including VAT</strong> at Black Arrow 3D, with a 1-year warranty. It is on <strong>pre-order</strong>: delivery is expected about <strong>2 weeks after we confirm your order</strong>, to every city in the Kingdom, including Riyadh, Jeddah, Dammam and Khobar. Add filament to the same order: our <a href="/3d/shop/filament/">PLA and PETG spools</a> start from 60&nbsp;SAR.</p>
 
           <h2>FAQ</h2>
           <h3>How much is the Flashforge AD5X in Saudi Arabia?</h3>
-          <p>1,999&nbsp;SAR including VAT at Black Arrow 3D, on pre-order with delivery about 2 weeks after order confirmation.</p>
+          <p>1,999&nbsp;SAR including VAT on pre-order at Black Arrow 3D (regular price 2,399&nbsp;SAR), with delivery about 2 weeks after order confirmation.</p>
           <h3>How many colours can the AD5X print?</h3>
           <p>Four colours or materials in one print, using the built-in IFS filament system.</p>
           <h3>Does the AD5X need an AMS or extra box for colour?</h3>
@@ -103,7 +103,7 @@ POSTS = [
           <p>Orca-Flashforge, which is free, or OrcaSlicer. It connects over Wi-Fi, Ethernet or USB.</p>
 
           <div class="b3d-article__cta">
-            <p>Pre-order the Flashforge AD5X: 1,999 SAR, delivery in about 2 weeks.</p>
+            <p>Pre-order the Flashforge AD5X: 1,999 SAR instead of 2,399, delivery in about 2 weeks.</p>
             <a href="''' + AD5X + '''" class="btn btn-primary">See the AD5X</a>
           </div>
 
@@ -126,7 +126,7 @@ POSTS = [
             'card': ('دليل الطابعات', '6 دقائق قراءة', 'طابعة CoreXY بأربعة ألوان ونظام فيلامنت مدمج: المواصفات والمقارنة والسعر 1,999 ريال في السعودية.'),
             'body': '''
           <h2>الإجابة المختصرة</h2>
-          <p><a href="''' + AD5X_AR + '''">فلاش فورج AD5X</a> طابعة ثلاثية الأبعاد سريعة بنظام CoreXY تطبع <strong>أربعة ألوان أو خامات</strong> مباشرة. نظام <strong>IFS</strong> (نظام الفيلامنت الذكي) مدمج في هيكل الطابعة، فلا تشتري وحدة ألوان منفصلة. تصل سرعة التنقل إلى <strong>600 مم/ث</strong>، وحجم الطباعة <strong>220 × 220 × 220 مم</strong>، والفوهة حتى <strong>300 درجة</strong>. سعرها في Black Arrow 3D <strong>1,999 ريال</strong> شامل الضريبة بالطلب المسبق، مع التوصيل لجميع مناطق السعودية خلال أسبوعين تقريبًا من تأكيد طلبك.</p>
+          <p><a href="''' + AD5X_AR + '''">فلاش فورج AD5X</a> طابعة ثلاثية الأبعاد سريعة بنظام CoreXY تطبع <strong>أربعة ألوان أو خامات</strong> مباشرة. نظام <strong>IFS</strong> (نظام الفيلامنت الذكي) مدمج في هيكل الطابعة، فلا تشتري وحدة ألوان منفصلة. تصل سرعة التنقل إلى <strong>600 مم/ث</strong>، وحجم الطباعة <strong>220 × 220 × 220 مم</strong>، والفوهة حتى <strong>300 درجة</strong>. سعرها بالطلب المسبق في Black Arrow 3D <strong>1,999 ريال بدلًا من 2,399 ريال</strong> شامل الضريبة، مع التوصيل لجميع مناطق السعودية خلال أسبوعين تقريبًا من تأكيد طلبك.</p>
 
           <h2>ما الذي يميز AD5X</h2>
           <ul>
@@ -168,7 +168,7 @@ POSTS = [
                 <tr><td>حجم الطباعة (مم)</td><td>220 × 220 × 220</td><td>260 × 260 × 255</td><td>180 × 180 × 180</td></tr>
                 <tr><td>السرعة / التسارع</td><td>600 مم/ث / 20,000 مم/ث²</td><td>500 مم/ث / 10,000 مم/ث²</td><td>500 مم/ث / 10,000 مم/ث²</td></tr>
                 <tr><td>أقصى حرارة للسرير</td><td>110 درجات</td><td>100 درجة</td><td>80 درجة</td></tr>
-                <tr><td>السعر في Black Arrow 3D</td><td>1,999 ريال (طلب مسبق)</td><td>2,650 ريال</td><td>1,699 + 1,499 ريال</td></tr>
+                <tr><td>السعر في Black Arrow 3D</td><td>1,999 ريال طلب مسبق (بدلًا من 2,399)</td><td>2,650 ريال</td><td>1,699 + 1,499 ريال</td></tr>
               </tbody>
             </table>
           </div>
@@ -183,11 +183,11 @@ POSTS = [
           <p>هي طابعة مفتوحة الهيكل، فهي الأنسب لـ PLA وPETG وTPU. اختر طابعة مغلقة إن كنت تطبع ABS أو ASA غالبًا.</p>
 
           <h2>السعر والتوفر في السعودية</h2>
-          <p>سعر فلاش فورج AD5X <strong>1,999 ريال شامل الضريبة</strong> في Black Arrow 3D مع ضمان سنة. وهي متاحة <strong>بالطلب المسبق</strong>: التسليم المتوقع خلال <strong>أسبوعين تقريبًا من تأكيد طلبك</strong> إلى كل مدن المملكة، ومنها الرياض وجدة والدمام والخبر. أضف الفيلامنت إلى الطلب نفسه: <a href="/3d/ar/shop/filament/">بكرات PLA وPETG</a> تبدأ من 60 ريالًا.</p>
+          <p>سعر فلاش فورج AD5X <strong>2,399 ريال</strong>، وبالطلب المسبق <strong>1,999 ريال شامل الضريبة</strong> في Black Arrow 3D مع ضمان سنة. وهي متاحة <strong>بالطلب المسبق</strong>: التسليم المتوقع خلال <strong>أسبوعين تقريبًا من تأكيد طلبك</strong> إلى كل مدن المملكة، ومنها الرياض وجدة والدمام والخبر. أضف الفيلامنت إلى الطلب نفسه: <a href="/3d/ar/shop/filament/">بكرات PLA وPETG</a> تبدأ من 60 ريالًا.</p>
 
           <h2>الأسئلة الشائعة</h2>
           <h3>كم سعر فلاش فورج AD5X في السعودية؟</h3>
-          <p>1,999 ريال شامل الضريبة في Black Arrow 3D، بالطلب المسبق مع التسليم خلال أسبوعين تقريبًا من تأكيد الطلب.</p>
+          <p>1,999 ريال شامل الضريبة بالطلب المسبق في Black Arrow 3D (السعر العادي 2,399 ريال)، مع التسليم خلال أسبوعين تقريبًا من تأكيد الطلب.</p>
           <h3>كم لونًا تطبع AD5X؟</h3>
           <p>أربعة ألوان أو خامات في الطبعة الواحدة، عبر نظام الفيلامنت IFS المدمج.</p>
           <h3>هل تحتاج AD5X إلى AMS أو صندوق إضافي للألوان؟</h3>
@@ -200,7 +200,7 @@ POSTS = [
           <p>برنامج Orca-Flashforge المجاني أو OrcaSlicer، وتتصل عبر Wi-Fi أو Ethernet أو USB.</p>
 
           <div class="b3d-article__cta">
-            <p>اطلب فلاش فورج AD5X مسبقًا: 1,999 ريال، والتسليم خلال أسبوعين تقريبًا.</p>
+            <p>اطلب فلاش فورج AD5X مسبقًا: 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا.</p>
             <a href="''' + AD5X_AR + '''" class="btn btn-primary">شاهد AD5X</a>
           </div>
 
