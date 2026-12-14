@@ -56,6 +56,29 @@
       </g:shipping>
     </item>
     <item>
+      <g:id>flashforge-ad5x</g:id>
+      <g:title>Flashforge AD5X</g:title>
+      <g:description>The Flashforge AD5X is one of the most affordable ways to print in colour. The IFS intelligent filament system is built into the printer, so it prints four colours or materials with no external box to buy. A CoreXY frame keeps it steady at up to 600 mm/s travel and 20,000 mm/s² acceleration, and the nozzle is wiped at every colour change for clean edges without bleeding. It reaches 300 °C at the nozzle and 110 °C on the bed, prints PLA, PETG, carbon-fibre PLA and PETG, and even multi-colour TPU 64D. Setup takes about 10 minutes, the bed levels itself, and it resumes after a power cut. In single-colour jobs it moves to the next spool when one runs out. Pre-order now from Black Arrow 3D with delivery across Saudi Arabia, about 2 weeks after your order is confirmed.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/flashforge-ad5x/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-01.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-02.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-03.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-04.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-05.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-06.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>1999.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Flashforge</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; 3D Printers</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>0.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
       <g:id>bambu-lab-a1-mini-standalone-printer-only</g:id>
       <g:title>Bambu Lab A1 mini - Standalone (printer only)</g:title>
       <g:description>The Bambu Lab A1 mini is a compact FDM 3D printer built for speed and reliability, with an all-metal hot end, hardened steel extruder gears, and a stainless steel nozzle rated to 300°C. It supports automatic bed leveling, a filament run-out sensor, filament odometry, power-loss recovery, and filament tangle detection. Available on its own or as a combo bundled with the AMS lite unit for multi-color and multi-material printing.</g:description>

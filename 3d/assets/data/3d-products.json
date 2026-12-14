@@ -539,6 +539,269 @@
       ]
     },
     {
+      "id": "flashforge-ad5x",
+      "officialSource": "https://www.flashforge.com/products/flashforge-ad5x-3d-printer",
+      "inTheBox": [
+        "Flashforge AD5X printer",
+        "IFS intelligent filament system (built in, 4 spool holders)",
+        "PEI flexible steel build plate",
+        "0.4 mm nozzle (fitted)",
+        "Power cable and USB drive",
+        "Tool kit and accessories"
+      ],
+      "inTheBox_ar": [
+        "طابعة Flashforge AD5X",
+        "نظام الفيلامنت الذكي IFS (مدمج، 4 حوامل بكرات)",
+        "لوح طباعة PEI فولاذي مرن",
+        "فوهة 0.4 مم (مركّبة)",
+        "كابل الطاقة وذاكرة USB",
+        "عدة أدوات وملحقات"
+      ],
+      "faq": [
+        [
+          "How many colours can the AD5X print?",
+          "Four colours or materials in one print, with the IFS filament system built in. You do not need an external AMS-style box."
+        ],
+        [
+          "Which filaments does it support?",
+          "PLA, PETG, PLA-CF and PETG-CF, plus TPU 64D to 75D in multi-colour. Flashforge recommends TPU 95A for single-colour prints only."
+        ],
+        [
+          "Is it good for beginners?",
+          "Yes. Setup takes about 10 minutes, the bed levels itself, and it detects run-out filament and resumes after a power cut. In single-colour prints it switches to the next spool automatically when one runs out."
+        ],
+        [
+          "Which slicer do I use?",
+          "Orca-Flashforge (free) or OrcaSlicer on a computer. It connects over Wi-Fi, Ethernet or USB."
+        ],
+        [
+          "When will my pre-order arrive?",
+          "Delivery is expected about 2 weeks after we confirm your order. We confirm the date with you on WhatsApp."
+        ],
+        [
+          "Is there a warranty?",
+          "Yes, a 1-year warranty on the printer from Black Arrow 3D."
+        ]
+      ],
+      "faq_ar": [
+        [
+          "كم لونًا تطبع AD5X؟",
+          "أربعة ألوان أو خامات في طباعة واحدة، مع نظام الفيلامنت IFS المدمج في الطابعة. لا تحتاج إلى صندوق خارجي."
+        ],
+        [
+          "ما الخامات التي تدعمها؟",
+          "PLA وPETG وPLA-CF وPETG-CF، وTPU من 64D إلى 75D بعدة ألوان. وتنصح Flashforge باستخدام TPU 95A للطباعة بلون واحد فقط."
+        ],
+        [
+          "هل تناسب المبتدئين؟",
+          "نعم. التركيب يستغرق نحو 10 دقائق، والسرير يُعاير نفسه تلقائيًا، وتكشف نفاد الفيلامنت وتستأنف الطباعة بعد انقطاع الكهرباء. وفي الطباعة بلون واحد تنتقل تلقائيًا إلى البكرة التالية عند نفاد البكرة."
+        ],
+        [
+          "ما برنامج التقطيع المستخدم؟",
+          "Orca-Flashforge المجاني أو OrcaSlicer على الكمبيوتر. وتتصل عبر Wi-Fi أو Ethernet أو USB."
+        ],
+        [
+          "متى يصل طلبي المسبق؟",
+          "التسليم المتوقع خلال أسبوعين تقريبًا من تأكيد طلبك، ونؤكد معك الموعد عبر واتساب."
+        ],
+        [
+          "هل يوجد ضمان؟",
+          "نعم، ضمان سنة على الطابعة من Black Arrow 3D."
+        ]
+      ],
+      "name": "Flashforge AD5X",
+      "brand": "Flashforge",
+      "category": "3D Printers",
+      "printerType": "FDM",
+      "sku": "FLASHFORGE-AD5X",
+      "price": 1999,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": true,
+      "preorder": true,
+      "noPayLater": true,
+      "preorderEta": "Pre-order now: delivery expected about 2 weeks after order confirmation",
+      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: التسليم المتوقع خلال أسبوعين تقريبًا من تأكيد الطلب",
+      "featured": true,
+      "newArrival": true,
+      "boughtTogether": [
+        "kingroon-pla-basic-filament",
+        "kingroon-petg-hs-filament",
+        "bambu-lab-tpu-95a-hf-filament"
+      ],
+      "images": [
+        "/3d/assets/images/products/flashforge-ad5x-01.webp",
+        "/3d/assets/images/products/flashforge-ad5x-02.webp",
+        "/3d/assets/images/products/flashforge-ad5x-03.webp",
+        "/3d/assets/images/products/flashforge-ad5x-04.webp",
+        "/3d/assets/images/products/flashforge-ad5x-05.webp",
+        "/3d/assets/images/products/flashforge-ad5x-06.webp"
+      ],
+      "shortDesc": "Affordable 4-colour 3D printer with the IFS filament system built in: CoreXY, up to 600 mm/s, 220 mm build and 300 °C nozzle. Pre-order now.",
+      "description": "The Flashforge AD5X is one of the most affordable ways to print in colour. The IFS intelligent filament system is built into the printer, so it prints four colours or materials with no external box to buy. A CoreXY frame keeps it steady at up to 600 mm/s travel and 20,000 mm/s² acceleration, and the nozzle is wiped at every colour change for clean edges without bleeding. It reaches 300 °C at the nozzle and 110 °C on the bed, prints PLA, PETG, carbon-fibre PLA and PETG, and even multi-colour TPU 64D. Setup takes about 10 minutes, the bed levels itself, and it resumes after a power cut. In single-colour jobs it moves to the next spool when one runs out. Pre-order now from Black Arrow 3D with delivery across Saudi Arabia, about 2 weeks after your order is confirmed.",
+      "features": [
+        "4-colour printing with the IFS filament system built in, no external box needed",
+        "CoreXY motion: up to 600 mm/s travel, 300 mm/s printing, 20,000 mm/s² acceleration",
+        "220 × 220 × 220 mm build volume",
+        "300 °C nozzle and 110 °C heated bed",
+        "Prints PLA, PETG, PLA-CF, PETG-CF and multi-colour TPU 64D-75D",
+        "Automatic spool switch when a spool runs out in single-colour prints",
+        "Auto bed levelling, filament run-out detection and power-loss recovery",
+        "Quick-swap nozzles: 0.4 mm fitted, 0.25 / 0.6 / 0.8 mm optional",
+        "PEI flexible steel build plate",
+        "Wi-Fi, Ethernet and USB; Orca-Flashforge or OrcaSlicer"
+      ],
+      "specs": [
+        [
+          "Build Volume",
+          "220 × 220 × 220 mm"
+        ],
+        [
+          "Multi-Colour",
+          "4 colours with the built-in IFS"
+        ],
+        [
+          "Motion System",
+          "CoreXY"
+        ],
+        [
+          "Extruder",
+          "1, direct drive"
+        ],
+        [
+          "Max Speed",
+          "600 mm/s travel, 300 mm/s print"
+        ],
+        [
+          "Acceleration",
+          "20,000 mm/s²"
+        ],
+        [
+          "Max Nozzle Temperature",
+          "300 °C"
+        ],
+        [
+          "Max Bed Temperature",
+          "110 °C"
+        ],
+        [
+          "Nozzle",
+          "0.4 mm fitted; 0.25 / 0.6 / 0.8 mm optional"
+        ],
+        [
+          "Layer Height",
+          "0.1 - 0.4 mm"
+        ],
+        [
+          "Build Plate",
+          "PEI flexible steel sheet"
+        ],
+        [
+          "Supported Filament",
+          "PLA, PETG, PLA-CF, PETG-CF, TPU 64D-75D (TPU 95A single-colour)"
+        ],
+        [
+          "Auto Features",
+          "Bed levelling, run-out detection, power-loss recovery"
+        ],
+        [
+          "Connectivity",
+          "Wi-Fi, Ethernet, USB"
+        ],
+        [
+          "Slicer",
+          "Orca-Flashforge, OrcaSlicer"
+        ],
+        [
+          "Dimensions",
+          "363 × 402 × 448 mm (with spools)"
+        ]
+      ],
+      "seoTitle": "Flashforge AD5X Price in Saudi Arabia (Pre-Order) | 4-Colour",
+      "seoDescription": "Pre-order the Flashforge AD5X 4-colour 3D printer in Saudi Arabia: built-in IFS, CoreXY up to 600 mm/s, 220 mm build, 300 °C nozzle. 1,999 SAR, 1-year warranty.",
+      "name_ar": "فلاش فورج Flashforge AD5X",
+      "shortDesc_ar": "طابعة ثلاثية الأبعاد بأربعة ألوان بسعر مناسب، مع نظام الفيلامنت IFS المدمج: CoreXY وسرعة حتى 600 مم/ث وحجم طباعة 220 مم وفوهة حتى 300 °م. متاحة للطلب المسبق.",
+      "description_ar": "تعد Flashforge AD5X من أوفر الطرق للطباعة بالألوان. نظام الفيلامنت الذكي IFS مدمج داخل الطابعة، فتطبع أربعة ألوان أو خامات دون شراء صندوق خارجي. هيكل CoreXY يحافظ على ثباتها بسرعة تنقل حتى 600 مم/ث وتسارع 20,000 مم/ث²، وتُنظَّف الفوهة عند كل تغيير لون لحواف نظيفة دون تداخل الألوان. تصل حرارة الفوهة إلى 300 °م والسرير إلى 110 °م، وتطبع PLA وPETG وPLA وPETG المقوّاة بألياف الكربون، وحتى TPU 64D بعدة ألوان. التركيب في نحو 10 دقائق، والسرير يُعاير نفسه، وتستأنف الطباعة بعد انقطاع الكهرباء، وفي الطباعة بلون واحد تنتقل إلى البكرة التالية عند نفاد البكرة. اطلبها الآن مسبقًا من Black Arrow 3D مع التوصيل لجميع مناطق السعودية خلال أسبوعين تقريبًا من تأكيد طلبك.",
+      "features_ar": [
+        "طباعة بأربعة ألوان مع نظام الفيلامنت IFS المدمج، دون صندوق خارجي",
+        "حركة CoreXY: تنقل حتى 600 مم/ث، وطباعة حتى 300 مم/ث، وتسارع 20,000 مم/ث²",
+        "حجم طباعة 220 × 220 × 220 مم",
+        "فوهة حتى 300 °م وسرير ساخن حتى 110 °م",
+        "تطبع PLA وPETG وPLA-CF وPETG-CF وTPU 64D-75D بعدة ألوان",
+        "تنتقل تلقائيًا إلى بكرة أخرى عند نفاد البكرة في الطباعة بلون واحد",
+        "معايرة تلقائية للسرير وكشف نفاد الفيلامنت واستئناف بعد انقطاع الكهرباء",
+        "فوهات سريعة التبديل: 0.4 مم مركّبة، و0.25 / 0.6 / 0.8 مم اختيارية",
+        "لوح طباعة PEI فولاذي مرن",
+        "Wi-Fi وEthernet وUSB؛ برنامج Orca-Flashforge أو OrcaSlicer"
+      ],
+      "specs_ar": [
+        [
+          "حجم الطباعة",
+          "220 × 220 × 220 مم"
+        ],
+        [
+          "تعدد الألوان",
+          "4 ألوان مع نظام IFS المدمج"
+        ],
+        [
+          "نظام الحركة",
+          "CoreXY"
+        ],
+        [
+          "الطارد",
+          "1، دفع مباشر"
+        ],
+        [
+          "أقصى سرعة",
+          "تنقل 600 مم/ث، وطباعة 300 مم/ث"
+        ],
+        [
+          "التسارع",
+          "20,000 مم/ث²"
+        ],
+        [
+          "أقصى حرارة للفوهة",
+          "300 °م"
+        ],
+        [
+          "أقصى حرارة للسرير",
+          "110 °م"
+        ],
+        [
+          "الفوهة",
+          "0.4 مم مركّبة؛ 0.25 / 0.6 / 0.8 مم اختيارية"
+        ],
+        [
+          "سماكة الطبقة",
+          "0.1 - 0.4 مم"
+        ],
+        [
+          "لوح الطباعة",
+          "لوح PEI فولاذي مرن"
+        ],
+        [
+          "الخامات المناسبة",
+          "PLA وPETG وPLA-CF وPETG-CF وTPU 64D-75D (و TPU 95A بلون واحد)"
+        ],
+        [
+          "ميزات تلقائية",
+          "معايرة السرير، كشف نفاد الفيلامنت، استئناف بعد انقطاع الكهرباء"
+        ],
+        [
+          "الاتصال",
+          "Wi-Fi وEthernet وUSB"
+        ],
+        [
+          "برنامج التقطيع",
+          "Orca-Flashforge وOrcaSlicer"
+        ],
+        [
+          "الأبعاد",
+          "363 × 402 × 448 مم (مع البكرات)"
+        ]
+      ]
+    },
+    {
       "id": "bambu-lab-a1-mini",
       "officialSource": "https://us.store.bambulab.com/products/a1-mini",
       "inTheBox": [
