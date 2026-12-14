@@ -184,7 +184,7 @@
   {
    "id": "bambu-lab-tpu-95a-hf-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -256,7 +256,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Black",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -322,25 +322,25 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "RGB Red",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "esun-pla-basic-filament",
    "variant": "White",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "esun-pla-basic-filament",
    "variant": "Yellow",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "filament-pla-1kg",
    "variant": "Turquoise Green",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -353,7 +353,7 @@
    "id": "flashforge-creator-5-pro",
    "variant": "",
    "available": true,
-   "preorder": false
+   "preorder": true
   },
   {
    "id": "kingroon-petg-basic-filament",
@@ -436,7 +436,7 @@
   {
    "id": "kingroon-petg-hs-filament",
    "variant": "Silver",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -472,7 +472,7 @@
   {
    "id": "kingroon-pla-basic-filament",
    "variant": "Gray",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -623,6 +623,126 @@
    "id": "manual-3d-filament-storage-bag-vacuum-kit",
    "variant": "10/pc",
    "available": true,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-army-green-808315",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-bamboo-green-10501",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-beige-10201",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-black",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-blue-m503534",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-brown-10800",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-burgundy",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-chocolate-brown-10908",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-cyan-10603",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-dark-green-602951",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-grey-704306",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-light-pink-808017",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-magenta-10202",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-orange-1300",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-pink-10203",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-purple-10700",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-red-m302392",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-white-10100",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-wood-sm7201",
+   "variant": "",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "manual-yarn-pla-yellow-m102050",
+   "variant": "",
+   "available": false,
    "preorder": false
   },
   {

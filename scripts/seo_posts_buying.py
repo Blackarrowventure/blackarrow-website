@@ -80,7 +80,7 @@ POSTS = [
               </thead>
               <tbody>
                 <tr><td><a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a></td><td>180 x 180 x 180 mm</td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span></td></tr>
-                <tr><td><a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td>256 x 256 x 256 mm</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td></tr>
+                <tr><td><a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td>256 x 256 x 256 mm</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span></td></tr>
                 <tr><td><a href="/3d/product/anycubic-kobra-3-max/">Anycubic Kobra 3 Max</a></td><td>420 x 420 x 500 mm</td><td><span data-b3d-price="anycubic-kobra-3-max|Anycubic Kobra 3 Max">2,999</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-a2l/">Bambu Lab A2L Combo</a></td><td>330 x 320 x 325 mm</td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td></tr>
                 <tr><td><a href="/3d/product/snapmaker-u1/">Snapmaker U1</a></td><td>270 x 270 x 270 mm</td><td><span data-b3d-price="snapmaker-u1">5,499</span></td></tr>
@@ -183,7 +183,7 @@ POSTS = [
               </thead>
               <tbody>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a1-mini/">Bambu Lab A1 mini كومبو</a></td><td>180 x 180 x 180 مم</td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span></td></tr>
-                <tr><td><a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td>256 x 256 x 256 مم</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td></tr>
+                <tr><td><a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td>256 x 256 x 256 مم</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span></td></tr>
                 <tr><td><a href="/3d/ar/product/anycubic-kobra-3-max/">Anycubic Kobra 3 Max</a></td><td>420 x 420 x 500 مم</td><td><span data-b3d-price="anycubic-kobra-3-max|Anycubic Kobra 3 Max">2,999</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a2l/">Bambu Lab A2L كومبو</a></td><td>330 x 320 x 325 مم</td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td></tr>
                 <tr><td><a href="/3d/ar/product/snapmaker-u1/">Snapmaker U1</a></td><td>270 x 270 x 270 مم</td><td><span data-b3d-price="snapmaker-u1">5,499</span></td></tr>
@@ -914,7 +914,7 @@ POSTS = [
           </div>
 
           <h3>3. Enclosed or open frame (heat matters in Saudi Arabia)</h3>
-          <p>Open-frame printers are simpler and print PLA, PETG and TPU very well. Enclosed printers keep heat in, which materials like ABS and ASA need to avoid warping and cracking. In a hot Saudi summer, keep any printer in an air-conditioned room, away from direct sun and AC drafts. For PLA in an enclosed printer, opening the door or lid in a warm room helps avoid heat-related clogs. Enclosed options currently in stock include the <a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR) and the Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,050</span>&nbsp;SAR).</p>
+          <p>Open-frame printers are simpler and print PLA, PETG and TPU very well. Enclosed printers keep heat in, which materials like ABS and ASA need to avoid warping and cracking. In a hot Saudi summer, keep any printer in an air-conditioned room, away from direct sun and AC drafts. For PLA in an enclosed printer, opening the door or lid in a warm room helps avoid heat-related clogs. Enclosed options currently in stock include the <a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR) and the Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span>&nbsp;SAR).</p>
 
           <h3>4. Multi-color printing</h3>
           <p>If you want colorful figures, logos or name plates, choose a printer that supports a multi-color system: Bambu Lab’s AMS lite or AMS 2 Pro, Elegoo’s CANVAS (up to 4 filaments) or the Snapmaker U1 with 4 independent toolheads. Multi-color prints take longer and use extra filament for purging between colors. Read <a href="/3d/blog/multi-color-3d-printing-explained/">multi-color 3D printing explained</a>.</p>
@@ -1000,7 +1000,7 @@ POSTS = [
           </div>
 
           <h3>3. مغلقة أم مفتوحة (الحرارة مهمة في السعودية)</h3>
-          <p>الطابعات المفتوحة أبسط وتطبع PLA وPETG وTPU بشكل ممتاز. أما الطابعات المغلقة فتحتفظ بالحرارة، وهذا ما تحتاجه خامات مثل ABS وASA لتجنب الالتواء والتشقق. في صيف السعودية الحار، ضع أي طابعة في غرفة مكيفة بعيدًا عن الشمس المباشرة وتيار المكيف. وعند طباعة PLA في طابعة مغلقة داخل غرفة دافئة، يساعد فتح الباب أو الغطاء على تجنب الانسداد الناتج عن الحرارة. من الخيارات المغلقة المتوفرة حاليًا <a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريالًا) وElegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريالًا).</p>
+          <p>الطابعات المفتوحة أبسط وتطبع PLA وPETG وTPU بشكل ممتاز. أما الطابعات المغلقة فتحتفظ بالحرارة، وهذا ما تحتاجه خامات مثل ABS وASA لتجنب الالتواء والتشقق. في صيف السعودية الحار، ضع أي طابعة في غرفة مكيفة بعيدًا عن الشمس المباشرة وتيار المكيف. وعند طباعة PLA في طابعة مغلقة داخل غرفة دافئة، يساعد فتح الباب أو الغطاء على تجنب الانسداد الناتج عن الحرارة. من الخيارات المغلقة المتوفرة حاليًا <a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريالًا) وElegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريالًا).</p>
 
           <h3>4. الطباعة متعددة الألوان</h3>
           <p>إذا أردت مجسمات ملونة أو شعارات أو لوحات أسماء، فاختر طابعة تدعم نظامًا متعدد الألوان: AMS lite أو AMS 2 Pro من Bambu Lab، أو نظام CANVAS من Elegoo (حتى 4 بكرات)، أو Snapmaker U1 بأربعة رؤوس طباعة مستقلة. الطباعة متعددة الألوان تستغرق وقتًا أطول وتستهلك فلمنت إضافيًا لتنظيف الفوهة بين الألوان. اقرأ <a href="/3d/ar/blog/multi-color-3d-printing-explained/">شرح الطباعة متعددة الألوان</a>.</p>

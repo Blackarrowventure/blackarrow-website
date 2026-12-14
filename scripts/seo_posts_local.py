@@ -75,7 +75,7 @@ POSTS = [
             </table>
           </div>
           <p>A closed car in July or August gets much hotter than the air outside, and a dashboard in direct sun hotter still. That is why a PLA phone holder that works perfectly in an office can droop after one afternoon in a mall car park. Simple rule: PLA for indoor and air-conditioned use, PETG as the minimum for car interiors and shaded outdoor spots, ASA for anything in direct sun.</p>
-          <p>ABS and ASA need an enclosed printer and good ventilation. Among the printers we currently list, the enclosed <a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> (currently <span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> SAR) and the <a href="/3d/product/bambu-lab-h2c-combo/">Bambu Lab H2C</a> (currently <span data-b3d-price="bambu-lab-h2c-combo">15,990</span> SAR) list ABS and ASA among their supported materials. Open printers such as the Bambu Lab A1 mini and A2L are made for PLA, PETG and TPU.</p>
+          <p>ABS and ASA need an enclosed printer and good ventilation. Among the printers we currently list, the enclosed <a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> (currently <span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> SAR) and the <a href="/3d/product/bambu-lab-h2c-combo/">Bambu Lab H2C</a> (currently <span data-b3d-price="bambu-lab-h2c-combo">15,990</span> SAR) list ABS and ASA among their supported materials. Open printers such as the Bambu Lab A1 mini and A2L are made for PLA, PETG and TPU.</p>
 
           <h2>Where to put your printer</h2>
           <ul>
@@ -182,7 +182,7 @@ POSTS = [
             </table>
           </div>
           <p>السيارة المغلقة في يوليو أو أغسطس تصبح أشد حرارة بكثير من الهواء الخارجي، والتابلوه تحت الشمس المباشرة أشد حرارة من ذلك. لهذا قد ينحني حامل جوال من PLA يعمل بشكل ممتاز في المكتب بعد عصر واحد في موقف مجمع تجاري. القاعدة البسيطة: PLA للاستخدام الداخلي والأماكن المكيفة، وPETG كحد أدنى لمقصورة السيارة والأماكن الخارجية المظللة، وASA لأي شيء تحت الشمس المباشرة.</p>
-          <p>تحتاج خامتا ABS وASA إلى طابعة مغلقة وتهوية جيدة. ومن الطابعات المعروضة لدينا حاليًا، تذكر طابعة <a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> المغلقة (<span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريال حاليًا) وطابعة <a href="/3d/ar/product/bambu-lab-h2c-combo/">Bambu Lab H2C</a> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريال حاليًا) خامتي ABS وASA ضمن الخامات المدعومة. أما الطابعات المفتوحة مثل Bambu Lab A1 mini وA2L فمصممة لخامات PLA وPETG وTPU.</p>
+          <p>تحتاج خامتا ABS وASA إلى طابعة مغلقة وتهوية جيدة. ومن الطابعات المعروضة لدينا حاليًا، تذكر طابعة <a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> المغلقة (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريال حاليًا) وطابعة <a href="/3d/ar/product/bambu-lab-h2c-combo/">Bambu Lab H2C</a> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريال حاليًا) خامتي ABS وASA ضمن الخامات المدعومة. أما الطابعات المفتوحة مثل Bambu Lab A1 mini وA2L فمصممة لخامات PLA وPETG وTPU.</p>
 
           <h2>أين تضع طابعتك</h2>
           <ul>
@@ -271,7 +271,7 @@ POSTS = [
                 <tr><td><a href="/3d/product/creality-sparkx-i7/">Creality SparkX i7</a></td><td><span data-b3d-price="creality-sparkx-i7|SparkX i7">2,090</span> SAR (Combo <span data-b3d-price="creality-sparkx-i7|SparkX i7 Combo">2,650</span> SAR)</td><td>260 x 260 x 255 mm</td><td>Lowest entry price, general projects</td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a></td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> SAR</td><td>180 x 180 x 180 mm</td><td>Small parts and multicolor with the AMS lite; very easy setup</td></tr>
                 <tr><td><a href="/3d/product/anycubic-kobra-3-max/">Anycubic Kobra 3 Max</a></td><td><span data-b3d-price="anycubic-kobra-3-max|Anycubic Kobra 3 Max">2,999</span> SAR</td><td>420 x 420 x 500 mm</td><td>Large architecture models and big parts in one piece</td></tr>
-                <tr><td><a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> SAR</td><td>256 x 256 x 256 mm</td><td>Enclosed; engineering materials such as ABS, ASA and PA</td></tr>
+                <tr><td><a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> SAR</td><td>256 x 256 x 256 mm</td><td>Enclosed; engineering materials such as ABS, ASA and PA</td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-a2l/">Bambu Lab A2L Combo</a></td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span> SAR</td><td>330 x 320 x 325 mm</td><td>Large, easy multicolor printing</td></tr>
               </tbody>
             </table>
@@ -387,7 +387,7 @@ POSTS = [
                 <tr><td><a href="/3d/ar/product/creality-sparkx-i7/">Creality SparkX i7</a></td><td><span data-b3d-price="creality-sparkx-i7|SparkX i7">2,090</span> ريال (الكومبو <span data-b3d-price="creality-sparkx-i7|SparkX i7 Combo">2,650</span> ريال)</td><td>260 x 260 x 255 مم</td><td>أقل سعر للبداية، ومشاريع عامة</td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a></td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> ريال</td><td>180 x 180 x 180 مم</td><td>القطع الصغيرة والطباعة متعددة الألوان مع AMS lite، وإعداد سهل جدًا</td></tr>
                 <tr><td><a href="/3d/ar/product/anycubic-kobra-3-max/">Anycubic Kobra 3 Max</a></td><td><span data-b3d-price="anycubic-kobra-3-max|Anycubic Kobra 3 Max">2,999</span> ريال</td><td>420 x 420 x 500 مم</td><td>مجسمات معمارية كبيرة وقطع ضخمة بقطعة واحدة</td></tr>
-                <tr><td><a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريال</td><td>256 x 256 x 256 مم</td><td>مغلقة، وتدعم خامات هندسية مثل ABS وASA وPA</td></tr>
+                <tr><td><a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريال</td><td>256 x 256 x 256 مم</td><td>مغلقة، وتدعم خامات هندسية مثل ABS وASA وPA</td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a2l/">Bambu Lab A2L Combo</a></td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span> ريال</td><td>330 x 320 x 325 مم</td><td>طباعة كبيرة ومتعددة الألوان بسهولة</td></tr>
               </tbody>
             </table>
@@ -467,7 +467,7 @@ POSTS = [
             'lead': "A 3D printer can turn a child’s drawing into a real object by the evening, but hot nozzles and moving parts need a sensible setup. Here is how to choose a safe, easy printer for home or the classroom.",
             'card': ('Guide', '8 min read', "Safety, enclosed vs open printers, recommended models with current prices, and project ideas for kids and classrooms."),
             'body': '''
-          <p><strong>Quick answer:</strong> For kids and classrooms in Saudi Arabia, choose a printer with automatic calibration and a simple touchscreen, print only PLA, and keep an adult in charge of the machine. If children will be close to the printer, an enclosed model is the safer choice: the <a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> is currently <span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> SAR and in stock. For a family on a tighter budget, the <a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a> (currently <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> SAR) is compact and very easy to use, but it is an open-frame printer, so place it out of reach and supervise every print.</p>
+          <p><strong>Quick answer:</strong> For kids and classrooms in Saudi Arabia, choose a printer with automatic calibration and a simple touchscreen, print only PLA, and keep an adult in charge of the machine. If children will be close to the printer, an enclosed model is the safer choice: the <a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> is currently <span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> SAR and in stock. For a family on a tighter budget, the <a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a> (currently <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> SAR) is compact and very easy to use, but it is an open-frame printer, so place it out of reach and supervise every print.</p>
 
           <h2>Safety first</h2>
           <p>Home 3D printers are designed for consumers, but they still have hot and moving parts. A few simple rules make them suitable for a family or a school.</p>
@@ -514,7 +514,7 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a></td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> SAR</td><td>Open, 180 x 180 x 180 mm</td><td>Family pick: compact, very easy, four-color printing with the AMS lite</td></tr>
                 <tr><td><a href="/3d/product/creality-sparkx-i7/">Creality SparkX i7</a></td><td><span data-b3d-price="creality-sparkx-i7|SparkX i7">2,090</span> SAR</td><td>Build volume 260 x 260 x 255 mm</td><td>Lowest entry price, automatic bed leveling</td></tr>
-                <tr><td><a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> SAR</td><td>Enclosed CoreXY</td><td>Classroom pick: parts behind a door, 5-inch touchscreen, multicolor with CANVAS</td></tr>
+                <tr><td><a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> SAR</td><td>Enclosed CoreXY</td><td>Classroom pick: parts behind a door, 5-inch touchscreen, multicolor with CANVAS</td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a></td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> SAR</td><td>Enclosed</td><td>School lab: fast, enclosed, multicolor with AMS 2 Pro</td></tr>
               </tbody>
             </table>
@@ -547,7 +547,7 @@ POSTS = [
           <h3>Is 3D printing safe for kids?</h3>
           <p>Yes, with sensible rules: PLA only, an adult in charge of the machine, a ventilated room and a placement out of reach. An enclosed printer adds an extra layer of protection from hot and moving parts.</p>
           <h3>What is the best 3D printer for a school in Saudi Arabia?</h3>
-          <p>An enclosed printer with automatic calibration. In our current catalog, the Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> SAR) is the most affordable enclosed option listed, and the Bambu Lab P2S Combo (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> SAR) suits a busier school lab.</p>
+          <p>An enclosed printer with automatic calibration. In our current catalog, the Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> SAR) is the most affordable enclosed option listed, and the Bambu Lab P2S Combo (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> SAR) suits a busier school lab.</p>
           <h3>Which filament is safest for children?</h3>
           <p>PLA. It prints at lower temperatures than most materials, has a mild smell and does not need an enclosure. Avoid ABS and ASA around young children.</p>
           <h3>How can I pay for a printer?</h3>
@@ -578,7 +578,7 @@ POSTS = [
             'lead': "يمكن للطابعة ثلاثية الأبعاد أن تحوّل رسمة طفلك إلى مجسم حقيقي قبل المساء، لكن الفوهة الساخنة والأجزاء المتحركة تحتاج إلى إعداد مدروس. إليك كيف تختار طابعة آمنة وسهلة للبيت أو الفصل.",
             'card': ('دليل', '8 دقائق قراءة', "السلامة، والطابعة المغلقة أو المفتوحة، وطرازات مقترحة بأسعارها الحالية، وأفكار مشاريع للأطفال والفصول."),
             'body': '''
-          <p><strong>الإجابة المختصرة:</strong> للأطفال والفصول الدراسية في السعودية، اختر طابعة بمعايرة تلقائية وشاشة لمس بسيطة، واطبع بخامة PLA فقط، واجعل شخصًا بالغًا مسؤولًا عن الجهاز. وإذا كان الأطفال سيقتربون من الطابعة فالطراز المغلق هو الخيار الأكثر أمانًا: طابعة <a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> سعرها حاليًا <span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريال ومتوفرة. ولعائلة بميزانية أقل، طابعة <a href="/3d/ar/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a> (<span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> ريال حاليًا) صغيرة وسهلة جدًا، لكنها مفتوحة الهيكل، فضعها بعيدًا عن متناول الصغار وراقب كل طباعة.</p>
+          <p><strong>الإجابة المختصرة:</strong> للأطفال والفصول الدراسية في السعودية، اختر طابعة بمعايرة تلقائية وشاشة لمس بسيطة، واطبع بخامة PLA فقط، واجعل شخصًا بالغًا مسؤولًا عن الجهاز. وإذا كان الأطفال سيقتربون من الطابعة فالطراز المغلق هو الخيار الأكثر أمانًا: طابعة <a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> سعرها حاليًا <span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريال ومتوفرة. ولعائلة بميزانية أقل، طابعة <a href="/3d/ar/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a> (<span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> ريال حاليًا) صغيرة وسهلة جدًا، لكنها مفتوحة الهيكل، فضعها بعيدًا عن متناول الصغار وراقب كل طباعة.</p>
 
           <h2>السلامة أولًا</h2>
           <p>الطابعات المنزلية مصممة للمستهلكين، لكنها تحتوي على أجزاء ساخنة ومتحركة. وبعض القواعد البسيطة تجعلها مناسبة للعائلة أو المدرسة.</p>
@@ -625,7 +625,7 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a></td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> ريال</td><td>مفتوحة، 180 x 180 x 180 مم</td><td>اختيار العائلة: صغيرة وسهلة جدًا، وطباعة بأربعة ألوان مع AMS lite</td></tr>
                 <tr><td><a href="/3d/ar/product/creality-sparkx-i7/">Creality SparkX i7</a></td><td><span data-b3d-price="creality-sparkx-i7|SparkX i7">2,090</span> ريال</td><td>حجم الطباعة 260 x 260 x 255 مم</td><td>أقل سعر للبداية، وتسوية تلقائية للسطح</td></tr>
-                <tr><td><a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريال</td><td>مغلقة CoreXY</td><td>اختيار الفصل: الأجزاء خلف باب، وشاشة لمس 5 بوصات، وطباعة ملونة بنظام CANVAS</td></tr>
+                <tr><td><a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريال</td><td>مغلقة CoreXY</td><td>اختيار الفصل: الأجزاء خلف باب، وشاشة لمس 5 بوصات، وطباعة ملونة بنظام CANVAS</td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a></td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال</td><td>مغلقة</td><td>معمل المدرسة: سريعة ومغلقة وملونة مع AMS 2 Pro</td></tr>
               </tbody>
             </table>
@@ -658,7 +658,7 @@ POSTS = [
           <h3>هل الطباعة ثلاثية الأبعاد آمنة للأطفال؟</h3>
           <p>نعم، مع قواعد معقولة: خامة PLA فقط، وشخص بالغ مسؤول عن الجهاز، وغرفة جيدة التهوية، ومكان بعيد عن متناول الصغار. والطابعة المغلقة تضيف حماية إضافية من الأجزاء الساخنة والمتحركة.</p>
           <h3>ما أفضل طابعة ثلاثية الأبعاد لمدرسة في السعودية؟</h3>
-          <p>طابعة مغلقة بمعايرة تلقائية. في الكتالوج الحالي، Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريال) هي الخيار المغلق الأقل سعرًا بين المعروض، وBambu Lab P2S Combo (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال) تناسب معمل مدرسة أكثر نشاطًا.</p>
+          <p>طابعة مغلقة بمعايرة تلقائية. في الكتالوج الحالي، Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريال) هي الخيار المغلق الأقل سعرًا بين المعروض، وBambu Lab P2S Combo (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال) تناسب معمل مدرسة أكثر نشاطًا.</p>
           <h3>ما أكثر خامات الفلمنت أمانًا للأطفال؟</h3>
           <p>PLA، فهو يُطبع بحرارة أقل من معظم الخامات، ورائحته خفيفة، ولا يحتاج إلى طابعة مغلقة. وتجنب ABS وASA بالقرب من الأطفال الصغار.</p>
           <h3>كيف أدفع ثمن الطابعة؟</h3>

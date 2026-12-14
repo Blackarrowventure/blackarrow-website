@@ -19,14 +19,14 @@ POSTS = [
             'card': ('Review', '7 min read', 'Elegoo Centauri Carbon 2 in Saudi Arabia: price, CANVAS 4-color system, specs, pros and cons, and how it compares with the Bambu Lab P1S.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>The <a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> is the lowest-cost way in our range to get an <b>enclosed printer with 4-color printing</b>. At <span data-b3d-price="elegoo-centauri-carbon-2">3,050</span>&nbsp;SAR it comes with the CANVAS multi-color system and a hardened-steel nozzle rated to 350&nbsp;&deg;C, so it handles ABS, ASA and carbon-fiber blends as well as PLA and PETG. Choose it if you want those materials and colors on a budget; choose a Bambu Lab printer if the smoothest software matters most to you.</p>
+          <p>The <a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> is the lowest-cost way in our range to get an <b>enclosed printer with 4-color printing</b>. At <span data-b3d-price="elegoo-centauri-carbon-2">3,999</span>&nbsp;SAR it comes with the CANVAS multi-color system and a hardened-steel nozzle rated to 350&nbsp;&deg;C, so it handles ABS, ASA and carbon-fiber blends as well as PLA and PETG. Choose it if you want those materials and colors on a budget; choose a Bambu Lab printer if the smoothest software matters most to you.</p>
 
           <h2>Price in Saudi Arabia</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th>Model</th><th>What you get</th><th>Price (SAR)</th><th>Stock</th></tr></thead>
               <tbody>
-                <tr><td>Elegoo Centauri Carbon 2</td><td>Enclosed printer with CANVAS (up to 4 filaments)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-stock="elegoo-centauri-carbon-2">In stock</span></td></tr>
+                <tr><td>Elegoo Centauri Carbon 2</td><td>Enclosed printer with CANVAS (up to 4 filaments)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span></td><td><span data-b3d-stock="elegoo-centauri-carbon-2">In stock</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -72,7 +72,7 @@ POSTS = [
             <table>
               <thead><tr><th></th><th>Centauri Carbon 2</th><th>Bambu Lab P1S</th></tr></thead>
               <tbody>
-                <tr><td>Price (SAR)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td></tr>
+                <tr><td>Price (SAR)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span></td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td></tr>
                 <tr><td>Multi-color</td><td>CANVAS, 4 filaments (included)</td><td>AMS (sold separately)</td></tr>
                 <tr><td>Hot end / nozzle</td><td>350 &deg;C, hardened steel</td><td>300 &deg;C, stainless steel</td></tr>
                 <tr><td>Bed temperature</td><td>Up to 110 &deg;C</td><td>Up to 100 &deg;C</td></tr>
@@ -85,7 +85,7 @@ POSTS = [
 
           <h2>FAQ</h2>
           <h3>How much is the Elegoo Centauri Carbon 2 in Saudi Arabia?</h3>
-          <p>At Black Arrow 3D it is <span data-b3d-price="elegoo-centauri-carbon-2">3,050</span>&nbsp;SAR with the CANVAS multi-color system, VAT included, with free delivery.</p>
+          <p>At Black Arrow 3D it is <span data-b3d-price="elegoo-centauri-carbon-2">3,999</span>&nbsp;SAR with the CANVAS multi-color system, VAT included, with free delivery.</p>
           <h3>Can the Centauri Carbon 2 print ABS and ASA?</h3>
           <p>Yes. It is fully enclosed with a 110&nbsp;&deg;C bed, which is what ABS and ASA need to avoid warping.</p>
           <h3>Can it print carbon-fiber filament?</h3>
@@ -115,14 +115,14 @@ POSTS = [
             'card': ('مراجعة', '7 دقائق قراءة', 'Elegoo Centauri Carbon 2 في السعودية: السعر ونظام CANVAS بأربعة ألوان والمواصفات والمميزات والملاحظات ومقارنتها مع P1S.'),
             'body': '''
           <h2>الإجابة السريعة</h2>
-          <p>‏<a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> هي الطريقة الأقل تكلفة في متجرنا للحصول على <b>طابعة مغلقة تطبع بأربعة ألوان</b>. بسعر <span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريال تأتي مع نظام الألوان CANVAS وفوهة من الفولاذ المقسّى تتحمل حتى 350 °م، فتطبع ABS وASA والخامات المدعمة بألياف الكربون إلى جانب PLA وPETG. اخترها إذا أردت هذه الخامات والألوان بميزانية محدودة، واختر طابعة من بامبو لاب إذا كانت سلاسة البرامج هي الأهم لك.</p>
+          <p>‏<a href="/3d/ar/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a> هي الطريقة الأقل تكلفة في متجرنا للحصول على <b>طابعة مغلقة تطبع بأربعة ألوان</b>. بسعر <span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريال تأتي مع نظام الألوان CANVAS وفوهة من الفولاذ المقسّى تتحمل حتى 350 °م، فتطبع ABS وASA والخامات المدعمة بألياف الكربون إلى جانب PLA وPETG. اخترها إذا أردت هذه الخامات والألوان بميزانية محدودة، واختر طابعة من بامبو لاب إذا كانت سلاسة البرامج هي الأهم لك.</p>
 
           <h2>السعر في السعودية</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th>الطراز</th><th>ما تحصل عليه</th><th>السعر (ريال)</th><th>التوفر</th></tr></thead>
               <tbody>
-                <tr><td>Elegoo Centauri Carbon 2</td><td>طابعة مغلقة مع CANVAS (حتى 4 خيوط)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-stock="elegoo-centauri-carbon-2">متوفر</span></td></tr>
+                <tr><td>Elegoo Centauri Carbon 2</td><td>طابعة مغلقة مع CANVAS (حتى 4 خيوط)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span></td><td><span data-b3d-stock="elegoo-centauri-carbon-2">متوفر</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -168,7 +168,7 @@ POSTS = [
             <table>
               <thead><tr><th></th><th>Centauri Carbon 2</th><th>Bambu Lab P1S</th></tr></thead>
               <tbody>
-                <tr><td>السعر (ريال)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,050</span></td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td></tr>
+                <tr><td>السعر (ريال)</td><td><span data-b3d-price="elegoo-centauri-carbon-2">3,999</span></td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td></tr>
                 <tr><td>الألوان المتعددة</td><td>CANVAS، 4 خيوط (مرفق)</td><td>AMS (يُباع منفصلًا)</td></tr>
                 <tr><td>رأس الطباعة / الفوهة</td><td>350 °م، فولاذ مقسّى</td><td>300 °م، فولاذ مقاوم للصدأ</td></tr>
                 <tr><td>حرارة السرير</td><td>حتى 110 °م</td><td>حتى 100 °م</td></tr>
@@ -181,7 +181,7 @@ POSTS = [
 
           <h2>أسئلة شائعة</h2>
           <h3>كم سعر Elegoo Centauri Carbon 2 في السعودية؟</h3>
-          <p>لدى بلاك آرو 3D سعرها <span data-b3d-price="elegoo-centauri-carbon-2">3,050</span> ريال مع نظام الألوان CANVAS، شاملة الضريبة، مع توصيل مجاني.</p>
+          <p>لدى بلاك آرو 3D سعرها <span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريال مع نظام الألوان CANVAS، شاملة الضريبة، مع توصيل مجاني.</p>
           <h3>هل تطبع Centauri Carbon 2 خامات ABS وASA؟</h3>
           <p>نعم. فهي مغلقة بالكامل وسريرها يصل إلى 110 °م، وهذا ما تحتاجه ABS وASA لتجنب الالتواء.</p>
           <h3>هل تطبع خيوط ألياف الكربون؟</h3>
