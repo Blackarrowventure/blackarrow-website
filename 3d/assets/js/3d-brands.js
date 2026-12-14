@@ -14,7 +14,8 @@
     'KINGROON',
     'Polymaker',
     'eSUN',
-    'Sunlu',
+    'SUNLU',
+    'YARN',
     'Generic',
     'Black Arrow'
   ];

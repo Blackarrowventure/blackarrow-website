@@ -2464,8 +2464,8 @@ def static_page_url(slug, lang):
 
 
 # ---- Offers page body (29 Nov 2026) ----
-OFFER_LOGOS = {'KINGROON': 'kingroon.png', 'eSUN': 'esun.png', 'SUNLU': 'sunlu.png', 'Bambu Lab': 'bambu-lab.svg'}
-OFFER_BRAND_ORDER = ['KINGROON', 'eSUN', 'SUNLU', 'Bambu Lab', 'Generic']
+OFFER_LOGOS = {'KINGROON': 'kingroon.png', 'eSUN': 'esun.png', 'SUNLU': 'sunlu.png', 'Bambu Lab': 'bambu-lab.svg', 'YARN': 'yarn.png'}
+OFFER_BRAND_ORDER = ['KINGROON', 'eSUN', 'SUNLU', 'YARN', 'Bambu Lab']
 
 
 def _offer_tpu(p):
@@ -2543,7 +2543,7 @@ def offers_main_html(lang):
 
     # "Build your pack" tiles, one per brand with filament in stock.
     tiles = []
-    for brand in ['KINGROON', 'eSUN', 'SUNLU', 'Bambu Lab']:
+    for brand in ['KINGROON', 'eSUN', 'SUNLU', 'YARN', 'Bambu Lab']:
         ps = [p for p in PRODUCTS if p.get('category') == 'Filament' and p.get('brand') == brand and p.get('available') is not False and not _offer_tpu(p)]
         if not ps:
             continue

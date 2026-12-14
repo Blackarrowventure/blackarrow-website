@@ -491,6 +491,10 @@
 "d": "2026-12-14",
 "h": "1291befbe8e714c0"
 },
+"https://www.blackarrowksa.com/3d/ar/product/new-saudi-pla-filament/": {
+"d": "2026-12-15",
+"h": "2e393419e3f5efbb"
+},
 "https://www.blackarrowksa.com/3d/ar/product/one-piece-jolly-roger-keychain/": {
 "d": "2026-12-14",
 "h": "57d4418b8b498359"
@@ -603,10 +607,6 @@
 "d": "2026-12-14",
 "h": "a18cf073c393f193"
 },
-"https://www.blackarrowksa.com/3d/ar/product/yarn-pla-filament/": {
-"d": "2026-12-15",
-"h": "32a3ae6413e5a300"
-},
 "https://www.blackarrowksa.com/3d/ar/quote/": {
 "d": "2026-11-05",
 "h": "db33c61d91796493"
@@ -621,7 +621,7 @@
 },
 "https://www.blackarrowksa.com/3d/ar/shop/": {
 "d": "2026-12-15",
-"h": "c4ae3a1ca2da6529"
+"h": "51b15f7afe5fa0cb"
 },
 "https://www.blackarrowksa.com/3d/ar/shop/3d-artwork/": {
 "d": "2026-12-02",
@@ -637,7 +637,7 @@
 },
 "https://www.blackarrowksa.com/3d/ar/shop/filament/": {
 "d": "2026-12-15",
-"h": "ebd81c4354cc3114"
+"h": "c913ef4bc868b036"
 },
 "https://www.blackarrowksa.com/3d/ar/warranty/": {
 "d": "2026-12-14",
@@ -1111,6 +1111,10 @@
 "d": "2026-12-14",
 "h": "6ae1df60cb0ab9da"
 },
+"https://www.blackarrowksa.com/3d/product/new-saudi-pla-filament/": {
+"d": "2026-12-15",
+"h": "7f9ea41c9e1f8737"
+},
 "https://www.blackarrowksa.com/3d/product/one-piece-jolly-roger-keychain/": {
 "d": "2026-12-14",
 "h": "0c99a69061c76050"
@@ -1223,10 +1227,6 @@
 "d": "2026-12-14",
 "h": "cd51836db18cad07"
 },
-"https://www.blackarrowksa.com/3d/product/yarn-pla-filament/": {
-"d": "2026-12-15",
-"h": "900ab526e804bd03"
-},
 "https://www.blackarrowksa.com/3d/quote/": {
 "d": "2026-11-05",
 "h": "a5695a3d2f81bd2a"
@@ -1245,7 +1245,7 @@
 },
 "https://www.blackarrowksa.com/3d/shop/": {
 "d": "2026-12-15",
-"h": "cc093047a683053d"
+"h": "a885d3a206d6d592"
 },
 "https://www.blackarrowksa.com/3d/shop/3d-artwork/": {
 "d": "2026-12-02",
@@ -1261,7 +1261,7 @@
 },
 "https://www.blackarrowksa.com/3d/shop/filament/": {
 "d": "2026-12-15",
-"h": "fc267f1b2f150f6f"
+"h": "c905a4d33a01fef9"
 },
 "https://www.blackarrowksa.com/3d/terms/": {
 "d": "2026-11-05",
