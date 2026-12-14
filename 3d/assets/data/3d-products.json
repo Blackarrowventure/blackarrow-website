@@ -8473,42 +8473,42 @@
         {
           "label": "Blue",
           "label_ar": "أزرق",
-          "price": 60,
+          "price": 65,
           "swatch": "#3b3f9e",
           "image": "/3d/assets/images/products/esun-petg-basic-blue.webp"
         },
         {
           "label": "Red",
           "label_ar": "أحمر",
-          "price": 60,
+          "price": 65,
           "swatch": "#c0392b",
           "image": "/3d/assets/images/products/esun-petg-basic-red.webp"
         },
         {
           "label": "Silver",
           "label_ar": "فضي",
-          "price": 60,
+          "price": 65,
           "swatch": "#b8bcc2",
           "image": "/3d/assets/images/products/esun-petg-basic-silver.webp"
         },
         {
           "label": "Grey",
           "label_ar": "رمادي",
-          "price": 60,
+          "price": 65,
           "swatch": "#8a8f94",
           "image": "/3d/assets/images/products/esun-petg-basic-grey.webp"
         },
         {
           "label": "White",
           "label_ar": "أبيض",
-          "price": 60,
+          "price": 65,
           "swatch": "#f4f3ef",
           "image": "/3d/assets/images/products/esun-petg-basic-white.webp"
         },
         {
           "label": "Black",
           "label_ar": "أسود",
-          "price": 60,
+          "price": 65,
           "swatch": "#1a1a1a",
           "image": "/3d/assets/images/products/esun-petg-basic-black.webp"
         }

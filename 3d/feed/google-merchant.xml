@@ -20,7 +20,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h3c-09.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h3c-10.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h3c-11.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>17899.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -66,7 +66,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-04.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-05.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-06.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>preorder</g:availability>
       <g:price>2399.00 SAR</g:price>
       <g:sale_price>1999.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
@@ -279,7 +279,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-02.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-03.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-05.jpg</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>6299.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -5154,7 +5154,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>60.00 SAR</g:price>
+      <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -5178,7 +5178,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>60.00 SAR</g:price>
+      <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -5202,7 +5202,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>60.00 SAR</g:price>
+      <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -5226,7 +5226,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>60.00 SAR</g:price>
+      <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -5250,7 +5250,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>60.00 SAR</g:price>
+      <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -5273,8 +5273,8 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-white.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>60.00 SAR</g:price>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
       <g:identifier_exists>no</g:identifier_exists>

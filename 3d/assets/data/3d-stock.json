@@ -88,7 +88,7 @@
   {
    "id": "bambu-lab-h3c",
    "variant": "",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -100,7 +100,7 @@
   {
    "id": "bambu-lab-p2s",
    "variant": "Combo (printer + AMS 2 Pro)",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -208,7 +208,7 @@
   {
    "id": "esun-petg-basic-filament",
    "variant": "Black",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -342,6 +342,12 @@
    "variant": "Turquoise Green",
    "available": false,
    "preorder": false
+  },
+  {
+   "id": "flashforge-ad5x",
+   "variant": "",
+   "available": true,
+   "preorder": true
   },
   {
    "id": "flashforge-adventurer-5m",
