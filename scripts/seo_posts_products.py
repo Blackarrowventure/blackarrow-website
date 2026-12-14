@@ -18,10 +18,10 @@ def meta_ar(kind_ar, mins_ar):
     return kind_ar + ' &middot; ' + AR_DATE + ' &middot; ' + mins_ar
 
 
-DELIVERY_EN = ('Black Arrow 3D ships from Dammam to every city in Saudi Arabia: Regular delivery takes 4–5 business days '
+DELIVERY_EN = ('Black Arrow 3D ships from Dammam to every city in Saudi Arabia: Regular delivery takes 4–6 business days '
                '(30&nbsp;SAR) and Fast delivery 2–3 business days (50&nbsp;SAR). Regular delivery is free on every order that '
                'includes a 3D printer, and on any order from 3,000&nbsp;SAR.')
-DELIVERY_AR = ('يشحن Black Arrow 3D من الدمام إلى جميع مدن المملكة: التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) '
+DELIVERY_AR = ('يشحن Black Arrow 3D من الدمام إلى جميع مدن المملكة: التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) '
                'والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد، '
                'ولأي طلب من 500 ريال.')
 

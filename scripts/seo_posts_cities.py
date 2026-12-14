@@ -51,7 +51,7 @@ POSTS = [
           <h2>Delivery to Riyadh</h2>
           <p>We ship from Dammam to every district of Riyadh. In-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, are dispatched the same day; later orders leave on the next business day.</p>
           <ul>
-            <li><strong>Standard delivery:</strong> 4–5 business days, 30 SAR.</li>
+            <li><strong>Standard delivery:</strong> 4–6 business days, 30 SAR.</li>
             <li><strong>Fast delivery:</strong> 2–3 business days, 50 SAR.</li>
             <li>Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR.</li>
             <li>3D printed items are made to order in 3–5 business days before they ship.</li>
@@ -65,7 +65,7 @@ POSTS = [
 
           <h2>Frequently asked questions</h2>
           <h3>Do you deliver 3D printers to all of Riyadh?</h3>
-          <p>Yes. We deliver anywhere in Riyadh and across Saudi Arabia: standard delivery takes 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR).</p>
+          <p>Yes. We deliver anywhere in Riyadh and across Saudi Arabia: standard delivery takes 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR).</p>
           <h3>Is filament affected by Riyadh’s dry climate?</h3>
           <p>Much less than on the coast. The bigger risks are heat and dust, so keep spools sealed, out of the sun and never in a parked car.</p>
           <h3>Which printer is best for a university project in Riyadh?</h3>
@@ -124,7 +124,7 @@ POSTS = [
           <h2>التوصيل إلى الرياض</h2>
           <p>نشحن من الدمام إلى جميع أحياء الرياض. الطلبات المتوفرة في المخزون قبل الساعة 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وما بعد ذلك يُشحن في يوم العمل التالي.</p>
           <ul>
-            <li><strong>التوصيل العادي:</strong> 4–5 أيام عمل، بتكلفة 30 ريالًا.</li>
+            <li><strong>التوصيل العادي:</strong> 4–6 أيام عمل، بتكلفة 30 ريالًا.</li>
             <li><strong>التوصيل السريع:</strong> 2–3 أيام عمل، بتكلفة 50 ريالًا.</li>
             <li>التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر، ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال.</li>
             <li>المطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل شحنها.</li>
@@ -138,7 +138,7 @@ POSTS = [
 
           <h2>الأسئلة الشائعة</h2>
           <h3>هل توصلون الطابعات إلى جميع أحياء الرياض؟</h3>
-          <p>نعم، نوصل إلى أي مكان في الرياض وفي جميع مناطق المملكة: التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا).</p>
+          <p>نعم، نوصل إلى أي مكان في الرياض وفي جميع مناطق المملكة: التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا).</p>
           <h3>هل يتأثر الفلمنت بجفاف الرياض؟</h3>
           <p>أقل بكثير من المدن الساحلية. الخطر الأكبر هو الحرارة والغبار، فاحفظ البكرات مغلقة وبعيدة عن الشمس ولا تتركها في السيارة.</p>
           <h3>ما أفضل طابعة لمشروع جامعي في الرياض؟</h3>
@@ -201,7 +201,7 @@ POSTS = [
           <p>Buy filament in quantities you will use within a few weeks, and keep a dry box ready. PLA is the easiest material for props and gifts; PETG is tougher and better for parts that stay outdoors or in a hot car. Browse the <a href="/3d/shop/filament/">filament shop</a> and the <a href="/3d/blog/which-filament-for-which-print/">which filament for which print</a> guide.</p>
 
           <h2>Delivery to Jeddah</h2>
-          <p>We ship from Dammam to every part of Jeddah, including Obhur and the southern districts. In-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery takes 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
+          <p>We ship from Dammam to every part of Jeddah, including Obhur and the southern districts. In-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery takes 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
 
           <h2>Payment and warranty</h2>
           <p>We accept bank transfer, Visa, Mastercard, mada and Apple Pay, plus pay later with Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders, and you see it at checkout. Printers carry the manufacturer’s warranty for defective products, and we help you with the claim.</p>
@@ -215,7 +215,7 @@ POSTS = [
           <h3>Which printer is best for cosplay in Jeddah?</h3>
           <p>A large build volume saves gluing time. The Bambu Lab A2L Combo and the Anycubic Kobra 3 Max are the two large-format options on our store.</p>
           <h3>How long does delivery to Jeddah take?</h3>
-          <p>Standard delivery is 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR), after dispatch from Dammam.</p>
+          <p>Standard delivery is 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR), after dispatch from Dammam.</p>
 
           <div class="b3d-article__cta">
             <p>Set up for the coast with the right printer and dry filament. Questions? WhatsApp +966 56 022 4715.</p>
@@ -268,7 +268,7 @@ POSTS = [
           <p>اشترِ من الفلمنت ما ستستخدمه خلال أسابيع قليلة، وجهّز صندوق تجفيف. فلمنت PLA الأسهل للمجسمات والهدايا، أما PETG فأقوى وأنسب للقطع التي تبقى في الخارج أو في سيارة حارة. تصفح <a href="/3d/ar/shop/filament/">قسم الفلمنت</a> ودليل <a href="/3d/ar/blog/which-filament-for-which-print/">أي فلمنت لأي طباعة</a>.</p>
 
           <h2>التوصيل إلى جدة</h2>
-          <p>نشحن من الدمام إلى جميع أنحاء جدة، ومنها أبحر والأحياء الجنوبية. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
+          <p>نشحن من الدمام إلى جميع أنحاء جدة، ومنها أبحر والأحياء الجنوبية. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
 
           <h2>الدفع والضمان</h2>
           <p>نقبل التحويل البنكي وVisa وMastercard ومدى وApple Pay، والدفع الآجل عبر تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر لك في صفحة الدفع. الطابعات مشمولة بضمان الشركة المصنعة للمنتجات المعيبة، ونساعدك في إجراءات المطالبة.</p>
@@ -282,7 +282,7 @@ POSTS = [
           <h3>ما أفضل طابعة للكوسبلاي في جدة؟</h3>
           <p>المساحة الكبيرة توفر وقت اللصق. Bambu Lab A2L Combo وAnycubic Kobra 3 Max هما الخياران كبيرا الحجم في متجرنا.</p>
           <h3>كم يستغرق التوصيل إلى جدة؟</h3>
-          <p>التوصيل العادي 4–5 أيام عمل (30 ريالًا) والسريع 2–3 أيام عمل (50 ريالًا) بعد الشحن من الدمام.</p>
+          <p>التوصيل العادي 4–6 أيام عمل (30 ريالًا) والسريع 2–3 أيام عمل (50 ريالًا) بعد الشحن من الدمام.</p>
 
           <div class="b3d-article__cta">
             <p>جهّز نفسك للساحل بالطابعة المناسبة وفلمنت جاف. لديك سؤال؟ واتساب ‎+966 56 022 4715.</p>
@@ -339,7 +339,7 @@ POSTS = [
           <p>White and grey PLA are the standard for architecture models because they show shape and shadow clearly. Our <a href="/3d/product/filament-pla-1kg/">PLA+ Filament 1kg</a> is currently <span data-b3d-price="filament-pla-1kg">65</span> SAR, and KINGROON PLA Basic is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR. Keep a spare <a href="/3d/product/bambu-hotend-a1-series/">A1 series hotend</a> (currently from <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> SAR) if you print every day on an A1 mini.</p>
 
           <h2>Delivery to Makkah</h2>
-          <p>We deliver to all districts of Makkah from our base in Dammam. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; later orders go out the next business day. Choose standard delivery (4–5 business days, 30 SAR) or fast delivery (2–3 business days, 50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping. Pre-order items follow the timing shown on their product page.</p>
+          <p>We deliver to all districts of Makkah from our base in Dammam. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; later orders go out the next business day. Choose standard delivery (4–6 business days, 30 SAR) or fast delivery (2–3 business days, 50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping. Pre-order items follow the timing shown on their product page.</p>
 
           <h2>Payment and warranty</h2>
           <p>Pay by bank transfer, card (Visa, Mastercard, mada), Apple Pay, Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders and is shown at checkout. Defective products are covered by the manufacturer’s warranty, and we help you through the claim.</p>
@@ -353,7 +353,7 @@ POSTS = [
           <h3>Which printer is good for architecture students?</h3>
           <p>The Bambu Lab A1 mini Combo is enough for small models; for large site models the Bambu Lab A2L Combo offers much more build space.</p>
           <h3>How much is delivery to Makkah?</h3>
-          <p>Standard delivery costs 30 SAR (4–5 business days) and fast delivery 50 SAR (2–3 business days). Regular delivery is free on qualifying orders.</p>
+          <p>Standard delivery costs 30 SAR (4–6 business days) and fast delivery 50 SAR (2–3 business days). Regular delivery is free on qualifying orders.</p>
 
           <div class="b3d-article__cta">
             <p>Printers, filament and ready-made 3D printed gifts, delivered to Makkah. Need advice first? WhatsApp +966 56 022 4715 or email sales@blackarrowksa.com.</p>
@@ -406,7 +406,7 @@ POSTS = [
           <p>فلمنت PLA الأبيض والرمادي هو المعتاد في المجسمات المعمارية لأنه يُظهر الشكل والظلال بوضوح. سعر <a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+ 1 كجم</a> حاليًا <span data-b3d-price="filament-pla-1kg">65</span> ريالًا، وKINGROON PLA Basic حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا. وإذا كنت تطبع يوميًا على A1 mini فاحتفظ بـ <a href="/3d/ar/product/bambu-hotend-a1-series/">هوت إند احتياطي لسلسلة A1</a> (حاليًا من <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> ريال).</p>
 
           <h2>التوصيل إلى مكة المكرمة</h2>
-          <p>نوصل إلى جميع أحياء مكة من مقرنا في الدمام. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وما بعد ذلك في يوم العمل التالي. اختر التوصيل العادي (4–5 أيام عمل، 30 ريالًا) أو السريع (2–3 أيام عمل، 50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. المطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن، أما منتجات الطلب المسبق فتتبع المدة الموضحة في صفحة كل منتج.</p>
+          <p>نوصل إلى جميع أحياء مكة من مقرنا في الدمام. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وما بعد ذلك في يوم العمل التالي. اختر التوصيل العادي (4–6 أيام عمل، 30 ريالًا) أو السريع (2–3 أيام عمل، 50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. المطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن، أما منتجات الطلب المسبق فتتبع المدة الموضحة في صفحة كل منتج.</p>
 
           <h2>الدفع والضمان</h2>
           <p>ادفع بالتحويل البنكي أو البطاقة (Visa وMastercard ومدى) أو Apple Pay أو تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر في صفحة الدفع. المنتجات المعيبة مشمولة بضمان الشركة المصنعة، ونساعدك في إجراءات المطالبة.</p>
@@ -420,7 +420,7 @@ POSTS = [
           <h3>ما الطابعة المناسبة لطلاب العمارة؟</h3>
           <p>تكفي Bambu Lab A1 mini Combo للمجسمات الصغيرة، أما نماذج المواقع الكبيرة فتوفر لها Bambu Lab A2L Combo مساحة أكبر بكثير.</p>
           <h3>كم تكلفة التوصيل إلى مكة؟</h3>
-          <p>التوصيل العادي 30 ريالًا (4–5 أيام عمل) والسريع 50 ريالًا (2–3 أيام عمل)، والتوصيل العادي مجاني للطلبات المؤهلة.</p>
+          <p>التوصيل العادي 30 ريالًا (4–6 أيام عمل) والسريع 50 ريالًا (2–3 أيام عمل)، والتوصيل العادي مجاني للطلبات المؤهلة.</p>
 
           <div class="b3d-article__cta">
             <p>طابعات وفلمنت وهدايا مطبوعة جاهزة مع التوصيل إلى مكة المكرمة. تحتاج استشارة أولًا؟ واتساب ‎+966 56 022 4715 أو البريد sales@blackarrowksa.com.</p>
@@ -479,7 +479,7 @@ POSTS = [
           <p>For signs and gifts, PLA gives the best colours and the easiest printing. KINGROON PLA Basic is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR per kilo in black, white, grey, silver, red and orange. For items that sit outdoors, use PETG. See the full range in the <a href="/3d/shop/filament/">filament shop</a>.</p>
 
           <h2>Delivery to Madinah</h2>
-          <p>Orders are shipped from Dammam to any address in Madinah. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day, otherwise the next business day. Standard delivery: 4–5 business days for 30 SAR. Fast delivery: 2–3 business days for 50 SAR. Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
+          <p>Orders are shipped from Dammam to any address in Madinah. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day, otherwise the next business day. Standard delivery: 4–6 business days for 30 SAR. Fast delivery: 2–3 business days for 50 SAR. Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
 
           <h2>Payment and warranty</h2>
           <p>Choose bank transfer, Visa, Mastercard, mada, Apple Pay, Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders and is shown at checkout. Printers come with the manufacturer’s warranty against defects, and our team helps you with any claim, in Arabic or English.</p>
@@ -493,7 +493,7 @@ POSTS = [
           <h3>Can a 3D printer make two-colour Arabic name plates?</h3>
           <p>Yes. Printers with a multicolour system such as the Bambu Lab A1 mini Combo or the Snapmaker U1 print raised lettering in a different colour automatically.</p>
           <h3>Do you deliver to Madinah?</h3>
-          <p>Yes, with standard delivery in 4–5 business days (30 SAR) or fast delivery in 2–3 business days (50 SAR).</p>
+          <p>Yes, with standard delivery in 4–6 business days (30 SAR) or fast delivery in 2–3 business days (50 SAR).</p>
 
           <div class="b3d-article__cta">
             <p>Find your printer, filament and gifts with delivery to Madinah. Message us on WhatsApp at +966 56 022 4715 for help choosing.</p>
@@ -548,7 +548,7 @@ POSTS = [
           <p>للوحات والهدايا يعطي PLA أجمل الألوان وأسهل طباعة. سعر KINGROON PLA Basic حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا للكيلو بألوان الأسود والأبيض والرمادي والفضي والأحمر والبرتقالي. وللقطع التي تبقى في الخارج استخدم PETG. تصفح المجموعة كاملة في <a href="/3d/ar/shop/filament/">قسم الفلمنت</a>.</p>
 
           <h2>التوصيل إلى المدينة المنورة</h2>
-          <p>نشحن الطلبات من الدمام إلى أي عنوان في المدينة المنورة. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي: 4–5 أيام عمل بتكلفة 30 ريالًا. التوصيل السريع: 2–3 أيام عمل بتكلفة 50 ريالًا. التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
+          <p>نشحن الطلبات من الدمام إلى أي عنوان في المدينة المنورة. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي: 4–6 أيام عمل بتكلفة 30 ريالًا. التوصيل السريع: 2–3 أيام عمل بتكلفة 50 ريالًا. التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
 
           <h2>الدفع والضمان</h2>
           <p>اختر التحويل البنكي أو Visa أو Mastercard أو مدى أو Apple Pay أو تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر في صفحة الدفع. الطابعات مشمولة بضمان الشركة المصنعة ضد العيوب، وفريقنا يساعدك في أي مطالبة بالعربية أو الإنجليزية.</p>
@@ -562,7 +562,7 @@ POSTS = [
           <h3>هل تستطيع الطابعة ثلاثية الأبعاد صنع لوحات أسماء عربية بلونين؟</h3>
           <p>نعم، فالطابعات المزودة بنظام ألوان مثل Bambu Lab A1 mini Combo أو Snapmaker U1 تطبع الحروف البارزة بلون مختلف تلقائيًا.</p>
           <h3>هل توصلون إلى المدينة المنورة؟</h3>
-          <p>نعم، بالتوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) أو السريع خلال 2–3 أيام عمل (50 ريالًا).</p>
+          <p>نعم، بالتوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) أو السريع خلال 2–3 أيام عمل (50 ريالًا).</p>
 
           <div class="b3d-article__cta">
             <p>اعثر على طابعتك والفلمنت والهدايا مع التوصيل إلى المدينة المنورة. راسلنا على واتساب ‎+966 56 022 4715 لمساعدتك في الاختيار.</p>
@@ -622,7 +622,7 @@ POSTS = [
           <p>KINGROON <a href="/3d/product/kingroon-petg-basic-filament/">PETG Basic</a> (currently <span data-b3d-price="kingroon-petg-basic-filament">65</span> SAR) is a good everyday engineering material: tougher and more heat resistant than PLA. Bambu Lab A1 series owners can find replacement hotends in <a href="/3d/shop/accessories/">accessories</a>. Read <a href="/3d/blog/which-filament-for-which-print/">which filament for which print</a> before choosing materials for functional parts.</p>
 
           <h2>Delivery in Dammam, Khobar and Dhahran</h2>
-          <p>Delivery terms are the same across Saudi Arabia. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery takes 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
+          <p>Delivery terms are the same across Saudi Arabia. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery takes 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
 
           <h2>Payment and warranty</h2>
           <p>Pay by bank transfer, card (Visa, Mastercard, mada), Apple Pay, Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders and is shown at checkout. Printers carry the manufacturer’s warranty for defective products, and we help you with the claim process.</p>
@@ -694,7 +694,7 @@ POSTS = [
           <p>فلمنت <a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a> (حاليًا <span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا) خامة هندسية يومية جيدة، أقوى من PLA وأكثر تحملًا للحرارة. ويجد مالكو طابعات Bambu Lab من سلسلة A1 هوت إند بديلًا في <a href="/3d/ar/shop/accessories/">قسم الإكسسوارات</a>. اقرأ <a href="/3d/ar/blog/which-filament-for-which-print/">أي فلمنت لأي طباعة</a> قبل اختيار خامة القطع العملية.</p>
 
           <h2>التوصيل في الدمام والخبر والظهران</h2>
-          <p>شروط التوصيل واحدة في جميع أنحاء المملكة. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
+          <p>شروط التوصيل واحدة في جميع أنحاء المملكة. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
 
           <h2>الدفع والضمان</h2>
           <p>ادفع بالتحويل البنكي أو البطاقة (Visa وMastercard ومدى) أو Apple Pay أو تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر في صفحة الدفع. الطابعات مشمولة بضمان الشركة المصنعة للمنتجات المعيبة، ونساعدك في إجراءات المطالبة.</p>
@@ -766,7 +766,7 @@ POSTS = [
           <p>KINGROON <a href="/3d/product/kingroon-petg-basic-filament/">PETG Basic</a> and PLA Basic are each currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR per kilo. Keep spare nozzles and hotends for printers that run every day; you will find them under <a href="/3d/shop/accessories/">accessories</a>.</p>
 
           <h2>Delivery to Jubail and Al Ahsa</h2>
-          <p>We ship from Dammam to Jubail, Al Ahsa and every other city in Saudi Arabia on the same terms. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day, otherwise the next business day. Standard delivery: 4–5 business days (30 SAR). Fast delivery: 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
+          <p>We ship from Dammam to Jubail, Al Ahsa and every other city in Saudi Arabia on the same terms. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day, otherwise the next business day. Standard delivery: 4–6 business days (30 SAR). Fast delivery: 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
 
           <h2>Payment, invoices and warranty</h2>
           <p>Pay by bank transfer, card (Visa, Mastercard, mada), Apple Pay, Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders and is shown at checkout. For company purchases, see <a href="/3d/business/">business and bulk orders</a>. Printers carry the manufacturer’s warranty for defects, and we help you with claims.</p>
@@ -780,7 +780,7 @@ POSTS = [
           <h3>Can 3D printed parts replace original equipment parts?</h3>
           <p>Only for light-duty, non-critical uses such as covers, holders and organisers. Do not use them in pressure, lifting or safety-related service.</p>
           <h3>Do you deliver to Al Ahsa as well?</h3>
-          <p>Yes. Al Ahsa gets the same options: standard delivery in 4–5 business days (30 SAR) or fast delivery in 2–3 business days (50 SAR).</p>
+          <p>Yes. Al Ahsa gets the same options: standard delivery in 4–6 business days (30 SAR) or fast delivery in 2–3 business days (50 SAR).</p>
 
           <div class="b3d-article__cta">
             <p>Enclosed printers, PETG and spares for Jubail and Al Ahsa. Talk to us on WhatsApp at +966 56 022 4715 or email sales@blackarrowksa.com.</p>
@@ -832,7 +832,7 @@ POSTS = [
           <p>سعر <a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a> وKINGROON PLA Basic حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا للكيلو لكل منهما. واحتفظ بفوهات وهوت إند احتياطية للطابعات التي تعمل يوميًا، وتجدها في <a href="/3d/ar/shop/accessories/">قسم الإكسسوارات</a>.</p>
 
           <h2>التوصيل إلى الجبيل والأحساء</h2>
-          <p>نشحن من الدمام إلى الجبيل والأحساء وكل مدن المملكة بالشروط نفسها. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي: 4–5 أيام عمل (30 ريالًا). التوصيل السريع: 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
+          <p>نشحن من الدمام إلى الجبيل والأحساء وكل مدن المملكة بالشروط نفسها. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي: 4–6 أيام عمل (30 ريالًا). التوصيل السريع: 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
 
           <h2>الدفع والفواتير والضمان</h2>
           <p>ادفع بالتحويل البنكي أو البطاقة (Visa وMastercard ومدى) أو Apple Pay أو تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر في صفحة الدفع. ولمشتريات الشركات راجع <a href="/3d/ar/business/">طلبات الأعمال والجملة</a>. الطابعات مشمولة بضمان الشركة المصنعة ضد العيوب، ونساعدك في المطالبات.</p>
@@ -846,7 +846,7 @@ POSTS = [
           <h3>هل تحل القطع المطبوعة محل قطع المعدات الأصلية؟</h3>
           <p>فقط في الاستخدامات الخفيفة غير الحرجة مثل الأغطية والحوامل والمنظمات، ولا تُستخدم في معدات الضغط أو الرفع أو السلامة.</p>
           <h3>هل توصلون إلى الأحساء أيضًا؟</h3>
-          <p>نعم، بالخيارات نفسها: التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) أو السريع خلال 2–3 أيام عمل (50 ريالًا).</p>
+          <p>نعم، بالخيارات نفسها: التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) أو السريع خلال 2–3 أيام عمل (50 ريالًا).</p>
 
           <div class="b3d-article__cta">
             <p>طابعات مغلقة وفلمنت PETG وقطع غيار للجبيل والأحساء. تحدث معنا عبر واتساب ‎+966 56 022 4715 أو البريد sales@blackarrowksa.com.</p>
@@ -904,7 +904,7 @@ POSTS = [
           <p>PLA for indoor items and gifts, PETG for outdoor and farm use. KINGROON PLA Basic and <a href="/3d/product/kingroon-petg-basic-filament/">PETG Basic</a> are currently <span data-b3d-price="kingroon-petg-basic-filament">65</span> SAR per kilo each. Browse all spools in the <a href="/3d/shop/filament/">filament shop</a>.</p>
 
           <h2>Delivery to Buraidah, Unaizah and the rest of Qassim</h2>
-          <p>We ship from Dammam to addresses across the Qassim region. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery: 4–5 business days (30 SAR). Fast delivery: 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping. Pre-order items follow the timing shown on their product page.</p>
+          <p>We ship from Dammam to addresses across the Qassim region. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery: 4–6 business days (30 SAR). Fast delivery: 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping. Pre-order items follow the timing shown on their product page.</p>
 
           <h2>Payment and warranty</h2>
           <p>Pay by bank transfer, Visa, Mastercard, mada, Apple Pay, Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders and is shown at checkout. Printers come with the manufacturer’s warranty for defective products, and we help you through any claim.</p>
@@ -918,7 +918,7 @@ POSTS = [
           <h3>Which filament should I use for parts on a farm?</h3>
           <p>PETG. It is tougher and handles sun and heat better than PLA. Do not use printed parts where failure could cause injury.</p>
           <h3>How long does delivery to Buraidah take?</h3>
-          <p>Standard delivery takes 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR).</p>
+          <p>Standard delivery takes 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR).</p>
 
           <div class="b3d-article__cta">
             <p>Printers, filament and 3D printed gifts with delivery to Buraidah, Unaizah and all of Qassim. Questions? WhatsApp +966 56 022 4715.</p>
@@ -972,7 +972,7 @@ POSTS = [
           <p>PLA للقطع الداخلية والهدايا، وPETG للاستخدام الخارجي وفي المزارع. سعر KINGROON PLA Basic و<a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a> حاليًا <span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا للكيلو لكل منهما. تصفح جميع البكرات في <a href="/3d/ar/shop/filament/">قسم الفلمنت</a>.</p>
 
           <h2>التوصيل إلى بريدة وعنيزة وبقية القصيم</h2>
-          <p>نشحن من الدمام إلى العناوين في جميع أنحاء منطقة القصيم. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي: 4–5 أيام عمل (30 ريالًا). التوصيل السريع: 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن، أما منتجات الطلب المسبق فتتبع المدة الموضحة في صفحة كل منتج.</p>
+          <p>نشحن من الدمام إلى العناوين في جميع أنحاء منطقة القصيم. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي: 4–6 أيام عمل (30 ريالًا). التوصيل السريع: 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن، أما منتجات الطلب المسبق فتتبع المدة الموضحة في صفحة كل منتج.</p>
 
           <h2>الدفع والضمان</h2>
           <p>ادفع بالتحويل البنكي أو Visa أو Mastercard أو مدى أو Apple Pay أو تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر في صفحة الدفع. الطابعات مشمولة بضمان الشركة المصنعة للمنتجات المعيبة، ونساعدك في أي مطالبة.</p>
@@ -986,7 +986,7 @@ POSTS = [
           <h3>أي فلمنت أستخدم لقطع المزرعة؟</h3>
           <p>PETG، فهو أقوى ويتحمل الشمس والحرارة أكثر من PLA. ولا تستخدم القطع المطبوعة في أماكن قد يسبب فشلها إصابة.</p>
           <h3>كم يستغرق التوصيل إلى بريدة؟</h3>
-          <p>التوصيل العادي 4–5 أيام عمل (30 ريالًا) والسريع 2–3 أيام عمل (50 ريالًا).</p>
+          <p>التوصيل العادي 4–6 أيام عمل (30 ريالًا) والسريع 2–3 أيام عمل (50 ريالًا).</p>
 
           <div class="b3d-article__cta">
             <p>طابعات وفلمنت وهدايا مطبوعة مع التوصيل إلى بريدة وعنيزة وكل القصيم. لديك سؤال؟ واتساب ‎+966 56 022 4715.</p>
@@ -1041,7 +1041,7 @@ POSTS = [
           <p>PLA is the easiest material in cool rooms because it warps the least. Our <a href="/3d/product/filament-pla-1kg/">PLA+ Filament 1kg</a> is currently <span data-b3d-price="filament-pla-1kg">65</span> SAR and KINGROON PLA Basic is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR. Check the <a href="/3d/shop/filament/">filament shop</a> for the colours currently in stock.</p>
 
           <h2>Delivery to Abha and Khamis Mushait</h2>
-          <p>We deliver from Dammam to Abha, Khamis Mushait and the surrounding Asir towns. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery takes 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
+          <p>We deliver from Dammam to Abha, Khamis Mushait and the surrounding Asir towns. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery takes 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
 
           <h2>Payment and warranty</h2>
           <p>Pay by bank transfer, card (Visa, Mastercard, mada), Apple Pay, Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders and is shown at checkout. Printers are covered by the manufacturer’s warranty against defects, and we help you with the claim.</p>
@@ -1055,7 +1055,7 @@ POSTS = [
           <h3>Is an enclosed printer necessary in the highlands?</h3>
           <p>Not for PLA, but it makes PETG and ABS far more reliable in cool rooms. The Elegoo Centauri Carbon 2 is the lowest-cost enclosed option on our store.</p>
           <h3>Do you deliver to Khamis Mushait?</h3>
-          <p>Yes. Standard delivery is 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR).</p>
+          <p>Yes. Standard delivery is 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR).</p>
 
           <div class="b3d-article__cta">
             <p>Printers, filament and gifts for Abha and Khamis Mushait. Ask us anything on WhatsApp at +966 56 022 4715.</p>
@@ -1106,7 +1106,7 @@ POSTS = [
           <p>فلمنت PLA الأسهل في الغرف الباردة لأنه الأقل التواءً. سعر <a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+ 1 كجم</a> حاليًا <span data-b3d-price="filament-pla-1kg">65</span> ريالًا، وKINGROON PLA Basic حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا. راجع <a href="/3d/ar/shop/filament/">قسم الفلمنت</a> لمعرفة الألوان المتوفرة حاليًا.</p>
 
           <h2>التوصيل إلى أبها وخميس مشيط</h2>
-          <p>نوصل من الدمام إلى أبها وخميس مشيط والبلدات المحيطة في عسير. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
+          <p>نوصل من الدمام إلى أبها وخميس مشيط والبلدات المحيطة في عسير. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
 
           <h2>الدفع والضمان</h2>
           <p>ادفع بالتحويل البنكي أو البطاقة (Visa وMastercard ومدى) أو Apple Pay أو تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر في صفحة الدفع. الطابعات مشمولة بضمان الشركة المصنعة ضد العيوب، ونساعدك في إجراءات المطالبة.</p>
@@ -1120,7 +1120,7 @@ POSTS = [
           <h3>هل الطابعة المغلقة ضرورية في المرتفعات؟</h3>
           <p>ليست ضرورية لـ PLA، لكنها تجعل PETG وABS أكثر موثوقية بكثير في الغرف الباردة. وElegoo Centauri Carbon 2 أقل الخيارات المغلقة تكلفة في متجرنا.</p>
           <h3>هل توصلون إلى خميس مشيط؟</h3>
-          <p>نعم، التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا).</p>
+          <p>نعم، التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا).</p>
 
           <div class="b3d-article__cta">
             <p>طابعات وفلمنت وهدايا لأبها وخميس مشيط. اسألنا عن أي شيء عبر واتساب ‎+966 56 022 4715.</p>
@@ -1175,7 +1175,7 @@ POSTS = [
           <p>Start with PLA for models and gifts, and move to PETG for parts that need to be tougher. KINGROON <a href="/3d/product/kingroon-pla-basic-filament/">PLA Basic</a> and PETG Basic are currently <span data-b3d-price="kingroon-petg-basic-filament">65</span> SAR per kilo. Not sure which to buy? See <a href="/3d/blog/which-filament-for-which-print/">which filament for which print</a>.</p>
 
           <h2>Delivery to Tabuk</h2>
-          <p>We ship from Dammam to Tabuk city and the surrounding region. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day, otherwise the next business day. Standard delivery takes 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
+          <p>We ship from Dammam to Tabuk city and the surrounding region. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day, otherwise the next business day. Standard delivery takes 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
 
           <h2>Payment and warranty</h2>
           <p>Pay by bank transfer, Visa, Mastercard, mada, Apple Pay, Tabby (4 payments) or Tamara. A pay-later service fee of 3.5% of the order applies to Tabby and Tamara orders and is shown at checkout. Printers carry the manufacturer’s warranty against defects, and we help you with the claim.</p>
@@ -1189,7 +1189,7 @@ POSTS = [
           <h3>Why does my filament snap in winter?</h3>
           <p>Cold, and sometimes old or moist filament, makes it brittle. Store spools indoors at room temperature and keep them sealed.</p>
           <h3>How long does delivery to Tabuk take?</h3>
-          <p>Standard delivery is 4–5 business days (30 SAR) and fast delivery 2–3 business days (50 SAR), after dispatch from Dammam.</p>
+          <p>Standard delivery is 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR), after dispatch from Dammam.</p>
 
           <div class="b3d-article__cta">
             <p>Enclosed printers, filament and gifts with delivery to Tabuk. Need help choosing? WhatsApp +966 56 022 4715 or email sales@blackarrowksa.com.</p>
@@ -1240,7 +1240,7 @@ POSTS = [
           <p>ابدأ بـ PLA للمجسمات والهدايا، وانتقل إلى PETG للقطع التي تحتاج صلابة أكبر. سعر <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> وKINGROON PETG Basic حاليًا <span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا للكيلو. محتار في الاختيار؟ راجع <a href="/3d/ar/blog/which-filament-for-which-print/">أي فلمنت لأي طباعة</a>.</p>
 
           <h2>التوصيل إلى تبوك</h2>
-          <p>نشحن من الدمام إلى مدينة تبوك والمنطقة المحيطة بها. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
+          <p>نشحن من الدمام إلى مدينة تبوك والمنطقة المحيطة بها. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>
 
           <h2>الدفع والضمان</h2>
           <p>ادفع بالتحويل البنكي أو Visa أو Mastercard أو مدى أو Apple Pay أو تابي (4 دفعات) أو تمارا. تُطبق رسوم خدمة بنسبة 3.5% من قيمة الطلب على طلبات الدفع الآجل عبر تابي وتمارا، وتظهر في صفحة الدفع. الطابعات مشمولة بضمان الشركة المصنعة ضد العيوب، ونساعدك في إجراءات المطالبة.</p>
@@ -1254,7 +1254,7 @@ POSTS = [
           <h3>لماذا ينكسر الفلمنت في الشتاء؟</h3>
           <p>البرد، وأحيانًا قِدم الفلمنت أو رطوبته، يجعله هشًا. احفظ البكرات داخل البيت في حرارة الغرفة وفي عبوات محكمة.</p>
           <h3>كم يستغرق التوصيل إلى تبوك؟</h3>
-          <p>التوصيل العادي 4–5 أيام عمل (30 ريالًا) والسريع 2–3 أيام عمل (50 ريالًا) بعد الشحن من الدمام.</p>
+          <p>التوصيل العادي 4–6 أيام عمل (30 ريالًا) والسريع 2–3 أيام عمل (50 ريالًا) بعد الشحن من الدمام.</p>
 
           <div class="b3d-article__cta">
             <p>طابعات مغلقة وفلمنت وهدايا مع التوصيل إلى تبوك. تحتاج مساعدة في الاختيار؟ واتساب ‎+966 56 022 4715 أو البريد sales@blackarrowksa.com.</p>

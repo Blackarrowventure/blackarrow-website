@@ -323,7 +323,7 @@ POSTS = [
           <h3>Is Fusion free for students?</h3>
           <p>Autodesk offers a free personal-use license for non-commercial projects, and eligible students and educators can apply for education access. Check Autodesk's current terms before you start a project.</p>
           <h3>How long does delivery take?</h3>
-          <p>In-stock items ordered before 4 pm Saudi time, Sunday to Thursday, are dispatched the same day from Dammam. Standard delivery takes 4–5 business days (30 SAR) and Fast delivery 2–3 business days (50 SAR). Printed parts first take 3–5 business days to make.</p>
+          <p>In-stock items ordered before 4 pm Saudi time, Sunday to Thursday, are dispatched the same day from Dammam. Standard delivery takes 4–6 business days (30 SAR) and Fast delivery 2–3 business days (50 SAR). Printed parts first take 3–5 business days to make.</p>
 
           <div class="b3d-article__cta">
             <p>Have an STL? Get a price in seconds</p>
@@ -439,7 +439,7 @@ POSTS = [
           <h3>هل برنامج Fusion مجاني للطلاب؟</h3>
           <p>توفر Autodesk ترخيصًا مجانيًا للاستخدام الشخصي في المشاريع غير التجارية، ويمكن للطلاب والمعلمين المؤهلين التقدم للنسخة التعليمية. راجع شروط Autodesk الحالية قبل بدء مشروعك.</p>
           <h3>كم تستغرق مدة التوصيل؟</h3>
-          <p>تُشحن الطلبات المتوفرة في المخزون في اليوم نفسه من الدمام إذا تمت قبل الساعة 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس. ويستغرق الشحن العادي 4–5 أيام عمل (30 ريالًا) والشحن السريع 2–3 أيام عمل (50 ريالًا). وتحتاج القطع المطبوعة أولًا إلى 3–5 أيام عمل للتجهيز.</p>
+          <p>تُشحن الطلبات المتوفرة في المخزون في اليوم نفسه من الدمام إذا تمت قبل الساعة 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس. ويستغرق الشحن العادي 4–6 أيام عمل (30 ريالًا) والشحن السريع 2–3 أيام عمل (50 ريالًا). وتحتاج القطع المطبوعة أولًا إلى 3–5 أيام عمل للتجهيز.</p>
 
           <div class="b3d-article__cta">
             <p>لديك ملف STL؟ اعرف السعر خلال ثوانٍ</p>
@@ -692,7 +692,7 @@ POSTS = [
             'lead': "Every occasion in the Saudi calendar has a gift that fits it, from a 10 SAR keychain to a custom logo piece for a whole company. Here is what to give for each one, and how early to order.",
             'card': ('Guide', '8 min read', "Occasion by occasion: what to give for National Day, Founding Day, Eid, graduation and weddings, and when to order."),
             'body': '''
-          <p><strong>Quick answer:</strong> Order 3D printed gifts at least 10 business days before the occasion. Our printed items are made to order in 3–5 business days, then delivered across Saudi Arabia in 4–5 business days with Standard delivery (30 SAR, free on 100 SAR or more of 3D printed items) or 2–3 business days with Fast delivery (50 SAR). For Saudi occasions, the best-value picks are currently the <a href="/3d/product/saudi-pride-gift-set/">Saudi Pride Gift Set</a> (<span data-b3d-price="saudi-pride-gift-set">35</span> SAR), the <a href="/3d/product/saudi-map-keychain/">Saudi Map Keychain</a> (<span data-b3d-price="saudi-map-keychain">10</span> SAR on offer) and the <a href="/3d/product/saudi-map-hanging-decor/">Saudi Map Hanging Decor</a> (<span data-b3d-price="saudi-map-hanging-decor">25</span> SAR). For a name or logo, <a href="/3d/product/custom-3d-artwork/">Custom 3D Artwork</a> starts at <span data-b3d-price="custom-3d-artwork|Small — keychain / badge">25</span> SAR.</p>
+          <p><strong>Quick answer:</strong> Order 3D printed gifts at least 10 business days before the occasion. Our printed items are made to order in 3–5 business days, then delivered across Saudi Arabia in 4–6 business days with Standard delivery (30 SAR, free on 100 SAR or more of 3D printed items) or 2–3 business days with Fast delivery (50 SAR). For Saudi occasions, the best-value picks are currently the <a href="/3d/product/saudi-pride-gift-set/">Saudi Pride Gift Set</a> (<span data-b3d-price="saudi-pride-gift-set">35</span> SAR), the <a href="/3d/product/saudi-map-keychain/">Saudi Map Keychain</a> (<span data-b3d-price="saudi-map-keychain">10</span> SAR on offer) and the <a href="/3d/product/saudi-map-hanging-decor/">Saudi Map Hanging Decor</a> (<span data-b3d-price="saudi-map-hanging-decor">25</span> SAR). For a name or logo, <a href="/3d/product/custom-3d-artwork/">Custom 3D Artwork</a> starts at <span data-b3d-price="custom-3d-artwork|Small — keychain / badge">25</span> SAR.</p>
           <p>This guide is organized by occasion. If you would rather browse by product type, see <a href="/3d/blog/3d-printed-gifts-home-decor-saudi-arabia/">3D printed gifts and home decor ideas</a>.</p>
 
           <h2>The gift calendar at a glance</h2>
@@ -741,7 +741,7 @@ POSTS = [
           <h2>Ordering, delivery and payment</h2>
           <ul>
             <li><strong>Made to order:</strong> printed items take 3–5 business days, then ship from Dammam.</li>
-            <li><strong>Delivery:</strong> Standard 4–5 business days (30 SAR) or Fast 2–3 business days (50 SAR), anywhere in Saudi Arabia.</li>
+            <li><strong>Delivery:</strong> Standard 4–6 business days (30 SAR) or Fast 2–3 business days (50 SAR), anywhere in Saudi Arabia.</li>
             <li><strong>Free regular delivery</strong> on 100 SAR or more of 3D printed items. Example: a Synapse USB Lamp (<span data-b3d-price="synapse-usb-lamp">60</span> SAR), a Saudi Pride Gift Set (<span data-b3d-price="saudi-pride-gift-set">35</span> SAR) and a Saudi Map Keychain (<span data-b3d-price="saudi-map-keychain">10</span> SAR) come to 105 SAR.</li>
             <li><strong>Payment:</strong> card (Visa, Mastercard, mada), Apple Pay, bank transfer, Tabby or Tamara. There is no pay-later service fee on 3D printed items.</li>
           </ul>
@@ -780,7 +780,7 @@ POSTS = [
             'lead': "لكل مناسبة في التقويم السعودي هدية تناسبها، من ميدالية مفاتيح بعشرة ريالات إلى قطعة بشعار مخصص لشركة كاملة. إليك ماذا تهدي في كل مناسبة، ومتى تطلب.",
             'card': ('دليل', '8 دقائق قراءة', "مناسبة تلو الأخرى: ماذا تهدي في اليوم الوطني ويوم التأسيس والعيد والتخرج والزواج، ومتى تطلب."),
             'body': '''
-          <p><strong>الإجابة المختصرة:</strong> اطلب الهدايا المطبوعة ثلاثية الأبعاد قبل المناسبة بعشرة أيام عمل على الأقل. تُصنع القطع المطبوعة حسب الطلب خلال 3–5 أيام عمل، ثم تُوصل إلى جميع مناطق السعودية خلال 4–5 أيام عمل بالشحن العادي (30 ريالًا، ومجاني للطلبات التي تشمل 100 ريال فأكثر من القطع المطبوعة) أو 2–3 أيام عمل بالشحن السريع (50 ريالًا). وللمناسبات السعودية، أفضل الخيارات قيمة حاليًا هي <a href="/3d/ar/product/saudi-pride-gift-set/">طقم الفخر السعودي</a> (<span data-b3d-price="saudi-pride-gift-set">35</span> ريالًا)، و<a href="/3d/ar/product/saudi-map-keychain/">ميدالية مفاتيح خريطة السعودية</a> (<span data-b3d-price="saudi-map-keychain">10</span> ريالات ضمن العرض)، و<a href="/3d/ar/product/saudi-map-hanging-decor/">ديكور خريطة السعودية المتدلي</a> (25 ريالًا). ولإضافة اسم أو شعار، تبدأ <a href="/3d/ar/product/custom-3d-artwork/">الأعمال الفنية المخصصة</a> من 25 ريالًا.</p>
+          <p><strong>الإجابة المختصرة:</strong> اطلب الهدايا المطبوعة ثلاثية الأبعاد قبل المناسبة بعشرة أيام عمل على الأقل. تُصنع القطع المطبوعة حسب الطلب خلال 3–5 أيام عمل، ثم تُوصل إلى جميع مناطق السعودية خلال 4–6 أيام عمل بالشحن العادي (30 ريالًا، ومجاني للطلبات التي تشمل 100 ريال فأكثر من القطع المطبوعة) أو 2–3 أيام عمل بالشحن السريع (50 ريالًا). وللمناسبات السعودية، أفضل الخيارات قيمة حاليًا هي <a href="/3d/ar/product/saudi-pride-gift-set/">طقم الفخر السعودي</a> (<span data-b3d-price="saudi-pride-gift-set">35</span> ريالًا)، و<a href="/3d/ar/product/saudi-map-keychain/">ميدالية مفاتيح خريطة السعودية</a> (<span data-b3d-price="saudi-map-keychain">10</span> ريالات ضمن العرض)، و<a href="/3d/ar/product/saudi-map-hanging-decor/">ديكور خريطة السعودية المتدلي</a> (25 ريالًا). ولإضافة اسم أو شعار، تبدأ <a href="/3d/ar/product/custom-3d-artwork/">الأعمال الفنية المخصصة</a> من 25 ريالًا.</p>
           <p>هذا الدليل مرتب حسب المناسبة. وإذا كنت تفضل التصفح حسب نوع المنتج، فاقرأ <a href="/3d/ar/blog/3d-printed-gifts-home-decor-saudi-arabia/">أفكار الهدايا والديكور المطبوعة ثلاثية الأبعاد</a>.</p>
 
           <h2>تقويم الهدايا في لمحة</h2>
@@ -829,7 +829,7 @@ POSTS = [
           <h2>الطلب والتوصيل والدفع</h2>
           <ul>
             <li><strong>حسب الطلب:</strong> تحتاج القطع المطبوعة إلى 3–5 أيام عمل، ثم تُشحن من الدمام.</li>
-            <li><strong>التوصيل:</strong> عادي خلال 4–5 أيام عمل (30 ريالًا) أو سريع خلال 2–3 أيام عمل (50 ريالًا)، إلى أي مكان في السعودية.</li>
+            <li><strong>التوصيل:</strong> عادي خلال 4–6 أيام عمل (30 ريالًا) أو سريع خلال 2–3 أيام عمل (50 ريالًا)، إلى أي مكان في السعودية.</li>
             <li><strong>توصيل عادي مجاني</strong> للطلبات التي تشمل 100 ريال فأكثر من القطع المطبوعة. مثال: لمبة Synapse USB (60 ريالًا) وطقم الفخر السعودي (<span data-b3d-price="saudi-pride-gift-set">35</span> ريالًا) وميدالية خريطة السعودية (10 ريالات) مجموعها 105 ريالات.</li>
             <li><strong>الدفع:</strong> بالبطاقة (Visa وMastercard ومدى) أو Apple Pay أو التحويل البنكي أو تابي أو تمارا، ولا توجد رسوم خدمة للدفع الآجل على القطع المطبوعة.</li>
           </ul>

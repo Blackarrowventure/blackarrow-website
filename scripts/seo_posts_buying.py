@@ -64,7 +64,7 @@ POSTS = [
           <p><a href="/3d/">Black Arrow 3D</a> is an online store based in Dammam that sells 3D printers, filament, accessories and its own 3D printed gifts, with delivery to all of Saudi Arabia. It is one good option among several; here is exactly what you get:</p>
           <ul>
             <li><strong>Dispatch from Dammam:</strong> in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day; otherwise the next business day.</li>
-            <li><strong>Delivery:</strong> Standard 4–5 business days (30&nbsp;SAR) or Fast 2–3 business days (50&nbsp;SAR). Regular delivery is free on every order that includes a 3D printer. See the <a href="/3d/shipping/">shipping policy</a>.</li>
+            <li><strong>Delivery:</strong> Standard 4–6 business days (30&nbsp;SAR) or Fast 2–3 business days (50&nbsp;SAR). Regular delivery is free on every order that includes a 3D printer. See the <a href="/3d/shipping/">shipping policy</a>.</li>
             <li><strong>Payment:</strong> bank transfer, card (Visa, Mastercard, mada), Apple Pay, Tabby and Tamara. Pay-later orders carry a service fee shown at checkout.</li>
             <li><strong>Warranty:</strong> printers come with the manufacturer’s warranty for defects, and the team helps you with warranty claims.</li>
             <li><strong>Support:</strong> Arabic and English, on WhatsApp +966&nbsp;56&nbsp;022&nbsp;4715 or sales@blackarrowksa.com.</li>
@@ -94,7 +94,7 @@ POSTS = [
           <h3>Is it cheaper to import a 3D printer to Saudi Arabia?</h3>
           <p>Sometimes the headline price is lower, but once you add international shipping, 15% import VAT, possible customs duty and the cost of sending a faulty unit back overseas, a locally stocked printer is often similar or cheaper in total, and it arrives in days instead of weeks.</p>
           <h3>Can I buy a 3D printer online and get it delivered anywhere in Saudi Arabia?</h3>
-          <p>Yes. Black Arrow 3D ships from Dammam to all of Saudi Arabia: Standard delivery takes 4–5 business days (30&nbsp;SAR) and Fast delivery 2–3 business days (50&nbsp;SAR), with free regular delivery on every printer order.</p>
+          <p>Yes. Black Arrow 3D ships from Dammam to all of Saudi Arabia: Standard delivery takes 4–6 business days (30&nbsp;SAR) and Fast delivery 2–3 business days (50&nbsp;SAR), with free regular delivery on every printer order.</p>
           <h3>Do 3D printers sold in Saudi Arabia have a warranty?</h3>
           <p>Printers carry the manufacturer’s warranty for defects. Buying locally means the seller can help you with the claim; at Black Arrow 3D the team assists with warranty claims in Arabic or English.</p>
           <h3>Can I pay for a 3D printer in instalments in Saudi Arabia?</h3>
@@ -167,7 +167,7 @@ POSTS = [
           <p>متجر <a href="/3d/ar/">Black Arrow 3D</a> متجر إلكتروني مقره الدمام، يبيع الطابعات ثلاثية الأبعاد والفلمنت والإكسسوارات وهدايا مطبوعة بتقنية ثلاثية الأبعاد من إنتاجه، مع توصيل إلى جميع مناطق السعودية. هو خيار جيد من بين عدة خيارات، وهذا بالتحديد ما تحصل عليه:</p>
           <ul>
             <li><strong>الشحن من الدمام:</strong> المنتجات المتوفرة المطلوبة قبل الساعة 4 عصرًا (بتوقيت السعودية) من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي.</li>
-            <li><strong>التوصيل:</strong> عادي خلال 4–5 أيام عمل (30 ريالًا) أو سريع خلال 2–3 أيام عمل (50 ريالًا)، والتوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد. راجع <a href="/3d/ar/shipping/">سياسة الشحن</a>.</li>
+            <li><strong>التوصيل:</strong> عادي خلال 4–6 أيام عمل (30 ريالًا) أو سريع خلال 2–3 أيام عمل (50 ريالًا)، والتوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد. راجع <a href="/3d/ar/shipping/">سياسة الشحن</a>.</li>
             <li><strong>الدفع:</strong> تحويل بنكي، وبطاقة (Visa وMastercard ومدى)، وApple Pay، وتابي وتمارا. طلبات الدفع الآجل عليها رسوم خدمة تظهر عند إتمام الطلب.</li>
             <li><strong>الضمان:</strong> الطابعات مشمولة بضمان الشركة المصنّعة ضد العيوب، والفريق يساعدك في مطالبات الضمان.</li>
             <li><strong>الدعم:</strong> بالعربية والإنجليزية عبر واتساب ‎+966 56 022 4715 أو sales@blackarrowksa.com.</li>
@@ -197,7 +197,7 @@ POSTS = [
           <h3>هل استيراد طابعة ثلاثية الأبعاد إلى السعودية أرخص؟</h3>
           <p>أحيانًا يكون السعر المعروض أقل، لكن بعد إضافة الشحن الدولي وضريبة الاستيراد 15% والرسوم الجمركية المحتملة وتكلفة إعادة الجهاز المعيب إلى الخارج، تكون الطابعة المخزّنة محليًا غالبًا قريبة في التكلفة الإجمالية أو أرخص، وتصل خلال أيام بدل أسابيع.</p>
           <h3>هل يمكن شراء طابعة ثلاثية الأبعاد أونلاين وتوصيلها لأي مدينة في السعودية؟</h3>
-          <p>نعم. يشحن Black Arrow 3D من الدمام إلى جميع مناطق السعودية: التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا)، والتوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد.</p>
+          <p>نعم. يشحن Black Arrow 3D من الدمام إلى جميع مناطق السعودية: التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا)، والتوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد.</p>
           <h3>هل الطابعات المبيعة في السعودية عليها ضمان؟</h3>
           <p>الطابعات مشمولة بضمان الشركة المصنّعة ضد العيوب. الشراء محليًا يعني أن البائع يستطيع مساعدتك في المطالبة، وفي Black Arrow 3D يساعدك الفريق في مطالبات الضمان بالعربية أو الإنجليزية.</p>
           <h3>هل يمكن شراء طابعة ثلاثية الأبعاد بالتقسيط في السعودية؟</h3>
@@ -526,7 +526,7 @@ POSTS = [
           <p>The simple rule: the AMS unit follows the printer you choose. If you are unsure, read <a href="/3d/blog/multi-color-3d-printing-explained/">multi-color 3D printing explained</a> or ask us on WhatsApp.</p>
 
           <h2>Buying a Bambu Lab printer from Black Arrow 3D</h2>
-          <p>Bambu Lab printers from <a href="/3d/">Black Arrow 3D</a> ship from Dammam to all of Saudi Arabia. In-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–5 business days (30&nbsp;SAR) and Fast 2–3 business days (50&nbsp;SAR); regular delivery is free on every order that includes a 3D printer. Printers carry the manufacturer’s warranty for defects, and we help with warranty claims. Replacement <a href="/3d/product/bambu-hotend-a1-series/">A1-series hot ends</a> are in stock from <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span>&nbsp;SAR.</p>
+          <p>Bambu Lab printers from <a href="/3d/">Black Arrow 3D</a> ship from Dammam to all of Saudi Arabia. In-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–6 business days (30&nbsp;SAR) and Fast 2–3 business days (50&nbsp;SAR); regular delivery is free on every order that includes a 3D printer. Printers carry the manufacturer’s warranty for defects, and we help with warranty claims. Replacement <a href="/3d/product/bambu-hotend-a1-series/">A1-series hot ends</a> are in stock from <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span>&nbsp;SAR.</p>
 
           <h2>Frequently asked questions</h2>
           <h3>What is the cheapest Bambu Lab printer in Saudi Arabia right now?</h3>
@@ -643,7 +643,7 @@ POSTS = [
           <p>القاعدة ببساطة: وحدة AMS تتبع الطابعة التي تختارها. وإذا لم تكن متأكدًا، اقرأ <a href="/3d/ar/blog/multi-color-3d-printing-explained/">شرح الطباعة متعددة الألوان</a> أو اسألنا عبر واتساب.</p>
 
           <h2>شراء طابعة Bambu Lab من Black Arrow 3D</h2>
-          <p>تُشحن طابعات Bambu Lab من <a href="/3d/ar/">Black Arrow 3D</a> من الدمام إلى جميع مناطق السعودية. المنتجات المتوفرة المطلوبة قبل الساعة 4 عصرًا (بتوقيت السعودية) من الأحد إلى الخميس تُشحن في اليوم نفسه. التوصيل العادي خلال 4–5 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا)، والتوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد. الطابعات مشمولة بضمان الشركة المصنّعة ضد العيوب، ونساعدك في مطالبات الضمان. و<a href="/3d/ar/product/bambu-hotend-a1-series/">الهوت إند البديل لسلسلة A1</a> متوفر بسعر يبدأ من <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> ريال.</p>
+          <p>تُشحن طابعات Bambu Lab من <a href="/3d/ar/">Black Arrow 3D</a> من الدمام إلى جميع مناطق السعودية. المنتجات المتوفرة المطلوبة قبل الساعة 4 عصرًا (بتوقيت السعودية) من الأحد إلى الخميس تُشحن في اليوم نفسه. التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا)، والتوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد. الطابعات مشمولة بضمان الشركة المصنّعة ضد العيوب، ونساعدك في مطالبات الضمان. و<a href="/3d/ar/product/bambu-hotend-a1-series/">الهوت إند البديل لسلسلة A1</a> متوفر بسعر يبدأ من <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> ريال.</p>
 
           <h2>الأسئلة الشائعة</h2>
           <h3>ما أرخص طابعة Bambu Lab في السعودية حاليًا؟</h3>
@@ -932,7 +932,7 @@ POSTS = [
           <p>Saudi homes use 220–230&nbsp;V. Check the printer’s input rating on the spec sheet: the A1 mini, for example, is rated 100–240&nbsp;VAC, 50/60&nbsp;Hz, 150&nbsp;W max. Also check that the plug fits your sockets (many newer Saudi buildings use UK-style three-pin sockets) or plan a good-quality adapter, and use a surge-protected power strip.</p>
 
           <h3>9. Delivery time</h3>
-          <p>From <a href="/3d/">Black Arrow 3D</a> in Dammam, in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–5 business days and Fast delivery 2–3 business days to anywhere in Saudi Arabia. Pre-order items, such as the Bambu Lab H2C currently, ship when stock arrives.</p>
+          <p>From <a href="/3d/">Black Arrow 3D</a> in Dammam, in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–6 business days and Fast delivery 2–3 business days to anywhere in Saudi Arabia. Pre-order items, such as the Bambu Lab H2C currently, ship when stock arrives.</p>
 
           <h3>10. Warranty</h3>
           <p>Printers carry the manufacturer’s warranty for defects. Ask who helps you with the claim and how the process works. Black Arrow 3D helps customers with warranty claims. Also read the <a href="/3d/returns/">return and exchange policy</a> before ordering.</p>
@@ -1018,7 +1018,7 @@ POSTS = [
           <p>الكهرباء المنزلية في السعودية 220–230 فولت. راجع تصنيف الجهد في مواصفات الطابعة: A1 mini مثلًا مصنّفة 100–240 فولت متردد، 50/60 هرتز، بحد أقصى 150 واط. وتحقق كذلك من أن القابس يناسب مقابس منزلك (كثير من المباني الحديثة في السعودية تستخدم المقابس البريطانية ثلاثية الأطراف) أو جهّز محولًا جيد الجودة، واستخدم مشترك كهرباء بحماية من التذبذب.</p>
 
           <h3>9. مدة التوصيل</h3>
-          <p>من <a href="/3d/ar/">Black Arrow 3D</a> في الدمام، المنتجات المتوفرة المطلوبة قبل الساعة 4 عصرًا (بتوقيت السعودية) من الأحد إلى الخميس تُشحن في اليوم نفسه. التوصيل العادي خلال 4–5 أيام عمل والسريع خلال 2–3 أيام عمل إلى أي مكان في السعودية. أما منتجات الطلب المسبق فتُشحن عند وصول المخزون.</p>
+          <p>من <a href="/3d/ar/">Black Arrow 3D</a> في الدمام، المنتجات المتوفرة المطلوبة قبل الساعة 4 عصرًا (بتوقيت السعودية) من الأحد إلى الخميس تُشحن في اليوم نفسه. التوصيل العادي خلال 4–6 أيام عمل والسريع خلال 2–3 أيام عمل إلى أي مكان في السعودية. أما منتجات الطلب المسبق فتُشحن عند وصول المخزون.</p>
 
           <h3>10. الضمان</h3>
           <p>الطابعات مشمولة بضمان الشركة المصنّعة ضد العيوب. اسأل من سيساعدك في المطالبة وكيف تسير الإجراءات. يساعد Black Arrow 3D عملاءه في مطالبات الضمان، واسألنا عن سياسة الإرجاع والاستبدال قبل الطلب إن كان لديك أي استفسار.</p>

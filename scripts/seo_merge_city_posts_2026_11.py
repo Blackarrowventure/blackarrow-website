@@ -25,7 +25,7 @@ CITIES = ['riyadh', 'jeddah', 'dammam-khobar', 'jubail', 'makkah', 'madinah', 'q
 
 EN_SECTION = '''
           <h2 id="by-city">Buying a 3D printer in your city</h2>
-          <p>Delivery works the same everywhere in the Kingdom. We ship from Dammam: in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, leave the same day, otherwise the next business day. Standard delivery takes 4–5 business days (30&nbsp;SAR) and fast delivery 2–3 business days (50&nbsp;SAR), with a tracking number. Regular delivery is free on every order with a 3D printer, on 100&nbsp;SAR or more of 3D printed items, on any order from 500&nbsp;SAR, and on standard delivery to Dammam and Khobar.</p>
+          <p>Delivery works the same everywhere in the Kingdom. We ship from Dammam: in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, leave the same day, otherwise the next business day. Standard delivery takes 4–6 business days (30&nbsp;SAR) and fast delivery 2–3 business days (50&nbsp;SAR), with a tracking number. Regular delivery is free on every order with a 3D printer, on 100&nbsp;SAR or more of 3D printed items, on any order from 500&nbsp;SAR, and on standard delivery to Dammam and Khobar.</p>
           <p>What changes from city to city is the climate, and that affects which printer and filament work best:</p>
           <p class="b3d-city-jump"><a href="#city-riyadh">Riyadh</a> · <a href="#city-jeddah">Jeddah</a> · <a href="#city-dammam-khobar">Dammam &amp; Khobar</a> · <a href="#city-jubail">Jubail &amp; Al Ahsa</a> · <a href="#city-makkah">Makkah</a> · <a href="#city-madinah">Madinah</a> · <a href="#city-qassim">Qassim</a> · <a href="#city-abha-khamis-mushait">Abha &amp; Khamis Mushait</a> · <a href="#city-tabuk">Tabuk</a></p>
 
@@ -59,7 +59,7 @@ EN_SECTION = '''
 
 AR_SECTION = '''
           <h2 id="by-city">شراء طابعة ثلاثية الأبعاد في مدينتك</h2>
-          <p>التوصيل واحد في كل مناطق المملكة. نشحن من الدمام: المنتجات المتوفرة المطلوبة قبل الساعة 4 مساءً بتوقيت السعودية، من الأحد إلى الخميس، تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي 4–5 أيام عمل (30 ريال) والسريع 2–3 أيام عمل (50 ريال)، مع رقم تتبع. والتوصيل العادي مجاني لكل طلب فيه طابعة ثلاثية الأبعاد، ولمنتجات مطبوعة بقيمة 100 ريال أو أكثر، ولأي طلب من 500 ريال، وللتوصيل العادي إلى الدمام والخبر.</p>
+          <p>التوصيل واحد في كل مناطق المملكة. نشحن من الدمام: المنتجات المتوفرة المطلوبة قبل الساعة 4 مساءً بتوقيت السعودية، من الأحد إلى الخميس، تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي 4–6 أيام عمل (30 ريال) والسريع 2–3 أيام عمل (50 ريال)، مع رقم تتبع. والتوصيل العادي مجاني لكل طلب فيه طابعة ثلاثية الأبعاد، ولمنتجات مطبوعة بقيمة 100 ريال أو أكثر، ولأي طلب من 500 ريال، وللتوصيل العادي إلى الدمام والخبر.</p>
           <p>ما يختلف من مدينة إلى أخرى هو المناخ، وهو ما يحدد الطابعة والفلمنت الأنسب:</p>
           <p class="b3d-city-jump"><a href="#city-riyadh">الرياض</a> · <a href="#city-jeddah">جدة</a> · <a href="#city-dammam-khobar">الدمام والخبر</a> · <a href="#city-jubail">الجبيل والأحساء</a> · <a href="#city-makkah">مكة المكرمة</a> · <a href="#city-madinah">المدينة المنورة</a> · <a href="#city-qassim">القصيم</a> · <a href="#city-abha-khamis-mushait">أبها وخميس مشيط</a> · <a href="#city-tabuk">تبوك</a></p>
 
@@ -92,9 +92,9 @@ AR_SECTION = '''
 '''
 
 EN_FAQ = ('          <h3>How long does delivery take to Riyadh, Jeddah or my city?</h3>\n'
-          '          <p>The same everywhere in Saudi Arabia: standard delivery takes 4–5 business days (30&nbsp;SAR, free with any 3D printer) and fast delivery 2–3 business days (50&nbsp;SAR), shipped from our base in Dammam. See <a href="#by-city">buying a 3D printer in your city</a> for local tips.</p>\n')
+          '          <p>The same everywhere in Saudi Arabia: standard delivery takes 4–6 business days (30&nbsp;SAR, free with any 3D printer) and fast delivery 2–3 business days (50&nbsp;SAR), shipped from our base in Dammam. See <a href="#by-city">buying a 3D printer in your city</a> for local tips.</p>\n')
 AR_FAQ = ('          <h3>كم يستغرق التوصيل إلى الرياض أو جدة أو مدينتي؟</h3>\n'
-          '          <p>المدة نفسها في كل السعودية: التوصيل العادي 4–5 أيام عمل (30 ريال، ومجاني مع أي طابعة ثلاثية الأبعاد) والسريع 2–3 أيام عمل (50 ريال)، من مقرنا في الدمام. وانظر <a href="#by-city">شراء طابعة ثلاثية الأبعاد في مدينتك</a> لنصائح كل مدينة.</p>\n')
+          '          <p>المدة نفسها في كل السعودية: التوصيل العادي 4–6 أيام عمل (30 ريال، ومجاني مع أي طابعة ثلاثية الأبعاد) والسريع 2–3 أيام عمل (50 ريال)، من مقرنا في الدمام. وانظر <a href="#by-city">شراء طابعة ثلاثية الأبعاد في مدينتك</a> لنصائح كل مدينة.</p>\n')
 
 EN_RELATED_OLD = ('            <a href="/3d/blog/buy-3d-printer-riyadh/">Buying a 3D printer in Riyadh</a>\n'
                   '            <a href="/3d/blog/buy-3d-printer-jeddah/">Buying a 3D printer in Jeddah</a>\n')

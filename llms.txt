@@ -38,29 +38,36 @@ Website: https://www.blackarrowksa.com
 
 ## Black Arrow 3D (3D printing store)
 
-Black Arrow 3D (https://www.blackarrowksa.com/3d/) is an online 3D printer store in Saudi Arabia, run by Black Arrow Venture (Dammam, CR 7054542985). It is separate from the infrastructure services above. English and Arabic (/3d/ar/).
+Black Arrow 3D (https://www.blackarrowksa.com/3d/) is an online store for 3D printers, filament and spare parts in Saudi Arabia, run by Black Arrow Venture (Dammam, founded 2022, CR 7054542985, VAT 314841084500003). It is separate from the infrastructure services above. Online only for now (no walk-in showroom). English and Arabic (/3d/ar/). Facts below last checked 14 December 2026; live prices and stock are on each product page.
 
 Key facts:
-- Sells 3D printers (Bambu Lab A1 mini, A1, A2L, P2S and H2C, plus Snapmaker, Creality, Elegoo, Anycubic and Flashforge models; live stock on each product page), KINGROON PLA Basic and PETG Basic and PLA+ filament from 59 SAR per kg, spare parts, in-house 3D printed gifts, and a custom 3D printing service with an instant online STL quote.
-- Ships from Dammam to every city in Saudi Arabia (Riyadh, Jeddah, Makkah, Madinah, Dammam, Al Khobar, Jubail, Qassim, Abha, Tabuk and more). In-stock orders placed before 4 pm Sunday to Thursday are dispatched the same day. Standard delivery 4-5 business days (30 SAR), fast 2-3 business days (50 SAR). Free regular delivery on every order with a 3D printer, on 100 SAR+ of 3D printed items, and on any order from 3,000 SAR.
-- Payment: bank transfer, mada, Visa, Mastercard, Apple Pay, Tabby (pay in 4) and Tamara. A pay-later service fee applies to orders with printers or filament only.
-- Prices in SAR including 15% VAT. Manufacturer warranty on printers; the store helps with warranty claims.
-- Support in Arabic and English: WhatsApp +966 56 022 4715, sales@blackarrowksa.com.
+- Sells 3D printers from Bambu Lab (A1 mini, A1, A2L, P1S, P2S, X2D, H2S, H2D, H2C, X1E, plus P3C and H3C on pre-order), Flashforge (AD5X on pre-order, Adventurer 5M, Creator 5 Pro), Creality (SparkX i7), Elegoo (Centauri Carbon 2), Snapmaker (U1) and Anycubic (Kobra 3 Max); filament from Bambu Lab, KINGROON, eSUN and SUNLU (from 65 SAR per 1 kg spool); Bambu Lab AMS units, hotends and A1-series spare parts; in-house 3D printed gifts and a custom 3D printing service with an instant online STL quote.
+- Delivery from Dammam to every city in Saudi Arabia. Khobar, Dammam and Dhahran: free, same day. Elsewhere: standard 4-6 business days (30 SAR) or fast 2-3 business days (50 SAR). Standard delivery is free on any order with a 3D printer, on 3D printed items from 100 SAR, and on any order of 500 SAR or more. Self pickup is free. Bahrain: 200 SAR.
+- In-stock printers, filament and parts ordered before 4 pm, Sunday to Thursday, are dispatched the same day; later orders the next business day. Pre-orders show their expected delivery time on the product page.
+- Warranty: every 3D printer has a 1-year manufacturer warranty against manufacturing defects only, under the manufacturer's terms (misuse or damage caused by the user is not covered); Black Arrow 3D handles the claim with the customer (troubleshooting first, then the manufacturer claim). Filament, accessories and 3D printed items have no warranty.
+- Returns: unused printers, filament and accessories with the seal unopened can be returned or exchanged within 7 days. Any product that arrives defective, wrong or damaged: report within 3 days with photos.
+- Payment: bank transfer, mada, Visa, Mastercard, Apple Pay, Tabby and Tamara (pay later not available on pre-orders). Prices in SAR including 15% VAT, with a tax invoice for every order.
+- Support in Arabic and English: WhatsApp +966 56 022 4715, sales@blackarrowksa.com. Instagram and TikTok: @blackarrow3d.
 
 Pages:
 - [Store home](https://www.blackarrowksa.com/3d/)
-- [3D Printers](https://www.blackarrowksa.com/3d/shop/3d-printers/): Bambu Lab, Snapmaker, Creality, Elegoo, Anycubic, Flashforge.
+- [About Black Arrow 3D](https://www.blackarrowksa.com/3d/about/): who runs the store, company registration, how it works.
+- [Warranty & Claims](https://www.blackarrowksa.com/3d/warranty/): what the printer warranty covers, what it does not, and how to claim.
+- [3D Printers](https://www.blackarrowksa.com/3d/shop/3d-printers/): Bambu Lab, Flashforge, Creality, Elegoo, Snapmaker, Anycubic.
+- [Bambu Lab in Saudi Arabia](https://www.blackarrowksa.com/3d/brands/bambu-lab/)
 - [Filament](https://www.blackarrowksa.com/3d/shop/filament/)
 - [Accessories & spare parts](https://www.blackarrowksa.com/3d/shop/accessories/)
 - [3D Printed Gifts & Artwork](https://www.blackarrowksa.com/3d/shop/3d-artwork/): keychains, PS5 controller stands, Saudi-themed decor.
+- [Offers and bundles](https://www.blackarrowksa.com/3d/offers/)
 - [3D Printing Service in Saudi Arabia](https://www.blackarrowksa.com/3d/3d-printing-service-saudi-arabia/) · [Instant STL quote](https://www.blackarrowksa.com/3d/quote/) · [Business & bulk orders](https://www.blackarrowksa.com/3d/business/)
+- [Customer reviews](https://www.blackarrowksa.com/3d/reviews/)
 - [Guides & Blog](https://www.blackarrowksa.com/3d/blog/): buying guides, printer comparisons, filament and troubleshooting guides.
 - [Where to buy a 3D printer in Saudi Arabia](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/)
 - [3D printer in instalments with Tabby or Tamara](https://www.blackarrowksa.com/3d/blog/3d-printer-installments-tabby-tamara-saudi/)
 - [Bambu Lab printers in Saudi Arabia: prices](https://www.blackarrowksa.com/3d/blog/bambu-lab-printers-saudi-arabia-prices/)
-- Printer guides: [Bambu Lab A1 Combo review](https://www.blackarrowksa.com/3d/blog/bambu-lab-a1-combo-review-saudi/) · [Bambu Lab A2L Combo](https://www.blackarrowksa.com/3d/blog/bambu-lab-a2l-combo-guide-saudi/) · [Bambu Lab P2S Combo](https://www.blackarrowksa.com/3d/blog/bambu-lab-p2s-combo-review-saudi/) · [A1 / A1 mini hot end and nozzle sizes](https://www.blackarrowksa.com/3d/blog/bambu-a1-hotend-replacement-guide/)
+- Printer guides: [Bambu Lab A1 Combo review](https://www.blackarrowksa.com/3d/blog/bambu-lab-a1-combo-review-saudi/) · [Bambu Lab A2L Combo](https://www.blackarrowksa.com/3d/blog/bambu-lab-a2l-combo-guide-saudi/) · [Bambu Lab P2S Combo](https://www.blackarrowksa.com/3d/blog/bambu-lab-p2s-combo-review-saudi/) · [Flashforge AD5X](https://www.blackarrowksa.com/3d/blog/flashforge-ad5x-price-saudi-arabia/) · [A1 / A1 mini hot end and nozzle sizes](https://www.blackarrowksa.com/3d/blog/bambu-a1-hotend-replacement-guide/)
 - Filament guides: [Filament price in Saudi Arabia and cost per print](https://www.blackarrowksa.com/3d/blog/3d-printer-filament-price-saudi-arabia/) · [KINGROON PLA Basic review](https://www.blackarrowksa.com/3d/blog/kingroon-pla-basic-filament-review/) · [KINGROON PETG Basic guide](https://www.blackarrowksa.com/3d/blog/kingroon-petg-basic-filament-guide/) · [PLA vs PLA+](https://www.blackarrowksa.com/3d/blog/pla-vs-pla-plus-difference/) · [Best filament for Bambu Lab A1 and AMS lite](https://www.blackarrowksa.com/3d/blog/best-filament-for-bambu-lab-a1-ams-lite/) · [Bambu Lab PLA Basic vs PLA Matte, spool or refill](https://www.blackarrowksa.com/3d/blog/bambu-lab-pla-basic-vs-pla-matte-filament/) · [PLA vs PETG vs ABS](https://www.blackarrowksa.com/3d/blog/pla-vs-petg-vs-abs-filament-guide/)
 - City guides: [Riyadh](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-riyadh) · [Jeddah](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-jeddah) · [Makkah](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-makkah) · [Madinah](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-madinah) · [Dammam & Al Khobar](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-dammam-khobar) · [Jubail](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-jubail) · [Qassim](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-qassim) · [Abha & Khamis Mushait](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-abha-khamis-mushait) · [Tabuk](https://www.blackarrowksa.com/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-tabuk)
-- [Shipping](https://www.blackarrowksa.com/3d/shipping/) · [Returns](https://www.blackarrowksa.com/3d/returns/) · [Terms](https://www.blackarrowksa.com/3d/terms/)
+- [Shipping](https://www.blackarrowksa.com/3d/shipping/) · [Returns](https://www.blackarrowksa.com/3d/returns/) · [Warranty](https://www.blackarrowksa.com/3d/warranty/) · [Terms](https://www.blackarrowksa.com/3d/terms/)
 
 Content on this site is also available in Arabic under /ar/.

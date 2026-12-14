@@ -451,7 +451,7 @@ PG_CSS = (
     '.b3d-pg__st[data-stock=pre],.b3d-pg__st[data-stock=soon]{background:#fff4dc;color:#8a5a00!important}'
     '.b3d-pg__facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}'
     '.b3d-pg__facts li{background:#fff;border:1px solid #eadfc8;border-radius:12px;padding:12px 14px;line-height:1.6;font-size:.92rem}'
-    '.b3d-pg__facts strong{display:block;margin-bottom:2px}'
+    '.b3d-pg__facts strong{display:block;margin-bottom:2px}.b3d-pg__facts a{color:#b45309!important;font-weight:700;text-decoration:underline;text-underline-offset:3px}.b3d-pg__more{display:block;margin-top:6px}'
     '.b3d-pg__guides{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}'
     '.b3d-pg__guides a{display:block;height:100%;box-sizing:border-box;padding:12px 16px;border:1px solid #eadfc8;border-radius:12px;background:#fff;font-weight:700;text-decoration:none!important}'
     '.b3d-pg__guides a:hover,.b3d-pg__guides a:focus-visible{border-color:#f0a500;color:#b45309!important}'
@@ -476,13 +476,25 @@ def product_block(p, lang):
                + ''.join('<tr><th scope="row">' + esc(lbl) + '</th><td>' + (sar(pr, lang) if isinstance(pr, (int, float)) else '—')
                          + '</td><td>' + stock_span(p, v, lang) + '</td></tr>' for lbl, pr, v in rows)
                + '</tbody></table></div>')
-    facts = [(tx(lang, 'Delivery', 'التوصيل'), delivery_text(p, lang))]
+    base = '/3d/ar' if lang == 'ar' else '/3d'
+    facts = [(tx(lang, 'Delivery', 'التوصيل'), delivery_text(p, lang), ' <a href="' + base + '/shipping/">' + tx(lang, 'Shipping Policy', 'سياسة الشحن') + '</a>')]
     if not is_art(p):
-        facts.append((tx(lang, 'Warranty', 'الضمان'), warranty_text(p, lang)))
+        facts.append((tx(lang, 'Warranty', 'الضمان'), warranty_text(p, lang),
+                      ' <a href="' + base + '/warranty/">' + tx(lang, 'How warranty claims work', 'كيف تعمل مطالبات الضمان') + '</a>'))
+    if is_printer(p):
+        facts.append((tx(lang, 'Returns', 'الإرجاع'),
+                      tx(lang, 'Unused, with the seal unopened: return or exchange within 7 days. Defective, wrong or damaged on arrival: tell us within 3 days.',
+                         'غير المستخدمة والختم غير مفتوح: إرجاع أو استبدال خلال 7 أيام. وإذا وصلت معيبة أو خاطئة أو تالفة: أبلغنا خلال 3 أيام.'),
+                      ' <a href="/3d/returns/">' + tx(lang, 'Return & Exchange Policy', 'سياسة الاسترجاع والاستبدال') + '</a>'))
     pay = payment_text(p, lang)
     if pay:
-        facts.append((tx(lang, 'Instalments', 'التقسيط'), pay))
-    out.append('<ul class="b3d-pg__facts">' + ''.join('<li><strong>' + esc(a) + '</strong>' + esc(b) + '</li>' for a, b in facts) + '</ul>')
+        facts.append((tx(lang, 'Instalments', 'التقسيط'), pay, ''))
+    if not is_art(p):
+        facts.append((tx(lang, 'Sold by', 'البائع'),
+                      tx(lang, 'Black Arrow 3D, run by Black Arrow Venture (CR 7054542985) and shipped from Dammam. Help in Arabic and English before and after you buy.',
+                         'Black Arrow 3D، تديرها شركة Black Arrow Venture (سجل تجاري 7054542985) ويُشحن الطلب من الدمام. مساعدة بالعربية والإنجليزية قبل الشراء وبعده.'),
+                      ' <a href="' + base + '/about/">' + tx(lang, 'About us', 'من نحن') + '</a> · <a href="' + base + '/reviews/">' + tx(lang, 'Customer reviews', 'آراء العملاء') + '</a>'))
+    out.append('<ul class="b3d-pg__facts">' + ''.join('<li><strong>' + esc(a) + '</strong>' + esc(b) + ('<span class="b3d-pg__more">' + extra.strip() + '</span>' if extra else '') + '</li>' for a, b, extra in facts) + '</ul>')
 
     if is_printer(p) or is_filament(p):
         rows = neighbours(p)
@@ -526,6 +538,39 @@ def product_jsonld(p, lang, product_ld):
     if props:
         product_ld['additionalProperty'] = props
     product_ld['category'] = p.get('category')
+    # Who sells it, and the facts AI answers and Google read (14 Dec 2026, trusted-supplier plan).
+    offer = product_ld.get('offers')
+    if isinstance(offer, dict):
+        offer['seller'] = {'@type': 'OnlineStore', '@id': 'https://www.blackarrowksa.com/3d/#store', 'name': 'Black Arrow 3D',
+                           'url': 'https://www.blackarrowksa.com/3d/'}
+        if is_printer(p):
+            offer['warranty'] = {'@type': 'WarrantyPromise',
+                                 'durationOfWarranty': {'@type': 'QuantitativeValue', 'value': 1, 'unitCode': 'ANN'},
+                                 'description': tx(lang, '1-year manufacturer warranty against manufacturing defects. Claims handled by Black Arrow 3D: https://www.blackarrowksa.com/3d/warranty/',
+                                                   'ضمان الشركة المصنّعة لمدة سنة على عيوب التصنيع، وتتولى Black Arrow 3D المطالبة: https://www.blackarrowksa.com/3d/ar/warranty/')}
+    if is_filament(p):
+        mat = spec(p, r'^material$')
+        if not mat:
+            m = MATERIAL_RX.search(p.get('name') or '')
+            mat = m.group(1) if m else ''
+        if mat:
+            product_ld['material'] = mat
+        if re.search(r'1\s?kg', (p.get('name') or '') + ' ' + (p.get('id') or '') + ' ' + json.dumps(p.get('specs') or ''), re.I):
+            product_ld['weight'] = {'@type': 'QuantitativeValue', 'value': 1, 'unitCode': 'KGM'}
+        colours = [_g('L_variant')(v, lang) for v in (p.get('variants') or []) if v.get('label')]
+        if colours:
+            product_ld['color'] = ', '.join(colours)
+    compat = p.get('compatibility_ar' if lang == 'ar' else 'compatibility') or p.get('compatibility') or []
+    if p.get('category') == 'Accessories' and compat:
+        names = {(q.get('name') or '').lower(): q for q in _g('PRODUCTS')}
+        fits = []
+        for c in compat:
+            q = names.get(str(c).lower()) or next((x for n, x in names.items() if n.startswith(str(c).lower() + ' ')), None)
+            item = {'@type': 'Product', 'name': str(c)}
+            if q and q.get('category') == '3D Printers':
+                item['url'] = 'https://www.blackarrowksa.com' + _g('product_url')(q, lang)
+            fits.append(item)
+        product_ld['isAccessoryOrSparePartFor'] = fits
     faq = visible_faq(p, lang)
     if not faq:
         return ''

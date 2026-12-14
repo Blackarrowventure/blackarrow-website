@@ -526,7 +526,7 @@ def localize_ar_hrefs(html, lang):
     html = re.sub(r'href="/3d/blog/([a-z0-9-]+)/"',
                   lambda m: 'href="/3d/ar/blog/' + m.group(1) + '/"'
                   if os.path.isfile(os.path.join(ROOT, '3d', 'ar', 'blog', m.group(1), 'index.html')) else m.group(0), html)
-    for _slug in ('3d-printing-service-saudi-arabia', 'shipping', 'quote', 'offers'):
+    for _slug in ('3d-printing-service-saudi-arabia', 'shipping', 'quote', 'offers', 'business', 'reviews', 'warranty', 'about'):
         html = html.replace('href="/3d/' + _slug + '/"', 'href="/3d/ar/' + _slug + '/"')
     html = re.sub(r'href="/3d/product/([a-z0-9-]+)/"', r'href="/3d/ar/product/\1/"', html)
     html = html.replace('href="/3d/shop/"', 'href="/3d/ar/shop/"')
@@ -1992,15 +1992,15 @@ STATIC_PAGES = {
     'shipping': {
         'en': {
             'title': 'Shipping Policy | Black Arrow 3D',
-            'desc': 'Black Arrow 3D shipping policy: delivery across Saudi Arabia, standard and fast shipping options with costs and delivery times, preparation time and tracking.',
+            'desc': 'Black Arrow 3D shipping policy: free same-day delivery in Khobar, Dammam and Dhahran, 4-6 business days across Saudi Arabia, free shipping with any 3D printer or from 500 SAR.',
             'h1': 'Shipping Policy',
             'crumb': 'Shipping Policy',
             'body': [
-                ('meta', 'Effective date: 24 September 2026'),
+                ('meta', 'Effective date: 24 September 2026 · Updated 14 December 2026'),
                 ('h2', '1. Where we deliver'),
-                ('p', "We deliver across Saudi Arabia. We do not ship internationally."),
+                ('p', "We deliver to every city in Saudi Arabia from Dammam. Delivery to Bahrain is also available at checkout (200 SAR; our team confirms the delivery time). For any other country, contact us before you order."),
                 ('h2', '2. Shipping options and costs'),
-                ('ul', ["Khobar, Dammam and Dhahran: free delivery, the same day.", "Standard shipping: 30 SAR, delivered in 4-6 business days.", "Fast shipping: 50 SAR, delivered in 2-3 business days."]),
+                ('ul', ["Khobar, Dammam and Dhahran: free delivery, the same day.", "Standard shipping: 30 SAR, delivered in 4-6 business days.", "Fast shipping: 50 SAR, delivered in 2-3 business days.", "Free standard shipping on any order with a 3D printer, on 3D printed items from 100 SAR, and on any order of 500 SAR or more.", "Self pickup: free. We message you the pickup location when your order is ready."]),
                 ('p', "You choose the shipping option at checkout. Delivery times count from the day your order ships."),
                 ('h2', '3. Order preparation'),
                 ('p', "3D printed items (artwork, keychains, gifts and custom prints) are typically prepared within 3 to 5 business days, as most are made to order. In-stock printers, filament and accessories ordered before 4 pm (Saudi time) on a business day (Sunday to Thursday) are dispatched the same day; later orders are dispatched the next business day. Availability, including pre-order status, is shown on each product page."),
@@ -2012,7 +2012,7 @@ STATIC_PAGES = {
                 ('p', "Bank Transfer, Card payment (mada, Visa, Mastercard, Apple Pay), Tabby and Tamara are all available at checkout."),
                 ('h2', '7. Contact'),
                 ('contact', ''),
-                ('links', [('/3d/returns/', 'Return & Exchange Policy'), ('/3d/terms/', 'Terms and Conditions')]),
+                ('links', [('/3d/returns/', 'Return & Exchange Policy'), ('/3d/warranty/', 'Warranty & Claims'), ('/3d/terms/', 'Terms and Conditions')]),
             ],
             'faq': [],
             'service_name': None,
@@ -2023,11 +2023,11 @@ STATIC_PAGES = {
             'h1': 'سياسة الشحن',
             'crumb': 'سياسة الشحن',
             'body': [
-                ('meta', 'تاريخ السريان: 24 سبتمبر 2026'),
+                ('meta', 'تاريخ السريان: 24 سبتمبر 2026 · آخر تحديث: 14 ديسمبر 2026'),
                 ('h2', '1. أين نوصّل'),
-                ('p', "نوصّل لجميع مناطق المملكة العربية السعودية. ولا نشحن خارج المملكة."),
+                ('p', "نوصّل من الدمام إلى جميع مدن المملكة العربية السعودية. ويتوفر التوصيل إلى البحرين أيضًا عند إتمام الطلب (200 ريال، ويؤكد فريقنا مدة التوصيل). ولأي دولة أخرى، تواصل معنا قبل الطلب."),
                 ('h2', '2. خيارات الشحن وتكلفتها'),
-                ('ul', ["الخبر والدمام والظهران: توصيل مجاني في اليوم نفسه.", "الشحن العادي: 30 ريال، يصل خلال 4-6 أيام عمل.", "الشحن السريع: 50 ريال، يصل خلال 2-3 أيام عمل."]),
+                ('ul', ["الخبر والدمام والظهران: توصيل مجاني في اليوم نفسه.", "الشحن العادي: 30 ريال، يصل خلال 4-6 أيام عمل.", "الشحن السريع: 50 ريال، يصل خلال 2-3 أيام عمل.", "الشحن العادي مجاني لأي طلب يحتوي على طابعة ثلاثية الأبعاد، وللمنتجات المطبوعة من 100 ريال، ولأي طلب بقيمة 500 ريال أو أكثر.", "الاستلام الذاتي: مجاني، ونرسل لك موقع الاستلام عندما يكون طلبك جاهزًا."]),
                 ('p', "تختار خيار الشحن عند إتمام الطلب. وتُحتسب مدة التوصيل من يوم شحن طلبك."),
                 ('h2', '3. تجهيز الطلب'),
                 ('p', "تُجهَّز المنتجات المطبوعة ثلاثية الأبعاد (الأعمال الفنية وميدالِيات المفاتيح والهدايا والطباعة المخصصة) عادةً خلال 3 إلى 5 أيام عمل، لأن معظمها يُصنع حسب الطلب. أما الطابعات وخيوط الطباعة والإكسسوارات المتوفرة فتُشحن في اليوم نفسه إذا طُلبت قبل الساعة 4 مساءً بتوقيت السعودية في يوم عمل (من الأحد إلى الخميس)، وتُشحن الطلبات بعد ذلك في يوم العمل التالي. وتظهر حالة التوفر، بما فيها الحجز المسبق، في صفحة كل منتج."),
@@ -2039,7 +2039,7 @@ STATIC_PAGES = {
                 ('p', "التحويل البنكي، الدفع بالبطاقة (مدى، فيزا، ماستركارد، Apple Pay)، تابي، وتمارا، جميعها متاحة عند إتمام الطلب."),
                 ('h2', '7. التواصل'),
                 ('contact', ''),
-                ('links', [('/3d/returns/', 'سياسة الاسترجاع والاستبدال'), ('/3d/terms/', 'الشروط والأحكام')]),
+                ('links', [('/3d/returns/', 'سياسة الاسترجاع والاستبدال'), ('/3d/warranty/', 'الضمان والمطالبات'), ('/3d/terms/', 'الشروط والأحكام')]),
             ],
             'faq': [],
             'service_name': None,
@@ -2179,6 +2179,241 @@ STATIC_PAGES = {
                 ("هل يتم رفع ملفي عند طلب السعر؟", "لا. يُقرأ الملف داخل متصفحك لقياسه ورسم المعاينة، ولا يُرسل أي شيء حتى تختار إرساله لنا عبر واتساب."),
                 ("هل السعر التقديري هو السعر النهائي؟", "هو سعر تقديري. نراجع كل ملف قبل الطباعة ونؤكد السعر النهائي عبر واتساب، غالبًا خلال ساعة في أوقات العمل."),
                 ("ما أنواع الملفات المقبولة؟", "عرض السعر الفوري يقرأ ملفات STL. للصيغ الأخرى (OBJ و3MF وSTEP) أو إن لم يكن لديك ملف، أرسله لنا عبر واتساب وسنسعّره يدويًا."),
+            ],
+            'service_name': None,
+        },
+    },
+    # Warranty & claims page (14 Dec 2026, Afzal): what the warranty covers and how to claim, in plain words.
+    # Rules: 1-year manufacturer warranty on 3D printers only; filament / accessories / printed items: no
+    # warranty, 7-day unopened return (not printed items), defect / wrong / damaged within 3 days (/3d/returns/).
+    'warranty': {
+        'en': {
+            'title': '3D Printer Warranty & Claims in Saudi Arabia | Black Arrow 3D',
+            'desc': 'Every 3D printer from Black Arrow 3D has a 1-year manufacturer warranty. See what is covered, what is not, and how to make a warranty claim in Saudi Arabia.',
+            'h1': 'Warranty & Claims',
+            'crumb': 'Warranty & Claims',
+            'body': [
+                ('meta', 'Effective date: 14 December 2026'),
+                ('p', "This page explains, in plain words, what is covered when you buy from Black Arrow 3D and exactly what to do if something goes wrong. It works together with our Return & Exchange Policy."),
+                ('html', '<p><strong>Important: the warranty follows the manufacturer\'s terms and covers manufacturing defects only. Misuse, or any damage caused by the user, is not covered by the warranty.</strong></p>'),
+                ('h2', 'Warranty at a glance'),
+                ('table', (['Product', 'Warranty', 'Returns and problems on arrival'], [
+                    ['3D printers (every brand we sell)', '1-year manufacturer warranty against manufacturing defects', 'Unused with the seal unopened: return or exchange within 7 days. Defect, wrong item or shipping damage: tell us within 3 days.'],
+                    ['Filament', 'No warranty', 'Unused with the seal unopened: return or exchange within 7 days. Defect, wrong item or shipping damage: tell us within 3 days.'],
+                    ['Accessories and spare parts', 'No warranty', 'Unused with the seal unopened: return or exchange within 7 days. Defect, wrong item or shipping damage: tell us within 3 days.'],
+                    ['3D printed items and custom orders', 'No warranty', 'No change-of-mind returns. Defect, wrong item or shipping damage: tell us within 3 days.'],
+                ])),
+                ('h2', 'What the printer warranty covers'),
+                ('p', "Every 3D printer we sell comes with a 1-year manufacturer warranty, counted from the day you receive it. It covers manufacturing defects that appear with normal use. Typical examples:"),
+                ('ul', [
+                    "The printer does not power on, or the screen or touch panel stops working",
+                    "The hotend or the heated bed does not heat",
+                    "A motor, fan, sensor or the mainboard fails",
+                    "The printer shows a hardware error that the manufacturer's troubleshooting steps do not clear",
+                ]),
+                ('p', "The warranty is given by the manufacturer (for example Bambu Lab, Flashforge, Creality, Elegoo, Snapmaker or Anycubic) and follows its terms. The manufacturer makes the final decision on a claim. You do not deal with them alone: we handle the contact with you."),
+                ('h2', 'What is not covered'),
+                ('ul', [
+                    "Misuse, or any damage caused by the user: drops, impacts, liquids, the wrong power supply, or not following the manufacturer's instructions",
+                    "Damage caused by modifications, third-party firmware or repairs not approved by the manufacturer",
+                    "Parts that wear with normal use, which manufacturers usually treat as consumables: nozzles, build plates, PTFE tubes, wipers and cutter blades",
+                    "Print quality that depends on settings, slicing or filament (for example stringing or a weak first layer)",
+                    "Cosmetic marks that do not affect how the printer works",
+                    "Filament, accessories and 3D printed items (no warranty; see the table above)",
+                ]),
+                ('h2', 'Before you claim: quick checks'),
+                ('p', "Many problems are fixed in minutes without sending anything back. Update the printer firmware, run the printer's own calibration, dry your filament if it has been open in humid air, and check the nozzle for a clog. Our guides help:"),
+                ('html', '<p class="b3d-page__links"><a href="/3d/blog/clogged-3d-printer-nozzle-fix/">Fix a clogged nozzle</a> &middot; <a href="/3d/blog/3d-print-bed-adhesion-first-layer/">First layer and bed adhesion</a> &middot; <a href="/3d/blog/3d-print-stringing-fix/">Stop stringing</a> &middot; <a href="/3d/blog/3d-printer-maintenance-guide/">Printer maintenance</a></p>'),
+                ('p', "Still stuck? Message us. We help with set-up and troubleshooting in Arabic and English, for free, for printers bought from us."),
+                ('h2', 'How to make a warranty claim'),
+                ('ol', [
+                    "Message us on WhatsApp or email with your order number, the printer model, its serial number (on the label on the printer or in its settings), a short description of the problem, and a photo or short video that shows it.",
+                    "We reply and troubleshoot with you first. Many faults are fixed this way without sending anything.",
+                    "If it is a hardware defect, we raise the claim with the manufacturer for you, or guide you step by step through the manufacturer's own process, and keep you updated.",
+                    "The manufacturer decides the fix: usually a replacement part (we help you fit it), a repair or a replacement printer.",
+                    "Please do not send a printer back before we give you instructions.",
+                ]),
+                ('wa_cta', ('Start a warranty claim on WhatsApp', "Hello! I'd like to make a warranty claim.\n• Order number:\n• Printer model:\n• Serial number:\n• Problem:\n(I will attach photos or a short video)")),
+                ('h2', 'A problem in the first 3 days'),
+                ('p', "If any product arrives defective, damaged in shipping, or is not what you ordered, tell us within 3 days of receiving it, with clear photos. This is handled as a return or exchange under our Return & Exchange Policy, and when the problem is caused by us, we cover the shipping."),
+                ('h2', 'What to keep'),
+                ('ul', [
+                    "Your order number and the tax invoice we email you. This is your proof of purchase and of the warranty start date.",
+                    "The printer's serial number. Do not remove its label.",
+                    "The original box and packing, if you can. It is the safest way to send a printer if it ever needs to travel.",
+                ]),
+                ('h2', 'Contact'),
+                ('contact', ''),
+                ('links', [('/3d/returns/', 'Return & Exchange Policy'), ('/3d/shipping/', 'Shipping Policy'), ('/3d/terms/', 'Terms and Conditions'), ('/3d/about/', 'About Black Arrow 3D')]),
+            ],
+            'faq': [
+                ("How long is the warranty on a 3D printer?", "1 year from the day you receive the printer. It is the manufacturer's warranty and covers manufacturing defects. Black Arrow 3D handles the contact with you."),
+                ("Is filament or a spare part covered by a warranty?", "No. Only 3D printers carry the 1-year warranty. Unused filament and accessories with the seal unopened can be returned or exchanged within 7 days, and any item that arrives defective, damaged or wrong can be reported within 3 days."),
+                ("Is damage I caused covered by the warranty?", "No. The warranty follows the manufacturer's terms and covers manufacturing defects only. Misuse, or damage caused by the user (for example a drop, liquid, the wrong power supply or not following the manufacturer's instructions), is not covered."),
+                ("Are nozzles and build plates covered?", "Usually not. Manufacturers treat parts that wear with normal use, such as nozzles, build plates, PTFE tubes, wipers and cutter blades, as consumables. If a new part fails on arrival, tell us within 3 days."),
+                ("Who handles my claim, you or the manufacturer?", "You contact us. We troubleshoot with you first, then raise the claim with the manufacturer for you or guide you through their process. The manufacturer makes the final decision under its warranty terms."),
+                ("What do I need to make a claim?", "Your order number, the printer's serial number, a short description of the problem and a photo or short video that shows it."),
+                ("I bought my printer from another store. Can you help?", "This warranty page covers products bought from Black Arrow 3D. For a printer bought elsewhere, contact the seller or the manufacturer. We can still sell you spare parts and filament."),
+            ],
+            'service_name': None,
+        },
+        'ar': {
+            'title': 'ضمان الطابعات ثلاثية الأبعاد والمطالبات في السعودية | Black Arrow 3D',
+            'desc': 'كل طابعة ثلاثية الأبعاد من Black Arrow 3D تشمل ضمان الشركة المصنّعة لمدة سنة. اعرف ما يشمله الضمان وما لا يشمله وكيف تقدّم مطالبة ضمان في السعودية.',
+            'h1': 'الضمان والمطالبات',
+            'crumb': 'الضمان والمطالبات',
+            'body': [
+                ('meta', 'تاريخ السريان: 14 ديسمبر 2026'),
+                ('p', "توضح هذه الصفحة بكلمات بسيطة ما يشمله الضمان عند الشراء من Black Arrow 3D، وما الذي تفعله بالضبط إذا واجهت مشكلة. وهي مكمّلة لسياسة الاسترجاع والاستبدال."),
+                ('html', '<p><strong>مهم: يخضع الضمان لشروط الشركة المصنّعة ويغطي عيوب التصنيع فقط، ولا يشمل الضمان سوء الاستخدام أو أي ضرر يسببه المستخدم.</strong></p>'),
+                ('h2', 'الضمان باختصار'),
+                ('table', (['المنتج', 'الضمان', 'الإرجاع والمشكلات عند الاستلام'], [
+                    ['الطابعات ثلاثية الأبعاد (كل الماركات التي نبيعها)', 'ضمان الشركة المصنّعة لمدة سنة على عيوب التصنيع', 'غير المستخدمة والختم غير مفتوح: إرجاع أو استبدال خلال 7 أيام. العيب أو المنتج الخاطئ أو التلف أثناء الشحن: أبلغنا خلال 3 أيام.'],
+                    ['خيوط الطباعة (الفلمنت)', 'لا يوجد ضمان', 'غير المستخدمة والختم غير مفتوح: إرجاع أو استبدال خلال 7 أيام. العيب أو المنتج الخاطئ أو التلف أثناء الشحن: أبلغنا خلال 3 أيام.'],
+                    ['الإكسسوارات وقطع الغيار', 'لا يوجد ضمان', 'غير المستخدمة والختم غير مفتوح: إرجاع أو استبدال خلال 7 أيام. العيب أو المنتج الخاطئ أو التلف أثناء الشحن: أبلغنا خلال 3 أيام.'],
+                    ['المنتجات المطبوعة والطلبات المخصصة', 'لا يوجد ضمان', 'لا يُقبل الإرجاع لتغيير الرأي. العيب أو المنتج الخاطئ أو التلف أثناء الشحن: أبلغنا خلال 3 أيام.'],
+                ])),
+                ('h2', 'ما يشمله ضمان الطابعة'),
+                ('p', "كل طابعة ثلاثية الأبعاد نبيعها تشمل ضمان الشركة المصنّعة لمدة سنة تبدأ من يوم استلامك لها، ويغطي عيوب التصنيع التي تظهر مع الاستخدام العادي. أمثلة شائعة:"),
+                ('ul', [
+                    "الطابعة لا تعمل، أو توقفت الشاشة أو لوحة اللمس عن العمل",
+                    "رأس الطباعة (الهوت إند) أو السرير الحراري لا يسخن",
+                    "تعطل محرك أو مروحة أو حساس أو اللوحة الأم",
+                    "تظهر رسالة خطأ في العتاد لا تزول بخطوات الإصلاح الرسمية من الشركة المصنّعة",
+                ]),
+                ('p', "الضمان مقدّم من الشركة المصنّعة (مثل بامبو لاب وفلاش فورج وكرياليتي وإليجو وسنابميكر وأنيكيوبك) ويخضع لشروطها، والقرار النهائي في المطالبة لها. ولن تتعامل معها وحدك: نحن نتولى التواصل معك."),
+                ('h2', 'ما لا يشمله الضمان'),
+                ('ul', [
+                    "سوء الاستخدام أو أي ضرر يسببه المستخدم: السقوط أو الصدمات أو السوائل أو مصدر كهرباء غير مناسب أو عدم اتباع تعليمات الشركة المصنّعة",
+                    "الضرر الناتج عن التعديلات أو برامج تشغيل غير رسمية أو إصلاحات لم توافق عليها الشركة المصنّعة",
+                    "القطع التي تُستهلك مع الاستخدام العادي، وتعدّها الشركات المصنّعة عادةً مستهلكات: الفوهات وأسطح الطباعة وأنابيب PTFE والمساحات وشفرات القص",
+                    "جودة الطباعة التي تعتمد على الإعدادات أو التقطيع أو الفلمنت (مثل الخيوط الرفيعة أو ضعف الطبقة الأولى)",
+                    "العلامات الشكلية التي لا تؤثر على عمل الطابعة",
+                    "خيوط الطباعة والإكسسوارات والمنتجات المطبوعة (بلا ضمان؛ راجع الجدول أعلاه)",
+                ]),
+                ('h2', 'قبل المطالبة: فحوصات سريعة'),
+                ('p', "كثير من المشكلات تُحل في دقائق دون إرسال أي شيء. حدّث برنامج تشغيل الطابعة، وشغّل المعايرة الخاصة بها، وجفّف الفلمنت إن كان مفتوحًا في جو رطب، وتأكد من عدم انسداد الفوهة. هذه الأدلة تساعدك:"),
+                ('html', '<p class="b3d-page__links"><a href="/3d/blog/clogged-3d-printer-nozzle-fix/">إصلاح انسداد الفوهة</a> &middot; <a href="/3d/blog/3d-print-bed-adhesion-first-layer/">الطبقة الأولى والتصاق السرير</a> &middot; <a href="/3d/blog/3d-print-stringing-fix/">إيقاف الخيوط الرفيعة</a> &middot; <a href="/3d/blog/3d-printer-maintenance-guide/">صيانة الطابعة</a></p>'),
+                ('p', "ما زالت المشكلة قائمة؟ راسلنا. نساعدك في التركيب وحل المشكلات بالعربية والإنجليزية مجانًا للطابعات المشتراة منا."),
+                ('h2', 'كيف تقدّم مطالبة ضمان'),
+                ('ol', [
+                    "راسلنا عبر واتساب أو البريد الإلكتروني مع رقم الطلب وموديل الطابعة ورقمها التسلسلي (على الملصق في الطابعة أو في إعداداتها) ووصف قصير للمشكلة وصورة أو فيديو قصير يوضحها.",
+                    "نرد عليك ونحاول حل المشكلة معك أولًا، وكثير من الأعطال تُحل بهذه الطريقة دون إرسال أي شيء.",
+                    "إذا كان العطل عيبًا في العتاد، نرفع المطالبة إلى الشركة المصنّعة نيابةً عنك، أو نرشدك خطوة بخطوة في إجراءاتها الرسمية، ونطلعك على كل جديد.",
+                    "تحدد الشركة المصنّعة طريقة الإصلاح: غالبًا قطعة بديلة (ونساعدك في تركيبها)، أو إصلاح، أو طابعة بديلة.",
+                    "يرجى عدم إرسال الطابعة قبل أن نعطيك التعليمات.",
+                ]),
+                ('wa_cta', ('ابدأ مطالبة الضمان عبر واتساب', "مرحبًا! أريد تقديم مطالبة ضمان.\n• رقم الطلب:\n• موديل الطابعة:\n• الرقم التسلسلي:\n• المشكلة:\n(سأرفق صورًا أو فيديو قصيرًا)")),
+                ('h2', 'مشكلة خلال أول 3 أيام'),
+                ('p', "إذا وصل أي منتج معيبًا أو تالفًا أثناء الشحن أو مختلفًا عما طلبته، أبلغنا خلال 3 أيام من استلامه مع صور واضحة. ويُعالج ذلك كاسترجاع أو استبدال وفق سياسة الاسترجاع والاستبدال، وإذا كانت المشكلة من جهتنا نتحمل تكاليف الشحن."),
+                ('h2', 'ما الذي تحتفظ به'),
+                ('ul', [
+                    "رقم الطلب والفاتورة الضريبية التي نرسلها لك بالبريد، فهي إثبات الشراء وتاريخ بدء الضمان.",
+                    "الرقم التسلسلي للطابعة، ولا تُزل الملصق الخاص به.",
+                    "الكرتون والتغليف الأصلي إن أمكن، فهو الطريقة الأكثر أمانًا لشحن الطابعة إن احتاجت ذلك.",
+                ]),
+                ('h2', 'التواصل'),
+                ('contact', ''),
+                ('links', [('/3d/returns/', 'سياسة الاسترجاع والاستبدال'), ('/3d/shipping/', 'سياسة الشحن'), ('/3d/terms/', 'الشروط والأحكام'), ('/3d/about/', 'من نحن')]),
+            ],
+            'faq': [
+                ("كم مدة ضمان الطابعة ثلاثية الأبعاد؟", "سنة واحدة من يوم استلام الطابعة. وهو ضمان الشركة المصنّعة ويغطي عيوب التصنيع، وتتولى Black Arrow 3D التواصل معك."),
+                ("هل يشمل الضمان الفلمنت أو قطع الغيار؟", "لا. الضمان لمدة سنة للطابعات ثلاثية الأبعاد فقط. ويمكن إرجاع الفلمنت والإكسسوارات غير المستخدمة والختم غير مفتوح أو استبدالها خلال 7 أيام، وأي منتج يصل معيبًا أو تالفًا أو خاطئًا يمكن الإبلاغ عنه خلال 3 أيام."),
+                ("هل يشمل الضمان الأضرار التي سببتها أنا؟", "لا. يخضع الضمان لشروط الشركة المصنّعة ويغطي عيوب التصنيع فقط، ولا يشمل سوء الاستخدام أو الأضرار التي يسببها المستخدم (مثل السقوط أو السوائل أو مصدر كهرباء غير مناسب أو عدم اتباع تعليمات الشركة المصنّعة)."),
+                ("هل تشمل الفوهات وأسطح الطباعة؟", "غالبًا لا. تعدّ الشركات المصنّعة القطع التي تُستهلك مع الاستخدام، مثل الفوهات وأسطح الطباعة وأنابيب PTFE والمساحات وشفرات القص، مستهلكات. وإذا تعطلت قطعة جديدة عند الاستلام، أبلغنا خلال 3 أيام."),
+                ("من يتولى مطالبتي، أنتم أم الشركة المصنّعة؟", "تتواصل معنا نحن. نحاول حل المشكلة معك أولًا، ثم نرفع المطالبة إلى الشركة المصنّعة نيابةً عنك أو نرشدك في إجراءاتها، والقرار النهائي للشركة المصنّعة وفق شروط ضمانها."),
+                ("ماذا أحتاج لتقديم مطالبة؟", "رقم الطلب والرقم التسلسلي للطابعة ووصف قصير للمشكلة وصورة أو فيديو قصير يوضحها."),
+                ("اشتريت طابعتي من متجر آخر، هل تساعدونني؟", "تغطي صفحة الضمان هذه المنتجات المشتراة من Black Arrow 3D. للطابعة المشتراة من مكان آخر، تواصل مع البائع أو الشركة المصنّعة، ويسعدنا أن نوفر لك قطع الغيار والفلمنت."),
+            ],
+            'service_name': None,
+        },
+    },
+    # About page (14 Dec 2026): who runs the store, company registration, how we work. Online store only for
+    # now (Afzal: a physical location is being prepared; do not mention it until he says so).
+    'about': {
+        'en': {
+            'title': 'About Black Arrow 3D | Online 3D Printer Store in Saudi Arabia',
+            'desc': 'Black Arrow 3D is an online 3D printer, filament and spare parts store in Saudi Arabia, run from Dammam by Black Arrow Venture (CR 7054542985).',
+            'h1': 'About Black Arrow 3D',
+            'crumb': 'About us',
+            'ld_about': True,
+            'body': [
+                ('p', "Black Arrow 3D is an online store for 3D printers, filament and spare parts in Saudi Arabia. It is run by Black Arrow Venture, a Saudi company founded in 2022 and registered in Dammam (Commercial Registration 7054542985, VAT number 314841084500003). We sell online and deliver to every city in the Kingdom."),
+                ('h2', 'What we sell'),
+                ('html', '<ul><li><a href="/3d/shop/3d-printers/">3D printers</a> from Bambu Lab, Flashforge, Creality, Elegoo, Snapmaker and Anycubic</li><li><a href="/3d/shop/filament/">Filament</a> from Bambu Lab, KINGROON, eSUN and SUNLU</li><li><a href="/3d/shop/accessories/">Accessories and spare parts</a>, including AMS units, hotends and extruder parts for Bambu Lab printers</li><li><a href="/3d/shop/3d-artwork/">3D printed gifts</a> and a <a href="/3d/3d-printing-service-saudi-arabia/">custom 3D printing service</a>, made in-house</li></ul>'),
+                ('h2', 'How we work'),
+                ('ul', [
+                    "Prices in Saudi riyals with 15% VAT included, and a tax invoice with every order.",
+                    "Live stock on every product page, taken from our own inventory system. Pre-orders are clearly marked, with the expected delivery time.",
+                    "In-stock printers, filament and parts ordered before 4 pm, Sunday to Thursday, leave Dammam the same day.",
+                    "Pay by bank transfer, mada, Visa, Mastercard or Apple Pay, or in instalments with Tabby or Tamara.",
+                    "Support in Arabic and English on WhatsApp and email, before and after you buy.",
+                ]),
+                ('h2', 'We print with what we sell'),
+                ('p', "Our own 3D printed products and custom orders are printed in-house on Bambu Lab printers. The advice we give on printers, filament and settings comes from that daily printing, and our guides are written from it."),
+                ('h2', 'After you buy'),
+                ('html', '<ul><li>Every 3D printer has a 1-year manufacturer warranty, and we handle the claim with you: <a href="/3d/warranty/">Warranty &amp; Claims</a>.</li><li>Unused products with the seal unopened can be returned within 7 days: <a href="/3d/returns/">Return &amp; Exchange Policy</a>.</li><li>Delivery costs and times: <a href="/3d/shipping/">Shipping Policy</a>.</li><li>What customers say: <a href="/3d/reviews/">Customer Reviews</a>.</li></ul>'),
+                ('h2', 'Company details'),
+                ('table', (['', ''], [
+                    ['Store', 'Black Arrow 3D'],
+                    ['Operated by', 'Black Arrow Venture company'],
+                    ['Commercial Registration', '7054542985'],
+                    ['VAT number', '314841084500003'],
+                    ['Founded', '2022'],
+                    ['Based in', 'Dammam, Eastern Province, Saudi Arabia (online store)'],
+                    ['Email', 'sales@blackarrowksa.com'],
+                    ['Instagram and TikTok', '@blackarrow3d'],
+                ])),
+                ('contact', ''),
+            ],
+            'faq': [
+                ("Is Black Arrow 3D a registered Saudi company?", "Yes. Black Arrow 3D is run by Black Arrow Venture, registered in Dammam with Commercial Registration 7054542985 and VAT number 314841084500003. Every order comes with a tax invoice."),
+                ("Do you have a shop I can visit?", "Not yet. We sell online only for now, with free same-day delivery in Khobar, Dammam and Dhahran and delivery to every city in Saudi Arabia."),
+                ("Are your printers and filament original?", "Yes. Printers, filament and spare parts are the manufacturers' own products, new and sealed, as shown on each product page."),
+                ("How can I contact you?", "On WhatsApp or by email at sales@blackarrowksa.com, in Arabic or English."),
+            ],
+            'service_name': None,
+        },
+        'ar': {
+            'title': 'من نحن | Black Arrow 3D متجر طابعات ثلاثية الأبعاد في السعودية',
+            'desc': 'Black Arrow 3D متجر إلكتروني للطابعات ثلاثية الأبعاد والفلمنت وقطع الغيار في السعودية، تديره Black Arrow Venture من الدمام (سجل تجاري 7054542985).',
+            'h1': 'من نحن',
+            'crumb': 'من نحن',
+            'ld_about': True,
+            'body': [
+                ('p', "Black Arrow 3D متجر إلكتروني للطابعات ثلاثية الأبعاد وخيوط الطباعة وقطع الغيار في المملكة العربية السعودية، تديره شركة Black Arrow Venture، وهي شركة سعودية تأسست عام 2022 ومسجلة في الدمام (السجل التجاري 7054542985، الرقم الضريبي 314841084500003). نبيع عبر الإنترنت ونوصّل لجميع مدن المملكة."),
+                ('h2', 'ماذا نبيع'),
+                ('html', '<ul><li><a href="/3d/shop/3d-printers/">طابعات ثلاثية الأبعاد</a> من بامبو لاب وفلاش فورج وكرياليتي وإليجو وسنابميكر وأنيكيوبك</li><li><a href="/3d/shop/filament/">خيوط الطباعة (فلمنت)</a> من بامبو لاب وKINGROON وeSUN وSUNLU</li><li><a href="/3d/shop/accessories/">الإكسسوارات وقطع الغيار</a>، ومنها وحدات AMS والهوت إند وقطع الإكسترودر لطابعات بامبو لاب</li><li><a href="/3d/shop/3d-artwork/">هدايا مطبوعة ثلاثية الأبعاد</a> و<a href="/3d/3d-printing-service-saudi-arabia/">خدمة طباعة حسب الطلب</a>، نصنعها بأنفسنا</li></ul>'),
+                ('h2', 'كيف نعمل'),
+                ('ul', [
+                    "الأسعار بالريال السعودي شاملة ضريبة القيمة المضافة 15%، مع فاتورة ضريبية لكل طلب.",
+                    "حالة التوفر مباشرة في صفحة كل منتج من نظام المخزون الخاص بنا، والطلبات المسبقة موضحة مع موعد التوصيل المتوقع.",
+                    "الطابعات والفلمنت والقطع المتوفرة تُشحن من الدمام في اليوم نفسه إذا طُلبت قبل الساعة 4 مساءً من الأحد إلى الخميس.",
+                    "ادفع بالتحويل البنكي أو مدى أو فيزا أو ماستركارد أو Apple Pay، أو بالتقسيط مع تابي أو تمارا.",
+                    "دعم بالعربية والإنجليزية عبر واتساب والبريد الإلكتروني قبل الشراء وبعده.",
+                ]),
+                ('h2', 'نطبع بما نبيعه'),
+                ('p', "منتجاتنا المطبوعة والطلبات المخصصة نطبعها بأنفسنا على طابعات بامبو لاب، لذلك تأتي نصائحنا حول الطابعات والفلمنت والإعدادات من الطباعة اليومية، ومنها نكتب أدلتنا."),
+                ('h2', 'بعد الشراء'),
+                ('html', '<ul><li>كل طابعة ثلاثية الأبعاد تشمل ضمان الشركة المصنّعة لمدة سنة، ونتولى المطالبة معك: <a href="/3d/warranty/">الضمان والمطالبات</a>.</li><li>المنتجات غير المستخدمة والختم غير مفتوح يمكن إرجاعها خلال 7 أيام: <a href="/3d/returns/">سياسة الاسترجاع والاستبدال</a>.</li><li>تكاليف ومدد التوصيل: <a href="/3d/shipping/">سياسة الشحن</a>.</li><li>آراء عملائنا: <a href="/3d/reviews/">آراء العملاء</a>.</li></ul>'),
+                ('h2', 'بيانات الشركة'),
+                ('table', (['', ''], [
+                    ['المتجر', 'Black Arrow 3D'],
+                    ['تديره', 'شركة Black Arrow Venture'],
+                    ['السجل التجاري', '7054542985'],
+                    ['الرقم الضريبي', '314841084500003'],
+                    ['سنة التأسيس', '2022'],
+                    ['المقر', 'الدمام، المنطقة الشرقية، السعودية (متجر إلكتروني)'],
+                    ['البريد الإلكتروني', 'sales@blackarrowksa.com'],
+                    ['إنستغرام وتيك توك', '@blackarrow3d'],
+                ])),
+                ('contact', ''),
+            ],
+            'faq': [
+                ("هل Black Arrow 3D شركة سعودية مسجلة؟", "نعم. تدير Black Arrow 3D شركة Black Arrow Venture المسجلة في الدمام بالسجل التجاري 7054542985 والرقم الضريبي 314841084500003، ومع كل طلب فاتورة ضريبية."),
+                ("هل لديكم متجر يمكن زيارته؟", "ليس بعد. نبيع عبر الإنترنت فقط حاليًا، مع توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران وتوصيل لجميع مدن المملكة."),
+                ("هل الطابعات والفلمنت أصلية؟", "نعم. الطابعات والفلمنت وقطع الغيار منتجات الشركات المصنّعة نفسها، جديدة ومغلقة، كما هو موضح في صفحة كل منتج."),
+                ("كيف أتواصل معكم؟", "عبر واتساب أو البريد الإلكتروني sales@blackarrowksa.com بالعربية أو الإنجليزية."),
             ],
             'service_name': None,
         },
@@ -2446,6 +2681,11 @@ def build_static_page(slug, lang):
             'areaServed': {'@type': 'Country', 'name': 'Saudi Arabia'},
             'provider': {'@type': 'Organization', 'name': 'Black Arrow 3D', 'url': SITE + '/3d/'},
         })
+    if cfg.get('ld_about'):
+        ld.append({
+            '@context': 'https://schema.org', '@type': 'AboutPage', 'name': cfg['title'], 'url': url,
+            'inLanguage': lang, 'mainEntity': {'@id': SITE + '/3d/#store'},
+        })
     if cfg.get('faq'):
         ld.append({
             '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -2473,9 +2713,12 @@ def build_static_page(slug, lang):
             out.append('<ol>' + ''.join('<li>' + esc(x) + '</li>' for x in val) + '</ol>')
         elif kind == 'html':
             # Trusted copy written in this file (inline links). Internal /3d/ links get the /3d/ar prefix on AR pages.
-            out.append(val.replace('href="/3d/', 'href="/3d/ar/') if lang == 'ar' else val)
+            out.append(val.replace('href="/3d/', 'href="/3d/ar/').replace('href="/3d/ar/returns/', 'href="/3d/returns/').replace('href="/3d/ar/terms/', 'href="/3d/terms/') if lang == 'ar' else val)
         elif kind == 'table':
             head, rows = val
+            if not any(head):
+                out.append('<div class="b3d-table-wrap"><table><tbody>' + ''.join('<tr><th scope="row">' + esc(r[0]) + '</th>' + ''.join('<td>' + esc(c) + '</td>' for c in r[1:]) + '</tr>' for r in rows) + '</tbody></table></div>')
+                continue
             out.append('<div class="b3d-table-wrap"><table><thead><tr>' + ''.join('<th>' + esc(h) + '</th>' for h in head)
                        + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join('<td>' + esc(c) + '</td>' for c in r) + '</tr>' for r in rows)
                        + '</tbody></table></div>')

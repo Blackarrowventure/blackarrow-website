@@ -959,6 +959,10 @@
     "en": "Printer type",
     "ar": "نوع الطابعة"
   },
+  "footer_about": {
+    "en": "About Black Arrow 3D",
+    "ar": "من نحن"
+  },
   "footer_address": {
     "en": "Dammam, Eastern Province, Saudi Arabia",
     "ar": "الدمام، المنطقة الشرقية، المملكة العربية السعودية"
@@ -1035,6 +1039,10 @@
     "en": "Terms and Conditions",
     "ar": "الشروط والأحكام"
   },
+  "footer_warranty": {
+    "en": "Warranty & Claims",
+    "ar": "الضمان والمطالبات"
+  },
   "footer_we_accept": {
     "en": "We accept",
     "ar": "نقبل"
@@ -1056,8 +1064,8 @@
     "ar": "التوصيل"
   },
   "glance_delivery_v": {
-    "en": "Khobar, Dammam and Dhahran: free same-day delivery. All other cities in Saudi Arabia: standard 4–6 business days (30 SAR), fast 2–3 business days (50 SAR). We also deliver across the GCC: UAE, Kuwait, Qatar, Bahrain and Oman.",
-    "ar": "الخبر والدمام والظهران: توصيل مجاني في اليوم نفسه. ولباقي مدن السعودية: العادي 4–6 أيام عمل (30 ريالًا)، والسريع 2–3 أيام عمل (50 ريالًا). ونوصّل أيضًا إلى جميع دول الخليج: الإمارات والكويت وقطر والبحرين وعُمان."
+    "en": "Khobar, Dammam and Dhahran: free same-day delivery. All other cities in Saudi Arabia: standard 4–6 business days (30 SAR), fast 2–3 business days (50 SAR). We also deliver to Bahrain (200 SAR).",
+    "ar": "الخبر والدمام والظهران: توصيل مجاني في اليوم نفسه. ولباقي مدن السعودية: العادي 4–6 أيام عمل (30 ريالًا)، والسريع 2–3 أيام عمل (50 ريالًا). ونوصّل أيضًا إلى البحرين (200 ريال)."
   },
   "glance_h3": {
     "en": "Black Arrow 3D at a glance",
@@ -1980,8 +1988,8 @@
     "ar": "لا. ضمان الشركة المصنّعة لمدة سنة يشمل الطابعات ثلاثية الأبعاد فقط. وإذا وصل طلبك تالفًا، أرسل لنا صورًا واضحة خلال 3 أيام من الاستلام وسنرتّب الإرجاع."
   },
   "pfaq_warranty_a_printer": {
-    "en": "Yes. Every 3D printer we sell has a 1-year manufacturer warranty covering manufacturing defects. Contact us and we will guide you through the claim.",
-    "ar": "نعم. كل طابعة ثلاثية الأبعاد نبيعها تشمل ضمان الشركة المصنّعة لمدة سنة على عيوب التصنيع. تواصل معنا وسنرشدك خلال إجراءات المطالبة."
+    "en": "Yes. Every 3D printer we sell has a 1-year manufacturer warranty covering manufacturing defects only, under the manufacturer's terms. Misuse or damage caused by the user is not covered. Contact us and we will guide you through the claim.",
+    "ar": "نعم. كل طابعة ثلاثية الأبعاد نبيعها تشمل ضمان الشركة المصنّعة لمدة سنة على عيوب التصنيع فقط ووفق شروط الشركة المصنّعة، ولا يشمل سوء الاستخدام أو الأضرار التي يسببها المستخدم. تواصل معنا وسنرشدك خلال إجراءات المطالبة."
   },
   "pfaq_warranty_q": {
     "en": "Does it come with a warranty?",
