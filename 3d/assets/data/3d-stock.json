@@ -338,12 +338,6 @@
    "preorder": false
   },
   {
-   "id": "filament-pla-1kg",
-   "variant": "Turquoise Green",
-   "available": false,
-   "preorder": false
-  },
-  {
    "id": "flashforge-ad5x",
    "variant": "",
    "available": true,

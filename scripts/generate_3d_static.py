@@ -1366,7 +1366,7 @@ CATEGORY_GUIDE = {
             'sections': [
                 ('PLA Filament',
                  "Easy to print with little warping and a wide choice of colours. Matte PLA hides layer lines for a smoother look.",
-                 ['bambu-lab-pla-basic-filament', 'bambu-lab-pla-matte-filament', 'sunlu-pla-classic-filament', 'kingroon-pla-basic-filament', 'filament-pla-1kg']),
+                 ['bambu-lab-pla-basic-filament', 'bambu-lab-pla-matte-filament', 'sunlu-pla-classic-filament', 'kingroon-pla-basic-filament']),
                 ('PETG Filament',
                  "Stronger and more heat-resistant than PLA, for functional parts. PETG HS is the high-speed version.",
                  ['kingroon-petg-basic-filament', 'kingroon-petg-hs-filament']),

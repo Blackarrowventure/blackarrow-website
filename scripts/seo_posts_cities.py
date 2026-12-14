@@ -336,7 +336,7 @@ POSTS = [
           <p>See every model on the <a href="/3d/shop/3d-printers/">3D printers page</a>, or read the <a href="/3d/blog/best-3d-printer-for-beginners-saudi-arabia/">best 3D printer for beginners</a> guide.</p>
 
           <h2>Filament and accessories</h2>
-          <p>White and grey PLA are the standard for architecture models because they show shape and shadow clearly. Our <a href="/3d/product/filament-pla-1kg/">PLA+ Filament 1kg</a> is currently <span data-b3d-price="filament-pla-1kg">65</span> SAR, and KINGROON PLA Basic is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR. Keep a spare <a href="/3d/product/bambu-hotend-a1-series/">A1 series hotend</a> (currently from <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> SAR) if you print every day on an A1 mini.</p>
+          <p>White and grey PLA are the standard for architecture models because they show shape and shadow clearly. Our <a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR. Keep a spare <a href="/3d/product/bambu-hotend-a1-series/">A1 series hotend</a> (currently from <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> SAR) if you print every day on an A1 mini.</p>
 
           <h2>Delivery to Makkah</h2>
           <p>We deliver to all districts of Makkah from our base in Dammam. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; later orders go out the next business day. Choose standard delivery (4–6 business days, 30 SAR) or fast delivery (2–3 business days, 50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping. Pre-order items follow the timing shown on their product page.</p>
@@ -403,7 +403,7 @@ POSTS = [
           <p>اطّلع على جميع الطرازات في <a href="/3d/ar/shop/3d-printers/">صفحة الطابعات</a>، أو اقرأ دليل <a href="/3d/ar/blog/best-3d-printer-for-beginners-saudi-arabia/">أفضل طابعة ثلاثية الأبعاد للمبتدئين</a>.</p>
 
           <h2>الفلمنت والإكسسوارات</h2>
-          <p>فلمنت PLA الأبيض والرمادي هو المعتاد في المجسمات المعمارية لأنه يُظهر الشكل والظلال بوضوح. سعر <a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+ 1 كجم</a> حاليًا <span data-b3d-price="filament-pla-1kg">65</span> ريالًا، وKINGROON PLA Basic حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا. وإذا كنت تطبع يوميًا على A1 mini فاحتفظ بـ <a href="/3d/ar/product/bambu-hotend-a1-series/">هوت إند احتياطي لسلسلة A1</a> (حاليًا من <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> ريال).</p>
+          <p>فلمنت PLA الأبيض والرمادي هو المعتاد في المجسمات المعمارية لأنه يُظهر الشكل والظلال بوضوح. سعر <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا. وإذا كنت تطبع يوميًا على A1 mini فاحتفظ بـ <a href="/3d/ar/product/bambu-hotend-a1-series/">هوت إند احتياطي لسلسلة A1</a> (حاليًا من <span data-b3d-price="bambu-hotend-a1-series|0.4mm">100</span> ريال).</p>
 
           <h2>التوصيل إلى مكة المكرمة</h2>
           <p>نوصل إلى جميع أحياء مكة من مقرنا في الدمام. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وما بعد ذلك في يوم العمل التالي. اختر التوصيل العادي (4–6 أيام عمل، 30 ريالًا) أو السريع (2–3 أيام عمل، 50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. المطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن، أما منتجات الطلب المسبق فتتبع المدة الموضحة في صفحة كل منتج.</p>
@@ -1038,7 +1038,7 @@ POSTS = [
           <p>Read <a href="/3d/blog/multi-color-3d-printing-explained/">multi-color 3D printing explained</a> or browse all <a href="/3d/shop/3d-printers/">3D printers</a>.</p>
 
           <h2>Filament</h2>
-          <p>PLA is the easiest material in cool rooms because it warps the least. Our <a href="/3d/product/filament-pla-1kg/">PLA+ Filament 1kg</a> is currently <span data-b3d-price="filament-pla-1kg">65</span> SAR and KINGROON PLA Basic is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR. Check the <a href="/3d/shop/filament/">filament shop</a> for the colours currently in stock.</p>
+          <p>PLA is the easiest material in cool rooms because it warps the least. Our <a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR. Check the <a href="/3d/shop/filament/">filament shop</a> for the colours currently in stock.</p>
 
           <h2>Delivery to Abha and Khamis Mushait</h2>
           <p>We deliver from Dammam to Abha, Khamis Mushait and the surrounding Asir towns. In-stock items ordered before 4&nbsp;pm Saudi time, Sunday to Thursday, are dispatched the same day; otherwise on the next business day. Standard delivery takes 4–6 business days (30 SAR) and fast delivery 2–3 business days (50 SAR). Regular delivery is free on every order with a 3D printer, on orders with 100 SAR or more of 3D printed items, and on any order from 500 SAR. 3D printed items are made to order in 3–5 business days before shipping.</p>
@@ -1103,7 +1103,7 @@ POSTS = [
           <p>اقرأ <a href="/3d/ar/blog/multi-color-3d-printing-explained/">شرح الطباعة متعددة الألوان</a> أو تصفح جميع <a href="/3d/ar/shop/3d-printers/">الطابعات ثلاثية الأبعاد</a>.</p>
 
           <h2>الفلمنت</h2>
-          <p>فلمنت PLA الأسهل في الغرف الباردة لأنه الأقل التواءً. سعر <a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+ 1 كجم</a> حاليًا <span data-b3d-price="filament-pla-1kg">65</span> ريالًا، وKINGROON PLA Basic حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا. راجع <a href="/3d/ar/shop/filament/">قسم الفلمنت</a> لمعرفة الألوان المتوفرة حاليًا.</p>
+          <p>فلمنت PLA الأسهل في الغرف الباردة لأنه الأقل التواءً. سعر <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا. راجع <a href="/3d/ar/shop/filament/">قسم الفلمنت</a> لمعرفة الألوان المتوفرة حاليًا.</p>
 
           <h2>التوصيل إلى أبها وخميس مشيط</h2>
           <p>نوصل من الدمام إلى أبها وخميس مشيط والبلدات المحيطة في عسير. الطلبات المتوفرة في المخزون قبل 4 عصرًا بتوقيت السعودية من الأحد إلى الخميس تُشحن في اليوم نفسه، وإلا ففي يوم العمل التالي. التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني للطلبات التي تشمل مطبوعات ثلاثية الأبعاد بقيمة 100 ريال فأكثر ولكل طلب يحتوي على طابعة، ولأي طلب من 500 ريال. والمطبوعات ثلاثية الأبعاد تُصنع حسب الطلب خلال 3–5 أيام عمل قبل الشحن.</p>

@@ -870,7 +870,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -1119,7 +1119,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -1311,7 +1311,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -1527,7 +1527,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -1673,7 +1673,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -1839,7 +1839,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -2022,7 +2022,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -2218,7 +2218,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -2420,7 +2420,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -2569,7 +2569,7 @@
       "brand": "Bambu Lab",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -2736,7 +2736,7 @@
       "brand": "Creality",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -2891,7 +2891,7 @@
       "brand": "Elegoo",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -3075,7 +3075,7 @@
       "brand": "Snapmaker",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -3189,7 +3189,7 @@
       "brand": "Anycubic",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -3381,7 +3381,7 @@
       "brand": "Flashforge",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -3567,7 +3567,7 @@
       "brand": "Flashforge",
       "category": "3D Printers",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -3743,146 +3743,12 @@
       ]
     },
     {
-      "id": "filament-pla-1kg",
-      "name": "PLA+ Filament 1kg",
-      "brand": "Generic",
-      "category": "Filament",
-      "boughtTogether": [
-        "kingroon-pla-basic-filament",
-        "kingroon-petg-basic-filament"
-      ],
-      "price": 75,
-      "currency": "SAR",
-      "vatIncluded": true,
-      "available": true,
-      "variants": [
-        {
-          "label": "Black",
-          "label_ar": "أسود",
-          "price": 75,
-          "swatch": "#1a1a1a",
-          "image": "/3d/assets/images/products/flmnt-pla-black.webp",
-          "sku": "PLA-BLACK-1"
-        },
-        {
-          "label": "Gray",
-          "label_ar": "رمادي",
-          "price": 75,
-          "swatch": "#9a9a9a",
-          "image": "/3d/assets/images/products/flmnt-pla-gray.webp",
-          "sku": "PLA-GRAY-1"
-        },
-        {
-          "label": "Yellow",
-          "label_ar": "أصفر",
-          "price": 75,
-          "swatch": "#f5d020",
-          "image": "/3d/assets/images/products/flmnt-pla-yellow.webp",
-          "sku": "PLA-YELLOW-1",
-          "available": false
-        },
-        {
-          "label": "Orange",
-          "label_ar": "برتقالي",
-          "price": 75,
-          "swatch": "#ef7d1a",
-          "image": "/3d/assets/images/products/flmnt-pla-orange.webp",
-          "sku": "PLA-ORANGE-1",
-          "available": false
-        },
-        {
-          "label": "White",
-          "label_ar": "أبيض",
-          "price": 75,
-          "swatch": "#f2f2ec",
-          "image": "/3d/assets/images/products/flmnt-pla-white.webp",
-          "sku": "PLA-WHITE-1"
-        },
-        {
-          "label": "Sky Blue",
-          "label_ar": "سماوي",
-          "price": 75,
-          "swatch": "#38b6e6",
-          "image": "/3d/assets/images/products/flmnt-pla-blue.webp",
-          "sku": "PLA-BLUE-1",
-          "available": false
-        },
-        {
-          "label": "Turquoise Green",
-          "label_ar": "أخضر فيروزي",
-          "price": 65,
-          "swatch": "#17a789",
-          "image": "/3d/assets/images/products/flmnt-pla-green.webp",
-          "sku": "PLA-GREEN-1"
-        },
-        {
-          "label": "Red",
-          "label_ar": "أحمر",
-          "price": 75,
-          "swatch": "#d92b2b",
-          "image": "/3d/assets/images/products/flmnt-pla-red.webp",
-          "sku": "PLA-RED-1"
-        }
-      ],
-      "images": [
-        "/3d/assets/images/products/flmnt-pla-black.webp",
-        "/3d/assets/images/products/flmnt-pla-gray.webp",
-        "/3d/assets/images/products/flmnt-pla-yellow.webp",
-        "/3d/assets/images/products/flmnt-pla-orange.webp",
-        "/3d/assets/images/products/flmnt-pla-white.webp",
-        "/3d/assets/images/products/flmnt-pla-blue.webp",
-        "/3d/assets/images/products/flmnt-pla-green.webp",
-        "/3d/assets/images/products/flmnt-pla-red.webp"
-      ],
-      "shortDesc": "Everyday PLA+ filament — tougher than standard PLA, easy to print with clean results.",
-      "description": "A 1 kg spool of 1.75 mm PLA+ filament for everyday 3D printing, available in eight colors: black, gray, yellow, orange, white, sky blue, turquoise green and red. PLA+ is an enhanced PLA: it keeps everything that makes PLA easy to print, with no enclosure needed, very low warping and clean, detailed results, while being tougher and less brittle than standard PLA, so parts hold up better in daily use. It works with almost any FDM printer, including Bambu Lab, Creality, Elegoo, Anycubic and Flashforge machines, and suits figurines, decor, gifts, keychains, functional parts, prototypes and multi-color prints with an AMS or similar system. The filament comes on a cardboard reel. For best results, keep it dry: store it sealed with desiccant after use, and dry it before printing if it has absorbed moisture.",
-      "specs": [
-        [
-          "Material",
-          "PLA+"
-        ],
-        [
-          "Weight",
-          "1 kg"
-        ],
-        [
-          "Filament Diameter",
-          "1.75 mm"
-        ],
-        [
-          "Use",
-          "FDM 3D Printing"
-        ]
-      ],
-      "name_ar": "فلمنت PLA+ 1 كجم",
-      "shortDesc_ar": "فلمنت PLA+ للاستخدام اليومي — أقوى من PLA العادي وسهل الطباعة بنتائج نظيفة.",
-      "description_ar": "بكرة فلمنت PLA+ بوزن 1 كجم وقطر 1.75 مم للطباعة اليومية، متوفرة بثمانية ألوان: أسود، رمادي، أصفر، برتقالي، أبيض، سماوي، أخضر فيروزي وأحمر. فلمنت PLA+ نسخة مطوّرة من PLA: يحتفظ بكل ما يجعل PLA سهل الطباعة، فلا يحتاج إلى طابعة مغلقة، والتواؤه منخفض جدًا، ويعطي نتائج نظيفة ومفصلة، مع متانة أعلى وهشاشة أقل من PLA العادي، فتتحمل القطع الاستخدام اليومي بشكل أفضل. يعمل مع أغلب طابعات FDM، ومنها Bambu Lab وCreality وElegoo وAnycubic وFlashforge، ومناسب للمجسمات والديكور والهدايا والميداليات والقطع الوظيفية والنماذج الأولية والطباعة متعددة الألوان مع نظام AMS أو ما يشبهه. يأتي الفلمنت على بكرة كرتونية. للحصول على أفضل نتيجة احفظه جافًا: خزّنه في كيس محكم مع مادة مجففة بعد الاستخدام، وجففه قبل الطباعة إذا امتص الرطوبة.",
-      "specs_ar": [
-        [
-          "الخامة",
-          "PLA+"
-        ],
-        [
-          "الوزن",
-          "1 كيلو"
-        ],
-        [
-          "قطر الفلمنت",
-          "1.75 مم"
-        ],
-        [
-          "الاستخدام",
-          "طباعة ثلاثية الأبعاد FDM"
-        ]
-      ]
-    },
-    {
       "id": "bambu-hotend-a1-series",
       "name": "Bambu Hotend — A1 Series",
       "brand": "Bambu Lab",
       "category": "Accessories",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -4160,7 +4026,7 @@
       "brand": "Bambu Lab",
       "category": "Accessories",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -4272,7 +4138,7 @@
       "brand": "Bambu Lab",
       "category": "Accessories",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -4392,7 +4258,7 @@
       "brand": "Bambu Lab",
       "category": "Accessories",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
@@ -6490,7 +6356,7 @@
       "brand": "KINGROON",
       "category": "Filament",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-pla-basic-filament"
       ],
       "price": 65,
@@ -7587,7 +7453,7 @@
       "brand": "KINGROON",
       "category": "Filament",
       "boughtTogether": [
-        "filament-pla-1kg",
+        "esun-pla-basic-filament",
         "kingroon-petg-basic-filament"
       ],
       "price": 65,

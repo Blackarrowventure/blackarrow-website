@@ -90,7 +90,7 @@ POSTS = [
           <p>Weights vary with size, infill and supports, so treat these as a guide. Multi-colour prints also waste some filament on colour changes. See our <a href="/3d/blog/3d-printer-filament-price-saudi-arabia/">filament price and cost-per-print guide</a> for the full method.</p>
 
           <h2>PLA Basic or PLA+?</h2>
-          <p>The store also sells <a href="/3d/product/filament-pla-1kg/">PLA+ filament</a>. PLA+ is a modified, slightly tougher PLA: a little less brittle, a little better on parts that clip or snap together. For decorative prints and gifts, PLA Basic is all you need. Our <a href="/3d/blog/pla-vs-pla-plus-difference/">PLA vs PLA+ guide</a> explains when the upgrade is worth it.</p>
+          <p>PLA+ is a modified, slightly tougher PLA: a little less brittle, a little better on parts that clip or snap together. For decorative prints and gifts, PLA Basic is all you need. Our <a href="/3d/blog/pla-vs-pla-plus-difference/">PLA vs PLA+ guide</a> explains when the upgrade is worth it.</p>
 
           <h2>Frequently asked questions</h2>
           <h3>Does KINGROON PLA work with the Bambu Lab A1 mini?</h3>
@@ -175,7 +175,7 @@ POSTS = [
           <p>تختلف الأوزان حسب الحجم ونسبة الحشو والدعامات، فاعتبر الأرقام تقريبية. والطبعات متعددة الألوان تهدر بعض الفلمنت عند تبديل الألوان. اقرأ <a href="/3d/ar/blog/3d-printer-filament-price-saudi-arabia/">دليل أسعار الفلمنت وتكلفة الطبعة</a> لمعرفة طريقة الحساب كاملة.</p>
 
           <h2>PLA Basic أم PLA+؟</h2>
-          <p>يبيع المتجر أيضًا <a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+</a>، وهو PLA معدّل أكثر متانة قليلًا وأقل هشاشة، وأفضل قليلًا للقطع التي تُركّب بالكبس. للقطع الديكورية والهدايا يكفيك PLA Basic. يشرح <a href="/3d/ar/blog/pla-vs-pla-plus-difference/">دليل PLA مقابل PLA+</a> متى تستحق الترقية.</p>
+          <p>فلمنت PLA+ هو PLA معدّل أكثر متانة قليلًا وأقل هشاشة، وأفضل قليلًا للقطع التي تُركّب بالكبس. للقطع الديكورية والهدايا يكفيك PLA Basic. يشرح <a href="/3d/ar/blog/pla-vs-pla-plus-difference/">دليل PLA مقابل PLA+</a> متى تستحق الترقية.</p>
 
           <h2>الأسئلة الشائعة</h2>
           <h3>هل يعمل فلمنت KINGROON PLA مع بامبو لاب A1 ميني؟</h3>
@@ -392,7 +392,6 @@ POSTS = [
                 <tr><td>Toughness</td><td>Stiff, can snap</td><td>Tougher, less brittle</td></tr>
                 <tr><td>Surface</td><td>Clean, slightly glossy</td><td>Often more matte</td></tr>
                 <tr><td>Heat resistance</td><td>Low</td><td>Low</td></tr>
-                <tr><td>Price on our store</td><td><a href="/3d/product/kingroon-pla-basic-filament/">from 65&nbsp;SAR / kg</a></td><td><a href="/3d/product/filament-pla-1kg/">75&nbsp;SAR / kg</a></td></tr>
               </tbody>
             </table>
           </div>
@@ -464,7 +463,6 @@ POSTS = [
                 <tr><td>المتانة</td><td>صلب وقد ينكسر</td><td>أمتن وأقل هشاشة</td></tr>
                 <tr><td>السطح</td><td>نظيف ولامع قليلًا</td><td>غالبًا أكثر مطفأً</td></tr>
                 <tr><td>مقاومة الحرارة</td><td>منخفضة</td><td>منخفضة</td></tr>
-                <tr><td>السعر في متجرنا</td><td><a href="/3d/ar/product/kingroon-pla-basic-filament/">من 65 ريالًا للكيلو</a></td><td><a href="/3d/ar/product/filament-pla-1kg/">75 ريالًا للكيلو</a></td></tr>
               </tbody>
             </table>
           </div>
@@ -664,7 +662,7 @@ POSTS = [
             'card': ('Price guide', '6 min read', 'PLA, PLA+ and PETG prices per kg in SAR, and how to work out the cost of any print.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>In Saudi Arabia, everyday 1 kg spools of PLA and PETG cost roughly <strong>55–100&nbsp;SAR</strong>, with branded and speciality filaments higher. On our store, <a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> and <a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a> are <strong><span data-b3d-price="kingroon-petg-basic-filament">65</span>&nbsp;SAR per 1 kg</strong> and <a href="/3d/product/filament-pla-1kg/">PLA+</a> is <strong><span data-b3d-price="filament-pla-1kg">65</span>&nbsp;SAR</strong>, VAT included. At 65&nbsp;SAR a kilo, filament costs about <strong>6.5 halalas per gram</strong>, so most small prints cost less than a cup of coffee in material.</p>
+          <p>In Saudi Arabia, everyday 1 kg spools of PLA and PETG cost roughly <strong>55–100&nbsp;SAR</strong>, with branded and speciality filaments higher. On our store, <a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> and <a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a> are <strong><span data-b3d-price="kingroon-petg-basic-filament">65</span>&nbsp;SAR per 1 kg</strong>, VAT included. At 65&nbsp;SAR a kilo, filament costs about <strong>6.5 halalas per gram</strong>, so most small prints cost less than a cup of coffee in material.</p>
 
           <h2>Prices on our store</h2>
           <div class="b3d-table-wrap">
@@ -673,7 +671,6 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a></td><td>1 kg, 1.75 mm</td><td><span data-b3d-price="kingroon-pla-basic-filament">65</span></td><td>0.065</td></tr>
                 <tr><td><a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a></td><td>1 kg, 1.75 mm</td><td><span data-b3d-price="kingroon-petg-basic-filament">65</span></td><td>0.065</td></tr>
-                <tr><td><a href="/3d/product/filament-pla-1kg/">PLA+ Filament</a></td><td>1 kg, 1.75 mm</td><td><span data-b3d-price="filament-pla-1kg">65</span></td><td>0.075</td></tr>
               </tbody>
             </table>
           </div>
@@ -743,7 +740,7 @@ POSTS = [
             'card': ('دليل أسعار', '6 دقائق قراءة', 'أسعار PLA وPLA+ وPETG للكيلو بالريال، وكيف تحسب تكلفة أي طبعة.'),
             'body': '''
           <h2>الإجابة المختصرة</h2>
-          <p>في السعودية تكلّف بكرات PLA وPETG اليومية بوزن 1 كجم حوالي <strong>55–100 ريال</strong>، وأسعار العلامات المعروفة والأنواع الخاصة أعلى. في متجرنا سعر <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> و<a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a> هو <strong><span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا للكيلو</strong>، و<a href="/3d/ar/product/filament-pla-1kg/">PLA+</a> بسعر <strong><span data-b3d-price="filament-pla-1kg">65</span> ريالًا</strong>، شاملة ضريبة القيمة المضافة. وبسعر 65 ريالًا للكيلو يكلّف الغرام حوالي <strong>6.5 هللة</strong>، أي أن مادة معظم الطبعات الصغيرة أرخص من كوب قهوة.</p>
+          <p>في السعودية تكلّف بكرات PLA وPETG اليومية بوزن 1 كجم حوالي <strong>55–100 ريال</strong>، وأسعار العلامات المعروفة والأنواع الخاصة أعلى. في متجرنا سعر <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> و<a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a> هو <strong><span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا للكيلو</strong>، شاملة ضريبة القيمة المضافة. وبسعر 65 ريالًا للكيلو يكلّف الغرام حوالي <strong>6.5 هللة</strong>، أي أن مادة معظم الطبعات الصغيرة أرخص من كوب قهوة.</p>
 
           <h2>الأسعار في متجرنا</h2>
           <div class="b3d-table-wrap">
@@ -752,7 +749,6 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a></td><td>1 كجم، 1.75 مم</td><td><span data-b3d-price="kingroon-pla-basic-filament">65</span></td><td>0.065</td></tr>
                 <tr><td><a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a></td><td>1 كجم، 1.75 مم</td><td><span data-b3d-price="kingroon-petg-basic-filament">65</span></td><td>0.065</td></tr>
-                <tr><td><a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+</a></td><td>1 كجم، 1.75 مم</td><td><span data-b3d-price="filament-pla-1kg">65</span></td><td>0.075</td></tr>
               </tbody>
             </table>
           </div>

@@ -722,7 +722,6 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a></td><td><span data-b3d-price="kingroon-pla-basic-filament">65</span></td><td>0.065</td></tr>
                 <tr><td><a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a></td><td><span data-b3d-price="kingroon-petg-basic-filament">65</span></td><td>0.065</td></tr>
-                <tr><td><a href="/3d/product/filament-pla-1kg/">PLA+ Filament</a></td><td><span data-b3d-price="filament-pla-1kg">65</span></td><td>0.075</td></tr>
               </tbody>
             </table>
           </div>
@@ -822,7 +821,6 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a></td><td><span data-b3d-price="kingroon-pla-basic-filament">65</span></td><td>0.065</td></tr>
                 <tr><td><a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a></td><td><span data-b3d-price="kingroon-petg-basic-filament">65</span></td><td>0.065</td></tr>
-                <tr><td><a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+</a></td><td><span data-b3d-price="filament-pla-1kg">65</span></td><td>0.075</td></tr>
               </tbody>
             </table>
           </div>
@@ -938,7 +936,7 @@ POSTS = [
           <p>Printers carry the manufacturer’s warranty for defects. Ask who helps you with the claim and how the process works. Black Arrow 3D helps customers with warranty claims. Also read the <a href="/3d/returns/">return and exchange policy</a> before ordering.</p>
 
           <h3>11. Filament types and availability</h3>
-          <p>Start with PLA or PLA+: easy to print, low warping, no enclosure needed. Move to PETG for stronger, more heat-tolerant parts, and TPU for flexible items. Check the printer’s supported materials: the A2L, for example, is best with PLA, PETG and TPU, with ABS and ASA not recommended. Current local prices: <a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA</a> <span data-b3d-price="kingroon-pla-basic-filament">65</span>&nbsp;SAR, <a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG</a> <span data-b3d-price="kingroon-petg-basic-filament">65</span>&nbsp;SAR, <a href="/3d/product/filament-pla-1kg/">PLA+</a> <span data-b3d-price="filament-pla-1kg">65</span>&nbsp;SAR per 1&nbsp;kg. Humid coastal cities like Dammam and Jeddah make dry storage important.</p>
+          <p>Start with PLA or PLA+: easy to print, low warping, no enclosure needed. Move to PETG for stronger, more heat-tolerant parts, and TPU for flexible items. Check the printer’s supported materials: the A2L, for example, is best with PLA, PETG and TPU, with ABS and ASA not recommended. Current local prices: <a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA</a> <span data-b3d-price="kingroon-pla-basic-filament">65</span>&nbsp;SAR, <a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG</a> <span data-b3d-price="kingroon-petg-basic-filament">65</span>&nbsp;SAR SAR per 1&nbsp;kg. Humid coastal cities like Dammam and Jeddah make dry storage important.</p>
 
           <h3>12. Learning resources</h3>
           <p>Choose a popular printer with a big community, so tutorials, ready-made profiles and model libraries are easy to find. Start with our guides: <a href="/3d/blog/bambu-lab-a1-mini-setup-guide/">A1 mini setup</a>, <a href="/3d/blog/3d-print-bed-adhesion-first-layer/">first-layer adhesion</a> and <a href="/3d/blog/3d-printer-maintenance-guide/">printer maintenance</a>.</p>
@@ -1024,7 +1022,7 @@ POSTS = [
           <p>الطابعات مشمولة بضمان الشركة المصنّعة ضد العيوب. اسأل من سيساعدك في المطالبة وكيف تسير الإجراءات. يساعد Black Arrow 3D عملاءه في مطالبات الضمان، واسألنا عن سياسة الإرجاع والاستبدال قبل الطلب إن كان لديك أي استفسار.</p>
 
           <h3>11. أنواع الفلمنت وتوفره</h3>
-          <p>ابدأ بـPLA أو PLA+: سهل الطباعة وقليل الالتواء ولا يحتاج طابعة مغلقة. انتقل إلى PETG للقطع الأقوى والأكثر تحملًا للحرارة، وTPU للقطع المرنة. وراجع الخامات المدعومة في طابعتك: A2L مثلًا الأنسب لها PLA وPETG وTPU، ولا يُنصح بـABS وASA. الأسعار المحلية الحالية: <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA</a> بـ<span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا، و<a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG</a> بـ<span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا، و<a href="/3d/ar/product/filament-pla-1kg/">PLA+</a> بـ<span data-b3d-price="filament-pla-1kg">65</span> ريالًا للبكرة 1 كجم. والمدن الساحلية الرطبة مثل الدمام وجدة تجعل التخزين الجاف أمرًا مهمًا.</p>
+          <p>ابدأ بـPLA أو PLA+: سهل الطباعة وقليل الالتواء ولا يحتاج طابعة مغلقة. انتقل إلى PETG للقطع الأقوى والأكثر تحملًا للحرارة، وTPU للقطع المرنة. وراجع الخامات المدعومة في طابعتك: A2L مثلًا الأنسب لها PLA وPETG وTPU، ولا يُنصح بـABS وASA. الأسعار المحلية الحالية: <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA</a> بـ<span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا، و<a href="/3d/ar/product/kingroon-petg-basic-filament/">KINGROON PETG</a> بـ<span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا ريالًا للبكرة 1 كجم. والمدن الساحلية الرطبة مثل الدمام وجدة تجعل التخزين الجاف أمرًا مهمًا.</p>
 
           <h3>12. مصادر التعلم</h3>
           <p>اختر طابعة منتشرة ولها مجتمع كبير، لتجد الشروحات وملفات الإعداد الجاهزة ومكتبات المجسمات بسهولة. ابدأ بأدلتنا: <a href="/3d/ar/blog/bambu-lab-a1-mini-setup-guide/">تشغيل A1 mini</a>، و<a href="/3d/ar/blog/3d-print-bed-adhesion-first-layer/">التصاق الطبقة الأولى</a>، و<a href="/3d/ar/blog/3d-printer-maintenance-guide/">صيانة الطابعة</a>.</p>

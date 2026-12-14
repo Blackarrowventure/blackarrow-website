@@ -74,7 +74,6 @@ GUIDES = [
 
           <h2>Related products</h2>
           <div class="b3d-article__related">
-            <a href="/3d/product/filament-pla-1kg/">PLA+ Filament 1kg</a>
             <a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG Basic Filament</a>
             <a href="/3d/blog/pla-vs-petg-vs-abs-filament-guide/">PLA vs PETG vs ABS guide</a>
           </div>
@@ -128,7 +127,6 @@ GUIDES = [
 
           <h2>منتجات ذات صلة</h2>
           <div class="b3d-article__related">
-            <a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+ 1 كجم</a>
             <a href="/3d/ar/product/kingroon-petg-basic-filament/">فلمنت KINGROON PETG Basic</a>
             <a href="/3d/ar/blog/pla-vs-petg-vs-abs-filament-guide/">مقارنة PLA وPETG وABS</a>
           </div>
@@ -426,7 +424,6 @@ GUIDES = [
 
           <h2>Related</h2>
           <div class="b3d-article__related">
-            <a href="/3d/product/filament-pla-1kg/">PLA+ Filament 1kg</a>
             <a href="/3d/product/kingroon-petg-basic-filament/">KINGROON PETG Basic</a>
             <a href="/3d/blog/pla-vs-petg-vs-abs-filament-guide/">PLA vs PETG vs ABS in detail</a>
           </div>
@@ -476,7 +473,6 @@ GUIDES = [
 
           <h2>ذات صلة</h2>
           <div class="b3d-article__related">
-            <a href="/3d/ar/product/filament-pla-1kg/">فلمنت PLA+ 1 كجم</a>
             <a href="/3d/ar/product/kingroon-petg-basic-filament/">فلمنت KINGROON PETG Basic</a>
             <a href="/3d/ar/blog/pla-vs-petg-vs-abs-filament-guide/">مقارنة PLA وPETG وABS بالتفصيل</a>
           </div>
