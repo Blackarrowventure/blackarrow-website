@@ -5885,6 +5885,31 @@
   document.addEventListener('DOMContentLoaded', autoInit);
 })();
 
+/* Home "coming soon" banner: a looping video that reveals the new filament colours one by one.
+   The still banner stays underneath and is shown until the video actually plays; skipped for
+   reduced motion and data saver. Phone-size video below 700px, matching the <picture> breakpoint. */
+(function () {
+  function start() {
+    var v = document.querySelector('[data-b3d-teaser-vid]');
+    if (!v) return;
+    var conn = navigator.connection || {};
+    if (conn.saveData || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var mq = window.matchMedia ? matchMedia('(max-width: 700px)') : { matches: false };
+    function load() {
+      var src = mq.matches ? v.getAttribute('data-src-mobile') : v.getAttribute('data-src');
+      if (v.getAttribute('src') === src) return;
+      v.classList.remove('is-on');
+      v.setAttribute('src', src);
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+    v.addEventListener('playing', function () { v.classList.add('is-on'); });
+    if (mq.addEventListener) mq.addEventListener('change', load);
+    load();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+
 /* Announcement popup (3d-announce.js): loaded after the page, kept out of the critical path. */
 (function () {
   var s = document.createElement('script');
