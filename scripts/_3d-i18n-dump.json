@@ -288,12 +288,12 @@
     "ar": "التحويل البنكي، البطاقة، تابي وتمارا متاحة الآن."
   },
   "cart_crosssell_h3": {
-    "en": "Complete your setup",
-    "ar": "أكمل إعدادك"
+    "en": "Add filament for your new printer",
+    "ar": "أضف فلمنت لطابعتك الجديدة"
   },
   "cart_crosssell_sub": {
-    "en": "Popular desk pieces people add alongside a new printer",
-    "ar": "قطع مكتبية شائعة يضيفها الناس عند شراء طابعة جديدة"
+    "en": "Every spool is 5 SAR off when you buy it with a printer (Printer Starter Deal). Parts shown fit the printer in your cart.",
+    "ar": "كل بكرة أرخص بـ5 ريال عند شرائها مع طابعة (عرض بداية الطابعة). والقطع المعروضة تناسب الطابعة في سلتك."
   },
   "cart_empty_h2": {
     "en": "Your cart is empty",

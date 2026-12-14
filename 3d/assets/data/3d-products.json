@@ -9462,6 +9462,170 @@
       ]
     },
     {
+      "id": "yarn-pla-filament",
+      "name": "YARN PLA Filament 1.75 mm (1 kg)",
+      "brand": "YARN",
+      "category": "Filament",
+      "comingSoon": true,
+      "boughtTogether": [
+        "kingroon-pla-basic-filament",
+        "esun-pla-basic-filament"
+      ],
+      "price": 84,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": false,
+      "images": [
+        "/3d/assets/images/products/yarn-pla-wood.webp",
+        "/3d/assets/images/products/yarn-pla-pink.webp",
+        "/3d/assets/images/products/yarn-pla-magenta.webp",
+        "/3d/assets/images/products/yarn-pla-chocolate-brown.webp",
+        "/3d/assets/images/products/yarn-pla-bamboo-green.webp",
+        "/3d/assets/images/products/yarn-pla-black.webp",
+        "/3d/assets/images/products/yarn-pla-burgundy.webp",
+        "/3d/assets/images/products/yarn-pla-purple.webp",
+        "/3d/assets/images/products/yarn-pla-army-green.webp",
+        "/3d/assets/images/products/yarn-pla-white.webp",
+        "/3d/assets/images/products/yarn-pla-orange.webp",
+        "/3d/assets/images/products/yarn-pla-light-pink.webp"
+      ],
+      "shortDesc": "YARN PLA, Saudi-made 3D printing filament, 1.75 mm, 1 kg spool, in 12 colours. Coming soon.",
+      "description": "YARN PLA is 3D printing filament made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool. It comes in 12 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Coming soon to Black Arrow 3D: tap \"Notify me\" and we will tell you when it arrives.",
+      "specs": [
+        [
+          "Material",
+          "PLA"
+        ],
+        [
+          "Filament Diameter",
+          "1.75 mm"
+        ],
+        [
+          "Weight",
+          "1 kg"
+        ],
+        [
+          "Made in",
+          "Saudi Arabia"
+        ],
+        [
+          "Colours",
+          "Wood, Pink, Magenta, Chocolate Brown, Bamboo Green, Black, Burgundy, Purple, Army Green, White, Orange, Light Pink - pick one"
+        ]
+      ],
+      "name_ar": "فيلامنت YARN PLA بقطر 1.75 مم (1 كغ)",
+      "shortDesc_ar": "فيلامنت YARN PLA بصناعة سعودية، بقطر 1.75 مم، بكرة 1 كغ، بـ12 لونًا. قريبًا.",
+      "description_ar": "فيلامنت YARN PLA خيوط طباعة ثلاثية الأبعاد مصنوعة في السعودية: خامة PLA بقطر 1.75 مم على بكرة 1 كغ. متوفر بـ12 لونًا، من الأسود والأبيض إلى الخشبي والأخضر البامبو والعنابي والفوشي، ويعمل على كل طابعات FDM التي نبيعها. قريبًا في Black Arrow 3D: اضغط \"أعلمني\" ونخبرك عند وصوله.",
+      "specs_ar": [
+        [
+          "الخامة",
+          "PLA"
+        ],
+        [
+          "قطر الفيلامنت",
+          "1.75 مم"
+        ],
+        [
+          "الوزن",
+          "1 كغ"
+        ],
+        [
+          "بلد الصنع",
+          "السعودية"
+        ],
+        [
+          "الألوان",
+          "خشبي، وردي، فوشي، بني شوكولاتة، أخضر بامبو، أسود، عنابي، بنفسجي، أخضر جيشي، أبيض، برتقالي، وردي فاتح - اختر واحدًا"
+        ]
+      ],
+      "variants": [
+        {
+          "label": "Wood",
+          "label_ar": "خشبي",
+          "price": 84,
+          "swatch": "#c5a05d",
+          "image": "/3d/assets/images/products/yarn-pla-wood.webp"
+        },
+        {
+          "label": "Pink",
+          "label_ar": "وردي",
+          "price": 84,
+          "swatch": "#e8617c",
+          "image": "/3d/assets/images/products/yarn-pla-pink.webp"
+        },
+        {
+          "label": "Magenta",
+          "label_ar": "فوشي",
+          "price": 84,
+          "swatch": "#a32381",
+          "image": "/3d/assets/images/products/yarn-pla-magenta.webp"
+        },
+        {
+          "label": "Chocolate Brown",
+          "label_ar": "بني شوكولاتة",
+          "price": 84,
+          "swatch": "#3d2e2b",
+          "image": "/3d/assets/images/products/yarn-pla-chocolate-brown.webp"
+        },
+        {
+          "label": "Bamboo Green",
+          "label_ar": "أخضر بامبو",
+          "price": 84,
+          "swatch": "#06ae46",
+          "image": "/3d/assets/images/products/yarn-pla-bamboo-green.webp"
+        },
+        {
+          "label": "Black",
+          "label_ar": "أسود",
+          "price": 84,
+          "swatch": "#1c1c1c",
+          "image": "/3d/assets/images/products/yarn-pla-black.webp"
+        },
+        {
+          "label": "Burgundy",
+          "label_ar": "عنابي",
+          "price": 84,
+          "swatch": "#51221d",
+          "image": "/3d/assets/images/products/yarn-pla-burgundy.webp"
+        },
+        {
+          "label": "Purple",
+          "label_ar": "بنفسجي",
+          "price": 84,
+          "swatch": "#554483",
+          "image": "/3d/assets/images/products/yarn-pla-purple.webp"
+        },
+        {
+          "label": "Army Green",
+          "label_ar": "أخضر جيشي",
+          "price": 84,
+          "swatch": "#30362b",
+          "image": "/3d/assets/images/products/yarn-pla-army-green.webp"
+        },
+        {
+          "label": "White",
+          "label_ar": "أبيض",
+          "price": 84,
+          "swatch": "#f2f2ee",
+          "image": "/3d/assets/images/products/yarn-pla-white.webp"
+        },
+        {
+          "label": "Orange",
+          "label_ar": "برتقالي",
+          "price": 84,
+          "swatch": "#e46f32",
+          "image": "/3d/assets/images/products/yarn-pla-orange.webp"
+        },
+        {
+          "label": "Light Pink",
+          "label_ar": "وردي فاتح",
+          "price": 84,
+          "swatch": "#e2a1b6",
+          "image": "/3d/assets/images/products/yarn-pla-light-pink.webp"
+        }
+      ]
+    },
+    {
       "id": "rockstar-logo-keycap-clicker-keychain",
       "name": "Rockstar Logo Keycap Clicker Keychain",
       "brand": "Black Arrow",

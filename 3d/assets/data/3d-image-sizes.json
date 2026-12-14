@@ -731,38 +731,6 @@
 1200,
 1200
 ],
-"/3d/assets/images/products/flmnt-pla-black.webp": [
-1200,
-1200
-],
-"/3d/assets/images/products/flmnt-pla-blue.webp": [
-1024,
-1024
-],
-"/3d/assets/images/products/flmnt-pla-gray.webp": [
-1024,
-1024
-],
-"/3d/assets/images/products/flmnt-pla-green.webp": [
-1024,
-1024
-],
-"/3d/assets/images/products/flmnt-pla-orange.webp": [
-1200,
-1200
-],
-"/3d/assets/images/products/flmnt-pla-red.webp": [
-1024,
-1024
-],
-"/3d/assets/images/products/flmnt-pla-white.webp": [
-1200,
-1200
-],
-"/3d/assets/images/products/flmnt-pla-yellow.webp": [
-1024,
-1024
-],
 "/3d/assets/images/products/football-clicker-01.webp": [
 1000,
 749
@@ -1534,5 +1502,53 @@
 "/3d/assets/images/products/uchiha-keychain-09.webp": [
 600,
 600
+],
+"/3d/assets/images/products/yarn-pla-army-green.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-bamboo-green.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-black.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-burgundy.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-chocolate-brown.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-light-pink.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-magenta.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-orange.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-pink.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-purple.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-white.webp": [
+1000,
+1000
+],
+"/3d/assets/images/products/yarn-pla-wood.webp": [
+1000,
+1000
 ]
 }

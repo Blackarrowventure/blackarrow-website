@@ -153,8 +153,8 @@
       hub_gifts_h2: 'Gifts Under 50 SAR',
       hub_gifts_sub: '3D printed gifts, keychains and desk pieces — all 50 SAR or less',
       hub_gifts_all: 'View all 3D Artwork',
-      cart_crosssell_h3: 'Complete your setup',
-      cart_crosssell_sub: 'Popular desk pieces people add alongside a new printer',
+      cart_crosssell_h3: 'Add filament for your new printer',
+      cart_crosssell_sub: 'Every spool is 5 SAR off when you buy it with a printer (Printer Starter Deal). Parts shown fit the printer in your cart.',
 
       hub_blog_h2: 'Guides & Tutorials',
       hub_blog_cta: 'View All Guides',
@@ -869,8 +869,8 @@
       hub_gifts_h2: 'هدايا بأقل من 50 ريال',
       hub_gifts_sub: 'هدايا ومفاتيح وقطع مكتبية مطبوعة ثلاثية الأبعاد — كلها بسعر 50 ريال أو أقل',
       hub_gifts_all: 'عرض كل الفن ثلاثي الأبعاد',
-      cart_crosssell_h3: 'أكمل إعدادك',
-      cart_crosssell_sub: 'قطع مكتبية شائعة يضيفها الناس عند شراء طابعة جديدة',
+      cart_crosssell_h3: 'أضف فلمنت لطابعتك الجديدة',
+      cart_crosssell_sub: 'كل بكرة أرخص بـ5 ريال عند شرائها مع طابعة (عرض بداية الطابعة). والقطع المعروضة تناسب الطابعة في سلتك.',
 
       hub_blog_h2: 'أدلة ومقالات',
       hub_blog_cta: 'عرض جميع الأدلة',
