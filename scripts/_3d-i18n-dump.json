@@ -1623,6 +1623,10 @@
     "en": "Bambu Lab Official YouTube Channel",
     "ar": "قناة Bambu Lab الرسمية على يوتيوب"
   },
+  "js_in_cart": {
+    "en": "in cart",
+    "ar": "في السلة"
+  },
   "js_in_stock": {
     "en": "In Stock",
     "ar": "متوفر"
@@ -1674,6 +1678,10 @@
   "js_nothing_to_compare_p": {
     "en": "Select at least two products from the shop to compare specifications, features and prices.",
     "ar": "اختر منتجين على الأقل من المتجر لمقارنة المواصفات والميزات والأسعار."
+  },
+  "js_only_n_available": {
+    "en": "Only {n} available",
+    "ar": "متوفر {n} فقط"
   },
   "js_only_n_in_stock": {
     "en": "Only {n} in stock",

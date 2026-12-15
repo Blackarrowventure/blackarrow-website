@@ -4181,3 +4181,21 @@ main.b3d-light .emo-ico { color: #b45309; }
   header .navbar__brand .navbar__brand-logo { width: 230px; height: auto; }
   .navbar__right .navbar__pill { padding-inline: 12px; }
 }
+
+/* Quantity on the product card: Add to Cart turns into "- n in cart +". Same height as the
+   button, so the card does not jump. */
+.b3d-card__buy { flex: 1 1 120px; min-width: 0; display: flex; pointer-events: auto; }
+.b3d-card__buy .b3d-btn-add { flex: 1 1 100%; width: 100%; }
+.b3d-card__buy [hidden] { display: none !important; }
+.b3d-card__qty { flex: 1 1 100%; min-width: 0; display: flex; align-items: stretch; height: 40px; border-radius: var(--radius-md); overflow: hidden; background: #fff; border: 2px solid var(--clr-cta); box-sizing: border-box; }
+.b3d-card .b3d-card__footer .b3d-card__qty button[data-card-step] { flex: 0 0 38px; border: 0; padding: 0; margin: 0; background: var(--clr-cta) !important; color: #fff !important; font-size: 1.25rem; font-weight: 700; line-height: 1; cursor: pointer; }
+.b3d-card .b3d-card__footer .b3d-card__qty button[data-card-step]:hover { background: var(--clr-cta-dark) !important; }
+.b3d-card .b3d-card__footer .b3d-card__qty button[data-card-step].is-max { background: #8b918e !important; }
+.b3d-card__qty button:focus-visible { outline: 3px solid var(--clr-accent); outline-offset: -3px; }
+.b3d-card__qty label { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; cursor: text; }
+.b3d-card .b3d-card__footer .b3d-card__qty input[data-card-qty-input] { width: 100%; min-width: 0; height: 18px; padding: 0; border: 0 !important; background: transparent !important; color: #111 !important; text-align: center; font-size: 16px; font-weight: 800; outline: 0; }
+.b3d-card__qty label:focus-within { box-shadow: inset 0 0 0 2px var(--clr-accent); }
+.b3d-card__qty small { color: #55605a; font-size: 11px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.b3d-card .b3d-card__colors .b3d-color-chip .b3d-color-chip__n { position: absolute; top: -5px; inset-inline-end: -5px; min-width: 16px; height: 16px; padding: 0 4px; box-sizing: border-box; border-radius: 99px; background: var(--clr-cta); color: #fff !important; font-size: 10px; font-weight: 800; line-height: 16px; text-align: center; box-shadow: 0 0 0 1.5px #fff; pointer-events: none; }
+@media (max-width: 768px) { .b3d-card__qty { height: 44px; } .b3d-card .b3d-card__footer .b3d-card__qty button[data-card-step] { flex-basis: 42px; } }
+@media (max-width: 600px) { .b3d-grid .b3d-card__actions .b3d-card__buy { flex: 1 1 100%; order: -1; } }

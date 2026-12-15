@@ -1357,7 +1357,7 @@ CATEGORY_GUIDE = {
     'Filament': {
         'en': {
             'intro': [
-                "Shop 3D printer filament online in Saudi Arabia (KSA) from Black Arrow 3D: Bambu Lab PLA Basic, PLA Matte and TPU 95A HF, SUNLU PLA Classic, KINGROON PLA Basic, PETG Basic and PETG HS, and PLA+. The Bambu Lab, SUNLU and KINGROON spools are 1.75 mm and 1 kg, the size most desktop 3D printers use.",
+                "Shop 3D printer filament online in Saudi Arabia (KSA) from Black Arrow 3D: Bambu Lab PLA Basic, PLA Matte and TPU 95A HF, SUNLU PLA Classic, KINGROON PLA Basic, PETG Basic and PETG HS, eSUN PLA Basic and PETG-Basic, and Saudi-made YARN PLA. The spools are 1.75 mm and 1 kg, the size most desktop 3D printers use.",
                 "SUNLU PLA Classic is a matte PLA rated for printing at up to 300 mm/s, in seven colours: White, Black, Grey, Mint Green, Cherry Red, Sakura Pink and Sky Blue.",
                 "PLA is the easiest material to print and the usual choice for gifts, figures, toys and display pieces. PETG is tougher and copes with more heat, so it suits car parts, outdoor items and parts that have to flex a little. PETG HS is a PETG made for faster printing.",
                 "Bambu Lab spools carry an RFID tag that Bambu Lab AMS units read automatically, so the colour and material appear in the slicer without typing anything. Keep any opened spool in a sealed bag with desiccant: damp filament strings and prints weak parts.",
@@ -1376,7 +1376,7 @@ CATEGORY_GUIDE = {
         },
         'ar': {
             'intro': [
-                "تسوّق فلمنت الطابعات 3D ثلاثية الأبعاد أونلاين في السعودية من Black Arrow 3D: Bambu Lab PLA Basic وPLA Matte وTPU 95A HF، وSUNLU PLA Classic، وKINGROON PLA Basic وPETG Basic وPETG HS، وPLA+. بكرات Bambu Lab وSUNLU وKINGROON بقطر 1.75 مم ووزن 1 كجم، وهو المقاس الذي تستخدمه معظم الطابعات المكتبية.",
+                "تسوّق فلمنت الطابعات 3D ثلاثية الأبعاد أونلاين في السعودية من Black Arrow 3D: Bambu Lab PLA Basic وPLA Matte وTPU 95A HF، وSUNLU PLA Classic، وKINGROON PLA Basic وPETG Basic وPETG HS، وeSUN PLA Basic وPETG-Basic، وYARN PLA بصناعة سعودية. البكرات بقطر 1.75 مم ووزن 1 كجم، وهو المقاس الذي تستخدمه معظم الطابعات المكتبية.",
                 "فلمنت SUNLU PLA Classic خامة PLA مطفية تتحمل الطباعة بسرعة تصل إلى 300 مم/ث، وتتوفر بسبعة ألوان: أبيض وأسود ورمادي وأخضر نعناعي وأحمر كرزي ووردي ساكورا وأزرق سماوي.",
                 "خامة PLA هي الأسهل في الطباعة والاختيار المعتاد للهدايا والمجسمات والألعاب وقطع العرض. أما PETG فهي أقوى وتتحمل حرارة أعلى، لذلك تناسب قطع السيارات والاستخدام الخارجي والقطع التي تحتاج إلى قليل من المرونة. وPETG HS نسخة من PETG مصممة للطباعة الأسرع.",
                 "تحمل بكرات Bambu Lab شريحة RFID تقرؤها وحدات AMS من Bambu Lab تلقائياً، فيظهر اللون والخامة في برنامج التقطيع دون إدخال يدوي. احفظ أي بكرة مفتوحة في كيس محكم مع مادة مجففة، لأن الفلمنت الرطب يسبب الخيوط ويضعف القطع.",

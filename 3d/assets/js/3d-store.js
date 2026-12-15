@@ -224,6 +224,7 @@
       el.textContent = count;
       el.hidden = count === 0;
     });
+    document.querySelectorAll('.b3d-card').forEach(function (card) { syncCardQty(card, cart); });
   }
 
   // Most of one cart line the shop can sell: the CRM's "In hand" count for stock-only items,
@@ -1054,10 +1055,62 @@
           '<div class="b3d-card__actions">' +
             (p.category === '3D Artwork' ? '' : '<button type="button" class="b3d-btn-compare' + (isCompared(p.id) ? ' is-active' : '') + '" data-compare-id="' + p.id + '" aria-pressed="' + isCompared(p.id) + '" aria-label="' + T('js_compare_btn') + ' — ' + L(p, 'name') + '" title="' + T('js_compare_btn') + '"><span aria-hidden="true">⇄</span></button>') +
             '<button type="button" class="b3d-btn-wishlist' + (isWishlisted(p.id) ? ' is-active' : '') + '" data-wishlist-id="' + p.id + '" aria-pressed="' + isWishlisted(p.id) + '" aria-label="' + T('js_wishlist_save') + ' — ' + L(p, 'name') + '" title="' + T('js_wishlist_save') + '"><span aria-hidden="true">' + (isWishlisted(p.id) ? '♥' : '♡') + '</span></button>' +
-            actionBtn +
+            (p.bundlePick ? actionBtn : '<div class="b3d-card__buy" data-card-buy>' + actionBtn + cardStepperHtml(p) + '</div>') +
           '</div>' +
         '</div>' +
       '</article>';
+  }
+
+  /* Quantity on the card: after the first Add to Cart the button becomes "- n +", tied to the
+     cart line of the colour / option picked on that card. The colour dots show how many of each
+     colour are in the cart. Every cart change goes through updateCartBadges, which calls this. */
+  function cardStepperHtml(p) {
+    return '<div class="b3d-card__qty" data-card-qty hidden role="group" aria-label="' + T('js_qty_label') + ' — ' + L(p, 'name') + '">' +
+      '<button type="button" data-card-step="-1" aria-label="' + T('js_qty_decrease') + '">&minus;</button>' +
+      '<label><input type="text" size="1" inputmode="numeric" maxlength="3" autocomplete="off" data-card-qty-input aria-label="' + T('js_qty_label') + '"><small>' + T('js_in_cart') + '</small></label>' +
+      '<button type="button" data-card-step="1" aria-label="' + T('js_qty_increase') + '">+</button>' +
+    '</div>';
+  }
+  function cardLineId(card) {
+    var btn = card.querySelector('[data-card-add]');
+    if (!btn) return null;
+    var vi = btn.getAttribute('data-variant-idx');
+    return lineId(btn.getAttribute('data-card-add'), vi === null ? null : parseInt(vi, 10));
+  }
+  function syncCardQty(card, cart) {
+    var id = cardLineId(card), box = card.querySelector('[data-card-qty]');
+    if (!id || !box) return;
+    cart = cart || getCart();
+    var btn = card.querySelector('[data-card-add]'), n = cart[id] || 0, max = maxQtyOf(id);
+    var on = n > 0 && !btn.disabled;
+    btn.hidden = on;
+    box.hidden = !on;
+    box.querySelector('[data-card-qty-input]').value = n;
+    box.querySelector('[data-card-step="1"]').classList.toggle('is-max', max != null && n >= max);
+    var p = __b3dProductsById[btn.getAttribute('data-card-add')];
+    if (!p || !p.variants) return;
+    card.querySelectorAll('[data-card-color]').forEach(function (chip) {
+      var color = chip.getAttribute('data-color'), q = 0;
+      p.variants.forEach(function (v, i) {
+        if (color ? v.color === color : String(i) === chip.getAttribute('data-card-color')) q += cart[lineId(p.id, i)] || 0;
+      });
+      var b = chip.querySelector('.b3d-color-chip__n');
+      if (q && !b) { b = document.createElement('span'); b.className = 'b3d-color-chip__n'; chip.appendChild(b); }
+      if (b) { if (q) b.textContent = q; else b.remove(); }
+    });
+  }
+  // Set the card's cart line to `want` pieces; more than the stock gives the stock and says so.
+  function setCardQty(card, want) {
+    var id = cardLineId(card);
+    if (!id) return;
+    var have = getCart()[id] || 0, max = maxQtyOf(id);
+    var over = max != null && want > max;
+    if (over) want = max;
+    if (want > have) addToCart(id, want - have);
+    else if (want < have) setQty(id, want);
+    syncCardQty(card);
+    if (over) showCardLimit(card.querySelector('[data-card-buy]'), max);
+    else clearCardLimit(card);
   }
 
   /* Colour chips, option pills and Add to Cart on product cards (delegated,
@@ -1123,22 +1176,32 @@
       }
       var add = e.target.closest && e.target.closest('[data-card-add]');
       if (add && !add.disabled) {
-        var viRaw = add.getAttribute('data-variant-idx');
-        var addId = lineId(add.getAttribute('data-card-add'), viRaw === null ? null : parseInt(viRaw, 10));
-        var added = addToCart(addId, 1);
-        var label = add.textContent;
-        if (!added) {
-          // Stock limit reached: say so on the card instead of silently doing nothing.
-          var max = maxQtyOf(addId);
-          add.textContent = T('js_only_n_in_stock').replace('{n}', max);
-          setTimeout(function () { if (!add.disabled) add.textContent = label; }, 2200);
-          showCardLimit(add, max);
-          return;
-        }
-        add.textContent = T('js_added');
-        setTimeout(function () { if (!add.disabled) add.textContent = label; }, 1200);
+        var aCard = add.closest('.b3d-card');
+        setCardQty(aCard, (getCart()[cardLineId(aCard)] || 0) + 1);
+        var plus = aCard.querySelector('[data-card-step="1"]');
+        if (add.hidden && plus) plus.focus({ preventScroll: true });
+        return;
+      }
+      var step = e.target.closest && e.target.closest('[data-card-step]');
+      if (step) {
+        var sCard = step.closest('.b3d-card');
+        setCardQty(sCard, (getCart()[cardLineId(sCard)] || 0) + parseInt(step.getAttribute('data-card-step'), 10));
+        var back = sCard.querySelector('[data-card-add]');
+        if (back && !back.hidden) back.focus({ preventScroll: true });
       }
     });
+    // Typed quantity: digits (Arabic digits too); empty or nonsense keeps what is in the cart.
+    document.addEventListener('focusin', function (e) { if (e.target.matches && e.target.matches('[data-card-qty-input]')) e.target.select(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-card-qty-input]')) e.target.blur(); });
+    document.addEventListener('change', function (e) {
+      if (!e.target.matches || !e.target.matches('[data-card-qty-input]')) return;
+      var raw = e.target.value.replace(/[\u0660-\u0669]/g, function (d) { return d.charCodeAt(0) - 0x0660; }).trim();
+      var tCard = e.target.closest('.b3d-card');
+      if (/^\d+$/.test(raw)) setCardQty(tCard, parseInt(raw, 10)); else syncCardQty(tCard);
+    });
+    // Back button / another tab: show what is in the cart now.
+    window.addEventListener('pageshow', function (e) { if (e.persisted) updateCartBadges(); });
+    window.addEventListener('storage', function (e) { if (e.key === CART_KEY) updateCartBadges(); });
   }
 
   // Note under a card's buttons when the shopper already has every unit in stock in the cart.
@@ -1154,11 +1217,12 @@
       var host = btn.parentNode;
       host.parentNode.insertBefore(note, host.nextSibling);
     }
-    note.textContent = T('js_card_all_in_cart').replace(/\{n\}/g, max);
+    note.textContent = T('js_only_n_available').replace('{n}', max);
   }
   function clearCardLimit(card) {
     var note = card && card.querySelector('[data-card-limit]');
     if (note) note.remove();
+    if (card) syncCardQty(card);
   }
 
   /* Lead tracking (GTM / GA4) — delegated, so it works site-wide without
@@ -1186,6 +1250,7 @@
       return;
     }
     container.innerHTML = products.map(productCard).join('');
+    updateCartBadges();
     container.querySelectorAll('[data-add-id]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         addToCart(btn.getAttribute('data-add-id'), 1);
@@ -4965,6 +5030,7 @@
     if (!related.length) { host.innerHTML = ''; return; }
     host.innerHTML = '<h2 class="b3d-related__title">' + T('js_related_products') + '</h2><div class="b3d-grid">' +
       related.map(productCard).join('') + '</div>';
+    updateCartBadges();
     host.querySelectorAll('[data-add-id]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         addToCart(btn.getAttribute('data-add-id'), 1);
@@ -5033,6 +5099,7 @@
       var items = ids.map(function (id) { return products.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean);
       if (!items.length) return;
       container.innerHTML = '<div class="b3d-grid">' + items.map(productCard).join('') + '</div>';
+      updateCartBadges();
       container.querySelectorAll('[data-wishlist-id]').forEach(function (btn) {
         btn.addEventListener('click', function () {
           toggleWishlist(btn.getAttribute('data-wishlist-id'));
