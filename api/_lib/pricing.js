@@ -41,17 +41,22 @@ function applyGift(lines) {
 function isTpu(product) {
   return /(^|-)tpu(-|$)/i.test(product.id || '') || /\bTPU\b/.test(product.name || '');
 }
+// Yarn PLA (15 Dec 2026, Afzal): launch stock, already at its own 84->79 SAR price - takes no
+// pack/printer offer on top. Unlike TPU, excluded from every offer kind, including Printer Starter Deal.
+function isYarn(product) {
+  return product.id === 'yarn-pla-filament';
+}
 function offerFor(lines) {
   const filament = lines.filter((l) => l.category === 'Filament' && !l.gift);
   if (!filament.length) return null;
   if (lines.some((l) => l.category === '3D Printers')) {
-    return { kind: 'printer', name: 'Printer Starter Deal', offCents: OFFERS.printerOffCents, applies: () => true,
+    return { kind: 'printer', name: 'Printer Starter Deal', offCents: OFFERS.printerOffCents, applies: (l) => !l.yarn,
       spools: filament.reduce((a, l) => a + l.qty, 0) };
   }
-  const spools = filament.filter((l) => !l.tpu).reduce((a, l) => a + l.qty, 0);
-  if (spools >= OFFERS.proMin) return { kind: 'pro', name: 'Pro Pack', offCents: OFFERS.proOffCents, applies: (l) => !l.tpu, spools };
-  if (spools >= OFFERS.makerMin) return { kind: 'maker', name: 'Maker Pack', offCents: OFFERS.makerOffCents, applies: (l) => !l.tpu, spools };
-  if (spools >= OFFERS.starterMin) return { kind: 'starter', name: 'Starter Pack', offCents: OFFERS.starterOffCents, applies: (l) => !l.tpu, spools };
+  const spools = filament.filter((l) => !l.tpu && !l.yarn).reduce((a, l) => a + l.qty, 0);
+  if (spools >= OFFERS.proMin) return { kind: 'pro', name: 'Pro Pack', offCents: OFFERS.proOffCents, applies: (l) => !l.tpu && !l.yarn, spools };
+  if (spools >= OFFERS.makerMin) return { kind: 'maker', name: 'Maker Pack', offCents: OFFERS.makerOffCents, applies: (l) => !l.tpu && !l.yarn, spools };
+  if (spools >= OFFERS.starterMin) return { kind: 'starter', name: 'Starter Pack', offCents: OFFERS.starterOffCents, applies: (l) => !l.tpu && !l.yarn, spools };
   return null;
 }
 
@@ -83,7 +88,7 @@ function priceCart(items, products) {
     const unitCents = Math.round(unit * 100);
     const variant = product.variants && product.variants.length ? product.variants[variantIndex] : null;
     const name = variant && variant.label ? product.name + ' - ' + variant.label : product.name;
-    lines.push({ id: product.id, name, productName: product.name, brand: product.brand || '', category: product.category, variantLabel: variant && variant.label ? variant.label : '', unitCents, qty, tpu: isTpu(product) });
+    lines.push({ id: product.id, name, productName: product.name, brand: product.brand || '', category: product.category, variantLabel: variant && variant.label ? variant.label : '', unitCents, qty, tpu: isTpu(product), yarn: isYarn(product) });
     if (product.category === '3D Artwork') artworkCents += unitCents * qty;
     categories.add(product.category);
   }

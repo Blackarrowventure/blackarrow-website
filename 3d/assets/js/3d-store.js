@@ -2261,6 +2261,9 @@
   var OFFERS = { printerOff: 5, starterMin: 5, starterOff: 2, makerMin: 10, makerOff: 4, proMin: 15, proOff: 5 };
   var lastOffer = null;
   function isTpuProduct(p) { return /(^|-)tpu(-|$)/i.test(p.id || '') || /\bTPU\b/.test(p.name || ''); }
+  // Yarn PLA (15 Dec 2026, Afzal): launch stock, already at its own 84->79 SAR price - takes no
+  // pack/printer offer on top, same as TPU is excluded above.
+  function isYarnProduct(p) { return !!p && p.id === 'yarn-pla-filament'; }
   // A1 Combo gift (2 Dec 2026, Afzal). Same rule as api/_lib/pricing.js (GIFT, applyGift): every Bambu Lab A1
   // Combo makes one 1 kg eSUN spool free (PLA or PETG, any colour). The first eSUN spools in the cart, up to one
   // per Combo, cost 0; they take no other offer and do not count towards packs or the Printer Starter Deal.
@@ -2294,7 +2297,7 @@
       if (!p) return;
       if (p.category === '3D Printers') hasPrinter = true;
       var n = cart[id] - (gift.used[id] || 0);
-      if (p.category === 'Filament') { spools += n; if (!isTpuProduct(p)) packSpools += n; }
+      if (p.category === 'Filament') { spools += n; if (!isTpuProduct(p) && !isYarnProduct(p)) packSpools += n; }
     });
     var o = { kind: null, off: 0, spools: spools, packSpools: packSpools, hasPrinter: hasPrinter, saved: 0, gift: gift };
     if (!spools) return o;
@@ -2305,7 +2308,7 @@
     return o;
   }
   function offerOffFor(offer, p, unit) {
-    if (!offer || !offer.kind || p.category !== 'Filament') return 0;
+    if (!offer || !offer.kind || p.category !== 'Filament' || isYarnProduct(p)) return 0;
     if (offer.kind !== 'printer' && isTpuProduct(p)) return 0;
     return Math.min(offer.off, unit);
   }
@@ -2415,7 +2418,7 @@
   // Product pages, filament only: the offer prices for this spool, under the price.
   function offerBoxHtml(p, price) {
     if (p && p.id === GIFT.printerId) return giftBoxHtml(p);
-    if (!p || p.category !== 'Filament' || p.comingSoon || !(price > 0)) return '';
+    if (!p || p.category !== 'Filament' || p.comingSoon || !(price > 0) || isYarnProduct(p)) return '';
     var ar = isAr(), tpu = isTpuProduct(p);
     var each = function (n) { return '<strong>' + sarNum(Math.max(0, price - n)) + ' ' + (ar ? 'ريال' : 'SAR') + '</strong>'; };
     var rows = [];
@@ -5578,7 +5581,7 @@
   function packItems(list) {
     var out = [];
     list.forEach(function (p) {
-      if (p.category !== 'Filament' || p.available === false || isTpuProduct(p) || p.comingSoon) return;
+      if (p.category !== 'Filament' || p.available === false || isTpuProduct(p) || isYarnProduct(p) || p.comingSoon) return;
       var vs = p.variants && p.variants.length ? p.variants : null;
       (vs || [null]).forEach(function (v, i) {
         if (v && v.available === false) return;
