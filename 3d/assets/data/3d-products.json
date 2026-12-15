@@ -9516,7 +9516,7 @@
         ],
         [
           "Colours",
-          "White, Black, Red, Bamboo Green, Dark Green, Army Green, Wood, Brown, Chocolate Brown, Magenta, Pink, Light Pink, Beige, Purple, Yellow, Orange, Burgundy, Blue, Cyan - pick one"
+          "White, Black, Red, Bamboo Green, Dark Green, Army Green, Wood, Brown, Chocolate Brown, Magenta, Pink, Light Pink, Beige, Purple, Yellow, Orange, Burgundy, Blue, Cyan, Grey - pick one"
         ]
       ],
       "name_ar": "فيلامنت YARN PLA بقطر 1.75 مم (1 كغ)",
@@ -9541,7 +9541,7 @@
         ],
         [
           "الألوان",
-          "أبيض، أسود، أحمر، أخضر بامبو، أخضر غامق، أخضر جيشي، خشبي، بني، بني شوكولاتة، فوشي، وردي، وردي فاتح، بيج، بنفسجي، أصفر، برتقالي، عنابي، أزرق، سماوي - اختر واحدًا"
+          "أبيض، أسود، أحمر، أخضر بامبو، أخضر غامق، أخضر جيشي، خشبي، بني، بني شوكولاتة، فوشي، وردي، وردي فاتح، بيج، بنفسجي، أصفر، برتقالي، عنابي، أزرق، سماوي، رمادي - اختر واحدًا"
         ]
       ],
       "variants": [
@@ -9696,6 +9696,13 @@
           "oldPrice": 84,
           "swatch": "#167ac0",
           "image": "/3d/assets/images/products/yarn-pla-cyan.webp"
+        },
+        {
+          "label": "Grey",
+          "label_ar": "رمادي",
+          "price": 79,
+          "oldPrice": 84,
+          "swatch": "#8c8c8c"
         }
       ],
       "salePrice": 79,
