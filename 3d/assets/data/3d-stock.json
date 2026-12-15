@@ -41,7 +41,7 @@
    "id": "bambu-lab-a1",
    "variant": "Combo (printer + AMS Lite)",
    "available": true,
-   "preorder": false
+   "preorder": true
   },
   {
    "id": "bambu-lab-a1-mini",
@@ -338,6 +338,12 @@
    "preorder": false
   },
   {
+   "id": "filament-pla-1kg",
+   "variant": "Turquoise Green",
+   "available": false,
+   "preorder": false
+  },
+  {
    "id": "flashforge-ad5x",
    "variant": "",
    "available": true,
@@ -626,126 +632,6 @@
    "preorder": false
   },
   {
-   "id": "manual-yarn-pla-army-green-808315",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-bamboo-green-10501",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-beige-10201",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-black",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-blue-m503534",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-brown-10800",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-burgundy",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-chocolate-brown-10908",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-cyan-10603",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-dark-green-602951",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-grey-704306",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-light-pink-808017",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-magenta-10202",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-orange-1300",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-pink-10203",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-purple-10700",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-red-m302392",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-white-10100",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-wood-sm7201",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-yarn-pla-yellow-m102050",
-   "variant": "",
-   "available": false,
-   "preorder": false
-  },
-  {
    "id": "snapmaker-u1",
    "variant": "",
    "available": true,
@@ -790,6 +676,126 @@
   {
    "id": "sunlu-pla-classic-filament",
    "variant": "White",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Army Green",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Bamboo Green",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Beige",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Black",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Blue",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Brown",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Burgundy",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Chocolate Brown",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Cyan",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Dark Green",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Grey",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Light Pink",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Magenta",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Orange",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Pink",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Purple",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Red",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "White",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Wood",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "yarn-pla-filament",
+   "variant": "Yellow",
    "available": true,
    "preorder": false
   }
