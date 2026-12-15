@@ -5899,5 +5899,575 @@
         <g:price>30.00 SAR</g:price>
       </g:shipping>
     </item>
+    <item>
+      <g:id>yarn-pla-filament-white</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - White</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-black</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Black</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-red</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Red</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-bamboo-green</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Bamboo Green</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-dark-green</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Dark Green</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-army-green</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Army Green</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-wood</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Wood</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-brown</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Brown</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-chocolate-brown</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Chocolate Brown</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-magenta</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Magenta</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-pink</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Pink</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-pink.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-light-pink</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Light Pink</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-light-pink.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-beige</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Beige</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-beige.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-purple</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Purple</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-purple.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-yellow</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Yellow</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-yellow.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-orange</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Orange</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-orange.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-burgundy</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Burgundy</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-burgundy.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-blue</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Blue</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>yarn-pla-filament-cyan</g:id>
+      <g:title>YARN PLA Filament 1.75 mm (1 kg) - Cyan</g:title>
+      <g:description>YARN is a Saudi filament brand, and Black Arrow 3D is proud to welcome it to our store. YARN PLA is made in Saudi Arabia: standard PLA, 1.75 mm diameter, on a 1 kg spool, made for clean, consistent prints from spool to spool. Because it is made here, supply is steady, with no waiting for shipments from abroad. It comes in 20 colours, from everyday black and white to wood, bamboo green, burgundy and magenta, and works on every FDM printer we sell. Limited-time launch offer: 79 SAR instead of 84 per spool.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/yarn-pla-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-cyan.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-bamboo-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-dark-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-army-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-wood.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-chocolate-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/yarn-pla-magenta.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>84.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:condition>new</g:condition>
+      <g:brand>YARN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>yarn-pla-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
   </channel>
 </rss>

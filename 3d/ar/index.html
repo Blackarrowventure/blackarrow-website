@@ -203,8 +203,8 @@
   <link rel="preload" as="image" media="(max-width: 700px)" href="/3d/assets/images/promo/saudi-filament-banner-mobile.webp" imagesrcset="/3d/assets/images/promo/saudi-filament-banner-mobile-600w.webp 600w, /3d/assets/images/promo/saudi-filament-banner-mobile.webp 1080w" imagesizes="calc(100vw - 32px)" fetchpriority="high">
   <link rel="preload" as="image" media="(min-width: 701px)" href="/3d/assets/images/promo/saudi-filament-banner.webp" imagesrcset="/3d/assets/images/promo/saudi-filament-banner-960w.webp 960w, /3d/assets/images/promo/saudi-filament-banner.webp 1920w" imagesizes="(max-width: 1240px) calc(100vw - 32px), 1200px" fetchpriority="high">
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261126">
-  <link rel="stylesheet" href="/assets/css/styles-3d.min.css?v=20261215d">
-  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261215d">
+  <link rel="stylesheet" href="/assets/css/styles-3d.min.css?v=20261215e">
+  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261215e">
 
   <style>
     :root{--clr-red:#1a1a1a;--clr-navy:#1a1a1a;--clr-navy-dark:#1a1a1a;--nav-h:104px;}
@@ -226,7 +226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div class="b3d-announce" data-b3d-announce role="region" aria-label="Announcements">
     <div class="b3d-announce__track" data-b3d-announce-track>
-      <span data-i18n="announce_1">جديد، اطلبها الآن مسبقًا: طابعة فلاش فورج AD5X بأربعة ألوان، 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا · عرض جديد: اشترِ بامبو لاب A1 كومبو واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا باللون الذي تختاره · جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 7,949 ريال، والتسليم في الأسبوع الأول من فبراير · اطلبها الآن مسبقًا: بامبو لاب H3C بتسع أدوات طباعة، والتسليم في منتصف فبراير · متوفر الآن: فيلامنت Bambu Lab PLA Basic و PLA Matte، الكمية محدودة · وصلت ألوان KINGROON جديدة وفيلامنت PETG HS عالي السرعة · منتجاتك المفضلة بالتقسيط عبر تابي أو تمارا · توصيل لجميع مناطق المملكة · توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران · توصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر · أرسل تصميمك الخاص أو تصميمًا من MakerWorld ليتم طباعته</span>
+      <span data-i18n="announce_1">جديد: Black Arrow 3D ترحّب بـYARN، فيلامنت PLA بصناعة سعودية بـ20 لونًا، عرض الإطلاق 79 ريالًا بدلًا من 84 لفترة محدودة · جديد، اطلبها الآن مسبقًا: طابعة فلاش فورج AD5X بأربعة ألوان، 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا · عرض جديد: اشترِ بامبو لاب A1 كومبو واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا باللون الذي تختاره · جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 7,949 ريال، والتسليم في الأسبوع الأول من فبراير · اطلبها الآن مسبقًا: بامبو لاب H3C بتسع أدوات طباعة، والتسليم في منتصف فبراير · متوفر الآن: فيلامنت Bambu Lab PLA Basic و PLA Matte، الكمية محدودة · وصلت ألوان KINGROON جديدة وفيلامنت PETG HS عالي السرعة · منتجاتك المفضلة بالتقسيط عبر تابي أو تمارا · توصيل لجميع مناطق المملكة · توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران · توصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر · أرسل تصميمك الخاص أو تصميمًا من MakerWorld ليتم طباعته</span>
     </div>
   </div>
 
@@ -277,15 +277,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <main id="main">
 
-    <section class="b3d-teaser" aria-label="Coming soon: a Saudi-made filament brand">
+    <!-- YARN launch banner: 3d-store.js removes it after data-b3d-until. -->
+    <section class="b3d-teaser" data-b3d-until="2027-01-01T00:00:00+03:00" aria-label="YARN launch offer">
       <div class="container">
-        <div class="b3d-teaser__frame">
+        <a class="b3d-teaser__frame b3d-teaser__link" href="/3d/ar/product/yarn-pla-filament/">
           <picture>
-            <source media="(max-width: 700px)" srcset="/3d/assets/images/promo/saudi-filament-banner-mobile-600w.webp 600w, /3d/assets/images/promo/saudi-filament-banner-mobile.webp 1080w" sizes="calc(100vw - 32px)" width="1080" height="720">
-            <img src="/3d/assets/images/promo/saudi-filament-banner.webp" srcset="/3d/assets/images/promo/saudi-filament-banner-960w.webp 960w, /3d/assets/images/promo/saudi-filament-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Made in Saudi Arabia, صُنع في السعودية: a new Saudi filament brand is coming soon to Black Arrow 3D" loading="eager" fetchpriority="high" decoding="async">
+            <source media="(max-width: 700px)" srcset="/3d/assets/images/promo/yarn-launch-banner-mobile-600w.webp 600w, /3d/assets/images/promo/yarn-launch-banner-mobile.webp 1080w" sizes="calc(100vw - 32px)" width="1080" height="720">
+            <img src="/3d/assets/images/promo/yarn-launch-banner.webp" srcset="/3d/assets/images/promo/yarn-launch-banner-960w.webp 960w, /3d/assets/images/promo/yarn-launch-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Meet YARN, Saudi-made PLA filament: 79 SAR instead of 84 for a limited time. Shop YARN now, تسوّق الآن" loading="eager" fetchpriority="high" decoding="async">
           </picture>
-          <video class="b3d-teaser__vid" data-b3d-teaser-vid data-src="/3d/assets/video/saudi-filament-colours.mp4" data-src-mobile="/3d/assets/video/saudi-filament-colours-mobile.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-        </div>
+        </a>
       </div>
     </section>
 
@@ -304,6 +304,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="b3d-hero__media">
             <div class="b3d-slider b3d-slider--hero" data-b3d-slider role="region" aria-roledescription="carousel" aria-label="Black Arrow 3D gallery">
               <div class="b3d-slider__track" data-slider-track>
+                <div class="b3d-slide b3d-slide--img-only b3d-slide--promo b3d-slide--promo-fit" data-slide>
+                  <a href="/3d/ar/product/yarn-pla-filament/">
+                    <img src="/3d/assets/images/products/yarn-launch-slide.webp" srcset="/3d/assets/images/products/yarn-launch-slide-500w.webp 500w, /3d/assets/images/products/yarn-launch-slide.webp 1100w" sizes="(max-width: 960px) 90vw, 45vw" alt="YARN PLA filament, made in Saudi Arabia, in 20 colours" width="1100" height="1100" loading="eager">
+                    <span class="b3d-slide__cap">
+                      <span class="b3d-slide__cap-tag" data-i18n="slide_tag_yarn">أهلًا YARN · عرض إطلاق لفترة محدودة</span>
+                      <strong class="b3d-slide__cap-title" data-i18n="slide_yarn_title">Black Arrow 3D ترحّب بـYARN</strong>
+                      <span class="b3d-slide__cap-text" data-i18n="slide_yarn_text">فيلامنت PLA بصناعة سعودية بـ20 لونًا: جودة ثابتة وتوريد محلي مستقر. 79 ريالًا بدلًا من 84.</span>
+                      <em class="b3d-slide__cap-cta" data-i18n="slide_yarn_cta">تسوّق YARN</em>
+                    </span>
+                  </a>
+                </div>
                 <div class="b3d-slide b3d-slide--img-only b3d-slide--promo b3d-slide--promo-fit" data-slide>
                   <a href="/3d/ar/product/flashforge-ad5x/">
                     <img src="/3d/assets/images/products/flashforge-ad5x-01.webp" srcset="/3d/assets/images/products/flashforge-ad5x-01-500w.webp 500w, /3d/assets/images/products/flashforge-ad5x-01.webp 1100w" sizes="(max-width: 960px) 90vw, 45vw" alt="Flashforge AD5X 4-colour 3D printer with built-in IFS filament system" width="1100" height="1100" loading="eager" fetchpriority="high">
@@ -558,6 +569,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/3d/ar/shop/?brand=Anycubic" class="b3d-brand-tile"><img src="/3d/assets/images/brands/anycubic.png" alt="Anycubic 3D printers in Saudi Arabia" loading="lazy" width="187" height="48"></a>
         <a href="/3d/ar/shop/?brand=Flashforge" class="b3d-brand-tile"><img src="/3d/assets/images/brands/flashforge.png" alt="Flashforge 3D printers in Saudi Arabia" loading="lazy" width="600" height="120"></a>
         <a href="/3d/ar/shop/?brand=KINGROON" class="b3d-brand-tile"><img src="/3d/assets/images/brands/kingroon.png" alt="KINGROON filament in Saudi Arabia" loading="lazy" width="530" height="120"></a>
+        <a href="/3d/ar/shop/?brand=YARN" class="b3d-brand-tile"><img src="/3d/assets/images/brands/yarn.png" alt="YARN Saudi-made PLA filament" loading="lazy" width="440" height="120"></a>
       </div>
      </div>
     </section>
@@ -830,9 +842,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
   <script src="/assets/js/app.min.js?v=20261110" defer></script>
-  <script src="/3d/assets/js/3d-i18n.min.js?v=20261215a" defer></script>
+  <script src="/3d/assets/js/3d-i18n.min.js?v=20261215e" defer></script>
   <script src="/3d/assets/js/3d-brands.js?v=20261215b" defer></script>
-  <script src="/3d/assets/js/3d-store.min.js?v=20261215d" defer></script>
+  <script src="/3d/assets/js/3d-store.min.js?v=20261215e" defer></script>
   <script src="/3d/assets/js/3d-welcome.min.js?v=20261110" defer></script>
   <script src="/3d/assets/js/3d-supabase-config.js" defer></script>
   <script src="/3d/assets/js/3d-reviews.min.js?v=20261110" defer></script>

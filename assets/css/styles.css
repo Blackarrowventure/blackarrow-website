@@ -4689,3 +4689,7 @@ input, select, textarea { font-family: inherit; }
 
 /* Arabic titles: a little more line spacing so stacked lines and harakat marks do not touch. */
 [dir="rtl"] h1 { line-height: 1.4; }
+
+/* Smallest phones: keep the logo clear of the language switch. */
+@media (max-width: 340px) { header .navbar__logo img { width: 112px; } }
+@media (min-width: 641px) and (max-width: 700px) { header .navbar__logo img { width: 170px; } }

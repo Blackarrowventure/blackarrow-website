@@ -4,8 +4,8 @@
 "h": "d6188c262729a7ca"
 },
 "https://www.blackarrowksa.com/3d/": {
-"d": "2026-12-14",
-"h": "9fc53f126f28c6ef"
+"d": "2026-12-15",
+"h": "4e4320f0e6c6218a"
 },
 "https://www.blackarrowksa.com/3d/3d-printing-service-saudi-arabia/": {
 "d": "2026-12-14",
@@ -16,8 +16,8 @@
 "h": "803a39920f10bd0a"
 },
 "https://www.blackarrowksa.com/3d/ar/": {
-"d": "2026-12-14",
-"h": "1248601f4974e775"
+"d": "2026-12-15",
+"h": "cd90c36420ece335"
 },
 "https://www.blackarrowksa.com/3d/ar/3d-printing-service-saudi-arabia/": {
 "d": "2026-12-14",
@@ -491,10 +491,6 @@
 "d": "2026-12-14",
 "h": "1291befbe8e714c0"
 },
-"https://www.blackarrowksa.com/3d/ar/product/new-saudi-pla-filament/": {
-"d": "2026-12-15",
-"h": "2e393419e3f5efbb"
-},
 "https://www.blackarrowksa.com/3d/ar/product/one-piece-jolly-roger-keychain/": {
 "d": "2026-12-14",
 "h": "57d4418b8b498359"
@@ -607,6 +603,10 @@
 "d": "2026-12-14",
 "h": "a18cf073c393f193"
 },
+"https://www.blackarrowksa.com/3d/ar/product/yarn-pla-filament/": {
+"d": "2026-12-15",
+"h": "6d744f163754dd75"
+},
 "https://www.blackarrowksa.com/3d/ar/quote/": {
 "d": "2026-11-05",
 "h": "db33c61d91796493"
@@ -621,7 +621,7 @@
 },
 "https://www.blackarrowksa.com/3d/ar/shop/": {
 "d": "2026-12-15",
-"h": "cd2f88697658066f"
+"h": "945f497a6c425938"
 },
 "https://www.blackarrowksa.com/3d/ar/shop/3d-artwork/": {
 "d": "2026-12-02",
@@ -637,7 +637,7 @@
 },
 "https://www.blackarrowksa.com/3d/ar/shop/filament/": {
 "d": "2026-12-15",
-"h": "c913ef4bc868b036"
+"h": "2bcfa509053d6ba5"
 },
 "https://www.blackarrowksa.com/3d/ar/warranty/": {
 "d": "2026-12-14",
@@ -1111,10 +1111,6 @@
 "d": "2026-12-14",
 "h": "6ae1df60cb0ab9da"
 },
-"https://www.blackarrowksa.com/3d/product/new-saudi-pla-filament/": {
-"d": "2026-12-15",
-"h": "7f9ea41c9e1f8737"
-},
 "https://www.blackarrowksa.com/3d/product/one-piece-jolly-roger-keychain/": {
 "d": "2026-12-14",
 "h": "0c99a69061c76050"
@@ -1227,6 +1223,10 @@
 "d": "2026-12-14",
 "h": "cd51836db18cad07"
 },
+"https://www.blackarrowksa.com/3d/product/yarn-pla-filament/": {
+"d": "2026-12-15",
+"h": "8e701c75f8707f91"
+},
 "https://www.blackarrowksa.com/3d/quote/": {
 "d": "2026-11-05",
 "h": "a5695a3d2f81bd2a"
@@ -1245,7 +1245,7 @@
 },
 "https://www.blackarrowksa.com/3d/shop/": {
 "d": "2026-12-15",
-"h": "41583f9ca5c25bda"
+"h": "7adb87eab5edc021"
 },
 "https://www.blackarrowksa.com/3d/shop/3d-artwork/": {
 "d": "2026-12-02",
@@ -1261,7 +1261,7 @@
 },
 "https://www.blackarrowksa.com/3d/shop/filament/": {
 "d": "2026-12-15",
-"h": "c905a4d33a01fef9"
+"h": "6f3d562ef7e3b9e6"
 },
 "https://www.blackarrowksa.com/3d/terms/": {
 "d": "2026-11-05",

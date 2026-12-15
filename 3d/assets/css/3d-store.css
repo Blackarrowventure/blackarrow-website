@@ -4079,9 +4079,9 @@ header .navbar__right .navbar__pill--join:hover,
 .b3d-teaser picture, .b3d-teaser img { display: block; width: 100%; height: auto; }
 .b3d-teaser img { border-radius: 18px; box-shadow: 0 10px 28px rgba(0, 120, 60, .22); }
 .b3d-teaser__frame { position: relative; }
-.b3d-teaser__vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 18px; opacity: 0; transition: opacity .4s ease; pointer-events: none; }
-.b3d-teaser__vid.is-on { opacity: 1; }
-@media (max-width: 700px) { .b3d-teaser { padding-top: 12px; } .b3d-teaser img { border-radius: 14px; } .b3d-teaser__vid { border-radius: 14px; } }
+.b3d-teaser__link { display: block; border-radius: 18px; }
+.b3d-teaser__link:focus-visible { outline: 3px solid var(--clr-accent); outline-offset: 4px; }
+@media (max-width: 700px) { .b3d-teaser { padding-top: 12px; } .b3d-teaser img { border-radius: 14px; } }
 
 
 /* Phone header (audit 13 Dec 2026): the logo image is now cropped tight (no black padding) and the
@@ -4167,3 +4167,17 @@ main.b3d-light .emo-ico { color: #b45309; }
 
 /* Gift landing pages put the intro straight under the h1 (not in .b3d-shop-head): give it room. */
 .container > h1 + .b3d-shop-head__intro { margin-top: 12px; }
+
+/* Laptop header: ten links, logo and three pills have to fit one row without touching. */
+@media (min-width: 1601px) and (max-width: 1880px) {
+  .navbar__links { gap: 2px; }
+  .navbar__links > li > a { padding: 10px 8px; }
+  .navbar__links .navbar__dropdown summary { padding-inline: 12px; }
+}
+@media (min-width: 1366px) and (max-width: 1540px) {
+  .navbar__links { gap: 0; }
+  .navbar__links > li > a { padding: 10px 6px; font-size: .8rem; }
+  .navbar__links .navbar__dropdown summary { padding-inline: 10px; font-size: .8rem; }
+  header .navbar__brand .navbar__brand-logo { width: 230px; height: auto; }
+  .navbar__right .navbar__pill { padding-inline: 12px; }
+}

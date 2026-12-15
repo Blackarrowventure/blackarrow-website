@@ -235,6 +235,16 @@
       "permanent": true
     },
     {
+      "source": "/3d/product/new-saudi-pla-filament/",
+      "destination": "/3d/product/yarn-pla-filament/",
+      "permanent": true
+    },
+    {
+      "source": "/3d/ar/product/new-saudi-pla-filament/",
+      "destination": "/3d/ar/product/yarn-pla-filament/",
+      "permanent": true
+    },
+    {
       "source": "/3d/product/filament-pla-1kg/",
       "destination": "/3d/shop/filament/",
       "permanent": true

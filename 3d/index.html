@@ -203,8 +203,8 @@
   <link rel="preload" as="image" media="(max-width: 700px)" href="/3d/assets/images/promo/saudi-filament-banner-mobile.webp" imagesrcset="/3d/assets/images/promo/saudi-filament-banner-mobile-600w.webp 600w, /3d/assets/images/promo/saudi-filament-banner-mobile.webp 1080w" imagesizes="calc(100vw - 32px)" fetchpriority="high">
   <link rel="preload" as="image" media="(min-width: 701px)" href="/3d/assets/images/promo/saudi-filament-banner.webp" imagesrcset="/3d/assets/images/promo/saudi-filament-banner-960w.webp 960w, /3d/assets/images/promo/saudi-filament-banner.webp 1920w" imagesizes="(max-width: 1240px) calc(100vw - 32px), 1200px" fetchpriority="high">
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261126">
-  <link rel="stylesheet" href="/assets/css/styles-3d.min.css?v=20261215d">
-  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261215d">
+  <link rel="stylesheet" href="/assets/css/styles-3d.min.css?v=20261215e">
+  <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261215e">
 
   <style>
     :root{--clr-red:#1a1a1a;--clr-navy:#1a1a1a;--clr-navy-dark:#1a1a1a;--nav-h:104px;}
@@ -277,15 +277,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <main id="main">
 
-    <section class="b3d-teaser" aria-label="Coming soon: a Saudi-made filament brand">
+    <!-- YARN launch banner: 3d-store.js removes it after data-b3d-until. -->
+    <section class="b3d-teaser" data-b3d-until="2027-01-01T00:00:00+03:00" aria-label="YARN launch offer">
       <div class="container">
-        <div class="b3d-teaser__frame">
+        <a class="b3d-teaser__frame b3d-teaser__link" href="/3d/product/yarn-pla-filament/">
           <picture>
-            <source media="(max-width: 700px)" srcset="/3d/assets/images/promo/saudi-filament-banner-mobile-600w.webp 600w, /3d/assets/images/promo/saudi-filament-banner-mobile.webp 1080w" sizes="calc(100vw - 32px)" width="1080" height="720">
-            <img src="/3d/assets/images/promo/saudi-filament-banner.webp" srcset="/3d/assets/images/promo/saudi-filament-banner-960w.webp 960w, /3d/assets/images/promo/saudi-filament-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Made in Saudi Arabia, صُنع في السعودية: a new Saudi filament brand is coming soon to Black Arrow 3D" loading="eager" fetchpriority="high" decoding="async">
+            <source media="(max-width: 700px)" srcset="/3d/assets/images/promo/yarn-launch-banner-mobile-600w.webp 600w, /3d/assets/images/promo/yarn-launch-banner-mobile.webp 1080w" sizes="calc(100vw - 32px)" width="1080" height="720">
+            <img src="/3d/assets/images/promo/yarn-launch-banner.webp" srcset="/3d/assets/images/promo/yarn-launch-banner-960w.webp 960w, /3d/assets/images/promo/yarn-launch-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Meet YARN, Saudi-made PLA filament: 79 SAR instead of 84 for a limited time. Shop YARN now, تسوّق الآن" loading="eager" fetchpriority="high" decoding="async">
           </picture>
-          <video class="b3d-teaser__vid" data-b3d-teaser-vid data-src="/3d/assets/video/saudi-filament-colours.mp4" data-src-mobile="/3d/assets/video/saudi-filament-colours-mobile.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-        </div>
+        </a>
       </div>
     </section>
 
@@ -304,6 +304,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="b3d-hero__media">
             <div class="b3d-slider b3d-slider--hero" data-b3d-slider role="region" aria-roledescription="carousel" aria-label="Black Arrow 3D gallery">
               <div class="b3d-slider__track" data-slider-track>
+                <div class="b3d-slide b3d-slide--img-only b3d-slide--promo b3d-slide--promo-fit" data-slide>
+                  <a href="/3d/product/yarn-pla-filament/">
+                    <img src="/3d/assets/images/products/yarn-launch-slide.webp" srcset="/3d/assets/images/products/yarn-launch-slide-500w.webp 500w, /3d/assets/images/products/yarn-launch-slide.webp 1100w" sizes="(max-width: 960px) 90vw, 45vw" alt="YARN PLA filament, made in Saudi Arabia, in 20 colours" width="1100" height="1100" loading="eager">
+                    <span class="b3d-slide__cap">
+                      <span class="b3d-slide__cap-tag" data-i18n="slide_tag_yarn">Welcome YARN · Limited-time launch offer</span>
+                      <strong class="b3d-slide__cap-title" data-i18n="slide_yarn_title">Black Arrow 3D welcomes YARN</strong>
+                      <span class="b3d-slide__cap-text" data-i18n="slide_yarn_text">Saudi-made PLA in 20 colours: consistent quality and a steady local supply. 79 SAR instead of 84.</span>
+                      <em class="b3d-slide__cap-cta" data-i18n="slide_yarn_cta">Shop YARN</em>
+                    </span>
+                  </a>
+                </div>
                 <div class="b3d-slide b3d-slide--img-only b3d-slide--promo b3d-slide--promo-fit" data-slide>
                   <a href="/3d/product/flashforge-ad5x/">
                     <img src="/3d/assets/images/products/flashforge-ad5x-01.webp" srcset="/3d/assets/images/products/flashforge-ad5x-01-500w.webp 500w, /3d/assets/images/products/flashforge-ad5x-01.webp 1100w" sizes="(max-width: 960px) 90vw, 45vw" alt="Flashforge AD5X 4-colour 3D printer with built-in IFS filament system" width="1100" height="1100" loading="eager" fetchpriority="high">
@@ -558,6 +569,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/3d/shop/?brand=Anycubic" class="b3d-brand-tile"><img src="/3d/assets/images/brands/anycubic.png" alt="Anycubic 3D printers in Saudi Arabia" loading="lazy" width="187" height="48"></a>
         <a href="/3d/shop/?brand=Flashforge" class="b3d-brand-tile"><img src="/3d/assets/images/brands/flashforge.png" alt="Flashforge 3D printers in Saudi Arabia" loading="lazy" width="600" height="120"></a>
         <a href="/3d/shop/?brand=KINGROON" class="b3d-brand-tile"><img src="/3d/assets/images/brands/kingroon.png" alt="KINGROON filament in Saudi Arabia" loading="lazy" width="530" height="120"></a>
+        <a href="/3d/shop/?brand=YARN" class="b3d-brand-tile"><img src="/3d/assets/images/brands/yarn.png" alt="YARN Saudi-made PLA filament" loading="lazy" width="440" height="120"></a>
       </div>
      </div>
     </section>
@@ -710,7 +722,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="section-header">
         <h2>3D Printers, Filament and Bambu Lab in KSA</h2>
       </div>
-      <p style="max-width:75ch;margin:0 auto 24px">Black Arrow 3D is an online 3D printer store in Saudi Arabia. We sell Bambu Lab, Creality, Elegoo, Anycubic, Snapmaker and Flashforge 3D printers, Bambu Lab, SUNLU and KINGROON 3D printer filament, AMS units and spare parts, with prices in SAR and delivery across the Kingdom, including Riyadh, Jeddah, Dammam and Khobar. We also offer a 3D printing service: send us your model and we print it for you.</p>
+      <p style="max-width:75ch;margin:0 auto 24px">Black Arrow 3D is an online 3D printer store in Saudi Arabia. We sell Bambu Lab, Creality, Elegoo, Anycubic, Snapmaker and Flashforge 3D printers, Bambu Lab, SUNLU, KINGROON and Saudi-made YARN 3D printer filament, AMS units and spare parts, with prices in SAR and delivery across the Kingdom, including Riyadh, Jeddah, Dammam and Khobar. We also offer a 3D printing service: send us your model and we print it for you.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px"><div><h3 style="font-size:1.05rem;margin:0 0 10px">Bambu Lab in KSA</h3><ul style="margin:0;padding-inline-start:18px;display:grid;gap:6px"><li><a href="/3d/brands/bambu-lab/">All Bambu Lab 3D printers</a></li><li><a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini</a></li><li><a href="/3d/product/bambu-lab-p1s/">Bambu Lab P1S</a></li><li><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S</a></li><li><a href="/3d/product/bambu-lab-h2d-combo/">Bambu Lab H2D</a></li><li><a href="/3d/product/bambu-ams-2-pro/">Bambu Lab AMS 2 Pro</a></li></ul></div><div><h3 style="font-size:1.05rem;margin:0 0 10px">More 3D Printer Brands</h3><ul style="margin:0;padding-inline-start:18px;display:grid;gap:6px"><li><a href="/3d/shop/3d-printers/">All 3D printers in Saudi Arabia</a></li><li><a href="/3d/product/creality-sparkx-i7/">Creality SparkX i7</a></li><li><a href="/3d/product/elegoo-centauri-carbon-2/">Elegoo Centauri Carbon 2</a></li><li><a href="/3d/product/anycubic-kobra-3-max/">Anycubic Kobra 3 Max</a></li><li><a href="/3d/product/snapmaker-u1/">Snapmaker U1</a></li><li><a href="/3d/product/flashforge-adventurer-5m/">Flashforge Adventurer 5M</a></li></ul></div><div><h3 style="font-size:1.05rem;margin:0 0 10px">3D Printer Filament</h3><ul style="margin:0;padding-inline-start:18px;display:grid;gap:6px"><li><a href="/3d/shop/filament/">All 3D printer filament</a></li><li><a href="/3d/product/sunlu-pla-classic-filament/">SUNLU PLA Classic filament</a></li><li><a href="/3d/product/bambu-lab-pla-basic-filament/">Bambu Lab PLA Basic filament</a></li><li><a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA filament</a></li><li><a href="/3d/product/kingroon-petg-hs-filament/">KINGROON PETG HS filament</a></li><li><a href="/3d/blog/3d-printer-filament-price-saudi-arabia/">Filament prices in Saudi Arabia</a></li></ul></div><div><h3 style="font-size:1.05rem;margin:0 0 10px">Guides and 3D Printing</h3><ul style="margin:0;padding-inline-start:18px;display:grid;gap:6px"><li><a href="/3d/blog/where-to-buy-3d-printer-saudi-arabia/">Where to buy a 3D printer in Saudi Arabia</a></li><li><a href="/3d/blog/best-3d-printer-for-beginners-saudi-arabia/">Best 3D printer for beginners</a></li><li><a href="/3d/blog/bambu-lab-printers-saudi-arabia-prices/">Bambu Lab prices in Saudi Arabia</a></li><li><a href="/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-riyadh">3D printers in Riyadh</a></li><li><a href="/3d/blog/where-to-buy-3d-printer-saudi-arabia/#city-jeddah">3D printers in Jeddah</a></li><li><a href="/3d/3d-printing-service-saudi-arabia/">3D printing service in Saudi Arabia</a></li></ul></div></div>
     </section><!--/b3d-kw-->
 
@@ -830,9 +842,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
   <script src="/assets/js/app.min.js?v=20261110" defer></script>
-  <script src="/3d/assets/js/3d-i18n.min.js?v=20261215a" defer></script>
+  <script src="/3d/assets/js/3d-i18n.min.js?v=20261215e" defer></script>
   <script src="/3d/assets/js/3d-brands.js?v=20261215b" defer></script>
-  <script src="/3d/assets/js/3d-store.min.js?v=20261215d" defer></script>
+  <script src="/3d/assets/js/3d-store.min.js?v=20261215e" defer></script>
   <script src="/3d/assets/js/3d-welcome.min.js?v=20261110" defer></script>
   <script src="/3d/assets/js/3d-supabase-config.js" defer></script>
   <script src="/3d/assets/js/3d-reviews.min.js?v=20261110" defer></script>
