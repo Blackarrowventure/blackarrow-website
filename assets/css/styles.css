@@ -2333,13 +2333,13 @@ article.svc-card:hover {
 }
 
 .cta-btn--call {
-  color: #ffffff;
-  background: #3b82f6;
+  color: #1a1a1a;
+  background: var(--clr-accent);
   border-radius: 4px;
 }
 
 .cta-btn--call:active {
-  background: #1d4ed8;
+  background: #d97706;
 }
 
 .cta-btn--whatsapp {
@@ -4474,7 +4474,7 @@ a[href^="mailto:"],
 .btn-white:hover { color: #1a1a1a !important; }
 .btn-navy,
 .btn-navy:hover { color: #1a1a1a !important; }
-.cta-btn--call { background: #1d4ed8; }
+.cta-btn--call { background: var(--clr-accent); color: #1a1a1a; }
 .lang-btn,
 .navbar .lang-btn { font-size: 12px !important; }
 .navbar__logo-text .sub { font-size: 12px !important; }
@@ -4669,3 +4669,23 @@ input, select, textarea { font-family: inherit; }
   .footer__col ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; }
   .footer__col ul li { margin-bottom: 0; }
 }
+
+/* Long button labels inside blog call-to-action boxes wrap on phones instead of running out of the box. */
+.blog-cta-box .btn { white-space: normal; max-width: 100%; text-align: center; line-height: 1.35; }
+
+/* Footer contact icons: one-colour line icons (they were colour emoji), in a fixed-width slot so
+   every contact line starts at the same x. */
+.ci-ico { display: inline-flex; flex: 0 0 20px; width: 20px; justify-content: center; align-items: center; color: var(--clr-accent); opacity: .9; }
+.ci-ico svg { display: block; width: 18px; height: 18px; }
+@media (max-width: 480px) {
+  /* Plain-text rows (address, hours) get the same inner padding as the 44px link rows. */
+  .contact-item > span:not(.ci-ico) { padding: 0 8px; font-size: 14px; min-height: 44px; display: inline-flex; align-items: center; }
+}
+
+/* Emoji icons were replaced with one-colour line icons (.emo-ico). They take the accent colour,
+   or the text colour inside buttons and chips, and scale with the font size of their slot. */
+.emo-ico { display: inline-block; width: 1em; height: 1em; vertical-align: -.15em; color: var(--clr-accent); flex-shrink: 0; }
+.btn .emo-ico, .cta-btn .emo-ico, a.svc-card__breadth-consultancy .emo-ico, .tag .emo-ico, .chip .emo-ico { color: currentColor; }
+
+/* Arabic titles: a little more line spacing so stacked lines and harakat marks do not touch. */
+[dir="rtl"] h1 { line-height: 1.4; }

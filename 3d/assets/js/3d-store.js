@@ -702,13 +702,26 @@
     var short = String(label || '').replace(/\s*[(\uFF08][^)\uFF09]*[)\uFF09]\s*$/, '');
     return short || label;
   }
+  // One-colour line icons (replace colour emoji, which looked busy and differ per phone).
+  var ICONS = {
+    truck: '<path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>',
+    shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+    lock: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+    swap: '<path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>',
+    box: '<path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05"/><path d="M12 22.08V12"/>',
+    gift: '<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
+    bell: '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>'
+  };
+  function ico(name) {
+    return '<span class="b3d-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ICONS[name] + '</svg></span>';
+  }
   function trustRowHtml(p) {
     var middle = p.category === '3D Printers'
-      ? '<span>&#128737;&#65039; ' + T('trust_warranty') + '</span>'
-      : '<span>&#128260; ' + T('trust_damaged_replace') + '</span>';
+      ? '<span>' + ico('shield') + T('trust_warranty') + '</span>'
+      : '<span>' + ico('swap') + T('trust_damaged_replace') + '</span>';
     return '<div class="b3d-pd__trust">' +
-      '<span>&#128666; ' + T('trust_delivery') + '</span>' + middle +
-      '<span>&#128274; ' + T('trust_payment') + '</span>' +
+      '<span>' + ico('truck') + T('trust_delivery') + '</span>' + middle +
+      '<span>' + ico('lock') + T('trust_payment') + '</span>' +
     '</div>';
   }
 
@@ -804,13 +817,13 @@
   // A pre-order shows its expected delivery from the catalog ("preorderEta"), not the stock estimate.
   function preorderEtaHtml(p) {
     var t = L(p, 'preorderEta');
-    return t ? '<p class="b3d-eta"><span aria-hidden="true">&#128230;</span> <span>' + t + '</span></p>' : '';
+    return t ? '<p class="b3d-eta">' + ico('box') + '<span>' + t + '</span></p>' : '';
   }
   function etaHtml(p) {
     var art = p.category === '3D Artwork';
     var lo = (art ? 3 : 0) + 4, hi = (art ? 5 : 0) + 6;
     var today = dispatchDate();
-    return '<p class="b3d-eta"><span aria-hidden="true">&#128230;</span> <span>' + T('js_eta_by') + ' ' + T('js_eta_between') +
+    return '<p class="b3d-eta">' + ico('box') + '<span>' + T('js_eta_by') + ' ' + T('js_eta_between') +
       ' <b>' + etaDate(addBusinessDays(today, lo)) + '</b> ' + T('js_eta_and') + ' <b>' + etaDate(addBusinessDays(today, hi)) + '</b> ' +
       T('js_eta_std') + (art ? ' ' + T('js_eta_made') : ' ' + T('js_eta_local')) + '</span></p>';
   }
@@ -902,7 +915,7 @@
       var kitP = (k.onSale && k.salePrice != null) ? k.salePrice : k.price;
       var save = k.price - kitP;
       if (!(save > 0)) return '';
-      return '<a class="b3d-kit-upsell" href="' + productUrl(k) + '"><span aria-hidden="true">&#127873;</span><span>' +
+      return '<a class="b3d-kit-upsell" href="' + productUrl(k) + '">' + ico('gift') + '<span>' +
         T('js_kit_upsell').replace('{n}', '<b>' + money(save, k.currency) + '</b>') + ' <b>' + L(k, 'name') + '</b></span><span aria-hidden="true">&rarr;</span></a>';
     }).join('');
   }
@@ -1995,7 +2008,7 @@
     }
     pct = Math.max(0, Math.min(100, Math.round(pct)));
     box.className = 'b3d-ship-progress' + (unlocked ? ' is-unlocked' : '');
-    box.innerHTML = '<p>' + (unlocked ? '&#10003; ' : '&#128666; ') + text + '</p>' +
+    box.innerHTML = '<p>' + (unlocked ? '&#10003; ' : ico('truck')) + text + '</p>' +
       '<div class="b3d-ship-bar' + (pct >= 100 ? ' is-full' : '') + '" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><span class="b3d-ship-bar__fill" style="width:' + pct + '%"></span></div>';
     box.hidden = false;
   }
@@ -4495,7 +4508,7 @@
       /* Back-in-stock alert: shown only while the current selection is out of stock. */
       var restockHtml = p.bundlePick ? '' :
         '<div class="b3d-restock" data-restock' + (selectionOut() ? '' : ' hidden') + '>' +
-          '<button type="button" class="b3d-restock__open" data-restock-open><span aria-hidden="true">&#128276;</span> ' + T(p.comingSoon ? 'js_restock_btn_soon' : 'js_restock_btn') + '</button>' +
+          '<button type="button" class="b3d-restock__open" data-restock-open>' + ico('bell') + T(p.comingSoon ? 'js_restock_btn_soon' : 'js_restock_btn') + '</button>' +
           '<form class="b3d-restock__form" data-restock-form hidden novalidate>' +
             '<label for="b3d-restock-contact">' + T(p.comingSoon ? 'js_restock_title_soon' : 'js_restock_title') + '</label>' +
             '<div class="b3d-restock__row">' +
