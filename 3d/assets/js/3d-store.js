@@ -1358,8 +1358,12 @@
     return 'Large';
   }
 
+  // Base material only, so filament series/finish variants like "PLA (Matte finish)" or
+  // "PLA (eSUN Basic Series)" group under one "PLA" chip instead of each getting its own
+  // (Afzal, 16 Dec 2026: the detailed variant belongs to a brand, not to the top Material row).
   function filamentMaterialOf(p) {
-    return specValue(p, /^material$/i);
+    var v = specValue(p, /^material$/i);
+    return v ? v.replace(/\s*\([^)]*\)\s*$/, '').trim() : v;
   }
 
   // Bambu Lab printer lines, read from the model name: A1 mini/A1/A2L -> A, P1S/P2S -> P,
@@ -1374,7 +1378,7 @@
   // The chip rows a product list gets: Bambu Lab series when it holds printers from two or
   // more series; material and brand when it is all filament. Each facet is
   // { key, label, options: [[value, text]], test(p, value) }.
-  var MATERIAL_ORDER = ['PLA', 'PLA+', 'PETG'];
+  var MATERIAL_ORDER = ['PLA', 'PLA+', 'PETG', 'ASA+', 'ABS+', 'TPU'];
   // current: the chosen values ({ brand }); the series row only shows once Bambu Lab is the
   // chosen brand, or when the list is all Bambu Lab (Afzal, 14 Dec 2026: brand first, then
   // that brand's own series).
