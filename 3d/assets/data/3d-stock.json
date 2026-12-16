@@ -682,61 +682,61 @@
   {
    "id": "yarn-pla-filament",
    "variant": "Army Green",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Bamboo Green",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Beige",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Black",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Blue",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Brown",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Burgundy",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Chocolate Brown",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Cyan",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Dark Green",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -748,55 +748,55 @@
   {
    "id": "yarn-pla-filament",
    "variant": "Light Pink",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Magenta",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Orange",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Pink",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Purple",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Red",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Wood",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "yarn-pla-filament",
    "variant": "Yellow",
-   "available": true,
+   "available": false,
    "preorder": false
   }
  ]
