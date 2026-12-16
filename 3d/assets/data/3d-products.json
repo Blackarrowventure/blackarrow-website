@@ -7938,9 +7938,12 @@
         "/3d/assets/images/products/esun-pla-basic-yellow.webp",
         "/3d/assets/images/products/esun-pla-basic-orange.webp",
         "/3d/assets/images/products/esun-pla-basic-pink.webp",
-        "/3d/assets/images/products/esun-pla-basic-purple.webp"
+        "/3d/assets/images/products/esun-pla-basic-purple.webp",
+        "/3d/assets/images/products/esun-pla-basic-fire-engine-red.webp",
+        "/3d/assets/images/products/esun-pla-basic-bone-white.webp",
+        "/3d/assets/images/products/esun-pla-basic-holly-green.webp"
       ],
-      "shortDesc": "eSUN PLA Basic, 1.75 mm, 1 kg spool: easy, reliable everyday PLA for fast printers (up to 300 mm/s), in 16 colours.",
+      "shortDesc": "eSUN PLA Basic, 1.75 mm, 1 kg spool: easy, reliable everyday PLA for fast printers (up to 300 mm/s), in 19 colours.",
       "description": "eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.",
       "specs": [
         [
@@ -7985,11 +7988,11 @@
         ],
         [
           "Colours",
-          "Black, Aqua, Peak Green, RGB Red, Barbie Pink, Brown, White, Grey, Gold, Blue, Dark Blue, Green, Yellow, Orange, Pink, Purple - pick one"
+          "Black, Aqua, Peak Green, RGB Red, Barbie Pink, Brown, White, Grey, Gold, Blue, Dark Blue, Green, Yellow, Orange, Pink, Purple, Fire Engine Red, Bone White, Holly Green - pick one"
         ]
       ],
       "name_ar": "فيلامنت eSUN PLA Basic بقطر 1.75 مم (1 كغ)",
-      "shortDesc_ar": "فلمنت eSUN PLA Basic بقطر 1.75 مم، بكرة 1 كجم: PLA يومي سهل وموثوق للطابعات السريعة (حتى 300 مم/ث)، بـ16 لونًا.",
+      "shortDesc_ar": "فلمنت eSUN PLA Basic بقطر 1.75 مم، بكرة 1 كجم: PLA يومي سهل وموثوق للطابعات السريعة (حتى 300 مم/ث)، بـ19 لونًا.",
       "description_ar": "فلمنت eSUN PLA Basic هو فلمنت PLA اليومي من سلسلة Basic من eSUN: سهل الطباعة وصلب ونظيف، بألوان غنية وثابتة. تصنّفه eSUN للطباعة عالية السرعة حتى 300 مم/ث، فيناسب الطابعات السريعة مثل بامبو لاب A1 وA1 mini وP2S وSnapmaker U1، وتقول eSUN إن فلمنتاتها تعمل مع جميع طابعات بامبو لاب. الإعدادات الرسمية: حرارة الفوهة 210-230 درجة، والسرير 45-60 درجة، ومروحة التبريد 100%. خيار جيد للمجسمات والديكور والهدايا والنماذج الأولية والمشاريع المدرسية. أما القطع التي تتعرض للحرارة أو الصدمات فاختر eSUN PETG-Basic. جففه على 50 درجة لمدة 8-12 ساعة إذا امتص الرطوبة، واحفظ البكرات المفتوحة مغلقة مع مادة مجففة، خاصة في المدن الرطبة مثل جدة والدمام والخبر.",
       "specs_ar": [
         [
@@ -8034,7 +8037,7 @@
         ],
         [
           "الألوان",
-          "أسود، أزرق مائي، أخضر فاتح، أحمر RGB، باربي وردي، بني، أبيض، رمادي، ذهبي، أزرق، أزرق داكن، أخضر، أصفر، برتقالي، وردي، بنفسجي — اختر واحدًا"
+          "أسود، أزرق مائي، أخضر فاتح، أحمر RGB، باربي وردي، بني، أبيض، رمادي، ذهبي، أزرق، أزرق داكن، أخضر، أصفر، برتقالي، وردي، بنفسجي ، أحمر ناري، أبيض عظمي، أخضر هولي — اختر واحدًا"
         ]
       ],
       "variants": [
@@ -8149,6 +8152,27 @@
           "price": 65,
           "swatch": "#7c5cbf",
           "image": "/3d/assets/images/products/esun-pla-basic-purple.webp"
+        },
+        {
+          "label": "Fire Engine Red",
+          "label_ar": "أحمر ناري",
+          "price": 65,
+          "swatch": "#c1272d",
+          "image": "/3d/assets/images/products/esun-pla-basic-fire-engine-red.webp"
+        },
+        {
+          "label": "Bone White",
+          "label_ar": "أبيض عظمي",
+          "price": 65,
+          "swatch": "#e8dfc8",
+          "image": "/3d/assets/images/products/esun-pla-basic-bone-white.webp"
+        },
+        {
+          "label": "Holly Green",
+          "label_ar": "أخضر هولي",
+          "price": 65,
+          "swatch": "#1f5d3a",
+          "image": "/3d/assets/images/products/esun-pla-basic-holly-green.webp"
         }
       ],
       "features": [
@@ -8156,7 +8180,7 @@
         "Rated by eSUN for high-speed printing up to 300 mm/s",
         "Works with Bambu Lab printers: eSUN publishes Bambu Lab default settings",
         "Stiff and strong for its price: 64 MPa tensile and 107 MPa flexural strength (XY) in eSUN's data",
-        "16 colours, from basics to Barbie Pink, RGB Red and Gold",
+        "19 colours, from basics to Barbie Pink, RGB Red, Fire Engine Red and Holly Green",
         "60 SAR per 1 kg at Black Arrow 3D, about 0.06 SAR per gram"
       ],
       "features_ar": [
@@ -8164,7 +8188,7 @@
         "مصنّف من eSUN للطباعة عالية السرعة حتى 300 مم/ث",
         "يعمل مع طابعات بامبو لاب: تنشر eSUN إعدادات بامبو لاب الافتراضية",
         "صلب وقوي بالنسبة لسعره: مقاومة شد 64 ميجاباسكال ومقاومة انحناء 107 ميجاباسكال (XY) حسب بيانات eSUN",
-        "16 لونًا، من الأساسية إلى الوردي باربي والأحمر RGB والذهبي",
+        "19 لونًا، من الأساسية إلى الوردي باربي والأحمر RGB وأحمر ناري وأخضر هولي",
         "60 ريالًا للكيلو في Black Arrow 3D، أي حوالي 0.06 ريال للجرام"
       ],
       "faq": [
@@ -10009,6 +10033,386 @@
           "PLA"
         ]
       ]
+    },
+    {
+      "id": "esun-asa-plus-filament",
+      "name": "eSUN ASA+ Filament 1.75 mm (1 kg)",
+      "brand": "eSUN",
+      "category": "Filament",
+      "boughtTogether": [
+        "esun-abs-plus-filament",
+        "esun-pla-basic-filament"
+      ],
+      "price": 109,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": true,
+      "newArrival": true,
+      "images": [
+        "/3d/assets/images/products/esun-asa-plus-grey.webp",
+        "/3d/assets/images/products/esun-asa-plus-warm-white.webp",
+        "/3d/assets/images/products/esun-asa-plus-black.webp",
+        "/3d/assets/images/products/esun-asa-plus-red.webp",
+        "/3d/assets/images/products/esun-asa-plus-blue.webp"
+      ],
+      "shortDesc": "eSUN ASA+ Filament, 1.75 mm, 1 kg spool: UV- and weather-resistant, tough and rigid for outdoor and automotive parts, in 5 colours.",
+      "description": "eSUN ASA+ is eSUN's upgraded ASA (Acrylonitrile Styrene Acrylate): similar toughness and rigidity to ABS, but far more resistant to UV light, heat and harsh outdoor weather, so colours stay stable in direct Gulf sunlight instead of yellowing and turning brittle. It suits outdoor signage, car parts, garden fittings, enclosures and anything else that lives outside or near heat. Print it on an enclosed printer: ASA shrinks more than PLA, and an enclosure keeps parts from warping or cracking. Typical settings: nozzle 220-240°C, heated bed 90-110°C, little to no part cooling (0% fan recommended). Dry before use if the spool has picked up moisture, and keep opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.",
+      "specs": [
+        [
+          "Material",
+          "ASA+ (eSUN)"
+        ],
+        [
+          "Filament Diameter",
+          "1.75 mm"
+        ],
+        [
+          "Weight",
+          "1 kg"
+        ],
+        [
+          "Nozzle Temperature",
+          "220-240°C"
+        ],
+        [
+          "Bed Temperature",
+          "90-110°C (heated bed, enclosure recommended)"
+        ],
+        [
+          "Part Cooling Fan",
+          "0%"
+        ],
+        [
+          "Drying",
+          "Dry if it has absorbed moisture; store sealed with desiccant"
+        ],
+        [
+          "Key Property",
+          "UV and weather resistant - more resistant to outdoor ageing than ABS"
+        ],
+        [
+          "Colours",
+          "Grey, Warm White, Black, Red, Blue - pick one"
+        ]
+      ],
+      "name_ar": "فيلامنت eSUN ASA+ بقطر 1.75 مم (1 كغ)",
+      "shortDesc_ar": "فلمنت eSUN ASA+ بقطر 1.75 مم، بكرة 1 كجم: مقاوم للأشعة فوق البنفسجية والعوامل الجوية، صلب ومتين للقطع الخارجية وقطع السيارات، بـ5 ألوان.",
+      "description_ar": "فلمنت eSUN ASA+ هو نسخة eSUN المطوّرة من مادة ASA: صلابة ومتانة مشابهة لمادة ABS، لكنه أكثر مقاومة بكثير للأشعة فوق البنفسجية والحرارة وقسوة الطقس الخارجي، فلا يصفرّ أو يصبح هشًا تحت شمس الخليج المباشرة. يناسب اللافتات الخارجية وقطع السيارات وتركيبات الحدائق والصناديق وأي قطعة تبقى بالخارج أو قرب الحرارة. اطبعه على طابعة بغرفة مغلقة: مادة ASA تتقلص أكثر من PLA، والغرفة المغلقة تمنع التقوّس أو التشقق. الإعدادات المعتادة: حرارة الفوهة 220-240 درجة، سرير ساخن 90-110 درجة، وتبريد ضعيف جدًا أو معدوم (0% موصى به). جفف الفلمنت إذا امتص رطوبة، واحفظ البكرات المفتوحة مغلقة مع مادة مجففة، خاصة في المدن الرطبة مثل جدة والدمام والخبر.",
+      "specs_ar": [
+        [
+          "الخامة",
+          "ASA+ (eSUN)"
+        ],
+        [
+          "قطر الفلمنت",
+          "1.75 مم"
+        ],
+        [
+          "الوزن",
+          "1 كجم"
+        ],
+        [
+          "درجة حرارة الفوهة",
+          "220-240 درجة"
+        ],
+        [
+          "درجة حرارة السرير",
+          "90-110 درجة (سرير ساخن، يُفضّل غرفة مغلقة)"
+        ],
+        [
+          "مروحة التبريد",
+          "0%"
+        ],
+        [
+          "التجفيف",
+          "جفف الفلمنت إذا امتص رطوبة؛ احفظه مغلقًا مع مادة مجففة"
+        ],
+        [
+          "الميزة الأساسية",
+          "مقاوم للأشعة فوق البنفسجية والعوامل الجوية - أكثر مقاومة للتقادم الخارجي من ABS"
+        ],
+        [
+          "الألوان",
+          "رمادي، أبيض دافئ، أسود، أحمر، أزرق — اختر واحدًا"
+        ]
+      ],
+      "variants": [
+        {
+          "label": "Grey",
+          "label_ar": "رمادي",
+          "price": 109,
+          "swatch": "#8a9196",
+          "image": "/3d/assets/images/products/esun-asa-plus-grey.webp"
+        },
+        {
+          "label": "Warm White",
+          "label_ar": "أبيض دافئ",
+          "price": 109,
+          "swatch": "#f1ece1",
+          "image": "/3d/assets/images/products/esun-asa-plus-warm-white.webp"
+        },
+        {
+          "label": "Black",
+          "label_ar": "أسود",
+          "price": 109,
+          "swatch": "#1a1a1a",
+          "image": "/3d/assets/images/products/esun-asa-plus-black.webp"
+        },
+        {
+          "label": "Red",
+          "label_ar": "أحمر",
+          "price": 109,
+          "swatch": "#d4332c",
+          "image": "/3d/assets/images/products/esun-asa-plus-red.webp"
+        },
+        {
+          "label": "Blue",
+          "label_ar": "أزرق",
+          "price": 109,
+          "swatch": "#1f5fa8",
+          "image": "/3d/assets/images/products/esun-asa-plus-blue.webp"
+        }
+      ],
+      "features": [
+        "eSUN's upgraded ASA: UV- and weather-resistant, stays stable in direct sunlight instead of yellowing or going brittle",
+        "Tough and rigid, similar strength profile to ABS, suited to outdoor and automotive parts",
+        "5 colours: Grey, Warm White, Black, Red, Blue",
+        "Best printed in an enclosure - ASA shrinks more than PLA",
+        "109 SAR per 1 kg at Black Arrow 3D"
+      ],
+      "features_ar": [
+        "نسخة eSUN المطوّرة من ASA: مقاوم للأشعة فوق البنفسجية والعوامل الجوية، يبقى ثابتًا تحت الشمس المباشرة دون اصفرار أو هشاشة",
+        "صلب ومتين بقوة مشابهة لمادة ABS، يناسب القطع الخارجية وقطع السيارات",
+        "5 ألوان: رمادي، أبيض دافئ، أسود، أحمر، أزرق",
+        "يُفضّل طباعته داخل غرفة مغلقة - مادة ASA تتقلص أكثر من PLA",
+        "109 ريالًا للكيلو في Black Arrow 3D"
+      ],
+      "faq": [
+        [
+          "What temperature should I print eSUN ASA+ at?",
+          "A nozzle temperature of 220-240°C, a heated bed at 90-110°C, and little to no part cooling fan (0% recommended)."
+        ],
+        [
+          "Do I need an enclosure?",
+          "Yes, strongly recommended. ASA shrinks more than PLA and is prone to warping or cracking without one."
+        ],
+        [
+          "ASA+ or ABS+?",
+          "Choose ASA+ for anything that will sit outdoors or in direct sunlight - it resists UV and weathering far better. Choose ABS+ for indoor parts where ASA's extra UV resistance isn't needed."
+        ],
+        [
+          "Do I need to dry it?",
+          "Only if it has absorbed moisture. Store opened spools sealed with desiccant."
+        ]
+      ],
+      "faq_ar": [
+        [
+          "ما درجة الحرارة المناسبة لطباعة eSUN ASA+؟",
+          "حرارة فوهة 220-240 درجة، وسرير ساخن 90-110 درجة، وتبريد ضعيف جدًا أو معدوم (0% موصى به)."
+        ],
+        [
+          "هل أحتاج إلى غرفة مغلقة؟",
+          "نعم، يُنصح بشدة. مادة ASA تتقلص أكثر من PLA وعرضة للتقوّس أو التشقق بدون غرفة مغلقة."
+        ],
+        [
+          "ASA+ أم ABS+؟",
+          "اختر ASA+ لأي قطعة ستكون بالخارج أو تحت الشمس المباشرة لأنه أكثر مقاومة للأشعة فوق البنفسجية والعوامل الجوية. واختر ABS+ للقطع الداخلية التي لا تحتاج هذه المقاومة الإضافية."
+        ],
+        [
+          "هل أحتاج إلى تجفيفه؟",
+          "فقط إذا امتص رطوبة. احفظ البكرات المفتوحة مغلقة مع مادة مجففة."
+        ]
+      ],
+      "seoTitle": "eSUN ASA+ 1kg Filament Price in Saudi Arabia",
+      "seoDescription": "eSUN ASA+ 1.75 mm, 1 kg: 109 SAR incl. VAT, 5 colours. UV- and weather-resistant for outdoor parts. Nozzle 220-240°C, bed 90-110°C. Fast delivery across Saudi Arabia.",
+      "seoTitle_ar": "فلمنت eSUN ASA+ 1 كجم: السعر في السعودية",
+      "seoDescription_ar": "فلمنت eSUN ASA+ بقطر 1.75 مم وبكرة 1 كجم بسعر 109 ريالًا شامل الضريبة و5 ألوان. مقاوم للأشعة فوق البنفسجية والعوامل الجوية للقطع الخارجية. حرارة 220-240 درجة وسرير 90-110 درجة. توصيل للسعودية."
+    },
+    {
+      "id": "esun-abs-plus-filament",
+      "name": "eSUN ABS+ Filament 1.75 mm (1 kg)",
+      "brand": "eSUN",
+      "category": "Filament",
+      "boughtTogether": [
+        "esun-asa-plus-filament",
+        "esun-pla-basic-filament"
+      ],
+      "price": 80,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": true,
+      "newArrival": true,
+      "images": [
+        "/3d/assets/images/products/esun-abs-plus-black.webp",
+        "/3d/assets/images/products/esun-abs-plus-white.webp",
+        "/3d/assets/images/products/esun-abs-plus-grey.webp",
+        "/3d/assets/images/products/esun-abs-plus-red.webp"
+      ],
+      "shortDesc": "eSUN ABS+ Filament, 1.75 mm, 1 kg spool: tougher and lower-odour than standard ABS, for functional and mechanical parts, in 4 colours.",
+      "description": "eSUN ABS+ is an upgraded ABS: higher impact strength, lower odour while printing and less shrinkage than standard ABS, while keeping ABS's heat resistance and durability. It suits functional parts, enclosures, brackets, car interior trim and anything that needs to handle knocks or mild heat better than PLA. Print it on an enclosed printer: like all ABS-family filaments it shrinks on cooling, and an enclosure keeps parts from warping or cracking, especially on larger prints. Typical settings: nozzle 220-260°C, heated bed around 90-100°C, little to no part cooling. Dry before use if the spool has picked up moisture, and keep opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.",
+      "specs": [
+        [
+          "Material",
+          "ABS+ (eSUN)"
+        ],
+        [
+          "Filament Diameter",
+          "1.75 mm"
+        ],
+        [
+          "Weight",
+          "1 kg"
+        ],
+        [
+          "Nozzle Temperature",
+          "220-260°C"
+        ],
+        [
+          "Bed Temperature",
+          "90-100°C (heated bed, enclosure recommended)"
+        ],
+        [
+          "Part Cooling Fan",
+          "0-20%"
+        ],
+        [
+          "Drying",
+          "Dry if it has absorbed moisture; store sealed with desiccant"
+        ],
+        [
+          "Key Property",
+          "Higher impact strength and lower odour than standard ABS"
+        ],
+        [
+          "Colours",
+          "Black, White, Grey, Red - pick one"
+        ]
+      ],
+      "name_ar": "فيلامنت eSUN ABS+ بقطر 1.75 مم (1 كغ)",
+      "shortDesc_ar": "فلمنت eSUN ABS+ بقطر 1.75 مم، بكرة 1 كجم: أقوى وأقل رائحة من مادة ABS العادية، للقطع الوظيفية والميكانيكية، بـ4 ألوان.",
+      "description_ar": "فلمنت eSUN ABS+ هو نسخة مطوّرة من مادة ABS: مقاومة صدمات أعلى، ورائحة أقل أثناء الطباعة، وتقلص أقل من مادة ABS العادية، مع الحفاظ على مقاومة الحرارة والمتانة المعروفة عن ABS. يناسب القطع الوظيفية والصناديق والحوامل وتجهيزات السيارات الداخلية وأي قطعة تحتاج تحمل الصدمات أو الحرارة الخفيفة أكثر من PLA. اطبعه على طابعة بغرفة مغلقة: مثل جميع فلمنتات عائلة ABS فإنه يتقلص عند التبريد، والغرفة المغلقة تمنع التقوّس أو التشقق خاصة في القطع الكبيرة. الإعدادات المعتادة: حرارة الفوهة 220-260 درجة، سرير ساخن حوالي 90-100 درجة، وتبريد ضعيف جدًا أو معدوم. جفف الفلمنت إذا امتص رطوبة، واحفظ البكرات المفتوحة مغلقة مع مادة مجففة، خاصة في المدن الرطبة مثل جدة والدمام والخبر.",
+      "specs_ar": [
+        [
+          "الخامة",
+          "ABS+ (eSUN)"
+        ],
+        [
+          "قطر الفلمنت",
+          "1.75 مم"
+        ],
+        [
+          "الوزن",
+          "1 كجم"
+        ],
+        [
+          "درجة حرارة الفوهة",
+          "220-260 درجة"
+        ],
+        [
+          "درجة حرارة السرير",
+          "90-100 درجة (سرير ساخن، يُفضّل غرفة مغلقة)"
+        ],
+        [
+          "مروحة التبريد",
+          "0-20%"
+        ],
+        [
+          "التجفيف",
+          "جفف الفلمنت إذا امتص رطوبة؛ احفظه مغلقًا مع مادة مجففة"
+        ],
+        [
+          "الميزة الأساسية",
+          "مقاومة صدمات أعلى ورائحة أقل من مادة ABS العادية"
+        ],
+        [
+          "الألوان",
+          "أسود، أبيض، رمادي، أحمر — اختر واحدًا"
+        ]
+      ],
+      "variants": [
+        {
+          "label": "Black",
+          "label_ar": "أسود",
+          "price": 80,
+          "swatch": "#1a1a1a",
+          "image": "/3d/assets/images/products/esun-abs-plus-black.webp"
+        },
+        {
+          "label": "White",
+          "label_ar": "أبيض",
+          "price": 80,
+          "swatch": "#f4f3ef",
+          "image": "/3d/assets/images/products/esun-abs-plus-white.webp"
+        },
+        {
+          "label": "Grey",
+          "label_ar": "رمادي",
+          "price": 80,
+          "swatch": "#8a8f91",
+          "image": "/3d/assets/images/products/esun-abs-plus-grey.webp"
+        },
+        {
+          "label": "Red",
+          "label_ar": "أحمر",
+          "price": 80,
+          "swatch": "#d8282c",
+          "image": "/3d/assets/images/products/esun-abs-plus-red.webp"
+        }
+      ],
+      "features": [
+        "Upgraded ABS: higher impact strength and lower odour while printing than standard ABS",
+        "Less shrinkage than standard ABS, while keeping ABS's heat resistance and durability",
+        "4 colours: Black, White, Grey, Red",
+        "Best printed in an enclosure, especially for larger parts",
+        "80 SAR per 1 kg at Black Arrow 3D"
+      ],
+      "features_ar": [
+        "نسخة مطوّرة من ABS: مقاومة صدمات أعلى ورائحة أقل أثناء الطباعة مقارنة بـABS العادي",
+        "تقلص أقل من ABS العادي، مع الحفاظ على مقاومة الحرارة والمتانة",
+        "4 ألوان: أسود، أبيض، رمادي، أحمر",
+        "يُفضّل طباعته داخل غرفة مغلقة، خاصة للقطع الكبيرة",
+        "80 ريالًا للكيلو في Black Arrow 3D"
+      ],
+      "faq": [
+        [
+          "What temperature should I print eSUN ABS+ at?",
+          "A nozzle temperature of 220-260°C, a heated bed around 90-100°C, and little to no part cooling fan."
+        ],
+        [
+          "Do I need an enclosure?",
+          "Recommended, especially for larger parts - like all ABS-family filaments it shrinks on cooling and can warp or crack without one."
+        ],
+        [
+          "ABS+ or ASA+?",
+          "Choose ABS+ for indoor functional parts. Choose ASA+ instead if the part will sit outdoors or in direct sunlight - it resists UV and weathering far better."
+        ],
+        [
+          "Do I need to dry it?",
+          "Only if it has absorbed moisture. Store opened spools sealed with desiccant."
+        ]
+      ],
+      "faq_ar": [
+        [
+          "ما درجة الحرارة المناسبة لطباعة eSUN ABS+؟",
+          "حرارة فوهة 220-260 درجة، وسرير ساخن حوالي 90-100 درجة، وتبريد ضعيف جدًا أو معدوم."
+        ],
+        [
+          "هل أحتاج إلى غرفة مغلقة؟",
+          "يُنصح بها، خاصة للقطع الكبيرة - مثل جميع فلمنتات عائلة ABS فإنه يتقلص عند التبريد وقد يتقوّس أو يتشقق بدونها."
+        ],
+        [
+          "ABS+ أم ASA+؟",
+          "اختر ABS+ للقطع الوظيفية الداخلية. واختر ASA+ إذا كانت القطعة ستكون بالخارج أو تحت الشمس المباشرة لأنه أكثر مقاومة للأشعة فوق البنفسجية والعوامل الجوية."
+        ],
+        [
+          "هل أحتاج إلى تجفيفه؟",
+          "فقط إذا امتص رطوبة. احفظ البكرات المفتوحة مغلقة مع مادة مجففة."
+        ]
+      ],
+      "seoTitle": "eSUN ABS+ 1kg Filament Price in Saudi Arabia",
+      "seoDescription": "eSUN ABS+ 1.75 mm, 1 kg: 80 SAR incl. VAT, 4 colours. Higher impact strength and lower odour than standard ABS. Nozzle 220-260°C, bed 90-100°C. Fast delivery across Saudi Arabia.",
+      "seoTitle_ar": "فلمنت eSUN ABS+ 1 كجم: السعر في السعودية",
+      "seoDescription_ar": "فلمنت eSUN ABS+ بقطر 1.75 مم وبكرة 1 كجم بسعر 80 ريالًا شامل الضريبة و4 ألوان. مقاومة صدمات أعلى ورائحة أقل من ABS العادي. حرارة 220-260 درجة وسرير 90-100 درجة. توصيل للسعودية."
     }
   ]
 }
