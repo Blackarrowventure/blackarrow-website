@@ -724,6 +724,10 @@
       slide_cta_details: 'See the details',
       slide_tag_now: 'Now available',
       slide_tag_new: 'Just arrived',
+      slide_tag_u1offer: '3 days only · ends Sunday 20 December',
+      slide_u1offer_title: 'Snapmaker U1 + free filament',
+      slide_u1offer_text: '5,099 SAR instead of 5,499, with a free 1 kg eSUN spool in the colour you choose. While stock lasts.',
+      slide_u1offer_cta: 'Get the offer',
       slide_u1_title: 'Snapmaker U1',
       slide_u1_text: '4-toolhead multi-colour 3D printer, up to 500 mm/s. In stock now.',
       slide_bambu_title: 'Bambu Lab PLA Basic & Matte',
@@ -731,7 +735,7 @@
       slide_kr_title: 'New KINGROON filament',
       slide_kr_text: 'New PLA and PETG colours, plus PETG HS high-speed filament.',
       slide_cta: 'Shop now',
-      announce_1: 'New: Black Arrow 3D welcomes YARN, Saudi-made PLA in 20 colours, launch offer 79 SAR instead of 84 for a limited time => /3d/product/yarn-pla-filament/ · New, pre-order now: Flashforge AD5X 4-colour 3D printer, 1,999 SAR instead of 2,399, delivery in about 2 weeks => /3d/product/flashforge-ad5x/ · New offer: buy the Bambu Lab A1 Combo and get a 1 kg eSUN filament spool free, in the colour you choose => /3d/product/bambu-lab-a1/ · New, pre-order now: Bambu Lab P3C Combo, the H3C tool changer at half the price, 7,949 SAR, delivery first week of February => /3d/product/bambu-lab-p3c/ · Pre-order now: Bambu Lab H3C, the 9-tool tool changer, delivery mid-February => /3d/product/bambu-lab-h3c/ · Now available: Bambu Lab PLA Basic & PLA Matte filament, limited stock => /3d/shop/filament/ · New KINGROON colours and PETG HS high-speed filament just arrived => /3d/product/kingroon-petg-hs-filament/ · Your favorite 3D items, your way: buy now and pay in instalments with Tabby or Tamara · Nationwide Saudi delivery · Free same-day delivery in Khobar, Dammam & Dhahran · Free standard delivery on every 3D printer and on orders of 500 SAR or more · Send your custom design or a MakerWorld design to get it printed'
+      announce_1: '[until=2026-12-21T00:00:00+03:00] 3 days only: Snapmaker U1 for 5,099 SAR instead of 5,499 + free 1 kg eSUN spool => /3d/product/snapmaker-u1/ · New: Black Arrow 3D welcomes YARN, Saudi-made PLA in 20 colours, launch offer 79 SAR instead of 84 for a limited time => /3d/product/yarn-pla-filament/ · New, pre-order now: Flashforge AD5X 4-colour 3D printer, 1,999 SAR instead of 2,399, delivery in about 2 weeks => /3d/product/flashforge-ad5x/ · New offer: buy the Bambu Lab A1 Combo and get a 1 kg eSUN filament spool free, in the colour you choose => /3d/product/bambu-lab-a1/ · New, pre-order now: Bambu Lab P3C Combo, the H3C tool changer at half the price, 7,949 SAR, delivery first week of February => /3d/product/bambu-lab-p3c/ · Pre-order now: Bambu Lab H3C, the 9-tool tool changer, delivery mid-February => /3d/product/bambu-lab-h3c/ · Now available: Bambu Lab PLA Basic & PLA Matte filament, limited stock => /3d/shop/filament/ · New KINGROON colours and PETG HS high-speed filament just arrived => /3d/product/kingroon-petg-hs-filament/ · Your favorite 3D items, your way: buy now and pay in instalments with Tabby or Tamara · Nationwide Saudi delivery · Free same-day delivery in Khobar, Dammam & Dhahran · Free standard delivery on every 3D printer and on orders of 500 SAR or more · Send your custom design or a MakerWorld design to get it printed'
     },
     ar: {
       nav_home: 'الرئيسية',
@@ -1446,6 +1450,10 @@
       slide_cta_details: 'شاهد التفاصيل',
       slide_tag_now: 'متوفر الآن',
       slide_tag_new: 'وصل حديثًا',
+      slide_tag_u1offer: '3 أيام فقط · ينتهي الأحد 20 ديسمبر',
+      slide_u1offer_title: 'سنابميكر U1 + فلمنت مجانًا',
+      slide_u1offer_text: '5,099 ريال بدلًا من 5,499، مع بكرة eSUN وزن 1 كجم مجانًا باللون الذي تختاره. حتى نفاد الكمية.',
+      slide_u1offer_cta: 'احصل على العرض',
       slide_u1_title: 'Snapmaker U1',
       slide_u1_text: 'طابعة ثلاثية الأبعاد متعددة الألوان بأربعة رؤوس طباعة، بسرعة تصل إلى 500 مم/ث. متوفرة الآن.',
       slide_bambu_title: 'Bambu Lab PLA Basic و Matte',
@@ -1453,7 +1461,7 @@
       slide_kr_title: 'فيلامنت KINGROON جديد',
       slide_kr_text: 'ألوان PLA و PETG جديدة، وفيلامنت PETG HS عالي السرعة.',
       slide_cta: 'تسوق الآن',
-      announce_1: 'جديد: Black Arrow 3D ترحّب بـYARN، فيلامنت PLA بصناعة سعودية بـ20 لونًا، عرض الإطلاق 79 ريالًا بدلًا من 84 لفترة محدودة => /3d/ar/product/yarn-pla-filament/ · جديد، اطلبها الآن مسبقًا: طابعة فلاش فورج AD5X بأربعة ألوان، 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا => /3d/ar/product/flashforge-ad5x/ · عرض جديد: اشترِ بامبو لاب A1 كومبو واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا باللون الذي تختاره => /3d/ar/product/bambu-lab-a1/ · جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 7,949 ريال، والتسليم في الأسبوع الأول من فبراير => /3d/ar/product/bambu-lab-p3c/ · اطلبها الآن مسبقًا: بامبو لاب H3C بتسع أدوات طباعة، والتسليم في منتصف فبراير => /3d/ar/product/bambu-lab-h3c/ · متوفر الآن: فيلامنت Bambu Lab PLA Basic و PLA Matte، الكمية محدودة => /3d/ar/shop/filament/ · وصلت ألوان KINGROON جديدة وفيلامنت PETG HS عالي السرعة => /3d/ar/product/kingroon-petg-hs-filament/ · منتجاتك المفضلة بالتقسيط عبر تابي أو تمارا · توصيل لجميع مناطق المملكة · توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران · توصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر · أرسل تصميمك الخاص أو تصميمًا من MakerWorld ليتم طباعته'
+      announce_1: '[until=2026-12-21T00:00:00+03:00] 3 أيام فقط: سنابميكر U1 بسعر 5,099 ريال بدلًا من 5,499 + بكرة eSUN 1 كجم مجانًا => /3d/ar/product/snapmaker-u1/ · جديد: Black Arrow 3D ترحّب بـYARN، فيلامنت PLA بصناعة سعودية بـ20 لونًا، عرض الإطلاق 79 ريالًا بدلًا من 84 لفترة محدودة => /3d/ar/product/yarn-pla-filament/ · جديد، اطلبها الآن مسبقًا: طابعة فلاش فورج AD5X بأربعة ألوان، 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا => /3d/ar/product/flashforge-ad5x/ · عرض جديد: اشترِ بامبو لاب A1 كومبو واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا باللون الذي تختاره => /3d/ar/product/bambu-lab-a1/ · جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 7,949 ريال، والتسليم في الأسبوع الأول من فبراير => /3d/ar/product/bambu-lab-p3c/ · اطلبها الآن مسبقًا: بامبو لاب H3C بتسع أدوات طباعة، والتسليم في منتصف فبراير => /3d/ar/product/bambu-lab-h3c/ · متوفر الآن: فيلامنت Bambu Lab PLA Basic و PLA Matte، الكمية محدودة => /3d/ar/shop/filament/ · وصلت ألوان KINGROON جديدة وفيلامنت PETG HS عالي السرعة => /3d/ar/product/kingroon-petg-hs-filament/ · منتجاتك المفضلة بالتقسيط عبر تابي أو تمارا · توصيل لجميع مناطق المملكة · توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران · توصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر · أرسل تصميمك الخاص أو تصميمًا من MakerWorld ليتم طباعته'
     }
   };
 

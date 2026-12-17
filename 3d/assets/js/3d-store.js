@@ -936,7 +936,7 @@
     if (p.bestSeller) out += '<span class="b3d-corner-badge b3d-corner-badge--bestseller">' + bestSellerLabel(p.bestSeller) + '</span>';
     if (p.featured) out += '<span class="b3d-corner-badge b3d-corner-badge--featured">' + T('shop_featured') + '</span>';
     if (p.onSale) out += '<span class="b3d-corner-badge b3d-corner-badge--sale">' + T('js_sale_badge') + '</span>';
-    if (p.id === 'bambu-lab-a1') out += '<span class="b3d-corner-badge b3d-corner-badge--gift">' + (isAr() ? 'هدية: 1 كجم eSUN مجانًا' : 'Gift: 1 kg eSUN free') + '</span>';
+    if (giftOf(p)) out += '<span class="b3d-corner-badge b3d-corner-badge--gift">' + (isAr() ? 'هدية: 1 كجم eSUN مجانًا' : 'Gift: 1 kg eSUN free') + '</span>';
     return out;
   }
 
@@ -2336,15 +2336,25 @@
   // A1 Combo gift (2 Dec 2026, Afzal). Same rule as api/_lib/pricing.js (GIFT, applyGift): every Bambu Lab A1
   // Combo makes one 1 kg eSUN spool free (PLA or PETG, any colour). The first eSUN spools in the cart, up to one
   // per Combo, cost 0; they take no other offer and do not count towards packs or the Printer Starter Deal.
-  var GIFT = { printerId: 'bambu-lab-a1', variant: /^combo/i, brand: 'eSUN', value: 60 };
-  function isGiftPrinterLine(p, v) { return !!p && p.id === GIFT.printerId && !!v && GIFT.variant.test(v.label || ''); }
-  function isGiftSpool(p) { return !!p && p.category === 'Filament' && p.brand === GIFT.brand; }
+  // 17 Dec 2026: the Snapmaker U1 carries the same gift until its 5,099 SAR offer ends (same end time as
+  // api/_lib/promos.js). Only PLA and PETG spools are gifts, not ASA+ / ABS+.
+  var GIFTS = [
+    { printerId: 'bambu-lab-a1', variant: /^combo/i, label: 'Bambu Lab A1 Combo', short: 'A1 Combo', shortAr: 'A1 كومبو' },
+    { printerId: 'snapmaker-u1', label: 'Snapmaker U1', short: 'Snapmaker U1', shortAr: 'سنابميكر U1', until: '2026-12-21T00:00:00+03:00' }
+  ];
+  function giftOf(p) {
+    return (p && GIFTS.filter(function (g) { return g.printerId === p.id && (!g.until || Date.now() < Date.parse(g.until)); })[0]) || null;
+  }
+  function isGiftPrinterLine(p, v) { var g = giftOf(p); return !!g && (!g.variant || (!!v && g.variant.test(v.label || ''))); }
+  function isGiftSpool(p) { return !!p && p.category === 'Filament' && /^esun-(pla|petg)-/.test(p.id || ''); }
+  // "A1 Combo", "Snapmaker U1", or both, for the printers in this cart that bring a gift.
+  function giftNames(gift, key) { return (gift.from || []).map(function (g) { return g[key]; }).join(' / '); }
   function giftPlan(cart, byId) {
-    var ids = Object.keys(cart), combos = 0, used = {}, total = 0, saved = 0;
+    var ids = Object.keys(cart), combos = 0, used = {}, total = 0, saved = 0, from = [];
     ids.forEach(function (id) {
       var pr = parseLineId(id), p = byId[pr.productId];
       var v = p && pr.variantIndex != null && p.variants ? p.variants[pr.variantIndex] : null;
-      if (isGiftPrinterLine(p, v)) combos += cart[id];
+      if (isGiftPrinterLine(p, v)) { combos += cart[id]; if (from.indexOf(giftOf(p)) < 0) from.push(giftOf(p)); }
     });
     var left = combos;
     ids.forEach(function (id) {
@@ -2356,7 +2366,7 @@
       used[id] = free; total += free; left -= free;
       saved += (v ? v.price : currentPrice(p)) * free;
     });
-    return { combos: combos, used: used, total: total, saved: saved };
+    return { combos: combos, used: used, total: total, saved: saved, from: from };
   }
   function cartOffer(cart, byId) {
     var hasPrinter = false, spools = 0, packSpools = 0;
@@ -2465,8 +2475,8 @@
     var ar = isAr();
     box.hidden = false;
     box.innerHTML = '<p class="b3d-gift-pick__title">' + GIFT_ICON + (ar
-        ? 'طابعة A1 كومبو تأتي معها <strong>بكرة eSUN 1 كجم مجانًا</strong>. اختر لونك:'
-        : 'Your A1 Combo comes with a <strong>free 1 kg eSUN spool</strong>. Pick your colour:') + '</p>'
+        ? 'طابعة ' + giftNames(gift, 'shortAr') + ' تأتي معها <strong>بكرة eSUN 1 كجم مجانًا</strong>. اختر لونك:'
+        : 'Your ' + giftNames(gift, 'short') + ' comes with a <strong>free 1 kg eSUN spool</strong>. Pick your colour:') + '</p>'
       + '<div class="b3d-gift-pick__row"><label class="sr-only" for="b3d-gift-select">' + (ar ? 'لون الهدية' : 'Gift colour') + '</label>'
       + '<select id="b3d-gift-select" data-b3d-gift-select>' + choices.map(function (c) { return '<option value="' + c.id + '">' + c.label + '</option>'; }).join('') + '</select>'
       + '<button type="button" class="btn btn-primary" data-b3d-gift-add>' + (ar ? 'أضف الهدية المجانية' : 'Add my free spool') + '</button></div>';
@@ -2477,16 +2487,22 @@
   }
   // A1 product page: the gift, under the price.
   function giftBoxHtml(p) {
-    if (!p || p.id !== GIFT.printerId) return '';
+    if (!giftOf(p)) return '';
     var ar = isAr();
+    if (p.id === 'snapmaker-u1') {
+      return '<div class="b3d-pd-offer b3d-pd-gift"><p class="b3d-pd-offer__title">' + GIFT_ICON + ' ' + (ar ? 'عرض 3 أيام فقط · ينتهي الأحد 20 ديسمبر' : '3 days only · ends Sunday 20 December') + '</p><p>' + (ar
+          ? 'اشترِ <strong>سنابميكر U1</strong> بسعر العرض واحصل على <strong>بكرة فلمنت eSUN 1 كجم مجانًا</strong>. أنت تختار PLA أو PETG واللون من الألوان المتوفرة، في السلة. حتى نفاد الكمية.'
+          : 'Buy the <strong>Snapmaker U1</strong> at the offer price and get a <strong>1 kg eSUN filament spool free</strong>. You choose PLA or PETG and the colour from the colours in stock, in your cart. While stock lasts.')
+        + '</p><a href="' + offersUrl() + '">' + (ar ? 'كل العروض' : 'See all offers') + ' →</a></div>';
+    }
     return '<div class="b3d-pd-offer b3d-pd-gift"><p class="b3d-pd-offer__title">' + GIFT_ICON + ' ' + (ar ? 'هدية مجانية مع الكومبو' : 'Free gift with the Combo') + '</p><p>' + (ar
-        ? 'اشترِ <strong>A1 كومبو</strong> واحصل على <strong>بكرة فلمنت eSUN 1 كجم مجانًا</strong> (قيمتها ' + GIFT.value + ' ريال). أنت تختار PLA أو PETG واللون من الألوان المتوفرة، في السلة.'
-        : 'Buy the <strong>A1 Combo</strong> and get a <strong>1 kg eSUN filament spool free</strong> (worth ' + GIFT.value + ' SAR). You choose PLA or PETG and the colour from the colours in stock, in your cart.')
+        ? 'اشترِ <strong>A1 كومبو</strong> واحصل على <strong>بكرة فلمنت eSUN 1 كجم مجانًا</strong>. أنت تختار PLA أو PETG واللون من الألوان المتوفرة، في السلة.'
+        : 'Buy the <strong>A1 Combo</strong> and get a <strong>1 kg eSUN filament spool free</strong>. You choose PLA or PETG and the colour from the colours in stock, in your cart.')
       + '</p><a href="' + offersUrl() + '">' + (ar ? 'كل العروض' : 'See all offers') + ' →</a></div>';
   }
   // Product pages, filament only: the offer prices for this spool, under the price.
   function offerBoxHtml(p, price) {
-    if (p && p.id === GIFT.printerId) return giftBoxHtml(p);
+    if (giftOf(p)) return giftBoxHtml(p);
     if (!p || p.category !== 'Filament' || p.comingSoon || !(price > 0) || isYarnProduct(p)) return '';
     var ar = isAr(), tpu = isTpuProduct(p);
     var each = function (n) { return '<strong>' + sarNum(Math.max(0, price - n)) + ' ' + (ar ? 'ريال' : 'SAR') + '</strong>'; };
@@ -4127,8 +4143,8 @@
         if (paidN) staffLines.push(Object.assign({ q: paidN, p: unit }, staffBase));
         if (freeN) staffLines.push(Object.assign({ q: freeN, p: 0, g: 1 }, staffBase));
         var giftNote = freeN ? '<div class="b3d-cart-item__gift">' + GIFT_ICON + (isAr()
-          ? (freeN === qty ? 'هدية مجانية مع A1 كومبو' : freeN + ' مجانًا كهدية مع A1 كومبو')
-          : (freeN === qty ? 'Free gift with your A1 Combo' : freeN + ' free as your A1 Combo gift')) + '</div>' : '';
+          ? (freeN === qty ? 'هدية مجانية مع ' : freeN + ' مجانًا كهدية مع ') + giftNames(offer.gift, 'shortAr')
+          : (freeN === qty ? 'Free gift with your ' : freeN + ' free with your ') + giftNames(offer.gift, 'short')) + '</div>' : '';
         return '' +
           '<div class="b3d-cart-item" data-line-id="' + id + '">' +
             '<div class="b3d-cart-item__visual">' + visual(p, variant && variant.image) + '</div>' +
@@ -4220,7 +4236,7 @@
       lastFreeShipping = hasPrinter || artworkSubtotal >= FREE_SHIP_ARTWORK_MIN || subtotal >= FREE_SHIP_PRINTER_MIN || memberFreeDelivery();
       updateFreeShippingUi(artworkSubtotal, subtotal);
       lastOrderSummaryText = groupedSummary(summaryLines, function (p) { return L(p, 'name'); })
-        + (offer.gift.total ? '\nGift: ' + offer.gift.total + ' x 1 kg eSUN filament free with the Bambu Lab A1 Combo, saved ' + sarNum(offer.gift.saved) + ' SAR, already in the prices above' : '')
+        + (offer.gift.total ? '\nGift: ' + offer.gift.total + ' x 1 kg eSUN filament free with the ' + giftNames(offer.gift, 'label') + ', saved ' + sarNum(offer.gift.saved) + ' SAR, already in the prices above' : '')
         + (offer.kind && offer.saved ? '\nOffer: ' + ({ printer: 'Printer Starter Deal', pro: 'Pro Pack', maker: 'Maker Pack', starter: 'Starter Pack' })[offer.kind] + ' (' + (offer.kind === 'printer' ? offer.spools : offer.packSpools) + ' filament spools), saved ' + sarNum(offer.saved) + ' SAR, already in the prices above' : '')
         + '\nTotal: ' + subtotal.toLocaleString('en-US') + ' SAR';
       if (summaryEl._recheckCoupon) summaryEl._recheckCoupon(); else updateOrderTotals();
@@ -5211,7 +5227,11 @@
     var msg = T('announce_1');
     if (!msg || msg === 'announce_1') return;
     var AR = document.documentElement.getAttribute('dir') === 'rtl';
-    var parts = msg.split(' · ');
+    // A message may start with [until=ISO date]: it is dropped after that moment.
+    var parts = msg.split(' · ').map(function (t) {
+      var m = /^\[until=([^\]]+)\]\s*/.exec(t);
+      return !m ? t : Date.now() < Date.parse(m[1]) ? t.slice(m[0].length) : '';
+    }).filter(Boolean);
     track.textContent = '';
     track.classList.add('b3d-announce__track--rotate');
     var items = parts.map(function (text) {
@@ -6010,11 +6030,15 @@
   document.addEventListener('DOMContentLoaded', autoInit);
 })();
 
-/* Time-limited banners: an element with data-b3d-until="ISO date" is removed after that moment. */
+/* Time-limited banners: an element with data-b3d-until="ISO date" is removed after that moment;
+   one with data-b3d-from is removed until that moment (its stand-in while an offer runs). */
 (function () {
   function start() {
     [].forEach.call(document.querySelectorAll('[data-b3d-until]'), function (el) {
       if (Date.now() >= Date.parse(el.getAttribute('data-b3d-until'))) el.remove();
+    });
+    [].forEach.call(document.querySelectorAll('[data-b3d-from]'), function (el) {
+      if (Date.now() < Date.parse(el.getAttribute('data-b3d-from'))) el.remove();
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

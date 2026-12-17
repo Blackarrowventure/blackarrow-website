@@ -206,6 +206,16 @@ def best_seller_label(rank, lang):
     return T('js_best_seller_badge_n', lang)
 
 
+# Snapmaker U1 offer (17 Dec 2026, Afzal): 5,099 SAR + a free 1 kg eSUN spool. Same end time as api/_lib/promos.js and
+# GIFTS in 3d-store.js. The price itself comes from the live feed; this only shows the badge and the offers-page card.
+U1_OFFER_UNTIL = '2026-12-21T00:00:00+03:00'
+
+
+def u1_offer_on():
+    import datetime
+    return datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(U1_OFFER_UNTIL)
+
+
 def corner_badges(p, lang):
     out = ''
     if p.get('bestSeller'):
@@ -214,7 +224,7 @@ def corner_badges(p, lang):
         out += '<span class="b3d-corner-badge b3d-corner-badge--featured">' + T('shop_featured', lang) + '</span>'
     if p.get('onSale'):
         out += '<span class="b3d-corner-badge b3d-corner-badge--sale">' + T('js_sale_badge', lang) + '</span>'
-    if p.get('id') == 'bambu-lab-a1':  # A1 Combo gift, same badge as cornerBadges() in 3d-store.js
+    if p.get('id') == 'bambu-lab-a1' or (p.get('id') == 'snapmaker-u1' and u1_offer_on()):  # printer gifts, same badge as cornerBadges() in 3d-store.js
         out += '<span class="b3d-corner-badge b3d-corner-badge--gift">' + ('هدية: 1 كجم eSUN مجانًا' if lang == 'ar' else 'Gift: 1 kg eSUN free') + '</span>'
     return out
 
@@ -1828,7 +1838,7 @@ STATIC_PAGES = {
             'custom': 'offers',
             'body': [],
             'faq': [
-                ('How does the free eSUN spool with the A1 Combo work?', 'Every Bambu Lab A1 Combo comes with one 1 kg eSUN spool free, PLA or PETG, in any colour in stock. Add the A1 Combo to your cart and pick your colour there, or add any eSUN spool and the cart makes one free for each A1 Combo. The A1 printer on its own (Standalone) does not include the gift.'),
+                ('How does the free eSUN spool with the A1 Combo work?', 'Every Bambu Lab A1 Combo comes with one 1 kg eSUN spool free, PLA or PETG, in any colour in stock. Add the A1 Combo to your cart and pick your colour there, or add any eSUN PLA or PETG spool and the cart makes one free for each A1 Combo. The A1 printer on its own (Standalone) does not include the gift.'),
                 ('Can I use two offers together?', 'No. If your order has a 3D printer, the Printer Starter Deal (5 SAR off every spool) applies. If it is filament only, the Starter, Maker or Pro Pack applies once you reach 5, 10 or 15 spools.'),
                 ('Do different brands count towards one pack?', 'Yes. Every filament spool in your cart counts, whatever the brand or colour. TPU is the only filament that does not count towards a pack.'),
                 ('Do I still get the bank transfer or cash saving?', 'Yes on Starter, Maker and Pro Packs. No on orders with a 3D printer: the Printer Starter Deal replaces it.'),
@@ -1844,7 +1854,7 @@ STATIC_PAGES = {
             'custom': 'offers',
             'body': [],
             'faq': [
-                ('كيف تعمل بكرة eSUN المجانية مع A1 كومبو؟', 'كل طابعة بامبو لاب A1 كومبو تأتي معها بكرة eSUN وزن 1 كجم مجانًا، PLA أو PETG وبأي لون متوفر. أضف A1 كومبو إلى السلة واختر اللون هناك، أو أضف أي بكرة eSUN وستجعل السلة بكرة واحدة مجانية لكل طابعة A1 كومبو. طابعة A1 وحدها (منفردة) لا تشمل الهدية.'),
+                ('كيف تعمل بكرة eSUN المجانية مع A1 كومبو؟', 'كل طابعة بامبو لاب A1 كومبو تأتي معها بكرة eSUN وزن 1 كجم مجانًا، PLA أو PETG وبأي لون متوفر. أضف A1 كومبو إلى السلة واختر اللون هناك، أو أضف أي بكرة eSUN من PLA أو PETG وستجعل السلة بكرة واحدة مجانية لكل طابعة A1 كومبو. طابعة A1 وحدها (منفردة) لا تشمل الهدية.'),
                 ('هل يمكنني استخدام عرضين معًا؟', 'لا. إذا كان طلبك يحتوي على طابعة ثلاثية الأبعاد فيُطبَّق عرض بداية الطابعة (5 ريالات على كل بكرة). وإذا كان فلمنت فقط فتُطبَّق باقة البداية أو الصانع أو المحترفين عند وصولك إلى 5 أو 10 أو 15 بكرة.'),
                 ('هل تُحسب العلامات المختلفة في باقة واحدة؟', 'نعم. كل بكرة فلمنت في سلتك تُحسب مهما كانت العلامة أو اللون. فلمنت TPU وحده لا يُحسب في الباقات.'),
                 ('هل أحصل على خصم التحويل البنكي أو الدفع النقدي؟', 'نعم مع باقات البداية والصانع والمحترفين. ولا مع الطلبات التي تحتوي على طابعة، لأن عرض بداية الطابعة يحل محله.'),
@@ -2566,8 +2576,8 @@ def offers_main_html(lang):
     # A1 Combo gift (2 Dec 2026, Afzal): 1 kg eSUN spool free with every A1 Combo (api/_lib/pricing.js GIFT).
     a1 = next((p for p in PRODUCTS if p.get('id') == 'bambu-lab-a1'), None)
     combo = next((v for v in ((a1 or {}).get('variants') or []) if str(v.get('label', '')).lower().startswith('combo')), None)
-    esun_max = max([float(v['price']) for p in PRODUCTS if p.get('category') == 'Filament' and p.get('brand') == 'eSUN' for v in (p.get('variants') or []) if v.get('available') is not False and v.get('price')] or [60.0])
-    esun_n = sum(1 for p in PRODUCTS if p.get('category') == 'Filament' and p.get('brand') == 'eSUN' for v in (p.get('variants') or []) if v.get('available') is not False)
+    esun_max = max([float(v['price']) for p in PRODUCTS if p.get('category') == 'Filament' and re.match('esun-(pla|petg)-', p['id']) for v in (p.get('variants') or []) if v.get('available') is not False and v.get('price')] or [60.0])
+    esun_n = sum(1 for p in PRODUCTS if p.get('category') == 'Filament' and re.match('esun-(pla|petg)-', p['id']) for v in (p.get('variants') or []) if v.get('available') is not False)
     gift_card = ''
     if a1 and combo:
         a1_url = ('/3d/ar' if ar else '/3d') + '/product/bambu-lab-a1/'
@@ -2577,15 +2587,35 @@ def offers_main_html(lang):
                          '<div><p class="b3d-of__label">هدية مع الطابعة</p>'
                          '<p class="b3d-of__big">بكرة مجانًا <span>eSUN 1 كجم بقيمة حتى ' + _offer_num(esun_max) + ' ريال</span></p>'
                          '<p>اشترِ <strong>بامبو لاب A1 كومبو</strong> (الطابعة مع AMS لايت) بسعر <strong>' + '{:,}'.format(int(float(combo['price']))) + ' ريال</strong> واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا. أنت تختار PLA أو PETG، واللون من ' + str(esun_n) + ' لونًا متوفرًا.</p>'
-                         '<p class="b3d-of__small">هدية واحدة لكل طابعة A1 كومبو. بعد إضافة الطابعة للسلة اختر لون الهدية، أو أضف أي بكرة eSUN وتصبح مجانية تلقائيًا. البكرات الإضافية تحصل على عرض بداية الطابعة (5 ريالات على كل بكرة).</p>'
+                         '<p class="b3d-of__small">هدية واحدة لكل طابعة A1 كومبو. بعد إضافة الطابعة للسلة اختر لون الهدية، أو أضف أي بكرة eSUN من PLA أو PETG وتصبح مجانية تلقائيًا. البكرات الإضافية تحصل على عرض بداية الطابعة (5 ريالات على كل بكرة).</p>'
                          '<a class="btn btn-primary" href="' + a1_url + '">تسوّق A1 كومبو</a></div></article>')
         else:
             gift_card = ('<article class="b3d-of__card b3d-of__gift"><img src="' + img + '" alt="Bambu Lab A1 Combo with AMS lite" width="500" height="500" loading="lazy">'
                          '<div><p class="b3d-of__label">Printer gift</p>'
                          '<p class="b3d-of__big">1 kg free <span>eSUN filament worth up to ' + _offer_num(esun_max) + ' SAR</span></p>'
                          '<p>Buy the <strong>Bambu Lab A1 Combo</strong> (printer + AMS lite) for <strong>' + '{:,}'.format(int(float(combo['price']))) + ' SAR</strong> and get a 1 kg eSUN filament spool free. You choose PLA or PETG, and the colour from ' + str(esun_n) + ' colours in stock.</p>'
-                         '<p class="b3d-of__small">One free spool with every A1 Combo. Add the printer to your cart and pick your gift colour there, or add any eSUN spool and it turns free by itself. Extra spools get the Printer Starter Deal (5 SAR off each).</p>'
+                         '<p class="b3d-of__small">One free spool with every A1 Combo. Add the printer to your cart and pick your gift colour there, or add any eSUN PLA or PETG spool and it turns free by itself. Extra spools get the Printer Starter Deal (5 SAR off each).</p>'
                          '<a class="btn btn-primary" href="' + a1_url + '">Shop the A1 Combo</a></div></article>')
+    u1 = next((p for p in PRODUCTS if p.get('id') == 'snapmaker-u1'), None)
+    u1_card = ''
+    if u1 and u1_offer_on() and u1.get('onSale') and u1.get('salePrice'):
+        now_p, was_p = '{:,}'.format(int(u1['salePrice'])), '{:,}'.format(int(u1['price']))
+        u1_url = ('/3d/ar' if ar else '/3d') + '/product/snapmaker-u1/'
+        img = '/3d/assets/images/products/snapmaker-u1-01-500w.webp'
+        if ar:
+            u1_card = ('<article class="b3d-of__card b3d-of__gift" data-b3d-until="' + U1_OFFER_UNTIL + '"><img src="' + img + '" alt="طابعة سنابميكر U1 بأربعة رؤوس طباعة" width="500" height="500" loading="lazy">'
+                       '<div><p class="b3d-of__label">3 أيام فقط · ينتهي الأحد 20 ديسمبر</p>'
+                       '<p class="b3d-of__big">' + now_p + ' ريال <span>بدلًا من ' + was_p + '</span></p>'
+                       '<p>اشترِ <strong>سنابميكر U1</strong> واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا. أنت تختار PLA أو PETG واللون من الألوان المتوفرة.</p>'
+                       '<p class="b3d-of__small">هدية واحدة لكل طابعة. أضف الطابعة للسلة واختر لون الهدية هناك. حتى نفاد الكمية.</p>'
+                       '<a class="btn btn-primary" href="' + u1_url + '">تسوّق سنابميكر U1</a></div></article>')
+        else:
+            u1_card = ('<article class="b3d-of__card b3d-of__gift" data-b3d-until="' + U1_OFFER_UNTIL + '"><img src="' + img + '" alt="Snapmaker U1 3D printer with four toolheads" width="500" height="500" loading="lazy">'
+                       '<div><p class="b3d-of__label">3 days only · ends Sunday 20 December</p>'
+                       '<p class="b3d-of__big">' + now_p + ' SAR <span>instead of ' + was_p + '</span></p>'
+                       '<p>Buy the <strong>Snapmaker U1</strong> and get a 1 kg eSUN filament spool free. You choose PLA or PETG, and the colour from the colours in stock.</p>'
+                       '<p class="b3d-of__small">One free spool with every printer. Add the printer to your cart and pick your gift colour there. While stock lasts.</p>'
+                       '<a class="btn btn-primary" href="' + u1_url + '">Shop the Snapmaker U1</a></div></article>')
     faq = STATIC_PAGES['offers'][lang]['faq']
     if ar:
         hero = ('<p class="b3d-of__eyebrow">العروض والباقات</p><h1>خزّن الفلمنت ووفّر 75 ريالًا على 15 بكرة</h1>'
@@ -2639,7 +2669,7 @@ def offers_main_html(lang):
              + '</a><span>›</span><span>' + esc(STATIC_PAGES['offers'][lang]['crumb']) + '</span></nav>')
     return ('<div class="b3d-of"><section class="b3d-of__hero"><div class="container">' + crumb + hero + '</div></section>'
             + '<div class="container b3d-of__body">'
-            + (gift_card and '<section class="b3d-of__giftwrap" aria-label="' + ('هدية مع الطابعة' if ar else 'Printer gift') + '">' + gift_card + '</section>')
+            + (gift_card and '<section class="b3d-of__giftwrap" aria-label="' + ('هدية مع الطابعة' if ar else 'Printer gift') + '">' + u1_card + gift_card + '</section>')
             + '<section class="b3d-of__cards" aria-label="' + ('العروض' if ar else 'Offers') + '">' + printer_card + packs_card + '</section>'
             + '<section>' + table_h + table + '</section>'
             + '<section>' + how + '</section>'

@@ -2,6 +2,7 @@
 // catalog so a browser can never set its own prices, shipping or discount.
 // Mirrors the cart page in 3d/assets/js/3d-store.js.
 const catalog = require('../../3d/assets/data/3d-products.json');
+const { U1_OFFER_UNTIL, active } = require('./promos');
 
 const MAX_LINES = 20;
 const MAX_QTY = 10;
@@ -20,23 +21,30 @@ const OFFERS = { printerOffCents: 500, starterMin: 5, starterOffCents: 200, make
 // one 1 kg eSUN spool (PLA or PETG, any colour in stock) free. The customer adds the spool they want; the first
 // eSUN spools in the cart, up to one per A1 Combo, go to 0 SAR as their own "free gift" line. Gift spools take no
 // other offer and do not count towards packs or the Printer Starter Deal. 3d-store.js (giftPlan) works out the same.
-const GIFT = { printerId: 'bambu-lab-a1', variant: /^combo/i, brand: 'eSUN' };
-function isGiftPrinter(l) { return l.id === GIFT.printerId && GIFT.variant.test(l.variantLabel || ''); }
-function isGiftSpool(l) { return l.category === 'Filament' && l.brand === GIFT.brand; }
+// 17 Dec 2026: the Snapmaker U1 carries the same gift until its offer ends. Only PLA and PETG spools are gifts (not ASA+ / ABS+).
+const GIFTS = [
+  { printerId: 'bambu-lab-a1', variant: /^combo/i, label: 'Bambu Lab A1 Combo' },
+  { printerId: 'snapmaker-u1', label: 'Snapmaker U1', until: U1_OFFER_UNTIL },
+];
+const GIFT_SPOOL = /^esun-(pla|petg)-/;
+function giftFor(l) { return GIFTS.find((g) => g.printerId === l.id && (!g.variant || g.variant.test(l.variantLabel || '')) && active(g)) || null; }
+function isGiftSpool(l) { return l.category === 'Filament' && GIFT_SPOOL.test(l.id || ''); }
 function applyGift(lines) {
-  let left = lines.filter(isGiftPrinter).reduce((a, l) => a + l.qty, 0);
+  const printers = lines.filter(giftFor);
+  let left = printers.reduce((a, l) => a + l.qty, 0);
   if (!left) return null;
+  const withName = Array.from(new Set(printers.map((l) => giftFor(l).label))).join(' / ');
   let spools = 0, savedCents = 0;
   for (let i = 0; i < lines.length && left > 0; i++) {
     const l = lines[i];
     if (l.gift || !isGiftSpool(l)) continue;
     const free = Math.min(left, l.qty);
-    const giftLine = Object.assign({}, l, { qty: free, unitCents: 0, gift: true, name: l.name + ' (free gift with A1 Combo)' });
+    const giftLine = Object.assign({}, l, { qty: free, unitCents: 0, gift: true, giftWith: withName, name: l.name + ' (free gift with ' + withName + ')' });
     savedCents += l.unitCents * free;
     if (free === l.qty) lines[i] = giftLine; else { l.qty -= free; lines.splice(i + 1, 0, giftLine); i++; }
     left -= free; spools += free;
   }
-  return spools ? { name: 'Bambu Lab A1 Combo gift: 1 kg eSUN filament free', spools, savedCents } : null;
+  return spools ? { name: withName + ' gift: 1 kg eSUN filament free', withName, spools, savedCents } : null;
 }
 function isTpu(product) {
   return /(^|-)tpu(-|$)/i.test(product.id || '') || /\bTPU\b/.test(product.name || '');
@@ -205,7 +213,7 @@ function groupedSummary(lines, sar) {
       return;
     }
     out.push(head);
-    for (const l of g.items) out.push('   • ' + (l.variantLabel ? l.variantLabel + ' ' : '') + '×' + l.qty + ' — ' + (l.gift ? 'FREE GIFT with A1 Combo' : sar(l.unitCents * l.qty)));
+    for (const l of g.items) out.push('   • ' + (l.variantLabel ? l.variantLabel + ' ' : '') + '×' + l.qty + ' — ' + (l.gift ? 'FREE GIFT with ' + l.giftWith : sar(l.unitCents * l.qty)));
   });
   out.push('');
   out.push(itemCountLine(lines));
@@ -257,7 +265,7 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
 
   const sar = (c) => (c / 100).toLocaleString('en-US') + ' SAR';
   const summary = groupedSummary(priced.lines, sar);
-  if (priced.gift) summary.push('Gift: ' + priced.gift.spools + ' x 1 kg eSUN filament free with the Bambu Lab A1 Combo, saved ' + sar(priced.gift.savedCents) + ', already in the prices above');
+  if (priced.gift) summary.push('Gift: ' + priced.gift.spools + ' x 1 kg eSUN filament free with the ' + priced.gift.withName + ', saved ' + sar(priced.gift.savedCents) + ', already in the prices above');
   if (priced.offer) summary.push('Offer: ' + priced.offer.name + ' (' + priced.offer.spools + ' filament spools), saved ' + sar(priced.offer.savedCents) + ', already in the prices above');
   if (discountCents) summary.push('Black Arrow Loyalty Rewards balance used: -' + sar(discountCents));
   if (feeCents) summary.push('Pay-later service fee: ' + sar(feeCents));
@@ -267,4 +275,4 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
   return Object.assign({}, priced, { shippingCents, shippingLabel, feeCents, discountCents, totalCents, summary });
 }
 
-module.exports = { GIFT, buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN, OFFERS };
+module.exports = { GIFTS, buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN, OFFERS };

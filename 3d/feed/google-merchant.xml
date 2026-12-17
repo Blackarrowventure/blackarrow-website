@@ -112,7 +112,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-mini-lifestyle.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-mini-nozzle-light.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-mini-screen.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>preorder</g:availability>
       <g:price>2670.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -504,6 +504,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/snapmaker-u1-11.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>5499.00 SAR</g:price>
+      <g:sale_price>5099.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Snapmaker</g:brand>
       <g:identifier_exists>no</g:identifier_exists>

@@ -4,9 +4,10 @@
 // The same rules run in the browser: applyCrmStock in 3d/assets/js/3d-store.js.
 const catalog = require('../../3d/assets/data/3d-products.json');
 const rewards = require('./rewards');
+const { applyPromos } = require('./promos');
 
 function mapRows(data) {
-  return (Array.isArray(data) ? data : [])
+  return applyPromos((Array.isArray(data) ? data : [])
     .filter((r) => r && r.product_slug)
     .map((r) => ({
       id: r.product_slug,
@@ -17,7 +18,7 @@ function mapRows(data) {
       preorder: r.preorder === true,
       // In hand, when the item can only be sold from stock; null = no limit (supplier / pre-order).
       maxQty: r.max_qty == null ? null : Number(r.max_qty),
-    }));
+    })));
 }
 
 // -> [{ id, variant, available, price, oldPrice, preorder, maxQty }]; [] if the CRM can't be reached.
