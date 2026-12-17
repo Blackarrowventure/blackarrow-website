@@ -206,16 +206,6 @@ def best_seller_label(rank, lang):
     return T('js_best_seller_badge_n', lang)
 
 
-# Snapmaker U1 offer (17 Dec 2026, Afzal): 5,099 SAR + a free 1 kg eSUN spool. Same end time as api/_lib/promos.js and
-# GIFTS in 3d-store.js. The price itself comes from the live feed; this only shows the badge and the offers-page card.
-U1_OFFER_UNTIL = '2026-12-21T00:00:00+03:00'
-
-
-def u1_offer_on():
-    import datetime
-    return datetime.datetime.now(datetime.timezone.utc) < datetime.datetime.fromisoformat(U1_OFFER_UNTIL)
-
-
 def corner_badges(p, lang):
     out = ''
     if p.get('bestSeller'):
@@ -224,7 +214,7 @@ def corner_badges(p, lang):
         out += '<span class="b3d-corner-badge b3d-corner-badge--featured">' + T('shop_featured', lang) + '</span>'
     if p.get('onSale'):
         out += '<span class="b3d-corner-badge b3d-corner-badge--sale">' + T('js_sale_badge', lang) + '</span>'
-    if p.get('id') == 'bambu-lab-a1' or (p.get('id') == 'snapmaker-u1' and u1_offer_on()):  # printer gifts, same badge as cornerBadges() in 3d-store.js
+    if p.get('id') == 'bambu-lab-a1':  # printer gift, same badge as cornerBadges() in 3d-store.js
         out += '<span class="b3d-corner-badge b3d-corner-badge--gift">' + ('هدية: 1 كجم eSUN مجانًا' if lang == 'ar' else 'Gift: 1 kg eSUN free') + '</span>'
     return out
 
@@ -2596,26 +2586,6 @@ def offers_main_html(lang):
                          '<p>Buy the <strong>Bambu Lab A1 Combo</strong> (printer + AMS lite) for <strong>' + '{:,}'.format(int(float(combo['price']))) + ' SAR</strong> and get a 1 kg eSUN filament spool free. You choose PLA or PETG, and the colour from ' + str(esun_n) + ' colours in stock.</p>'
                          '<p class="b3d-of__small">One free spool with every A1 Combo. Add the printer to your cart and pick your gift colour there, or add any eSUN PLA or PETG spool and it turns free by itself. Extra spools get the Printer Starter Deal (5 SAR off each).</p>'
                          '<a class="btn btn-primary" href="' + a1_url + '">Shop the A1 Combo</a></div></article>')
-    u1 = next((p for p in PRODUCTS if p.get('id') == 'snapmaker-u1'), None)
-    u1_card = ''
-    if u1 and u1_offer_on() and u1.get('onSale') and u1.get('salePrice'):
-        now_p, was_p = '{:,}'.format(int(u1['salePrice'])), '{:,}'.format(int(u1['price']))
-        u1_url = ('/3d/ar' if ar else '/3d') + '/product/snapmaker-u1/'
-        img = '/3d/assets/images/products/snapmaker-u1-01-500w.webp'
-        if ar:
-            u1_card = ('<article class="b3d-of__card b3d-of__gift" data-b3d-until="' + U1_OFFER_UNTIL + '"><img src="' + img + '" alt="طابعة سنابميكر U1 بأربعة رؤوس طباعة" width="500" height="500" loading="lazy">'
-                       '<div><p class="b3d-of__label">3 أيام فقط · ينتهي الأحد 20 ديسمبر</p>'
-                       '<p class="b3d-of__big">' + now_p + ' ريال <span>بدلًا من ' + was_p + '</span></p>'
-                       '<p>اشترِ <strong>سنابميكر U1</strong> واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا. أنت تختار PLA أو PETG واللون من الألوان المتوفرة.</p>'
-                       '<p class="b3d-of__small">هدية واحدة لكل طابعة. أضف الطابعة للسلة واختر لون الهدية هناك. حتى نفاد الكمية.</p>'
-                       '<a class="btn btn-primary" href="' + u1_url + '">تسوّق سنابميكر U1</a></div></article>')
-        else:
-            u1_card = ('<article class="b3d-of__card b3d-of__gift" data-b3d-until="' + U1_OFFER_UNTIL + '"><img src="' + img + '" alt="Snapmaker U1 3D printer with four toolheads" width="500" height="500" loading="lazy">'
-                       '<div><p class="b3d-of__label">3 days only · ends Sunday 20 December</p>'
-                       '<p class="b3d-of__big">' + now_p + ' SAR <span>instead of ' + was_p + '</span></p>'
-                       '<p>Buy the <strong>Snapmaker U1</strong> and get a 1 kg eSUN filament spool free. You choose PLA or PETG, and the colour from the colours in stock.</p>'
-                       '<p class="b3d-of__small">One free spool with every printer. Add the printer to your cart and pick your gift colour there. While stock lasts.</p>'
-                       '<a class="btn btn-primary" href="' + u1_url + '">Shop the Snapmaker U1</a></div></article>')
     faq = STATIC_PAGES['offers'][lang]['faq']
     if ar:
         hero = ('<p class="b3d-of__eyebrow">العروض والباقات</p><h1>خزّن الفلمنت ووفّر 75 ريالًا على 15 بكرة</h1>'
@@ -2669,7 +2639,7 @@ def offers_main_html(lang):
              + '</a><span>›</span><span>' + esc(STATIC_PAGES['offers'][lang]['crumb']) + '</span></nav>')
     return ('<div class="b3d-of"><section class="b3d-of__hero"><div class="container">' + crumb + hero + '</div></section>'
             + '<div class="container b3d-of__body">'
-            + (gift_card and '<section class="b3d-of__giftwrap" aria-label="' + ('هدية مع الطابعة' if ar else 'Printer gift') + '">' + u1_card + gift_card + '</section>')
+            + (gift_card and '<section class="b3d-of__giftwrap" aria-label="' + ('هدية مع الطابعة' if ar else 'Printer gift') + '">' + gift_card + '</section>')
             + '<section class="b3d-of__cards" aria-label="' + ('العروض' if ar else 'Offers') + '">' + printer_card + packs_card + '</section>'
             + '<section>' + table_h + table + '</section>'
             + '<section>' + how + '</section>'

@@ -520,7 +520,7 @@
   {
    "id": "kingroon-petg-hs-filament",
    "variant": "Sky Blue",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -574,7 +574,7 @@
   {
    "id": "kingroon-pla-basic-filament",
    "variant": "Pink",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -658,7 +658,7 @@
   {
    "id": "kingroon-pla-matte-filament",
    "variant": "Grass Green",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -676,7 +676,7 @@
   {
    "id": "kingroon-pla-matte-filament",
    "variant": "Purple",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -706,7 +706,7 @@
   {
    "id": "snapmaker-u1",
    "variant": "",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {

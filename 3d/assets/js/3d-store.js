@@ -2349,11 +2349,9 @@
   // A1 Combo gift (2 Dec 2026, Afzal). Same rule as api/_lib/pricing.js (GIFT, applyGift): every Bambu Lab A1
   // Combo makes one 1 kg eSUN spool free (PLA or PETG, any colour). The first eSUN spools in the cart, up to one
   // per Combo, cost 0; they take no other offer and do not count towards packs or the Printer Starter Deal.
-  // 17 Dec 2026: the Snapmaker U1 carries the same gift until its 5,099 SAR offer ends (same end time as
-  // api/_lib/promos.js). Only PLA and PETG spools are gifts, not ASA+ / ABS+.
+  // A gift can end by itself with until: 'ISO date'. Only PLA and PETG spools are gifts, not ASA+ / ABS+.
   var GIFTS = [
-    { printerId: 'bambu-lab-a1', variant: /^combo/i, label: 'Bambu Lab A1 Combo', short: 'A1 Combo', shortAr: 'A1 كومبو' },
-    { printerId: 'snapmaker-u1', label: 'Snapmaker U1', short: 'Snapmaker U1', shortAr: 'سنابميكر U1', until: '2026-12-21T00:00:00+03:00' }
+    { printerId: 'bambu-lab-a1', variant: /^combo/i, label: 'Bambu Lab A1 Combo', short: 'A1 Combo', shortAr: 'A1 كومبو' }
   ];
   function giftOf(p) {
     return (p && GIFTS.filter(function (g) { return g.printerId === p.id && (!g.until || Date.now() < Date.parse(g.until)); })[0]) || null;
@@ -2502,12 +2500,6 @@
   function giftBoxHtml(p) {
     if (!giftOf(p)) return '';
     var ar = isAr();
-    if (p.id === 'snapmaker-u1') {
-      return '<div class="b3d-pd-offer b3d-pd-gift"><p class="b3d-pd-offer__title">' + GIFT_ICON + ' ' + (ar ? 'عرض 3 أيام فقط · ينتهي الأحد 20 ديسمبر' : '3 days only · ends Sunday 20 December') + '</p><p>' + (ar
-          ? 'اشترِ <strong>سنابميكر U1</strong> بسعر العرض واحصل على <strong>بكرة فلمنت eSUN 1 كجم مجانًا</strong>. أنت تختار PLA أو PETG واللون من الألوان المتوفرة، في السلة. حتى نفاد الكمية.'
-          : 'Buy the <strong>Snapmaker U1</strong> at the offer price and get a <strong>1 kg eSUN filament spool free</strong>. You choose PLA or PETG and the colour from the colours in stock, in your cart. While stock lasts.')
-        + '</p><a href="' + offersUrl() + '">' + (ar ? 'كل العروض' : 'See all offers') + ' →</a></div>';
-    }
     return '<div class="b3d-pd-offer b3d-pd-gift"><p class="b3d-pd-offer__title">' + GIFT_ICON + ' ' + (ar ? 'هدية مجانية مع الكومبو' : 'Free gift with the Combo') + '</p><p>' + (ar
         ? 'اشترِ <strong>A1 كومبو</strong> واحصل على <strong>بكرة فلمنت eSUN 1 كجم مجانًا</strong>. أنت تختار PLA أو PETG واللون من الألوان المتوفرة، في السلة.'
         : 'Buy the <strong>A1 Combo</strong> and get a <strong>1 kg eSUN filament spool free</strong>. You choose PLA or PETG and the colour from the colours in stock, in your cart.')
@@ -4788,7 +4780,7 @@
         var max = maxQtyOf(hasVariants ? lineId(p.id, selectedVariant) : p.id);
         // Every unit is already in the cart: say so, or the buttons look broken.
         var full = room === 0 && max > 0;
-        qtyNote.hidden = max == null || (max > 5 && !full);
+        qtyNote.hidden = !max || (max > 5 && !full); // 0 in stock: the button already says Out of Stock
         qtyNote.textContent = max == null ? '' : T(!full ? 'js_only_n_in_stock' : max === 1 ? 'js_card_one_in_cart' : 'js_card_all_in_cart').replace(/\{n\}/g, max);
       };
       container.querySelectorAll('[data-pd-qty]').forEach(function (btn) {

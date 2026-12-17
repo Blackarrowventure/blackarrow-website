@@ -2,7 +2,7 @@
 // catalog so a browser can never set its own prices, shipping or discount.
 // Mirrors the cart page in 3d/assets/js/3d-store.js.
 const catalog = require('../../3d/assets/data/3d-products.json');
-const { U1_OFFER_UNTIL, active } = require('./promos');
+const { active } = require('./promos');
 
 const MAX_LINES = 20;
 const MAX_QTY = 10;
@@ -21,10 +21,9 @@ const OFFERS = { printerOffCents: 500, starterMin: 5, starterOffCents: 200, make
 // one 1 kg eSUN spool (PLA or PETG, any colour in stock) free. The customer adds the spool they want; the first
 // eSUN spools in the cart, up to one per A1 Combo, go to 0 SAR as their own "free gift" line. Gift spools take no
 // other offer and do not count towards packs or the Printer Starter Deal. 3d-store.js (giftPlan) works out the same.
-// 17 Dec 2026: the Snapmaker U1 carries the same gift until its offer ends. Only PLA and PETG spools are gifts (not ASA+ / ABS+).
+// Only PLA and PETG spools are gifts (not ASA+ / ABS+).
 const GIFTS = [
   { printerId: 'bambu-lab-a1', variant: /^combo/i, label: 'Bambu Lab A1 Combo' },
-  { printerId: 'snapmaker-u1', label: 'Snapmaker U1', until: U1_OFFER_UNTIL },
 ];
 const GIFT_SPOOL = /^esun-(pla|petg)-/;
 function giftFor(l) { return GIFTS.find((g) => g.printerId === l.id && (!g.variant || g.variant.test(l.variantLabel || '')) && active(g)) || null; }
