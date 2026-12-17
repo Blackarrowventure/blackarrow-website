@@ -239,6 +239,21 @@
   }
 
   // Returns how many were actually added (fewer when stock runs out).
+  /* Shows a short message on a button, then puts its own label back. The label is remembered once,
+     so quick repeated clicks can never leave the message stuck on the button. */
+  function flashLabel(btn, text, ms) {
+    if (btn.__flash) clearTimeout(btn.__flash); else btn.__label = btn.textContent;
+    btn.textContent = text;
+    btn.__flash = setTimeout(function () {
+      btn.__flash = null;
+      btn.textContent = btn.__label;
+    }, ms);
+  }
+  function setLabel(btn, text) {
+    if (btn.__flash) { clearTimeout(btn.__flash); btn.__flash = null; }
+    btn.textContent = text;
+  }
+
   function addToCart(id, qty) {
     qty = qty || 1;
     var cart = getCart();
@@ -1254,9 +1269,7 @@
     container.querySelectorAll('[data-add-id]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         addToCart(btn.getAttribute('data-add-id'), 1);
-        var original = btn.textContent;
-        btn.textContent = T('js_added');
-        setTimeout(function () { btn.textContent = original; }, 1200);
+        flashLabel(btn, T('js_added'), 1200);
       });
     });
     container.querySelectorAll('[data-wishlist-id]').forEach(function (btn) {
@@ -4750,6 +4763,7 @@
       };
       var qtyNote = document.createElement('small');
       qtyNote.className = 'b3d-qty__limit';
+      qtyNote.setAttribute('role', 'status');
       qtyNote.hidden = true;
       if (qtyInput && qtyInput.parentNode) qtyInput.parentNode.parentNode.insertBefore(qtyNote, qtyInput.parentNode.nextSibling);
       var syncQtyLimit = function () {
@@ -4758,16 +4772,21 @@
         var current = parseInt(qtyInput.value, 10) || 1;
         if (room != null && current > Math.max(1, room)) qtyInput.value = Math.max(1, room);
         var max = maxQtyOf(hasVariants ? lineId(p.id, selectedVariant) : p.id);
-        qtyNote.hidden = max == null || max > 5;
-        qtyNote.textContent = max == null ? '' : T('js_only_n_in_stock').replace('{n}', max);
+        // Every unit is already in the cart: say so, or the buttons look broken.
+        var full = room === 0 && max > 0;
+        qtyNote.hidden = max == null || (max > 5 && !full);
+        qtyNote.textContent = max == null ? '' : T(!full ? 'js_only_n_in_stock' : max === 1 ? 'js_card_one_in_cart' : 'js_card_all_in_cart').replace(/\{n\}/g, max);
       };
       container.querySelectorAll('[data-pd-qty]').forEach(function (btn) {
         btn.addEventListener('click', function () {
           var current = parseInt(qtyInput.value, 10) || 1;
           var room = roomLeft();
           var next = btn.getAttribute('data-pd-qty') === 'plus' ? current + 1 : Math.max(1, current - 1);
-          if (room != null && next > Math.max(1, room)) {
-            next = Math.max(1, room);
+          if (room === 0) {
+            next = 1;
+            syncQtyLimit();
+          } else if (room != null && next > room) {
+            next = room;
             qtyNote.textContent = T('js_only_n_in_stock').replace('{n}', maxQtyOf(hasVariants ? lineId(p.id, selectedVariant) : p.id));
             qtyNote.hidden = false;
           }
@@ -4775,6 +4794,8 @@
         });
       });
       syncQtyLimit();
+      // Back from the cart page: the cart may have changed.
+      window.addEventListener('pageshow', function (e) { if (e.persisted) syncQtyLimit(); });
       // Colour dots and option pills point at the variant for (that colour, current option)
       // and (current colour, that option); re-pointed after every pick.
       function syncOptions() {
@@ -4818,7 +4839,7 @@
             var swatchLabel = container.querySelector('[data-pd-swatch-label]');
             if (swatchLabel) swatchLabel.textContent = LVariant(v) + (v.available === false ? ' (' + outText(p) + ')' : '');
             var buyBtn = container.querySelector('[data-pd-add]');
-            if (buyBtn) { var bs = buyState(v); buyBtn.disabled = bs.disabled; buyBtn.textContent = bs.label; }
+            if (buyBtn) { var bs = buyState(v); buyBtn.disabled = bs.disabled; setLabel(buyBtn, bs.label); }
             refreshStockUi();
             if (v.image) {
               var mainImg = container.querySelector('[data-pd-main-img]');
@@ -4951,16 +4972,18 @@
       var addBtn = container.querySelector('[data-pd-add]');
       initStickyAtc(container, p, addBtn);
       if (addBtn) {
-        // "Buy now" adds the item with the same rules as Add to Cart, then opens the cart. It is
-        // hidden whenever the Add to Cart button is disabled (option out of stock, etc.).
-        var buyNow = false;
+        // "Buy now" makes sure the chosen quantity is in the cart, then opens the cart. Units already
+        // there count, so it still works when the cart holds all the stock, and pressing it twice
+        // does not order twice. It is hidden whenever the Add to Cart button is disabled.
         var buyNowBtn = container.querySelector('[data-pd-buynow]');
         if (buyNowBtn) {
           buyNowBtn.addEventListener('click', function () {
             if (addBtn.disabled) return;
-            buyNow = true;
-            addBtn.click();
-            buyNow = false;
+            var id = hasVariants ? lineId(p.id, selectedVariant) : p.id;
+            var missing = (parseInt(qtyInput.value, 10) || 1) - (getCart()[id] || 0);
+            if (missing > 0) addToCart(id, missing);
+            if (getCart()[id]) location.href = '/3d/cart/';
+            else syncQtyLimit();
           });
           // Shown only when the item can be bought: a second grey button next to "Out of stock" is noise.
           new MutationObserver(function () { buyNowBtn.hidden = addBtn.disabled; })
@@ -4978,19 +5001,14 @@
           syncQtyLimit();
           if (added < asked) {
             // Stock ran out: say how many there are instead of "Added".
-            var was = addBtn.textContent;
-            addBtn.textContent = T('js_only_n_in_stock').replace('{n}', maxQtyOf(cartId));
-            setTimeout(function () { if (!addBtn.disabled) addBtn.textContent = was; }, 2200);
-            if (!added) return;
+            flashLabel(addBtn, T('js_only_n_in_stock').replace('{n}', maxQtyOf(cartId)), 2200);
+            if (!added || !p.preorder) return;
           }
-          if (p.preorder || buyNow) {
-            buyNow = false;
+          if (p.preorder) {
             location.href = '/3d/cart/';
             return;
           }
-          var original = addBtn.textContent;
-          addBtn.textContent = T('js_added');
-          setTimeout(function () { if (!addBtn.disabled) addBtn.textContent = original; }, 1200);
+          flashLabel(addBtn, T('js_added'), 1200);
         });
       }
       var compareBtn = container.querySelector('[data-pd-compare]');
@@ -5135,9 +5153,7 @@
       container.querySelectorAll('[data-add-id]').forEach(function (btn) {
         btn.addEventListener('click', function () {
           addToCart(btn.getAttribute('data-add-id'), 1);
-          var original = btn.textContent;
-          btn.textContent = T('js_added');
-          setTimeout(function () { btn.textContent = original; }, 1200);
+          flashLabel(btn, T('js_added'), 1200);
         });
       });
     });
