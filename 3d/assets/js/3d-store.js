@@ -3519,7 +3519,15 @@
           keepalive: true,
           body: JSON.stringify(payload)
         }).then(function (res) {
-          if (res.ok || attempt >= 3) return res;
+          if (res.ok) return res;
+          if (attempt >= 3) {
+            // A final attempt that reached the server but still failed (e.g. the CRM was briefly
+            // unreachable) must not look like success: throwing here is what lets the outer catch
+            // below actually log it, instead of this being lost with no trace anywhere.
+            return res.text().catch(function () { return ''; }).then(function (body) {
+              throw new Error('bank-order ' + res.status + ': ' + body.slice(0, 200));
+            });
+          }
           return new Promise(function (resolve) { setTimeout(resolve, attempt * 2000); })
             .then(function () { return postBankOrder(payload, attempt + 1); });
         }, function (err) {
@@ -3543,7 +3551,13 @@
         receiptUrl: receiptUrl || undefined,
         transferRef: transferRef || undefined,
         billing: billing
-      }); }).catch(function () {});
+      }); }).catch(function (err) {
+        // Order already has its email and its thank-you page; this is never allowed to interrupt
+        // that. But it must leave a trace somewhere, or a dropped order is invisible to everyone
+        // until a customer asks where it is (see api/bank-order.js's own failed_bank_orders net,
+        // which this same failure may also have missed if it happened before reaching the server).
+        console.error('Black Arrow 3D: order did not reach the CRM', orderId, err && err.message);
+      });
     } catch (e) { /* never block the order */ }
   }
 
