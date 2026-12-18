@@ -4203,3 +4203,20 @@ main.b3d-light .emo-ico { color: #b45309; }
 .b3d-card .b3d-card__colors .b3d-color-chip .b3d-color-chip__n { position: absolute; top: -5px; inset-inline-end: -5px; min-width: 16px; height: 16px; padding: 0 4px; box-sizing: border-box; border-radius: 99px; background: var(--clr-cta); color: #fff !important; font-size: 10px; font-weight: 800; line-height: 16px; text-align: center; box-shadow: 0 0 0 1.5px #fff; pointer-events: none; }
 @media (max-width: 768px) { .b3d-card__qty { height: 44px; } .b3d-card .b3d-card__footer .b3d-card__qty button[data-card-step] { flex-basis: 42px; } }
 @media (max-width: 600px) { .b3d-grid .b3d-card__actions .b3d-card__buy { flex: 1 1 100%; order: -1; } }
+
+/* Offers price table on phones: logo above the filament types, the brand column
+   kept wide enough that the type names never squeeze into one word per line or
+   run into the price columns; the brand column stays pinned while prices scroll. */
+@media (max-width: 760px) {
+  .b3d-of__table { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  .b3d-of__table table { min-width: 680px; table-layout: auto; }
+  .b3d-of__table th, .b3d-of__table td { padding: 12px 10px; }
+  .b3d-of__table th:first-child, .b3d-of__table td:first-child { position: sticky; inset-inline-start: 0; z-index: 1; width: 168px; min-width: 168px; max-width: 168px; white-space: normal; box-shadow: 1px 0 0 #e2dccd; }
+  [dir="rtl"] .b3d-of__table th:first-child, [dir="rtl"] .b3d-of__table td:first-child { box-shadow: -1px 0 0 #e2dccd; }
+  .b3d-of__brand { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .b3d-of__brand span { font-size: .78rem; line-height: 1.35; color: #5f5a4e; overflow-wrap: normal; word-break: normal; hyphens: none; }
+  .b3d-of__table td:not(:first-child) { vertical-align: middle; }
+}
+/* Arabic: keep price ranges (65–109) and English filament names in reading order */
+[dir="rtl"] .b3d-of__table td:not(:first-child) { direction: ltr; text-align: right; }
+.b3d-of__brand span { unicode-bidi: plaintext; }
