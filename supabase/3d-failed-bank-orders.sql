@@ -25,7 +25,7 @@ create table if not exists public.failed_bank_orders (
 );
 alter table public.failed_bank_orders enable row level security;
 
--- Email sales@ immediately, the same way 3d-restock-alerts.sql does, so someone finds out the same
+-- Email 3dsales@ immediately, the same way 3d-restock-alerts.sql does, so someone finds out the same
 -- day instead of from a confused customer weeks later.
 create or replace function public.notify_failed_bank_order() returns trigger
 language plpgsql security definer set search_path = public, extensions, vault as $$
@@ -38,7 +38,7 @@ begin
     headers := jsonb_build_object('Authorization', 'Bearer ' || k, 'Content-Type', 'application/json'),
     body    := jsonb_build_object(
       'from',    'Black Arrow 3D <onboarding@resend.dev>',
-      'to',      jsonb_build_array('sales@blackarrowksa.com'),
+      'to',      jsonb_build_array('3dsales@blackarrowksa.com'),
       'subject', 'Order did not reach the CRM: ' || new.order_ref,
       'text',    'A bank-transfer / cash-at-pickup order was placed on the website, but it could not be sent to the CRM''s Online Orders inbox even after retries.' || E'\n\n' ||
                  'Order ref: ' || new.order_ref || E'\n' ||

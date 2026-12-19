@@ -1,7 +1,7 @@
 -- Black Arrow 3D: review notifications + sign-in-protected approval.
 -- Run AFTER supabase/3d-reviews.sql. Safe to re-run.
 --
--- 1) Emails sales@blackarrowksa.com the moment a review is submitted (sent by the
+-- 1) Emails 3dsales@blackarrowksa.com the moment a review is submitted (sent by the
 --    database itself through Resend, so it does not depend on the customer's browser).
 -- 2) Lets only the accounts listed in review_admins (signed in with a confirmed
 --    email) see and approve reviews on /3d/review-admin/.
@@ -14,7 +14,7 @@ create extension if not exists pg_net;
 create table if not exists public.review_admins (email text primary key);
 alter table public.review_admins enable row level security;   -- no policies: not readable by the site
 
-insert into public.review_admins (email) values ('sales@blackarrowksa.com')
+insert into public.review_admins (email) values ('3dsales@blackarrowksa.com')
 on conflict do nothing;
 -- To allow another person later:
 --   insert into public.review_admins (email) values ('name@example.com');
@@ -82,7 +82,7 @@ begin
     headers := jsonb_build_object('Authorization', 'Bearer ' || k, 'Content-Type', 'application/json'),
     body    := jsonb_build_object(
       'from',    'Black Arrow 3D <onboarding@resend.dev>',
-      'to',      jsonb_build_array('sales@blackarrowksa.com'),
+      'to',      jsonb_build_array('3dsales@blackarrowksa.com'),
       'subject', 'New review waiting: ' || new.rating || ' stars from ' || left(new.name, 40),
       'text',    'A customer left a review on Black Arrow 3D.' || E'\n\n' ||
                  'Name: ' || new.name || E'\n' ||

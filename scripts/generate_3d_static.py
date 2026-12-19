@@ -2361,7 +2361,7 @@ STATIC_PAGES = {
                     ['VAT number', '314841084500003'],
                     ['Founded', '2022'],
                     ['Based in', 'Dammam, Eastern Province, Saudi Arabia (online store)'],
-                    ['Email', 'sales@blackarrowksa.com'],
+                    ['Email', '3dsales@blackarrowksa.com'],
                     ['Instagram and TikTok', '@blackarrow3d'],
                 ])),
                 ('contact', ''),
@@ -2370,7 +2370,7 @@ STATIC_PAGES = {
                 ("Is Black Arrow 3D a registered Saudi company?", "Yes. Black Arrow 3D is run by Black Arrow Venture, registered in Dammam with Commercial Registration 7054542985 and VAT number 314841084500003. Every order comes with a tax invoice."),
                 ("Do you have a shop I can visit?", "Not yet. We sell online only for now, with free same-day delivery in Khobar, Dammam and Dhahran and delivery to every city in Saudi Arabia."),
                 ("Are your printers and filament original?", "Yes. Printers, filament and spare parts are the manufacturers' own products, new and sealed, as shown on each product page."),
-                ("How can I contact you?", "On WhatsApp or by email at sales@blackarrowksa.com, in Arabic or English."),
+                ("How can I contact you?", "On WhatsApp or by email at 3dsales@blackarrowksa.com, in Arabic or English."),
             ],
             'service_name': None,
         },
@@ -2404,7 +2404,7 @@ STATIC_PAGES = {
                     ['الرقم الضريبي', '314841084500003'],
                     ['سنة التأسيس', '2022'],
                     ['المقر', 'الدمام، المنطقة الشرقية، السعودية (متجر إلكتروني)'],
-                    ['البريد الإلكتروني', 'sales@blackarrowksa.com'],
+                    ['البريد الإلكتروني', '3dsales@blackarrowksa.com'],
                     ['إنستغرام وتيك توك', '@blackarrow3d'],
                 ])),
                 ('contact', ''),
@@ -2413,7 +2413,7 @@ STATIC_PAGES = {
                 ("هل Black Arrow 3D شركة سعودية مسجلة؟", "نعم. تدير Black Arrow 3D شركة Black Arrow Venture المسجلة في الدمام بالسجل التجاري 7054542985 والرقم الضريبي 314841084500003، ومع كل طلب فاتورة ضريبية."),
                 ("هل لديكم متجر يمكن زيارته؟", "ليس بعد. نبيع عبر الإنترنت فقط حاليًا، مع توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران وتوصيل لجميع مدن المملكة."),
                 ("هل الطابعات والفلمنت أصلية؟", "نعم. الطابعات والفلمنت وقطع الغيار منتجات الشركات المصنّعة نفسها، جديدة ومغلقة، كما هو موضح في صفحة كل منتج."),
-                ("كيف أتواصل معكم؟", "عبر واتساب أو البريد الإلكتروني sales@blackarrowksa.com بالعربية أو الإنجليزية."),
+                ("كيف أتواصل معكم؟", "عبر واتساب أو البريد الإلكتروني 3dsales@blackarrowksa.com بالعربية أو الإنجليزية."),
             ],
             'service_name': None,
         },
@@ -2726,9 +2726,9 @@ def build_static_page(slug, lang):
             out.append('<p><a class="btn btn-primary" href="' + WA_QUOTE + '" target="_blank" rel="noopener noreferrer">' + esc(val) + '</a></p>')
         elif kind == 'contact':
             if lang == 'ar':
-                out.append('<p>Black Arrow 3D &mdash; تُدار بواسطة Black Arrow Venture<br>الدمام، المنطقة الشرقية، المملكة العربية السعودية<br>البريد الإلكتروني: <a href="mailto:sales@blackarrowksa.com">sales@blackarrowksa.com</a><br>الهاتف/واتساب: <a href="tel:+966560224715">+966 56 022 4715</a></p>')
+                out.append('<p>Black Arrow 3D &mdash; تُدار بواسطة Black Arrow Venture<br>الدمام، المنطقة الشرقية، المملكة العربية السعودية<br>البريد الإلكتروني: <a href="mailto:3dsales@blackarrowksa.com">3dsales@blackarrowksa.com</a><br>الهاتف/واتساب: <a href="tel:+966560224715">+966 56 022 4715</a></p>')
             else:
-                out.append('<p>Black Arrow 3D &mdash; operated by Black Arrow Venture<br>Dammam, Eastern Province, Kingdom of Saudi Arabia<br>Email: <a href="mailto:sales@blackarrowksa.com">sales@blackarrowksa.com</a><br>Telephone/WhatsApp: <a href="tel:+966560224715">+966 56 022 4715</a></p>')
+                out.append('<p>Black Arrow 3D &mdash; operated by Black Arrow Venture<br>Dammam, Eastern Province, Kingdom of Saudi Arabia<br>Email: <a href="mailto:3dsales@blackarrowksa.com">3dsales@blackarrowksa.com</a><br>Telephone/WhatsApp: <a href="tel:+966560224715">+966 56 022 4715</a></p>')
         elif kind == 'reviews':
             out.append('<div data-b3d-reviews="page"></div>')
         elif kind == 'wa_cta':

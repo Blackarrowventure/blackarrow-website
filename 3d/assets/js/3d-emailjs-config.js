@@ -13,7 +13,7 @@
    inbox to connect):
    1. Create a free account at https://www.emailjs.com/ and verify it.
    2. Email Services -> Add New Service -> connect the inbox that should send
-      these emails (e.g. info@blackarrowksa.com via Gmail or SMTP). Copy the
+      these emails (e.g. 3dsales@blackarrowksa.com via Gmail or SMTP). Copy the
       "Service ID" it gives you.
    3. Email Templates -> Create New Template. Use these variables in the
       template body (EmailJS inserts them automatically):

@@ -47,7 +47,7 @@ end $$;
 revoke all on function public.submit_restock_alert(text, text, text, text) from public;
 grant execute on function public.submit_restock_alert(text, text, text, text) to anon, authenticated;
 
--- Email sales@ for every new request (uses the same Resend key as reviews).
+-- Email 3dsales@ for every new request (uses the same Resend key as reviews).
 create or replace function public.notify_restock_alert() returns trigger
 language plpgsql security definer set search_path = public, extensions, vault as $$
 declare k text;
@@ -59,7 +59,7 @@ begin
     headers := jsonb_build_object('Authorization', 'Bearer ' || k, 'Content-Type', 'application/json'),
     body    := jsonb_build_object(
       'from',    'Black Arrow 3D <onboarding@resend.dev>',
-      'to',      jsonb_build_array('sales@blackarrowksa.com'),
+      'to',      jsonb_build_array('3dsales@blackarrowksa.com'),
       'subject', 'Back-in-stock request: ' || new.product_id || case when new.variant <> '' then ' (' || new.variant || ')' else '' end,
       'text',    'A customer wants to know when this is back in stock.' || E'\n\n' ||
                  'Product: https://www.blackarrowksa.com/3d/product/' || new.product_id || '/' || E'\n' ||
