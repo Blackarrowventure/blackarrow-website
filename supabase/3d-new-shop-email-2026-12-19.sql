@@ -1,4 +1,5 @@
 -- Black Arrow 3D: shop alert emails move from sales@ to 3dsales@blackarrowksa.com (19 Dec 2026).
+-- DONE: run live on 19 Dec 2026, all three alerts confirmed.
 -- Run in the WEBSITE's Supabase project (not the CRM): SQL Editor. Safe to re-run.
 -- Run PART 1 alone first. Run PART 2 only after the test email arrives in 3dsales@.
 
@@ -25,7 +26,8 @@ begin
       continue;
     end if;
     src := pg_get_functiondef(to_regprocedure('public.' || fn || '()'));
-    src := replace(src, '''sales@blackarrowksa.com''', '''3dsales@blackarrowksa.com''');
+    -- whatever address the alert goes to now (the live review alert did not use sales@)
+    src := regexp_replace(src, '(''to'',\s*(jsonb_build_array\()?)''[^'']*''', '\1''3dsales@blackarrowksa.com''');
     src := replace(src, 'onboarding@resend.dev', 'alerts@blackarrowksa.com');
     execute src;
   end loop;
