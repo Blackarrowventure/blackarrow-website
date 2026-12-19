@@ -37,7 +37,7 @@ begin
     url     := 'https://api.resend.com/emails',
     headers := jsonb_build_object('Authorization', 'Bearer ' || k, 'Content-Type', 'application/json'),
     body    := jsonb_build_object(
-      'from',    'Black Arrow 3D <onboarding@resend.dev>',
+      'from',    'Black Arrow 3D <alerts@blackarrowksa.com>',
       'to',      jsonb_build_array('3dsales@blackarrowksa.com'),
       'subject', 'Order did not reach the CRM: ' || new.order_ref,
       'text',    'A bank-transfer / cash-at-pickup order was placed on the website, but it could not be sent to the CRM''s Online Orders inbox even after retries.' || E'\n\n' ||

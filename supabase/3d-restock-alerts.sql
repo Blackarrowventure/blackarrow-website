@@ -58,7 +58,7 @@ begin
     url     := 'https://api.resend.com/emails',
     headers := jsonb_build_object('Authorization', 'Bearer ' || k, 'Content-Type', 'application/json'),
     body    := jsonb_build_object(
-      'from',    'Black Arrow 3D <onboarding@resend.dev>',
+      'from',    'Black Arrow 3D <alerts@blackarrowksa.com>',
       'to',      jsonb_build_array('3dsales@blackarrowksa.com'),
       'subject', 'Back-in-stock request: ' || new.product_id || case when new.variant <> '' then ' (' || new.variant || ')' else '' end,
       'text',    'A customer wants to know when this is back in stock.' || E'\n\n' ||

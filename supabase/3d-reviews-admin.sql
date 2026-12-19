@@ -81,7 +81,7 @@ begin
     url     := 'https://api.resend.com/emails',
     headers := jsonb_build_object('Authorization', 'Bearer ' || k, 'Content-Type', 'application/json'),
     body    := jsonb_build_object(
-      'from',    'Black Arrow 3D <onboarding@resend.dev>',
+      'from',    'Black Arrow 3D <alerts@blackarrowksa.com>',
       'to',      jsonb_build_array('3dsales@blackarrowksa.com'),
       'subject', 'New review waiting: ' || new.rating || ' stars from ' || left(new.name, 40),
       'text',    'A customer left a review on Black Arrow 3D.' || E'\n\n' ||
