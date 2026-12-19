@@ -75,6 +75,21 @@ for _k in PRODUCTS:
             _k['available'] = False
 
 
+def wa_product_text(p, lang):
+    """The WhatsApp message for a product: same words as waProductText() in 3d-store.js."""
+    ar = lang == 'ar'
+    kind = {'3D Printers': ('this 3D printer', 'هذه الطابعة'), 'Filament': ('this filament', 'هذا الفلمنت'),
+            '3D Artwork': ('this 3D printed item', 'هذه القطعة المطبوعة')}.get(p.get('category'), ('this accessory', 'هذا الملحق'))
+    name = (p.get('name_ar') if ar else None) or p['name']
+    lines = [T('js_wa_msg', lang) + ' ' + kind[1 if ar else 0] + ':', name]
+    if name != p['name']:
+        lines.append(p['name'])
+    if p.get('brand') and p.get('category') != '3D Artwork':
+        lines.append(('الماركة: ' if ar else 'Brand: ') + p['brand'])
+    lines.append('https://www.blackarrowksa.com/3d/' + ('ar/' if ar else '') + 'product/' + p['id'] + '/')
+    return '\n'.join(lines)
+
+
 def T(key, lang):
     entry = I18N.get(key)
     if not entry:
@@ -429,7 +444,7 @@ def product_detail_html(p, lang):
     add_label = T('js_pre_order', lang) if p.get('preorder') else (T('js_add_to_cart', lang) if pd_available else T('cat_coming_soon' if p.get('comingSoon') else 'js_out_of_stock', lang))
     add_disabled = '' if (pd_available or p.get('preorder')) else 'disabled'
     status = status_badge(p, lang)
-    wa_msg = 'Hello! I have a question about ' + name + '.'
+    wa_msg = wa_product_text(p, lang)
 
     bundle_pick_html = ''
     if p.get('bundlePick'):
@@ -466,7 +481,7 @@ def product_detail_html(p, lang):
         + '<a href="/3d/cart/" class="btn btn-outline">' + T('js_view_cart', lang) + '</a>'
         + '</div>'
         + '<div class="b3d-pd__contact-actions">'
-        + '<a href="https://wa.me/966560224715?text=' + wa_msg.replace(' ', '%20') + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline">' + T('js_ask_whatsapp', lang) + '</a>'
+        + '<a href="https://wa.me/966560224715?text=' + urllib.parse.quote(wa_msg, safe='') + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline">' + T('js_ask_whatsapp', lang) + '</a>'
         + '</div>'
         + videos_html(p, lang)
         + ('<div class="b3d-pd__specs"><h2>' + T('js_specs_heading', lang) + '</h2><table class="b3d-spec-table"><tbody>' + specs_html + '</tbody></table></div>' if specs_html else '')

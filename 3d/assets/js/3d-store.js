@@ -32,10 +32,6 @@
      3d/assets/images/icons/saudi-riyal-symbol.svg for reference). */
   var RIYAL_SVG = '<svg viewBox="0 0 395 432" xmlns="http://www.w3.org/2000/svg"><path d="M240.555 382.706C233.658 398 229.098 414.597 227.352 432.003L373.316 400.974C380.214 385.684 384.769 369.083 386.52 351.678L240.555 382.706Z"/><path d="M373.316 308.014C380.213 292.723 384.772 276.123 386.519 258.717L272.817 282.9V236.412L373.312 215.056C380.21 199.765 384.769 183.165 386.516 165.759L272.814 189.921V22.7383C255.391 32.5206 239.918 45.5419 227.341 60.9013V199.59L181.868 209.256V0C164.445 9.77887 148.972 22.8036 136.394 38.1631V218.917L34.6481 240.538C27.7506 255.829 23.1878 272.43 21.4376 289.835L136.394 265.405V323.948L13.1957 350.128C6.29825 365.418 1.73891 382.019 -0.0078125 399.424L128.947 372.02C139.444 369.837 148.467 363.63 154.333 355.089L177.982 320.028V320.021C180.437 316.393 181.868 312.02 181.868 307.309V255.74L227.341 246.074V339.049L373.312 308.007L373.316 308.014Z"/></svg>';
 
-  function whatsappCardLink(p) {
-    var msg = 'Hello! I have a question about ' + L(p, 'name') + '.';
-    return 'https://wa.me/966560224715?text=' + encodeURIComponent(msg);
-  }
 
   function iconFor(category) {
     if (category === 'Filament') return ICONS.spool;
@@ -845,11 +841,106 @@
   }
 
   var WA_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>';
-  function waHref(p, variant) {
-    var url = 'https://www.blackarrowksa.com' + productUrl(p);
-    var text = T('js_wa_msg') + ' ' + L(p, 'name') + (variant ? ' (' + LVariant(variant) + ')' : '') + '\n' + url;
+  /* WhatsApp messages: every link says exactly what the customer is looking at, so the shop can
+     answer straight away. Product: type, name, brand, colour / option and the page link (the same
+     text is built in scripts/generate_3d_static.py for visitors without scripts). Everywhere else
+     (footer link, guides, cart...) pageWaText() describes the page at the moment of the click. */
+  function waUrl(text) {
     return 'https://wa.me/966560224715?text=' + encodeURIComponent(text);
   }
+  function waProductText(p, variant) {
+    var ar = isAr(), kind = {
+      '3D Printers': ['this 3D printer', 'هذه الطابعة'],
+      'Filament': ['this filament', 'هذا الفلمنت'],
+      '3D Artwork': ['this 3D printed item', 'هذه القطعة المطبوعة']
+    }[p.category] || ['this accessory', 'هذا الملحق'];
+    var lines = [T('js_wa_msg') + ' ' + kind[ar ? 1 : 0] + ':', L(p, 'name')];
+    if (ar && p.name !== L(p, 'name')) lines.push(p.name);   // the English name too, for the shop team
+    if (p.brand && p.category !== '3D Artwork') lines.push((ar ? 'الماركة: ' : 'Brand: ') + p.brand);
+    if (variant && variant.label !== p.name) {
+      lines.push((p.category === 'Filament' ? (ar ? 'اللون: ' : 'Colour: ') : (ar ? 'الخيار: ' : 'Option: ')) + LVariant(variant));
+    }
+    lines.push('https://www.blackarrowksa.com' + productUrl(p));
+    return lines.join('\n');
+  }
+  function waHref(p, variant) { return waUrl(waProductText(p, variant)); }
+  function waLineText(id) {
+    var line = parseLineId(id), p = __b3dProductsById[line.productId];
+    if (!p) return null;
+    var v = line.variantIndex != null && p.variants ? p.variants[line.variantIndex] : null;
+    return L(p, 'name') + (v ? ' (' + LVariant(v) + ')' : '');
+  }
+  var waShopState = null;   // the shop page's chosen category, brand and filters
+  function waShopText() {
+    var ar = isAr(), st = waShopState, has = function (v) { return v && v !== 'All'; };
+    var noun = {
+      '3D Printers': ['3D printers', 'طابعات 3D'], 'Filament': ['filament', 'فلمنت'],
+      'Accessories': ['accessories', 'ملحقات'], '3D Artwork': ['3D printed items', 'قطع مطبوعة 3D']
+    }[st.cat] || ['products', has(st.brand) ? 'منتجات' : 'منتجاتكم'];
+    var extra = [];
+    if (has(st.series)) extra.push(ar ? 'سلسلة ' + st.series : st.series + ' series');
+    if (st.cat === 'Filament' && has(st.filamentMaterial)) extra.push(st.filamentMaterial);
+    if (has(st.accessoryCompat)) extra.push((ar ? 'متوافق مع ' : 'for ') + st.accessoryCompat);
+    var text = T('js_wa_msg') + ' ' + (ar ? noun[1] + (has(st.brand) ? ' ' + st.brand : '') : (has(st.brand) ? st.brand : 'your') + ' ' + noun[0]) +
+      (extra.length ? ' (' + extra.join(', ') + ')' : '') + '.';
+    if (st.q) text += '\n' + (ar ? 'أبحث عن: ' : 'I searched for: ') + st.q;
+    else if (st.cat === '3D Artwork') text += '\n' + (ar ? 'القطعة: ' : 'Item: ');
+    else if (!has(st.brand) || !has(st.cat)) text += '\n' + (ar ? (has(st.brand) ? 'الموديل أو المنتج: ' : 'الماركة أو الموديل: ') : (has(st.brand) ? 'Model or item: ' : 'Brand or model: '));
+    return text;
+  }
+  function pageWaText() {
+    var ar = isAr(), path = location.pathname.replace(/^\/3d\/(ar\/)?/, ''), hello = T('js_wa_msg') + ' ';
+    var here = '\n' + 'https://www.blackarrowksa.com' + location.pathname;
+    if (!waShopState && /^shop\/3d-artwork\//.test(path)) waShopState = { cat: '3D Artwork' };
+    if (waShopState) return waShopText();
+    var order = document.querySelector('[data-b3d-thanks]:not([hidden]) [data-b3d-thanks-order-id]');
+    if (order && order.textContent.trim()) return hello + (ar ? 'طلبي رقم ' : 'my order ') + order.textContent.trim() + '.';
+    if (/^(cart|compare)\//.test(path)) {
+      var cart = getCart(), isCart = path.indexOf('cart') === 0;
+      var items = (isCart ? Object.keys(cart) : getCompareList()).map(function (id) {
+        var t = waLineText(id);
+        return t && '• ' + (isCart ? cart[id] + ' × ' : '') + t;
+      }).filter(Boolean);
+      if (items.length) return hello + (isCart ? (ar ? 'المنتجات في سلتي:' : 'the items in my cart:') : (ar ? 'المقارنة بين:' : 'choosing between:')) + '\n' + items.join('\n');
+    }
+    if (/^$|^(cart|compare|shop|account|invoice)\//.test(path)) {
+      return hello + (ar ? 'منتجات Black Arrow 3D.\nالطابعة أو ماركة الفلمنت أو المنتج: ' : 'Black Arrow 3D products.\nPrinter, filament brand or item: ');
+    }
+    var h1 = document.querySelector('main h1, h1'), title = h1 ? h1.textContent.replace(/\s+/g, ' ').trim() : document.title;
+    if (/^blog\/./.test(path)) return (ar ? 'مرحبًا! قرأت هذا الدليل ولدي سؤال:\n' : 'Hello! I read this guide and have a question:\n') + title + here;
+    var topic = {
+      offers: ['your current offers', 'عروضكم الحالية'], rewards: ['Black Arrow Loyalty Rewards', 'برنامج مكافآت الولاء'],
+      quote: ['a 3D printing quote', 'عرض سعر للطباعة ثلاثية الأبعاد'], shipping: ['delivery', 'التوصيل'],
+      '3d-printing-service-saudi-arabia': ['your 3D printing service', 'خدمة الطباعة ثلاثية الأبعاد'],
+      gifts: ['3D printed gifts', 'الهدايا المطبوعة ثلاثية الأبعاد'], business: ['a corporate or bulk order', 'طلب شركات أو كمية كبيرة'],
+      warranty: ['a warranty claim', 'مطالبة ضمان'], returns: ['returning an order', 'إرجاع طلب']
+    }[path.split('/')[0]];
+    if (topic) return hello + topic[ar ? 1 : 0] + '.' + here;
+    if (/^(about|blog|reviews|terms)\//.test(path)) return hello + 'Black Arrow 3D.';
+    return hello + title + '.' + here;
+  }
+  // The general links (footer, "Message us"): no text of their own, or the old one-for-all text.
+  function isGeneralWa(a) {
+    var m = /[?&]text=([^&]*)/.exec(a.getAttribute('href') || ''), text = '';
+    try { text = m ? decodeURIComponent(m[1]) : ''; } catch (e) { text = m[1]; }
+    return a.hasAttribute('data-wa-page') || !text || /interested in your 3D printers|مهتم بطابعات|^مرحبًا!?$/.test(text.replace('مرحبا!', 'مرحبًا!'));
+  }
+  function aimWaLink(e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me/966560224715"]');
+    if (!a) return;
+    var card = a.classList.contains('b3d-card__whatsapp') && a.closest('.b3d-card');
+    if (card) {   // product card: add the colour / option picked on the card
+      var line = parseLineId(cardLineId(card) || ''), p = __b3dProductsById[line.productId];
+      if (p && p.variants && line.variantIndex != null) a.href = waHref(p, p.variants[line.variantIndex]);
+      return;
+    }
+    if (!isGeneralWa(a)) return;
+    a.setAttribute('data-wa-page', '');   // worked out again on every click
+    var product = document.querySelector('[data-pd-wa]') || document.querySelector('[data-b3d-product] .b3d-pd__contact-actions a[href*="wa.me"]');
+    a.href = product ? product.href : waUrl(pageWaText());
+  }
+  document.addEventListener('click', aimWaLink, true);
+  document.addEventListener('auxclick', aimWaLink, true);
   function waLabel(p) {
     return p.category === '3D Printers' ? T('js_wa_printer') : p.category === 'Filament' ? T('js_wa_filament') : T('js_wa_item');
   }
@@ -1065,7 +1156,7 @@
               '<div class="b3d-price-block" data-card-price="' + p.id + '">' + priceHtml + '</div>' + vatNoteHtml(p) +
               (p.category === '3D Printers' && !pillOut && !simpleOut ? '<div data-card-bnpl>' + bnplCardHtml(pillProduct ? p.variants[pillIdx].price : currentPrice(p), p.currency, p.category, p) + '</div>' : '') +
             '</div>' +
-            '<a href="' + whatsappCardLink(p) + '" target="_blank" rel="noopener noreferrer" class="b3d-card__whatsapp" aria-label="' + T('js_ask_whatsapp') + ' — ' + L(p, 'name') + '" title="' + T('js_ask_whatsapp') + '">' + WHATSAPP_SVG + '</a>' +
+            '<a href="' + waHref(p) + '" target="_blank" rel="noopener noreferrer" class="b3d-card__whatsapp" aria-label="' + T('js_ask_whatsapp') + ' — ' + L(p, 'name') + '" title="' + T('js_ask_whatsapp') + '">' + WHATSAPP_SVG + '</a>' +
           '</div>' +
           '<div class="b3d-card__actions">' +
             (p.category === '3D Artwork' ? '' : '<button type="button" class="b3d-btn-compare' + (isCompared(p.id) ? ' is-active' : '') + '" data-compare-id="' + p.id + '" aria-pressed="' + isCompared(p.id) + '" aria-label="' + T('js_compare_btn') + ' — ' + L(p, 'name') + '" title="' + T('js_compare_btn') + '"><span aria-hidden="true">⇄</span></button>') +
@@ -1459,8 +1550,8 @@
     return wrap;
   }
 
-  // A grid with its chip rows above it (brand and category pages).
-  function renderGridWithChips(list, grid) {
+  // A grid with its chip rows above it (brand and category pages). wa: that page's waShopState.
+  function renderGridWithChips(list, grid, wa) {
     var facets, picked = {}, rows = null;
     function draw() {
       renderGrid(list.filter(function (p) {
@@ -1473,6 +1564,9 @@
       Object.keys(picked).forEach(function (k) {
         if (!facets.some(function (f) { return f.key === k; })) delete picked[k];
       });
+      wa.series = picked.series;
+      wa.filamentMaterial = picked.material;
+      if (!wa.fixedBrand) wa.brand = picked.brand;
       if (rows) rows.remove();
       rows = chipRows(facets, picked, function (key, v) {
         picked[key] = v;
@@ -1505,6 +1599,7 @@
       priceMax: null,
       page: 1
     };
+    waShopState = state;
     var seriesEl = null;
 
     var params = new URLSearchParams(location.search);
@@ -5964,10 +6059,11 @@
     // plain crawlable links for the real interactive card, so Add to Cart works without
     // opening the product page — the links above stay in the initial HTML for SEO and no-JS.
     document.querySelectorAll('[data-b3d-cat-grid]').forEach(function (grid) {
-      var cat = grid.getAttribute('data-b3d-cat-grid');
+      var cat = grid.getAttribute('data-b3d-cat-grid'), wa = { cat: cat };
+      if (/\/shop\//.test(location.pathname)) waShopState = wa;
       whenNear(grid, function () {
         fetchProducts().then(function (products) {
-          renderGridWithChips(products.filter(function (p) { return p.category === cat; }), grid);
+          renderGridWithChips(products.filter(function (p) { return p.category === cat; }), grid, wa);
         });
       });
     });
@@ -5982,10 +6078,11 @@
       });
     });
     document.querySelectorAll('[data-b3d-brand-grid]').forEach(function (grid) {
-      var brand = grid.getAttribute('data-b3d-brand-grid');
+      var brand = grid.getAttribute('data-b3d-brand-grid'), wa = { brand: brand, fixedBrand: true };
+      if (/\/brands\//.test(location.pathname)) waShopState = wa;
       whenNear(grid, function () {
         fetchProducts().then(function (products) {
-          renderGridWithChips(products.filter(function (p) { return p.brand === brand; }), grid);
+          renderGridWithChips(products.filter(function (p) { return p.brand === brand; }), grid, wa);
         });
       });
     });
