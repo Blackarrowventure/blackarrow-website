@@ -4489,6 +4489,6 @@ main.b3d-light .b3d-shipping-note.is-unlocked { color: #065f46; }
   .b3d-art-cat__art svg { width: 48px; height: 48px; }
   .b3d-grid .b3d-card__pills { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .b3d-grid .b3d-card__pills::-webkit-scrollbar { display: none; }
-  .b3d-grid .b3d-card__pills > * { flex: 0 0 auto; }
+  .b3d-grid .b3d-card__pills > * { flex: 0 0 auto !important; width: auto !important; max-width: none !important; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { .b3d-toast, a.wa-float { transition: none !important; } }

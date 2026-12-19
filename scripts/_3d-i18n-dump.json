@@ -255,6 +255,10 @@
     "en": "New: Black Arrow 3D welcomes YARN, Saudi-made PLA in 20 colours, launch offer 79 SAR instead of 84 for a limited time => /3d/product/yarn-pla-filament/ · New, pre-order now: Flashforge AD5X 4-colour 3D printer, 1,999 SAR instead of 2,399, delivery in about 2 weeks => /3d/product/flashforge-ad5x/ · New offer: buy the Bambu Lab A1 Combo and get a 1 kg eSUN filament spool free, in the colour you choose => /3d/product/bambu-lab-a1/ · New, pre-order now: Bambu Lab P3C Combo, the H3C tool changer at half the price, 7,949 SAR, delivery first week of February => /3d/product/bambu-lab-p3c/ · Pre-order now: Bambu Lab H3C, the 9-tool tool changer, delivery mid-February => /3d/product/bambu-lab-h3c/ · Now available: Bambu Lab PLA Basic & PLA Matte filament, limited stock => /3d/shop/filament/ · New KINGROON colours and PETG HS high-speed filament just arrived => /3d/product/kingroon-petg-hs-filament/ · Your favorite 3D items, your way: buy now and pay in instalments with Tabby or Tamara · Nationwide Saudi delivery · Free same-day delivery in Khobar, Dammam & Dhahran · Free standard delivery on every 3D printer and on orders of 500 SAR or more · Send your custom design or a MakerWorld design to get it printed",
     "ar": "جديد: Black Arrow 3D ترحّب بـYARN، فيلامنت PLA بصناعة سعودية بـ20 لونًا، عرض الإطلاق 79 ريالًا بدلًا من 84 لفترة محدودة => /3d/ar/product/yarn-pla-filament/ · جديد، اطلبها الآن مسبقًا: طابعة فلاش فورج AD5X بأربعة ألوان، 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا => /3d/ar/product/flashforge-ad5x/ · عرض جديد: اشترِ بامبو لاب A1 كومبو واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا باللون الذي تختاره => /3d/ar/product/bambu-lab-a1/ · جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 7,949 ريال، والتسليم في الأسبوع الأول من فبراير => /3d/ar/product/bambu-lab-p3c/ · اطلبها الآن مسبقًا: بامبو لاب H3C بتسع أدوات طباعة، والتسليم في منتصف فبراير => /3d/ar/product/bambu-lab-h3c/ · متوفر الآن: فيلامنت Bambu Lab PLA Basic و PLA Matte، الكمية محدودة => /3d/ar/shop/filament/ · وصلت ألوان KINGROON جديدة وفيلامنت PETG HS عالي السرعة => /3d/ar/product/kingroon-petg-hs-filament/ · منتجاتك المفضلة بالتقسيط عبر تابي أو تمارا · توصيل لجميع مناطق المملكة · توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران · توصيل عادي مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر · أرسل تصميمك الخاص أو تصميمًا من MakerWorld ليتم طباعته"
   },
+  "announce_phone": {
+    "en": "New: YARN Saudi-made PLA, 79 SAR => /3d/product/yarn-pla-filament/ · Pre-order Flashforge AD5X, 1,999 SAR => /3d/product/flashforge-ad5x/ · A1 Combo + free 1 kg filament => /3d/product/bambu-lab-a1/ · Pre-order Bambu Lab P3C, 7,949 SAR => /3d/product/bambu-lab-p3c/ · Pre-order the Bambu Lab H3C => /3d/product/bambu-lab-h3c/ · Bambu Lab PLA in stock, limited => /3d/shop/filament/ · New KINGROON colours and PETG HS => /3d/product/kingroon-petg-hs-filament/ · Pay later with Tabby or Tamara · Free same-day: Khobar, Dammam, Dhahran · Free delivery from 500 SAR",
+    "ar": "جديد: فيلامنت YARN السعودي بـ79 ريالًا => /3d/ar/product/yarn-pla-filament/ · اطلب مسبقًا Flashforge AD5X بـ1,999 ريالًا => /3d/ar/product/flashforge-ad5x/ · A1 كومبو + بكرة 1 كجم مجانًا => /3d/ar/product/bambu-lab-a1/ · اطلب مسبقًا Bambu Lab P3C بـ7,949 ريالًا => /3d/ar/product/bambu-lab-p3c/ · اطلب مسبقًا Bambu Lab H3C => /3d/ar/product/bambu-lab-h3c/ · Bambu Lab PLA متوفر، الكمية محدودة => /3d/ar/shop/filament/ · ألوان KINGROON جديدة و PETG HS => /3d/ar/product/kingroon-petg-hs-filament/ · قسّط مع تابي أو تمارا · توصيل مجاني اليوم: الخبر، الدمام، الظهران · توصيل مجاني من 500 ريال"
+  },
   "b3d_compare_printers": {
     "en": "Compare printers",
     "ar": "قارن بين الطابعات"
@@ -416,12 +420,12 @@
     "ar": "إنشاء حساب مجاني"
   },
   "checkout_gate_text": {
-    "en": "Log in or create a free account before you order. Your order is saved to your account so you can track it, and you earn Rewards points on it.",
-    "ar": "سجّل الدخول أو أنشئ حساباً مجانياً قبل الطلب. يُحفظ طلبك في حسابك لتتمكن من متابعته، وتحصل على نقاط المكافآت عليه."
+    "en": "No account needed. Log in if you want this order saved to your account, with tracking and Rewards points.",
+    "ar": "لا تحتاج إلى حساب. سجّل الدخول إذا أردت حفظ الطلب في حسابك مع التتبع ونقاط المكافآت."
   },
   "checkout_gate_title": {
-    "en": "Please log in first",
-    "ar": "يرجى تسجيل الدخول أولاً"
+    "en": "How would you like to check out?",
+    "ar": "كيف تود إتمام الطلب؟"
   },
   "checkout_guest_label": {
     "en": "Checking out as a guest - this order won’t be saved to an account.",
@@ -707,6 +711,38 @@
     "en": "Delivery or pickup",
     "ar": "توصيل أو استلام"
   },
+  "co_full_name": {
+    "en": "Full name",
+    "ar": "الاسم الكامل"
+  },
+  "co_full_name_two": {
+    "en": "Please add your family name too.",
+    "ar": "يرجى إضافة اسم العائلة أيضًا."
+  },
+  "co_go": {
+    "en": "Checkout",
+    "ar": "إتمام الطلب"
+  },
+  "co_more": {
+    "en": "Add apartment, postal code or a note (optional)",
+    "ar": "إضافة الشقة أو الرمز البريدي أو ملاحظة (اختياري)"
+  },
+  "co_na_find": {
+    "en": "Find my code on the map",
+    "ar": "ابحث عن الرمز على الخريطة"
+  },
+  "co_na_have": {
+    "en": "I have my short code",
+    "ar": "لدي الرمز المختصر"
+  },
+  "co_na_note": {
+    "en": "No problem. We will ask you for it on WhatsApp before we ship: couriers in Saudi Arabia can't deliver without a National Address.",
+    "ar": "لا مشكلة. سنطلبه منك عبر واتساب قبل الشحن، لأن شركات التوصيل في المملكة لا تستطيع التوصيل بدون العنوان الوطني."
+  },
+  "co_na_unknown": {
+    "en": "I don't know my code",
+    "ar": "لا أعرف الرمز"
+  },
   "co_phone_bh": {
     "en": "Bahrain mobile",
     "ar": "جوال البحرين"
@@ -742,6 +778,18 @@
   "co_step4": {
     "en": "Payment",
     "ar": "الدفع"
+  },
+  "co_street": {
+    "en": "Address: district, street, building number",
+    "ar": "العنوان: الحي والشارع ورقم المبنى"
+  },
+  "co_street_invalid": {
+    "en": "Please add your district, street and building number.",
+    "ar": "يرجى إضافة الحي والشارع ورقم المبنى."
+  },
+  "co_street_placeholder": {
+    "en": "e.g. Al Rakah, King Saud St, building 12",
+    "ar": "مثال: الراكة، شارع الملك سعود، مبنى 12"
   },
   "compare_h1": {
     "en": "Compare Products",
@@ -1731,6 +1779,10 @@
     "en": "customer reviews",
     "ar": "تقييم من العملاء"
   },
+  "js_read_more": {
+    "en": "Read more",
+    "ar": "اقرأ المزيد"
+  },
   "js_related_products": {
     "en": "Related Products",
     "ar": "منتجات ذات صلة"
@@ -1799,6 +1851,10 @@
     "en": "See it in action",
     "ar": "شاهدها أثناء العمل"
   },
+  "js_ship_returns": {
+    "en": "Delivery and returns",
+    "ar": "التوصيل والإرجاع"
+  },
   "js_shipping_desc": {
     "en": "Free same-day delivery in Khobar, Dammam and Dhahran. Elsewhere in Saudi Arabia: standard shipping 30 SAR (4–6 business days) or fast shipping 50 SAR (2–3 business days). Standard shipping is also free on any order with a 3D printer, on 3D Artwork from 100 SAR and on orders of 500 SAR or more. Self pickup is free. Delivery to Bahrain: 200 SAR.",
     "ar": "توصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران. ولباقي مناطق المملكة: شحن عادي 30 ريال (من 4 إلى 6 أيام عمل) أو شحن سريع 50 ريال (من 2 إلى 3 أيام عمل). والشحن العادي مجاني أيضًا لأي طلب يتضمن طابعة ثلاثية الأبعاد، ولمنتجات الفن ثلاثي الأبعاد من 100 ريال، وللطلبات من 500 ريال فأكثر. الاستلام الذاتي مجاني. التوصيل إلى البحرين: 200 ريال."
@@ -1806,6 +1862,18 @@
   "js_shipping_heading": {
     "en": "Shipping",
     "ar": "الشحن"
+  },
+  "js_show_more": {
+    "en": "Show more products ({n})",
+    "ar": "عرض المزيد من المنتجات ({n})"
+  },
+  "js_sold_hide": {
+    "en": "Hide sold-out colours",
+    "ar": "إخفاء الألوان النافدة"
+  },
+  "js_sold_show": {
+    "en": "Show sold-out colours ({n})",
+    "ar": "عرض الألوان النافدة ({n})"
   },
   "js_specs_heading": {
     "en": "Specifications",
@@ -1815,9 +1883,17 @@
     "en": "Store rating",
     "ar": "تقييم المتجر"
   },
+  "js_swipe_more": {
+    "en": "Swipe sideways to see more",
+    "ar": "اسحب جانبيًا لرؤية المزيد"
+  },
   "js_tabby_rejected": {
     "en": "Tabby could not approve this order. Please choose another payment method, such as card or Tamara.",
     "ar": "لم تتمكن Tabby من الموافقة على هذا الطلب. يرجى اختيار طريقة دفع أخرى مثل البطاقة أو تمارا."
+  },
+  "js_toast_added": {
+    "en": "Added to your cart",
+    "ar": "أُضيف إلى السلة"
   },
   "js_vat_included": {
     "en": "VAT included",
@@ -2068,8 +2144,8 @@
     "ar": "متاح الآن"
   },
   "pm_applepay_p": {
-    "en": "After you fill in the delivery details below, you'll be taken to Paymob's secure payment page to pay with Apple Pay, then returned here.",
-    "ar": "بعد تعبئة بيانات التوصيل أدناه، ستنتقل إلى صفحة الدفع الآمنة من Paymob للدفع عبر Apple Pay، ثم تعود إلى هنا."
+    "en": "When you press Place Order, you'll be taken to Paymob's secure payment page to pay with Apple Pay, then returned here.",
+    "ar": "عند الضغط على إرسال الطلب، ستنتقل إلى صفحة الدفع الآمنة من Paymob للدفع عبر Apple Pay، ثم تعود إلى هنا."
   },
   "pm_bank_bankname": {
     "en": "Bank Name",
@@ -2116,8 +2192,8 @@
     "ar": "البطاقة (مدى، فيزا، ماستركارد)"
   },
   "pm_card_p": {
-    "en": "After you fill in the delivery details below, you'll be taken to Paymob's secure payment page to pay by mada, Visa or Mastercard, then returned here.",
-    "ar": "بعد تعبئة بيانات التوصيل أدناه، ستنتقل إلى صفحة الدفع الآمنة من Paymob للدفع بمدى أو فيزا أو ماستركارد، ثم تعود إلى هنا."
+    "en": "When you press Place Order, you'll be taken to Paymob's secure payment page to pay by mada, Visa or Mastercard, then returned here.",
+    "ar": "عند الضغط على إرسال الطلب، ستنتقل إلى صفحة الدفع الآمنة من Paymob للدفع بمدى أو فيزا أو ماستركارد، ثم تعود إلى هنا."
   },
   "pm_cash": {
     "en": "Cash at Pickup",
@@ -2144,16 +2220,16 @@
     "ar": "قسّمها على 4 دفعات مع تابي"
   },
   "pm_tabby_p": {
-    "en": "After you fill in the delivery details below, you'll be taken to Tabby's secure page to split your payment, then returned here.",
-    "ar": "بعد تعبئة بيانات التوصيل أدناه، ستنتقل إلى صفحة تابي الآمنة لتقسيم المبلغ، ثم تعود إلى هنا."
+    "en": "When you press Place Order, you'll be taken to Tabby's secure page to split your payment, then returned here.",
+    "ar": "عند الضغط على إرسال الطلب، ستنتقل إلى صفحة تابي الآمنة لتقسيم المبلغ، ثم تعود إلى هنا."
   },
   "pm_tamara_label": {
     "en": "Pay Later with Tamara",
     "ar": "ادفع لاحقًا مع تمارا"
   },
   "pm_tamara_p": {
-    "en": "After you fill in the delivery details below, you'll be taken to Tamara's secure page to arrange your payment, then returned here.",
-    "ar": "بعد تعبئة بيانات التوصيل أدناه، ستنتقل إلى صفحة تمارا الآمنة لترتيب الدفع، ثم تعود إلى هنا."
+    "en": "When you press Place Order, you'll be taken to Tamara's secure page to arrange your payment, then returned here.",
+    "ar": "عند الضغط على إرسال الطلب، ستنتقل إلى صفحة تمارا الآمنة لترتيب الدفع، ثم تعود إلى هنا."
   },
   "promo_a1_desc": {
     "en": "The full-size Bambu Lab A1 — bigger build volume than the mini, with optional AMS Lite for 4-color printing.",
@@ -2722,6 +2798,14 @@
   "swipe_more": {
     "en": "Swipe to see more",
     "ar": "اسحب لرؤية المزيد"
+  },
+  "thanks_acc_h": {
+    "en": "Want to track this order?",
+    "ar": "هل تريد متابعة هذا الطلب؟"
+  },
+  "thanks_acc_p": {
+    "en": "Create a free account with the same email. You also start with 500 Rewards points.",
+    "ar": "أنشئ حسابًا مجانيًا بالبريد نفسه، وابدأ بـ500 نقطة مكافآت."
   },
   "thanks_contact_note": {
     "en": "A member of our team will personally contact you shortly to confirm every detail of your order, so you can be sure everything is exactly right before it ships.",
