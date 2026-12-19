@@ -126,6 +126,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <h3 data-i18n="thanks_next_h">What happens next</h3>
             <ol><li data-i18n="thanks_next_1">We will contact you to confirm your order and delivery details.</li><li data-i18n="thanks_next_2">Your order is then prepared and shipped to your address.</li></ol>
           </div>
+          <div class="b3d-thanks__account" data-b3d-thanks-account hidden>
+            <strong data-i18n="thanks_acc_h">Want to track this order?</strong>
+            <span data-i18n="thanks_acc_p">Create a free account with the same email. You also start with 500 Rewards points.</span>
+            <a href="/3d/account/?tab=signup" data-i18n="checkout_gate_signup">Create free account</a>
+          </div>
           <div class="b3d-thanks__actions">
             <a href="/3d/shop/" class="btn btn-primary" data-i18n="thanks_shop">Continue Shopping</a>
             <a href="https://wa.me/966560224715" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-i18n="thanks_wa">Message us on WhatsApp</a>
@@ -172,13 +177,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <div class="b3d-payment b3d-co__main" data-b3d-payment>
                 <div class="b3d-checkout" data-b3d-checkout>
                   <div class="b3d-checkout-gate" data-b3d-checkout-gate hidden>
-                    <h3 class="b3d-checkout-gate__title" data-i18n="checkout_gate_title">Please log in first</h3>
-                    <p class="b3d-checkout-gate__text" data-i18n="checkout_gate_text">Log in or create a free account before you order. Your order is saved to your account so you can track it, and you earn Rewards points on it.</p>
+                    <h3 class="b3d-checkout-gate__title" data-i18n="checkout_gate_title">How would you like to check out?</h3>
                     <div class="b3d-checkout-gate__actions">
-                      <a href="/3d/account/" class="btn btn-primary" data-b3d-login-next data-i18n="checkout_gate_login">Log in</a>
+                      <button type="button" class="btn btn-primary" data-b3d-guest-continue data-i18n="checkout_gate_guest">Continue as guest</button>
+                      <a href="/3d/account/" class="btn btn-outline" data-b3d-login-next data-i18n="checkout_gate_login">Log in</a>
                       <a href="/3d/account/?tab=signup" class="btn btn-outline" data-b3d-login-next data-i18n="checkout_gate_signup">Create free account</a>
                     </div>
-                    <button type="button" class="b3d-checkout-gate__guest" data-b3d-guest-continue data-i18n="checkout_gate_guest">Continue as guest</button>
+                    <p class="b3d-checkout-gate__text" data-i18n="checkout_gate_text">No account needed. Log in if you want this order saved to your account, with tracking and Rewards points.</p>
                   </div>
                   <div class="b3d-checkout__login" data-b3d-checkout-login>
                     <span data-i18n="checkout_guest_label">Checking out as a guest - this order won&#8217;t be saved to an account.</span>
@@ -241,8 +246,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <section class="b3d-step" data-b3d-step="3">
                     <h3 class="b3d-step__h"><span class="b3d-step__n" aria-hidden="true">3</span><span data-i18n="co_step3">Your details</span></h3>
                     <div class="b3d-co__grid">
-                      <label><span data-i18n="checkout_first_name">First Name</span><input type="text" name="customer_first_name" required autocomplete="given-name" data-b3d-field="first_name"></label>
-                      <label><span data-i18n="checkout_last_name">Last Name</span><input type="text" name="customer_last_name" required autocomplete="family-name" data-b3d-field="last_name"></label>
+                      <label class="b3d-co__full"><span data-i18n="co_full_name">Full name</span><input type="text" required autocomplete="name" autocapitalize="words" data-b3d-full-name></label>
+                      <input type="hidden" name="customer_first_name" data-b3d-field="first_name"><input type="hidden" name="customer_last_name" data-b3d-field="last_name">
                       <label><span class="b3d-sa-only" data-i18n="checkout_phone">Phone</span><span class="b3d-bh-only" data-i18n="co_phone_bh">Bahrain mobile</span><input type="tel" name="customer_phone" required autocomplete="tel" placeholder="05XXXXXXXX" data-b3d-field="phone"></label>
                       <label><span data-i18n="co_phone_sa_opt">Saudi mobile (optional)</span><input type="tel" name="customer_phone_sa" autocomplete="off" placeholder="05XXXXXXXX" data-b3d-field="phone_sa"><small class="b3d-co__hint" data-i18n="co_phone_sa_hint">If you also have a Saudi number</small></label>
                       <label class="b3d-co__full"><span data-i18n="checkout_email">Email Address</span><input type="email" name="email" required autocomplete="email" data-b3d-field="email"><small class="b3d-co__hint" data-i18n="checkout_email_note">We'll send your order confirmation to this address.</small></label>
@@ -251,18 +256,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                       <p class="b3d-co__subh"><span class="b3d-sa-only" data-i18n="co_addr_sa">Delivery address</span><span class="b3d-bh-only" data-i18n="co_addr_bh">Bahrain address</span></p>
                       <div class="b3d-co__grid">
                         <label class="b3d-co__full"><span data-i18n="checkout_national_address">National Address (short code)</span><input type="text" name="customer_national_address" required maxlength="9" pattern="[A-Za-z]{4} ?[0-9]{4}" autocapitalize="characters" spellcheck="false" placeholder="e.g. RRRD2929" data-i18n-placeholder="checkout_national_placeholder" autocomplete="off" data-b3d-field="national_address"><small style="color:rgba(255,255,255,.45);font-size:.78rem;" data-i18n="checkout_national_hint">4 letters + 4 numbers, from your National Address (Absher or the SPL app).</small></label>
-                        <label><span data-i18n="checkout_building">Building Number</span><input type="text" name="customer_building" required maxlength="10" placeholder="e.g. 8 or 7584" data-i18n-placeholder="checkout_building_placeholder" autocomplete="address-line1" data-b3d-field="building"></label>
-                        <label><span data-i18n="checkout_apartment">Apartment, suite, etc. (optional)</span><input type="text" name="customer_apartment" autocomplete="address-line2" data-b3d-field="apartment"></label>
+                        <label class="b3d-co__full"><span data-i18n="co_street">Address: district, street, building number</span><input type="text" name="customer_street" required maxlength="90" placeholder="e.g. Al Rakah, King Saud St, building 12" data-i18n-placeholder="co_street_placeholder" autocomplete="street-address" data-b3d-field="street"></label>
+                        <div class="b3d-co__full b3d-co__na" data-b3d-na-help>
+                          <p data-b3d-na-note hidden data-i18n="co_na_note">No problem. We will ask you for it on WhatsApp before we ship: couriers in Saudi Arabia can&#39;t deliver without a National Address.</p>
+                          <a href="https://maps.splonline.com.sa/" target="_blank" rel="noopener noreferrer" data-i18n="co_na_find">Find my code on the map</a>
+                          <button type="button" data-b3d-na-toggle>I don&#39;t know my code</button>
+                        </div>
                         <label><span data-i18n="co_bh_flat">Flat / House no. (optional)</span><input type="text" name="customer_bh_flat" maxlength="30" placeholder="e.g. 12" autocomplete="address-line2" data-b3d-field="bh_flat"></label>
                         <label><span data-i18n="co_bh_building">Building</span><input type="text" name="customer_bh_building" required maxlength="20" placeholder="e.g. 1450" autocomplete="off" data-b3d-field="bh_building"></label>
                         <label><span data-i18n="co_bh_road">Road</span><input type="text" name="customer_bh_road" required maxlength="20" placeholder="e.g. 2803" autocomplete="off" data-b3d-field="bh_road"></label>
                         <label><span data-i18n="co_bh_block">Block</span><input type="text" name="customer_bh_block" required maxlength="20" placeholder="e.g. 428" autocomplete="off" data-b3d-field="bh_block"></label>
                         <label><span class="b3d-sa-only" data-i18n="checkout_city">City</span><span class="b3d-bh-only" data-i18n="co_bh_area">Area / City</span><input type="text" name="customer_city" required autocomplete="address-level2" data-b3d-field="city"></label>
-                        <label><span data-i18n="checkout_postal_code">Postal Code (optional)</span><input type="text" name="customer_postal_code" autocomplete="postal-code" data-b3d-field="postal_code"></label>
                       </div>
                     </div>
                     <p class="b3d-co__pickup" data-b3d-co-pickup hidden data-i18n="co_pickup_box">No address needed. Collect your order from our pickup point in Al Khobar, Saudi Arabia. We'll message you when it's ready.</p>
+                    <details class="b3d-co__more"><summary data-i18n="co_more">Add apartment, postal code or a note (optional)</summary>
+                      <div class="b3d-co__grid">
+                        <label><span data-i18n="checkout_apartment">Apartment, suite, etc. (optional)</span><input type="text" name="customer_apartment" autocomplete="address-line2" data-b3d-field="apartment"></label>
+                        <label><span data-i18n="checkout_postal_code">Postal Code (optional)</span><input type="text" name="customer_postal_code" autocomplete="postal-code" data-b3d-field="postal_code"></label>
+                      </div>
                     <label class="b3d-co__notes"><span data-i18n="checkout_notes">Notes (optional)</span><textarea name="customer_notes" placeholder="Delivery instructions, etc." data-i18n-placeholder="checkout_notes_placeholder"></textarea></label>
+                    </details>
                     <label class="b3d-checkout__save"><input type="checkbox" data-b3d-save-info><span data-i18n="checkout_save_info">Save this information for next time</span></label>
                   </section>
                   <section class="b3d-step" data-b3d-step="4">
@@ -278,22 +292,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <p class="b3d-paylater-note b3d-bh-only" data-i18n="co_bh_paynote">Tabby and Tamara are not available for Bahrain orders.</p>
                   <div class="b3d-pm-detail" data-pm-detail="card" hidden>
                     <h4 data-i18n="pm_card_h4">Card payment</h4>
-                    <p data-i18n="pm_card_p">After you fill in the delivery details below, you'll be taken to Paymob's secure payment page to pay by mada, Visa or Mastercard, then returned here.</p>
+                    <p data-i18n="pm_card_p">When you press Place Order, you'll be taken to Paymob's secure payment page to pay by mada, Visa or Mastercard, then returned here.</p>
                   </div>
     
                   <div class="b3d-pm-detail" data-pm-detail="applepay" hidden>
                     <h4>Apple Pay</h4>
-                    <p data-i18n="pm_applepay_p">After you fill in the delivery details below, you'll be taken to Paymob's secure payment page to pay with Apple Pay, then returned here.</p>
+                    <p data-i18n="pm_applepay_p">When you press Place Order, you'll be taken to Paymob's secure payment page to pay with Apple Pay, then returned here.</p>
                   </div>
     
                   <div class="b3d-pm-detail" data-pm-detail="tabby" hidden>
                     <h4 data-i18n="pm_tabby_label">Pay in 4 with Tabby</h4>
-                    <p data-i18n="pm_tabby_p">After you fill in the delivery details below, you'll be taken to Tabby's secure page to split your payment, then returned here.</p>
+                    <p data-i18n="pm_tabby_p">When you press Place Order, you'll be taken to Tabby's secure page to split your payment, then returned here.</p>
                   </div>
     
                   <div class="b3d-pm-detail" data-pm-detail="tamara" hidden>
                     <h4 data-i18n="pm_tamara_label">Pay Later with Tamara</h4>
-                    <p data-i18n="pm_tamara_p">After you fill in the delivery details below, you'll be taken to Tamara's secure page to arrange your payment, then returned here.</p>
+                    <p data-i18n="pm_tamara_p">When you press Place Order, you'll be taken to Tamara's secure page to arrange your payment, then returned here.</p>
                   </div>
     
                   <div class="b3d-pm-detail" data-pm-detail="cash" hidden>
@@ -344,7 +358,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
               <div class="b3d-co-bar" data-b3d-co-bar>
                 <div class="b3d-co-bar__total"><small data-i18n="cart_total_label">Total</small><b data-b3d-co-bar-total></b></div>
-                <button type="submit" form="b3d-checkout-form" class="btn btn-primary" data-i18n="checkout_submit">Place Order</button>
+                <button type="button" class="btn btn-primary b3d-co-bar__go" data-b3d-co-go data-i18n="co_go">Checkout</button>
+                <button type="submit" form="b3d-checkout-form" class="btn btn-primary b3d-co-bar__order" data-i18n="checkout_submit">Place Order</button>
               </div>
             </div>
         </div>

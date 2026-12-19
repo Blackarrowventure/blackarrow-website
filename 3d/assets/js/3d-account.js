@@ -335,7 +335,7 @@
     var panel = panelFor('account_addresses');
     if (!panel || !addr || typeof addr !== 'object') return;
     var name = [addr.first_name, addr.last_name].filter(Boolean).join(' ');
-    var street = [addr.national_address, addr.building, addr.apartment].filter(Boolean).join(', ')
+    var street = [addr.national_address || addr.street, addr.building, addr.apartment].filter(Boolean).join(', ')
       || [addr.bh_flat, addr.bh_building, addr.bh_road, addr.bh_block].filter(Boolean).join(', ');
     var city = [addr.city, addr.postal_code].filter(Boolean).join(' ');
     var phone = addr.phone || addr.phone_sa || '';

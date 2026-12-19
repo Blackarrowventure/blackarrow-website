@@ -260,7 +260,160 @@
     cart[id] = have + qty;
     saveCart(cart);
     pushAddToCartEvent(id, qty);
+    showAddedToast();
     return qty;
+  }
+
+  // ---- Phone layout (19 Dec 2026, mobile audit) ----
+  // Phones only: long pages keep every word, but the parts people rarely need are folded into
+  // tap-to-open rows. The HTML the server sends is unchanged, so search engines see all of it.
+  function isPhone() { return !!window.matchMedia && window.matchMedia('(max-width: 700px)').matches; }
+
+  // "Added to cart / View cart" message: the small number on the cart icon was easy to miss.
+  var toastTimer = null;
+  function showAddedToast() {
+    if (!isPhone() || document.querySelector('[data-b3d-cart-list]')) return;
+    var t = document.querySelector('.b3d-toast');
+    if (!t) {
+      t = document.createElement('div');
+      t.className = 'b3d-toast';
+      t.setAttribute('role', 'status');
+      document.body.appendChild(t);
+    }
+    t.innerHTML = '<span>' + T('js_toast_added') + '</span><a href="/3d/cart/">' + T('js_view_cart') + '</a>';
+    t.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('is-on'); }, 5000);
+  }
+
+  // A tap-to-open row: head (a heading) becomes the row's title, nodes go inside.
+  function foldUp(head, nodes, where, before) {
+    var d = document.createElement('details'), sum = document.createElement('summary'), body = document.createElement('div');
+    d.className = 'b3d-fold';
+    body.className = 'b3d-fold__body';
+    where.insertBefore(d, before || null);
+    sum.appendChild(head);
+    d.appendChild(sum);
+    nodes.forEach(function (n) { body.appendChild(n); });
+    d.appendChild(body);
+    return d;
+  }
+  // A whole section with one heading -> one row.
+  function foldSection(sec) {
+    if (!sec || sec.querySelector('.b3d-fold')) return null;
+    var head = sec.querySelector('h2, h3, .b3d-cat-side__name');
+    if (!head) return null;
+    var eyebrow = sec.querySelector('.b3d-cat-side__eyebrow');
+    if (eyebrow) head.textContent = eyebrow.textContent.trim() + ': ' + head.textContent.trim();
+    var box = sec.querySelector(':scope > .container') || sec;
+    var nodes = [].slice.call(box.childNodes).filter(function (n) { return n !== head && n.nodeName !== 'STYLE'; });
+    sec.classList.add('is-folded');
+    return foldUp(head, nodes, box);
+  }
+  // A section holding several "heading + content" groups -> one row per group.
+  function foldGroups(sec) {
+    [].slice.call(sec.querySelectorAll(':scope > h2')).forEach(function (h) {
+      var nodes = [], n = h.nextSibling;
+      while (n && n.nodeName !== 'H2') { nodes.push(n); n = n.nextSibling; }
+      var mark = document.createComment('');
+      sec.insertBefore(mark, h);
+      var d = foldUp(h, nodes, sec, mark);
+      mark.remove();
+      if (d.querySelector('.b3d-fold__body > details')) d.setAttribute('data-fold-faq', '');
+    });
+    sec.classList.add('is-folded');
+  }
+  function initPhoneLayout() {
+    if (!isPhone()) return;
+    document.querySelectorAll('main .b3d-pg').forEach(foldGroups);
+    document.querySelectorAll('.b3d-cat-side, main .b3d-guide-sec, main .b3d-kw, main [data-phone-fold]').forEach(foldSection);
+    [].slice.call(document.querySelectorAll('.footer__col'), 0, 2).forEach(foldSection);
+    // Wide tables scroll sideways inside their box: say so.
+    document.querySelectorAll('.b3d-pg__table--wide').forEach(function (t) {
+      t.parentNode.insertAdjacentHTML('beforebegin', '<p class="b3d-swipe-hint" aria-hidden="true">↔ ' + T('js_swipe_more') + '</p>');
+    });
+    document.querySelectorAll('[data-b3d-cat-grid]').forEach(function (g) { limitGrid(g, false); });
+    document.querySelectorAll('.b3d-art-sec [data-b3d-ids]').forEach(function (g) { limitGrid(g, false, 4); });
+    // The WhatsApp button steps aside while scrolling down (it covered text) and returns on
+    // scrolling up or near the end of the page.
+    var last = window.pageYOffset, busy = false;
+    window.addEventListener('scroll', function () {
+      if (busy) return;
+      busy = true;
+      requestAnimationFrame(function () {
+        busy = false;
+        var y = window.pageYOffset;
+        if (Math.abs(y - last) < 12) return;
+        var end = y + window.innerHeight > document.documentElement.scrollHeight - 200;
+        document.body.classList.toggle('b3d-scrolling-down', y > last && y > 200 && !end);
+        last = y;
+      });
+    }, { passive: true });
+  }
+  // Long category grids on phones: 12 products (4 in each 3D Artwork section), then "Show more".
+  var GRID_STEP = 12;
+  function limitGrid(grid, live, first) {
+    first = first || GRID_STEP;
+    var old = grid.parentNode.querySelector('.b3d-more');
+    if (old) old.remove();
+    if (!isPhone()) return;
+    var cards = [].slice.call(grid.children), shown = first;
+    if (cards.length <= first + 2) return;
+    function paint() { cards.forEach(function (c, i) { c.classList.toggle('is-more', i >= shown); }); }
+    paint();
+    if (!live) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn btn-outline b3d-more';
+    function label() { btn.textContent = T('js_show_more').replace('{n}', cards.length - shown); }
+    label();
+    btn.addEventListener('click', function () {
+      shown += GRID_STEP;
+      paint();
+      if (shown >= cards.length) btn.remove(); else label();
+    });
+    grid.parentNode.insertBefore(btn, grid.nextSibling);
+  }
+  // Product page: description clamped, everything below it in tap-to-open rows, one FAQ.
+  function phoneProduct(container) {
+    if (!isPhone()) return;
+    var desc = container.querySelector('.b3d-pd__desc');
+    if (desc && desc.scrollHeight > 130) {
+      desc.classList.add('is-clamped');
+      var more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'b3d-read-more';
+      more.textContent = T('js_read_more');
+      more.addEventListener('click', function () { desc.classList.remove('is-clamped'); more.remove(); });
+      desc.parentNode.insertBefore(more, desc.nextSibling);
+    }
+    container.querySelectorAll('.b3d-pd__features, .b3d-pd__specs, .b3d-pd__box, .b3d-pd__compat, .b3d-pd__warranty, .b3d-pd__guides, .b3d-pd__faq').forEach(foldSection);
+    var ship = container.querySelector('.b3d-pd__shipreturn');
+    if (ship) {
+      var h = document.createElement('h2');
+      h.textContent = T('js_ship_returns');
+      foldUp(h, [ship], ship.parentNode);
+    }
+    var faq = container.querySelector('.b3d-pd__faq .b3d-fold__body');
+    var more2 = document.querySelector('.b3d-pg [data-fold-faq]');
+    if (faq && more2) {
+      more2.querySelectorAll('.b3d-fold__body > details').forEach(function (d) { d.className = 'b3d-pd__faq-item'; faq.appendChild(d); });
+      more2.remove();
+    }
+  }
+  // What can be bought now comes first: in stock, then pre-order, then sold out. Each category
+  // keeps its own places in a mixed list. Printers in stock: best sellers first.
+  function shopOrder(list) {
+    var rank = function (p) { return p.available === false && !p.preorder ? 2 : p.preorder ? 1 : 0; };
+    var byCat = {};
+    list.forEach(function (p, i) { (byCat[p.category] = byCat[p.category] || []).push([p, i]); });
+    Object.keys(byCat).forEach(function (c) {
+      byCat[c].sort(function (a, b) {
+        return rank(a[0]) - rank(b[0]) ||
+          (c === '3D Printers' ? (a[0].bestSeller || 99) - (b[0].bestSeller || 99) : 0) || a[1] - b[1];
+      });
+    });
+    return list.map(function (p) { return byCat[p.category].shift()[0]; });
   }
 
   /* GA4/GTM ecommerce event — best-effort: if the product isn't in the
@@ -1513,6 +1666,13 @@
         options: brands.map(function (b) { return [b, b === 'Generic' && ar ? 'عام' : b, BRAND_LOGOS[b]]; }),
         test: function (p, v) { return (p.brand || '').toLowerCase() === v.toLowerCase(); } });
     }
+    // Quick price buttons on 3D printer lists (19 Dec 2026).
+    if (list.length && list.every(function (p) { return p.category === '3D Printers'; })) {
+      var bands = [['0-3000', ar ? 'أقل من 3,000' : 'Under 3,000'], ['3000-6000', ar ? '3,000 إلى 6,000' : '3,000 to 6,000'], ['6000-', ar ? 'أكثر من 6,000' : 'Over 6,000']];
+      var inBand = function (p, v) { var r = v.split('-'), n = currentPrice(p); return n >= +r[0] && (!r[1] || n < +r[1]); };
+      bands = bands.filter(function (b) { return list.some(function (p) { return inBand(p, b[0]); }); });
+      if (bands.length > 1) facets.push({ key: 'price', label: ar ? 'السعر (ريال)' : 'Price (SAR)', options: bands, test: inBand });
+    }
     // Brand row first (Afzal, 14 Dec 2026): shoppers pick a brand, then its series or material.
     return facets.filter(function (f) { return f.key === 'brand'; })
       .concat(facets.filter(function (f) { return f.key !== 'brand'; }));
@@ -1552,11 +1712,13 @@
 
   // A grid with its chip rows above it (brand and category pages). wa: that page's waShopState.
   function renderGridWithChips(list, grid, wa) {
+    list = shopOrder(list);
     var facets, picked = {}, rows = null;
     function draw() {
       renderGrid(list.filter(function (p) {
         return facets.every(function (f) { return !picked[f.key] || picked[f.key] === 'All' || f.test(p, picked[f.key]); });
       }), grid);
+      limitGrid(grid, true);
     }
     // Rebuilt on each pick, so choosing a brand brings up (or hides) its series row.
     function build() {
@@ -1595,6 +1757,7 @@
       filamentMaterial: 'All',
       accessoryCompat: 'All',
       series: 'All',
+      priceBand: 'All',
       priceMin: null,
       priceMax: null,
       page: 1
@@ -1673,7 +1836,8 @@
       var facets = chipFacets(products.filter(function (p) { return state.cat === 'All' || p.category === state.cat; }), { brand: state.brand });
       if (!facets.some(function (f) { return f.key === 'series'; })) state.series = 'All';
       if (seriesEl) seriesEl.remove();
-      seriesEl = chipRows(facets, { series: state.series, material: state.filamentMaterial, brand: state.brand }, function (key, v) {
+      seriesEl = chipRows(facets, { series: state.series, material: state.filamentMaterial, brand: state.brand, price: state.priceBand }, function (key, v) {
+        if (key === 'price') state.priceBand = v;
         if (key === 'series') state.series = v;
         if (key === 'material') { state.filamentMaterial = v; if (els.filamentMaterialSelect) els.filamentMaterialSelect.value = v; }
         if (key === 'brand') { state.brand = v; state.series = 'All'; if (els.brandSelect) els.brandSelect.value = v; }
@@ -1682,6 +1846,9 @@
       });
       if (seriesEl) els.grid.parentNode.insertBefore(seriesEl, els.grid);
       if (state.series !== 'All') list = list.filter(function (p) { return seriesOf(p) === state.series; });
+      var priceFacet = facets.filter(function (f) { return f.key === 'price'; })[0];
+      if (!priceFacet) state.priceBand = 'All';
+      else if (state.priceBand !== 'All') list = list.filter(function (p) { return priceFacet.test(p, state.priceBand); });
 
       if (state.sort === 'price-asc') list.sort(function (a, b) { return currentPrice(a) - currentPrice(b); });
       if (state.sort === 'price-desc') list.sort(function (a, b) { return currentPrice(b) - currentPrice(a); });
@@ -1691,7 +1858,7 @@
       // catalog), keeping the same slots in the list so printers and parts stay where they are.
       if (state.sort === 'default') {
         var art = list.filter(function (p) { return p.category === '3D Artwork'; }).reverse();
-        list = list.map(function (p) { return p.category === '3D Artwork' ? art.shift() : p; });
+        list = shopOrder(list.map(function (p) { return p.category === '3D Artwork' ? art.shift() : p; }));
       }
 
       var totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
@@ -1831,6 +1998,7 @@
         state.filamentMaterial = 'All';
         state.accessoryCompat = 'All';
         state.series = 'All';
+        state.priceBand = 'All';
         state.page = 1;
         apply();
       });
@@ -2247,7 +2415,7 @@
       box.querySelector('strong').textContent = cityEl.value;
       return;
     }
-    box.innerHTML = '<p><span aria-hidden="true">📍 </span>' + (ar
+    box.innerHTML = '<p>' + (ar
       ? 'في الخبر أو الدمام أو الظهران؟ التوصيل <strong>مجاني ويصل في اليوم نفسه</strong>. اختر مدينتك:'
       : 'In Khobar, Dammam or Dhahran? Delivery is <strong>free and arrives the same day</strong>. Pick your city:') + '</p>' +
       '<div class="b3d-local-delivery__cities">' + LOCAL_CITIES.map(function (c) {
@@ -2952,7 +3120,11 @@
   // Hidden fields are also switched off, so the browser skips their checks and they aren't sent.
   // Email is hidden too for a bank-transfer or cash pickup order (card, Apple Pay, Tabby and
   // Tamara need one). The optional Saudi number only shows for Bahrain.
-  var ADDR_SA = ['national_address', 'building', 'apartment'];
+  var ADDR_SA = ['national_address', 'street', 'apartment'];
+  // "I don't know my short code": the order still goes through with a written address, marked so
+  // the shop asks for the National Address before shipping (couriers may not carry a parcel
+  // without one since 1 Jan 2026).
+  var naUnknown = false;
   var ADDR_BH = ['bh_flat', 'bh_building', 'bh_road', 'bh_block'];
   var ADDR_ANY = ['city', 'postal_code'];
   function syncPickupFields(checkout, pickup) {
@@ -2962,7 +3134,7 @@
     form.querySelectorAll('[data-b3d-field]').forEach(function (el) {
       var key = el.getAttribute('data-b3d-field');
       var off;
-      if (ADDR_SA.indexOf(key) >= 0) off = pickup || bh;
+      if (ADDR_SA.indexOf(key) >= 0) off = pickup || bh || (key === 'national_address' && naUnknown) || (key === 'street' && !naUnknown);
       else if (ADDR_BH.indexOf(key) >= 0) off = pickup || !bh;
       else if (ADDR_ANY.indexOf(key) >= 0) off = pickup;
       else if (key === 'phone_sa') off = !bh;
@@ -2974,6 +3146,13 @@
     });
     var addr = form.querySelector('[data-b3d-co-addr]');
     if (addr) addr.hidden = pickup;
+    var naHelp = form.querySelector('[data-b3d-na-help]');
+    if (naHelp) {
+      naHelp.hidden = pickup || bh;
+      naHelp.querySelector('[data-b3d-na-toggle]').textContent = T(naUnknown ? 'co_na_have' : 'co_na_unknown');
+      naHelp.querySelector('[data-b3d-na-note]').hidden = !naUnknown;
+      naHelp.querySelector('a').hidden = naUnknown;
+    }
     var pickupBox = form.querySelector('[data-b3d-co-pickup]');
     if (pickupBox) pickupBox.hidden = !pickup;
   }
@@ -2992,8 +3171,8 @@
       email: get('email'),
       phone: get('customer_phone'),
       city: get('customer_city'),
-      street: get('customer_national_address'),
-      building: get('customer_building'),
+      street: get('customer_national_address') || (get('customer_street') ? ('No short code yet, ask customer. ' + get('customer_street')).slice(0, 120) : ''),
+      building: '',
       apartment: get('customer_apartment'),
       postalCode: get('customer_postal_code')
     };
@@ -3065,6 +3244,14 @@
       if (gate) gate.hidden = !on;
       document.body.classList.toggle('b3d-login-gate', !!on);
     }
+    // Before that choice is made, the bar at the bottom of a phone screen says "Checkout" and leads to it.
+    var goBtn = document.querySelector('[data-b3d-co-go]');
+    if (goBtn && gate) {
+      goBtn.addEventListener('click', function () { gate.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (en) {
+        document.body.classList.toggle('b3d-gate-seen', en[0].isIntersecting);
+      }, { threshold: 0.6 }).observe(gate);
+    }
     root.querySelectorAll('[data-b3d-login-next]').forEach(function (a) {
       a.addEventListener('click', function () {
         try { localStorage.setItem('b3d_after_login', JSON.stringify({ to: location.pathname, at: Date.now() })); } catch (e) {}
@@ -3093,6 +3280,8 @@
         if (loginRow) loginRow.hidden = !!user || gated;
         if (rewardsPromo) rewardsPromo.hidden = !!user || gated;
         if (signedInRow) signedInRow.hidden = !user;
+        var thanksAcc = document.querySelector('[data-b3d-thanks-account]');
+        if (thanksAcc) thanksAcc.hidden = !!user;
         if (user && emailEl) emailEl.textContent = user.email;
         if (user) {
           var checkoutEmailField = form && form.querySelector('[data-b3d-field="email"]');
@@ -3104,6 +3293,8 @@
               var field = form.querySelector('[data-b3d-field="' + key + '"]');
               if (field && !field.value) field.value = addr[key];
             });
+            var fullEl = form.querySelector('[data-b3d-full-name]');
+            if (fullEl && !fullEl.value) fullEl.value = [addr.first_name, addr.last_name].filter(Boolean).join(' ');
             var phoneField = form.querySelector('[data-b3d-field="phone"]');
             if (phoneField && !phoneField.value && profile.phone) phoneField.value = profile.phone;
           });
@@ -3824,13 +4015,13 @@
   function initAddressChecks(form) {
     var rules = [
       { name: 'customer_national_address', tidy: function (v) { return toLatinDigits(v).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8); }, ok: /^[A-Z]{4}[0-9]{4}$/, msg: 'checkout_national_invalid' },
-      { name: 'customer_building', tidy: function (v) { return toLatinDigits(v).replace(/[^0-9A-Za-z /-]/g, '').slice(0, 10); }, ok: /[0-9]/, msg: 'checkout_building_invalid' }
+      { name: 'customer_street', tidy: function (v) { return v.replace(/^\s+/, ''); }, ok: /\S.{5,}/, msg: 'co_street_invalid' }
     ];
     rules.forEach(function (r) {
       var el = form.querySelector('[name="' + r.name + '"]');
       if (!el) return;
       var check = function () {
-        if (r.name === 'customer_national_address' && document.body.classList.contains('b3d-is-bahrain')) { el.setCustomValidity(''); return; }
+        if (el.disabled || document.body.classList.contains('b3d-is-bahrain')) { el.setCustomValidity(''); return; }
         var tidy = r.tidy(el.value);
         if (tidy !== el.value) el.value = tidy;
         el.setCustomValidity(!tidy || r.ok.test(tidy) ? '' : T(r.msg));
@@ -3839,7 +4030,29 @@
       el.addEventListener('blur', check);
       el._b3dCheck = check;
     });
-    return function () { rules.forEach(function (r) { var el = form.querySelector('[name="' + r.name + '"]'); if (el && el._b3dCheck) el._b3dCheck(); }); };
+    // One "Full name" box; the first word and the rest fill the two name fields the payment
+    // pages and the CRM expect.
+    var full = form.querySelector('[data-b3d-full-name]');
+    var first = form.querySelector('[name="customer_first_name"]'), family = form.querySelector('[name="customer_last_name"]');
+    if (full) {
+      var splitName = function () {
+        var words = full.value.trim().split(/\s+/).filter(Boolean);
+        first.value = words[0] || '';
+        family.value = words.slice(1).join(' ');
+        full.setCustomValidity(words.length === 1 ? T('co_full_name_two') : '');
+      };
+      full.addEventListener('input', splitName);
+      full.addEventListener('change', splitName);
+      full._b3dSplit = splitName;
+    }
+    var naBtn = form.querySelector('[data-b3d-na-toggle]');
+    if (naBtn) naBtn.addEventListener('click', function () {
+      naUnknown = !naUnknown;
+      updateOrderTotals();
+      var next = form.querySelector('[name="' + (naUnknown ? 'customer_street' : 'customer_national_address') + '"]');
+      if (next) next.focus();
+    });
+    return function () { if (full) full._b3dSplit(); rules.forEach(function (r) { var el = form.querySelector('[name="' + r.name + '"]'); if (el && el._b3dCheck) el._b3dCheck(); }); };
   }
 
   // ---- Bank transfer receipt (Afzal, 4 Dec 2026) ----
@@ -4798,11 +5011,12 @@
           '<h1 class="b3d-pd__title">' + L(p, 'name') + '</h1>' +
           '<a class="b3d-pd__rating" href="#b3d-pd-reviews" data-pd-rating hidden></a>' +
           '<div class="b3d-pd__price-row"><div class="b3d-pd__price" data-pd-price>' + initialPriceHtml + '</div><span data-pd-save>' + initialSaveHtml + '</span></div>' + vatNoteHtml(p) +
+          '<div class="b3d-pd__top"><div class="b3d-pd__extras">' +
           productCashbackHtml(p, hasVariants ? initV.price : currentPrice(p)) +
           '<div data-pd-bnpl>' + (selectionOut() ? '' : bnplHtml(hasVariants ? initV.price : currentPrice(p), p.currency, p.category, p)) + '</div>' +
           '<div data-pd-offer>' + offerBoxHtml(p, hasVariants ? initV.price : currentPrice(p)) + '</div>' +
-          variantSelectorHtml +
-          (p.bundlePick ? '' : pdActionsHtml) +
+          '</div><div class="b3d-pd__buybox">' + variantSelectorHtml +
+          (p.bundlePick ? '' : pdActionsHtml) + '</div></div>' +
           trustRowHtml(p) +
           '<div data-pd-eta>' + (p.preorder ? preorderEtaHtml(p) : selectionOut() ? '' : etaHtml(p)) + '</div>' +
           '<p class="b3d-pd__desc">' + (L(p, 'description') || '') + '</p>' +
@@ -4824,6 +5038,28 @@
             '<div><strong>' + T('js_returns_heading') + '</strong><p>' + T('js_returns_desc_prefix') + ' <a href="/3d/returns/">' + T('footer_returns') + '</a> ' + T('js_returns_desc_suffix') + '</p></div>' +
           '</div>' +
         '</div>';
+
+      // Phones: sold-out colours wait behind a "Show sold-out colours" button (the CSS hides them).
+      var swatchBox = container.querySelector('.b3d-pd__swatches');
+      var soldBtn = null;
+      function syncSold() {
+        if (!swatchBox) return;
+        var all = swatchBox.querySelectorAll('[data-variant-idx]').length;
+        var sold = swatchBox.querySelectorAll('.is-unavailable').length;
+        var fold = sold > 0 && sold < all;
+        swatchBox.classList.toggle('has-sold', fold);
+        if (!soldBtn) {
+          soldBtn = document.createElement('button');
+          soldBtn.type = 'button';
+          soldBtn.className = 'b3d-sold-toggle';
+          soldBtn.addEventListener('click', function () { swatchBox.classList.toggle('is-all'); syncSold(); });
+          swatchBox.appendChild(soldBtn);
+        }
+        soldBtn.hidden = !fold;
+        soldBtn.setAttribute('aria-expanded', String(swatchBox.classList.contains('is-all')));
+        soldBtn.textContent = T(swatchBox.classList.contains('is-all') ? 'js_sold_hide' : 'js_sold_show').replace('{n}', sold);
+      }
+      syncSold();
 
       container.querySelectorAll('[data-thumb-src]').forEach(function (btn) {
         btn.addEventListener('click', function () {
@@ -4930,6 +5166,7 @@
             selectedVariant = parseInt(btn.getAttribute('data-variant-idx'), 10);
             if (selectedVariant < 0) return;
             syncOptions();
+            syncSold();
             syncQtyLimit();
             var v = p.variants[selectedVariant];
             container.querySelector('[data-pd-price]').innerHTML = variantPriceHtml(v, p);
@@ -5120,6 +5357,7 @@
         });
       }
 
+      phoneProduct(container);
       renderRelated(container, products, p);
     });
   }
@@ -5341,7 +5579,9 @@
     // One message at a time (audit 13 Dec 2026): a ticker of 8+ moving links was hard to read
     // and to tap on phones. Messages rotate every 5 s, pause while pointed at or focused, and
     // the visitor can pause them with the button. The site's Motion toggle also pauses them.
-    var msg = T('announce_1');
+    // Phones get their own short wording (announce_phone) so each message fits on one line.
+    var msg = isPhone() ? T('announce_phone') : 'announce_phone';
+    if (!msg || msg === 'announce_phone') msg = T('announce_1');
     if (!msg || msg === 'announce_1') return;
     var AR = document.documentElement.getAttribute('dir') === 'rtl';
     // A message may start with [until=ISO date]: it is dropped after that moment.
@@ -5432,8 +5672,11 @@
     var nameEl = bar.querySelector('.b3d-sticky-atc__name');
     var priceEl = bar.querySelector('.b3d-sticky-atc__price');
     var btn = bar.querySelector('.b3d-sticky-atc__btn');
-    nameEl.textContent = L(p, 'name');
     function sync() {
+      // The chosen colour or option is named here: this bar can be used before scrolling to them.
+      var picked = container.querySelector('[data-pd-variants] [aria-pressed="true"]');
+      var v = picked && p.variants ? p.variants[+picked.getAttribute('data-variant-idx')] : null;
+      nameEl.textContent = (v ? LVariant(v) + ' · ' : '') + L(p, 'name');
       btn.textContent = addBtn.textContent;
       btn.disabled = addBtn.disabled;
       var pr = container.querySelector('[data-pd-price] .b3d-price') || container.querySelector('[data-pd-price]');
@@ -5457,10 +5700,13 @@
     var ticking = false;
     function check() {
       ticking = false;
-      var now = addBtn.isConnected && addBtn.getBoundingClientRect().bottom < 0;
+      var box = addBtn.getBoundingClientRect();
+      var now = addBtn.isConnected && (box.bottom < 60 || box.top > window.innerHeight - 20);
       if (now !== offScreen) { offScreen = now; show(); }
     }
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+    var varBox = container.querySelector('[data-pd-variants]');
+    if (varBox) new MutationObserver(sync).observe(varBox, { attributes: true, attributeFilter: ['aria-pressed'], subtree: true });
     if (mq.addEventListener) mq.addEventListener('change', show);
     check();
   }
@@ -5524,8 +5770,16 @@
       });
     }
 
+    // Phones show "1 / 12" instead of a long row of tiny dots.
+    var counter = document.createElement('span');
+    counter.className = 'b3d-slider__count';
+    counter.setAttribute('aria-hidden', 'true');
+    counter.textContent = '1 / ' + slides.length;
+    dotsWrap.parentNode.appendChild(counter);
+
     function go(i) {
       index = (i + slides.length) % slides.length;
+      counter.textContent = (index + 1) + ' / ' + slides.length;
       track.style.transform = 'translateX(-' + (index * 100) + '%)';
       setSlideFocus();
       dotsWrap.querySelectorAll('[data-dot]').forEach(function (d, di) {
@@ -5999,6 +6253,7 @@
   }
 
   function autoInit() {
+    initPhoneLayout();
     updateCartBadges();
     initMotionToggle();
     initAnnouncementBar();
@@ -6074,6 +6329,7 @@
           renderGrid(ids.map(function (id) {
             return products.filter(function (p) { return p.id === id; })[0];
           }).filter(Boolean), grid);
+          if (grid.closest('.b3d-art-sec')) limitGrid(grid, true, 4);
         });
       });
     });
