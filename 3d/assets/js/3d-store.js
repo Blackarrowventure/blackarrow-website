@@ -3140,7 +3140,7 @@
     try { sessionStorage.removeItem(PENDING_ORDER_KEY); } catch (e) {}
     try { localStorage.removeItem(PENDING_ORDER_KEY); } catch (e) {}
   }
-  var W3F_ACCESS_KEY = '217e03f8-59ef-45c3-9cf8-048f27ba0586';
+  var W3F_ACCESS_KEY = '607593a3-caee-4a4c-b4e7-a6210a00af5f';
 
   // The server sends the "Order CONFIRMED" emails itself once the gateway
   // confirms the payment (api/_lib/order-emails.js). This waits a few seconds
