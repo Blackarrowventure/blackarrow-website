@@ -1578,6 +1578,7 @@
     var idx = list.indexOf(id);
     if (idx === -1) { list.push(id); } else { list.splice(idx, 1); }
     try { localStorage.setItem(COMPARE_KEY, JSON.stringify(list.slice(-4))); } catch (e) {}
+    showComparePill();
   }
 
   function injectItemListSeo(products, scriptId, listName) {
@@ -5534,73 +5535,250 @@
 
   /* ---------------- Compare page ---------------- */
 
+  /* Up to 4 products side by side (20 Dec 2026). Each column has a picker, its options (Standalone /
+     Combo), live price and stock, and Add to Cart. The list is the same one the ⇄ buttons use, and it is
+     also kept in the address (?p=id,id) so a comparison can be shared. ?all=printers shows every printer. */
+  var CMP_MAX = 4;
+  // One row per fact. The same fact has different names in the catalog ("Max Speed", "Print Speed"...):
+  // the first name a product has is used. The last value is the row's label.
+  var CMP_ROWS = [
+    [['Build Volume'], 'cmp_r_volume'],
+    [['Multi-Color Printing', 'Multi-Colour', 'Toolheads', 'Filament System', 'Tool System'], 'cmp_r_multi'],
+    [['Max Speed', 'Max Speed / Acceleration', 'Print Speed'], 'cmp_r_speed'],
+    [['Max Acceleration', 'Acceleration'], 'cmp_r_accel'],
+    [['Nozzle'], 'cmp_r_nozzle'],
+    [['Max Hot End Temperature', 'Max Nozzle Temperature'], 'cmp_r_hotend'],
+    [['Max Bed Temperature'], 'cmp_r_bed'],
+    [['Chamber', 'Active Chamber Heating', 'Max Chamber Temperature', 'Enclosure'], 'cmp_r_chamber'],
+    [['Supported Filament'], 'cmp_r_filament'],
+    [['Bed Leveling', 'Calibration', 'Auto Features'], 'cmp_r_level'],
+    [['Filtration'], 'cmp_r_filter'],
+    [['Display'], 'cmp_r_display'],
+    [['Connectivity'], 'cmp_r_connect'],
+    [['Software', 'Slicer'], 'cmp_r_software'],
+    [['Dimensions', 'Full Dimensions'], 'cmp_r_size'],
+    [['Weight'], 'cmp_r_weight']
+  ];
+
   function renderComparePage(container) {
     fetchProducts().then(function (products) {
-      // /3d/compare/?all=printers compares every 3D printer in the catalog; otherwise the
-      // visitor's own compare list is used.
       var allPrinters = /[?&]all=printers(&|$)/.test(location.search);
-      var ids = getCompareList();
-      var items = allPrinters
-        ? products.filter(function (p) { return p.category === '3D Printers'; })
-        : ids.map(function (id) { return products.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean);
-      if (items.length < 2) {
-        container.innerHTML = '<div class="b3d-empty"><h2 style="color:#fff;">' + T('js_nothing_to_compare_h2') + '</h2>' +
-          '<p>' + T('js_nothing_to_compare_p') + '</p>' +
-          '<a href="/3d/compare/?all=printers" class="btn btn-primary">' + T('js_compare_all_printers') + '</a> ' +
-          '<a href="/3d/shop/" class="btn btn-outline">' + T('cart_go_shop') + '</a></div>';
-        return;
+      var byId = {}, picked = {}, diffOnly = false;
+      products.forEach(function (p) { byId[p.id] = p; });
+      var printers = products.filter(function (p) { return p.category === '3D Printers'; });
+      var known = function (id, i, list) { return byId[id] && list.indexOf(id) === i; };
+
+      function startList() {
+        if (allPrinters) return printers.map(function (p) { return p.id; });
+        var shared = /[?&]p=([^&]*)/.exec(location.search);
+        if (shared) return shared[1].replace(/%2C/gi, ',').split(',').filter(known).slice(0, CMP_MAX);
+        var saved = null;
+        try { saved = localStorage.getItem(COMPARE_KEY); } catch (e) {}
+        if (saved !== null) return getCompareList().filter(known).slice(0, CMP_MAX);
+        // First visit: three popular printers that can be ordered (stock or pre-order), so the page is never empty.
+        var ready = printers.filter(function (p) { var st = optionState(p, firstOption(p)); return st === 'in' || st === 'pre'; }).map(function (p) { return p.id; });
+        return ['bambu-lab-a1-mini', 'bambu-lab-a1', 'bambu-lab-a2l', 'bambu-lab-p2s', 'elegoo-centauri-carbon-2', 'bambu-lab-p1s', 'snapmaker-u1'].filter(function (id) { return ready.indexOf(id) !== -1; })
+          .concat(ready).filter(known).slice(0, 3);
+      }
+      function firstOption(p) {
+        if (!p.variants || !p.variants.length) return null;
+        for (var i = 0; i < p.variants.length; i++) if (p.variants[i].available !== false) return i;
+        return 0;
+      }
+      function optionState(p, vi) { return stockState(p, vi == null ? null : p.variants[vi]); }
+      // Colours and build-your-own packs are chosen on the product page, not in a small column.
+      function needsPage(p) { return !!p.bundlePick || (p.variants || []).some(function (v) { return v.swatch; }); }
+
+      var ids = startList();
+      function optionOf(p) { if (!(p.id in picked)) picked[p.id] = firstOption(p); return picked[p.id]; }
+      function save() {
+        if (allPrinters) return;
+        try { localStorage.setItem(COMPARE_KEY, JSON.stringify(ids)); } catch (e) {}
+        try { history.replaceState(null, '', location.pathname + (ids.length ? '?p=' + ids.join(',') : '')); } catch (e) {}
       }
 
-      function availabilityLabel(p) {
-        if (p.preorder) return T('promo_preorder_badge');
-        if (p.available === false) return outText(p);
-        return T('promo_instock_badge');
+      function selectHtml(slot) {
+        var cur = ids[slot], cat = cur || ids.length ? byId[cur || ids[0]].category : '3D Printers', brands = [];
+        var word = T(cat === '3D Printers' ? 'cmp_choose' : 'cmp_choose_other');
+        // On a phone the brand is only in the list's group title, so the model name fits the box.
+        var label = function (p) { return isPhone() && cat === '3D Printers' ? p.name.replace((p.brand || '') + ' ', '') : L(p, 'name'); };
+        var pool = products.filter(function (p) { return p.category === cat; });
+        pool.forEach(function (p) { if (brands.indexOf(p.brand || '') === -1) brands.push(p.brand || ''); });
+        return '<select class="b3d-cmp__select" data-cmp-pick="' + slot + '" aria-label="' + word + ' ' + (slot + 1) + '">' +
+          (cur ? '' : '<option value="">' + word + '</option>') +
+          brands.map(function (b) {
+            return '<optgroup label="' + pdEsc(b || categoryLabel(cat)) + '">' + pool.filter(function (p) { return (p.brand || '') === b; }).map(function (p) {
+              return '<option value="' + p.id + '"' + (p.id === cur ? ' selected' : ids.indexOf(p.id) !== -1 ? ' disabled' : '') + '>' + pdEsc(label(p)) + '</option>';
+            }).join('') + '</optgroup>';
+          }).join('') + '</select>';
       }
 
-      // Build the row list from the specs each product actually has,
-      // instead of a fixed list of labels that rarely match real spec
-      // keys (which left most rows blank). A spec appears as a row if
-      // at least one compared item has it.
-      var specLabels = [];
-      items.forEach(function (p) {
-        LSpecs(p).forEach(function (row) {
-          if (specLabels.indexOf(row[0]) === -1) specLabels.push(row[0]);
+      // "Anycubic Kobra 3 Max Combo" under the Kobra 3 Max reads better as "Combo".
+      function optionName(p, v) {
+        var short = cardPillLabel(LVariant(v));
+        [L(p, 'name'), p.name, p.name.replace((p.brand || '') + ' ', '')].forEach(function (n) { short = short.replace(n, '').trim(); });
+        return short || T('cmp_printer_only');
+      }
+      function cardHtml(p, slot) {
+        var vi = optionOf(p), v = vi == null ? null : p.variants[vi], st = optionState(p, vi), name = L(p, 'name');
+        var img = (v && v.image) || primaryImage(p), page = needsPage(p), blocked = st === 'out' || st === 'soon';
+        return '<div class="b3d-cmp__cell b3d-cmp__card" role="columnheader"><div class="b3d-cmp__box">' +
+          '<a class="b3d-cmp__img" href="' + productUrl(p) + '" tabindex="-1" aria-hidden="true">' +
+            (img ? '<img src="' + img + '"' + (imgSrcset(img) ? ' srcset="' + imgSrcset(img) + '" sizes="240px"' : '') + ' alt="" width="240" height="240">' : '') + '</a>' +
+          (allPrinters ? '' : '<button type="button" class="b3d-cmp__x" data-cmp-remove="' + p.id + '" aria-label="' + T('cmp_remove') + ' ' + pdEsc(name) + '"><span aria-hidden="true">&times;</span></button>') +
+          (allPrinters ? '<a class="b3d-cmp__name" href="' + productUrl(p) + '">' + name + '</a>' : selectHtml(slot)) +
+          (p.variants && p.variants.length > 1 && !page
+            ? '<div class="b3d-cmp__opts" role="group" aria-label="' + T('js_options') + '">' + p.variants.map(function (x, i) {
+                return '<button type="button" data-cmp-opt="' + p.id + '|' + i + '" aria-pressed="' + (i === vi) + '" title="' + pdEsc(LVariant(x)) + '"' + (optionState(p, i) === 'out' ? ' class="is-out"' : '') + '>' + pdEsc(optionName(p, x)) + '</button>';
+              }).join('') + '</div>' : '') +
+          (page ? '<a class="b3d-cmp__buy" href="' + productUrl(p) + '"><span>' + T('js_view_product') + '</span></a>'
+            : '<button type="button" class="b3d-cmp__buy" data-cmp-buy="' + p.id + '"' + (blocked ? ' disabled' : '') + '>' + (blocked ? '' : CART_SVG) + '<span>' + (blocked ? outText(p) : cardActionLabel(p, false)) + '</span></button>') +
+          '<a class="b3d-cmp__more" href="' + productUrl(p) + '" aria-label="' + T('cmp_full') + ': ' + pdEsc(name) + '">' + T('cmp_full') + '</a>' +
+        '</div></div>';
+      }
+      function emptyHtml(slot, extra) {
+        return '<div class="b3d-cmp__cell b3d-cmp__card' + (extra ? ' is-extra' : '') + '" role="columnheader"><label class="b3d-cmp__box b3d-cmp__box--empty">' +
+          '<span class="b3d-cmp__plus" aria-hidden="true">+</span><b>' + T(ids.length && byId[ids[0]].category !== '3D Printers' ? 'cmp_add_other' : 'cmp_add') + '</b>' + selectHtml(slot) + '</label></div>';
+      }
+
+      function priceCell(p) {
+        var vi = optionOf(p), v = vi == null ? null : p.variants[vi];
+        var now = v ? v.price : currentPrice(p), was = v ? v.oldPrice : (p.onSale && p.salePrice != null ? p.price : 0);
+        return '<b class="b3d-cmp__price">' + money(now, p.currency) + '</b>' +
+          (was > now ? ' <s>' + money(was, p.currency) + '</s> <span class="b3d-cmp__off" dir="ltr">-' + Math.round((was - now) / was * 100) + '%</span>' : '');
+      }
+      function stockCell(p) {
+        var vi = optionOf(p), st = optionState(p, vi), left = needsPage(p) ? null : maxQtyOf(lineId(p.id, vi));
+        return '<span class="b3d-cmp__stock is-' + st + '">' + (st === 'in' && left && left <= 3 ? T('js_only_n_in_stock').replace('{n}', left) : T(STOCK_LABEL[st])) + '</span>';
+      }
+      function deliveryCell(p) {
+        var st = optionState(p, optionOf(p));
+        if (st === 'pre') return L(p, 'preorderEta');
+        if (st !== 'in') return '';
+        return T(p.category === '3D Printers' ? 'cmp_del_printer' : 'cmp_del_other');
+      }
+      // Arabic rows are in the same order as the English ones, so facts are found by their English name.
+      function spec(p, names) {
+        var en = p.specs || [], out = LSpecs(p);
+        for (var n = 0; n < names.length; n++) for (var i = 0; i < en.length; i++) if (en[i][0] === names[n]) return (out[i] || en[i])[1];
+        return '';
+      }
+      function multi(p) {
+        var t = spec(p, CMP_ROWS[1][0]);
+        if (t) return t;
+        var combo = (p.variants || []).filter(function (v) { return /combo/i.test(v.label); })[0];
+        return combo ? LVariant(combo) : '';
+      }
+
+      function rows(items) {
+        var isPrinter = function (p) { return p.category === '3D Printers'; };
+        var list = [[T('js_cmp_price'), priceCell], [T('js_cmp_availability'), stockCell], [T('cmp_r_delivery'), deliveryCell], [T('js_cmp_brand'), function (p) { return p.brand || ''; }]];
+        if (items.some(isPrinter)) {
+          CMP_ROWS.forEach(function (r) { list.push([T(r[1]), r[1] === 'cmp_r_multi' ? multi : function (p) { return spec(p, r[0]); }]); });
+        }
+        // Filament, accessories: their own rows, as written in the catalog.
+        var used = items.some(isPrinter) ? [].concat.apply([], CMP_ROWS.map(function (r) { return r[0]; })) : [];
+        items.forEach(function (p) {
+          if (isPrinter(p)) return;
+          (p.specs || []).forEach(function (r, i) {
+            if (used.indexOf(r[0]) !== -1) return;
+            used.push(r[0]);
+            list.push([(LSpecs(p)[i] || r)[0], function (q) { return spec(q, [r[0]]); }]);
+          });
         });
+        return list.map(function (r) { return [r[0], items.map(function (p) { return r[1](p) || '—'; })]; })
+          .filter(function (r) { return r[1].some(function (c) { return c !== '—'; }); });
+      }
+      function same(cells) {
+        var norm = cells.map(function (c) { return c.toLowerCase().replace(/×/g, 'x').replace(/\s+/g, ''); });
+        return norm.length > 1 && norm.every(function (c) { return c === norm[0]; });
+      }
+
+      function draw(focus) {
+        var items = ids.map(function (id) { return byId[id]; });
+        // Wide screens always show 4 places; phones show one free place, next to the chosen printers.
+        var free = allPrinters ? 0 : CMP_MAX - items.length, cols = items.length + free;
+        var scroller = container.querySelector('.b3d-cmp__scroll'), x = scroller ? scroller.scrollLeft : 0;
+        var head = items.map(cardHtml).join(''), blanks = '';
+        for (var i = 0; i < free; i++) {
+          head += emptyHtml(items.length + i, i > 0);
+          blanks += '<div class="b3d-cmp__cell' + (i ? ' is-extra' : '') + '" role="cell"></div>';
+        }
+        var body = !items.length ? '' : rows(items).filter(function (r) { return !diffOnly || !same(r[1]); }).map(function (r) {
+          return '<div class="b3d-cmp__row" role="row"><div class="b3d-cmp__label" role="rowheader"><span>' + r[0] + '</span></div>' +
+            r[1].map(function (c) { return '<div class="b3d-cmp__cell" role="cell">' + c + '</div>'; }).join('') + blanks + '</div>';
+        }).join('');
+        container.innerHTML = '<div class="b3d-cmp" style="--cols:' + cols + ';--filled:' + (items.length + (free ? 1 : 0)) + '">' +
+          '<div class="b3d-cmp__tools"><label><input type="checkbox" data-cmp-diff' + (diffOnly ? ' checked' : '') + (items.length < 2 ? ' disabled' : '') + '> <span>' + T('cmp_diff') + '</span></label>' +
+            (allPrinters ? '<a href="/3d/compare/">' + T('cmp_back') + '</a>' : '<a href="/3d/compare/?all=printers">' + T('js_compare_all_printers') + '</a>') + '</div>' +
+          '<div class="b3d-cmp__bar" aria-hidden="true"><div class="b3d-cmp__bar-in"><span class="b3d-cmp__bar-pad"></span>' + items.map(function (p) { return '<span>' + L(p, 'name') + '</span>'; }).join('') + '</div></div>' +
+          '<div class="b3d-cmp__scroll" tabindex="0" role="region" aria-label="' + T('compare_h1') + '"><div class="b3d-cmp__table" role="table" aria-label="' + T('compare_h1') + '">' +
+            '<div class="b3d-cmp__row b3d-cmp__head" role="row"><div class="b3d-cmp__label" role="columnheader"><span class="sr-only">' + T('cmp_r_spec') + '</span></div>' + head + '</div>' + body +
+          '</div></div>' +
+          (items.length < 2 ? '<p class="b3d-cmp__hint">' + T('cmp_hint') + '</p>' : '') + '</div>';
+        scroller = container.querySelector('.b3d-cmp__scroll');
+        scroller.scrollLeft = x;
+        scroller.addEventListener('scroll', placeBar, { passive: true });
+        placeBar();
+        var el = focus && container.querySelector(focus);
+        if (el) el.focus({ preventScroll: true });
+      }
+      // Printer names stay under the menu while the rows scroll past.
+      function placeBar() {
+        var strip = container.querySelector('.b3d-cmp__bar'), head = container.querySelector('.b3d-cmp__head'), nav = document.querySelector('.navbar');
+        if (!strip || !head) return;
+        var top = nav ? Math.max(0, Math.round(nav.getBoundingClientRect().bottom)) : 0;
+        var box = container.getBoundingClientRect();
+        strip.parentNode.style.setProperty('--w', box.width + 'px');
+        strip.style.top = top + 'px';
+        strip.style.left = box.left + 'px';
+        strip.style.width = box.width + 'px';
+        strip.classList.toggle('is-on', ids.length > 0 && head.getBoundingClientRect().bottom < top + 10 && box.bottom > top + 120);
+        strip.scrollLeft = container.querySelector('.b3d-cmp__scroll').scrollLeft;
+      }
+      window.addEventListener('scroll', placeBar, { passive: true });
+      window.addEventListener('resize', placeBar);
+
+      container.addEventListener('change', function (e) {
+        if (e.target.matches('[data-cmp-diff]')) { diffOnly = e.target.checked; draw('[data-cmp-diff]'); return; }
+        if (!e.target.matches('[data-cmp-pick]') || !byId[e.target.value]) return;
+        var slot = Math.min(+e.target.getAttribute('data-cmp-pick'), ids.length);
+        ids[slot] = e.target.value;
+        save();
+        draw('[data-cmp-pick="' + slot + '"]');
       });
-
-      function specLookup(p, label) {
-        var row = LSpecs(p).filter(function (r) { return r[0] === label; })[0];
-        return row ? row[1] : '—';
-      }
-
-      var html = '<table class="b3d-compare-table"><thead><tr><th></th>' +
-        items.map(function (p) {
-          return '<th><a href="' + productUrl(p) + '" style="color:#fff;">' + L(p, 'name') + '</a></th>';
-        }).join('') + '</tr></thead><tbody>';
-
-      html += '<tr><td>' + T('js_cmp_price') + '</td>' + items.map(function (p) { return '<td>' + money(currentPrice(p), p.currency) + '</td>'; }).join('') + '</tr>';
-      html += '<tr><td>' + T('js_cmp_availability') + '</td>' + items.map(function (p) { return '<td>' + availabilityLabel(p) + '</td>'; }).join('') + '</tr>';
-      html += '<tr><td>' + T('js_cmp_brand') + '</td>' + items.map(function (p) { return '<td>' + (p.brand || '—') + '</td>'; }).join('') + '</tr>';
-      // Printing technology, from each printer's own "printerType" field (not guessed).
-      if (items.some(function (p) { return p.printerType; })) {
-        html += '<tr><td>' + T('js_cmp_tech') + '</td>' + items.map(function (p) { return '<td>' + (p.printerType || '—') + '</td>'; }).join('') + '</tr>';
-      }
-      // With many products side by side, a spec only one of them lists adds a row of dashes;
-      // show it only when at least two of the compared products have it.
-      if (items.length > 4) {
-        specLabels = specLabels.filter(function (label) {
-          return items.filter(function (p) { return specLookup(p, label) !== '—'; }).length >= 2;
-        });
-      }
-
-      specLabels.forEach(function (label) {
-        html += '<tr><td>' + label + '</td>' + items.map(function (p) { return '<td>' + specLookup(p, label) + '</td>'; }).join('') + '</tr>';
+      container.addEventListener('click', function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        if (b.hasAttribute('data-cmp-remove')) {
+          ids = ids.filter(function (id) { return id !== b.getAttribute('data-cmp-remove'); });
+          save();
+          draw('[data-cmp-pick]');
+        } else if (b.hasAttribute('data-cmp-opt')) {
+          var o = b.getAttribute('data-cmp-opt').split('|');
+          picked[o[0]] = +o[1];
+          draw('[data-cmp-opt="' + b.getAttribute('data-cmp-opt') + '"]');
+        } else if (b.hasAttribute('data-cmp-buy')) {
+          var p = byId[b.getAttribute('data-cmp-buy')], line = lineId(p.id, optionOf(p));
+          flashLabel(b.querySelector('span'), addToCart(line, 1) ? T('js_added') : T('js_only_n_available').replace('{n}', maxQtyOf(line)), 1600);
+        }
       });
-
-      html += '</tbody></table>';
-      container.innerHTML = '<div class="b3d-compare-wrap">' + html + '</div>' +
-        (allPrinters ? '' : '<p class="b3d-compare-all"><a href="/3d/compare/?all=printers">' + T('js_compare_all_printers') + ' →</a></p>');
+      draw();
     });
+  }
+
+  // After pressing ⇄ in the shop: a small bar with the number picked and a link to the comparison.
+  function showComparePill() {
+    if (document.querySelector('[data-b3d-compare]')) return;
+    var n = getCompareList().length, bar = document.querySelector('.b3d-cmp-pill');
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.className = 'b3d-cmp-pill';
+      bar.setAttribute('role', 'status');
+      document.body.appendChild(bar);
+    }
+    bar.innerHTML = '<span>' + T('cmp_pill').replace('{n}', n) + '</span><a href="/3d/compare/">' + T('js_compare_btn') + '</a>';
+    bar.classList.toggle('is-on', n > 0);
   }
 
   /* ---------------- Announcement bar ---------------- */

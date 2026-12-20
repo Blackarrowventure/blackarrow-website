@@ -1560,11 +1560,6 @@ main.b3d-light .b3d-vat-note { color: rgba(0,0,0,.5); }
 
 .b3d-related__title { color: #fff; font-size: 1.3rem; margin: 50px 0 20px; }
 
-/* Compare table */
-.b3d-compare-table { width: 100%; border-collapse: collapse; }
-.b3d-compare-table th, .b3d-compare-table td { padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,.08); text-align: left; color: rgba(255,255,255,.85); font-size: .88rem; }
-.b3d-compare-table th { color: #fff; font-size: .95rem; }
-.b3d-compare-table td:first-child, .b3d-compare-table th:first-child { color: rgba(255,255,255,.5); }
 
 /* Payment methods (checkout layout — no gateway connected yet) */
 .b3d-payment-methods { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-bottom: 18px; }
@@ -3470,12 +3465,6 @@ html { scroll-padding-top: 96px; }
 }
 .b3d-bnpl__fee { display: block; font-size: .78rem; opacity: .8; margin-top: 2px; }
 
-/* ---- Compare table: scrolls sideways on its own, first column stays visible ---- */
-.b3d-compare-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.b3d-compare-wrap .b3d-compare-table th, .b3d-compare-wrap .b3d-compare-table td { min-width: 130px; vertical-align: top; }
-.b3d-compare-wrap .b3d-compare-table td:first-child, .b3d-compare-wrap .b3d-compare-table th:first-child { position: sticky; inset-inline-start: 0; z-index: 1; background: #1a1a1a; min-width: 120px; }
-.b3d-compare-all { margin-top: 16px; font-weight: 700; }
-.b3d-compare-all a { color: var(--clr-accent); }
 main.b3d-light .b3d-pd__specs h2 { color: #111; }
 
 /* ---- Mobile sticky Add to Cart bar (product pages, phones only) ---- */
@@ -4469,7 +4458,6 @@ main.b3d-light .b3d-shipping-note.is-unlocked { color: #065f46; }
   .footer .b3d-footer-pay .b3d-footer-pay__chip, .footer .b3d-footer-pay .b3d-footer-pay__chip.b3d-footer-pay__chip--text { height: 32px; }
   /* --- second look at the screenshots --- */
   .b3d-account { min-height: 620px; }
-  [data-b3d-compare]:empty { min-height: 420px; }
   main .overline { display: none; }
   main .section-header { margin-bottom: 12px !important; }
   main .section-header h1 { font-size: 1.4rem !important; line-height: 1.3 !important; }
@@ -4502,3 +4490,71 @@ main.b3d-light .b3d-shipping-note.is-unlocked { color: #065f46; }
 .b3d-thanks.is-failed .b3d-shipping-note, .b3d-thanks.is-pending .b3d-shipping-note, .b3d-thanks.is-failed .b3d-thanks__card, .b3d-thanks.is-failed .b3d-thanks__next, .b3d-thanks.is-failed .b3d-thanks__account, .b3d-thanks.is-failed [data-b3d-thanks-email] { display: none; }
 .b3d-thanks.is-failed .b3d-thanks__lead { margin-bottom: 18px; }
 .b3d-paylater-note[hidden] { display: none; }
+
+/* ---- Compare page (20 Dec 2026): up to 4 products side by side ---- */
+.b3d-cmp-title { text-align: center; max-width: 720px; margin: 0 auto 26px; }
+.b3d-cmp-title p { color: rgba(255,255,255,.75); font-size: 1.05rem; line-height: 1.6; margin: 10px auto 0; }
+[data-b3d-compare]:empty { min-height: 1100px; }
+.b3d-cmp { --label: 180px; --gap: 14px; --colw: minmax(210px, 1fr); color: #fff; }
+.b3d-cmp__tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; margin-bottom: 14px; }
+.b3d-cmp__tools label { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; cursor: pointer; }
+.b3d-cmp__tools input { width: 20px; height: 20px; accent-color: var(--clr-accent); }
+.b3d-cmp__tools input:disabled, .b3d-cmp__tools input:disabled + span { opacity: .45; }
+.b3d-cmp__tools a { display: inline-flex; align-items: center; min-height: 44px; color: var(--clr-accent); font-weight: 700; }
+.b3d-cmp__scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.b3d-cmp__table { min-width: 100%; width: max-content; }
+.b3d-cmp__row { display: grid; grid-template-columns: var(--label) repeat(var(--cols), var(--colw)); column-gap: var(--gap); border-bottom: 1px solid rgba(255,255,255,.1); }
+.b3d-cmp__row:nth-child(even) { background: rgba(255,255,255,.045); }
+.b3d-cmp__head { border: 0; padding-bottom: 14px; }
+.b3d-cmp__cell { width: 0; min-width: 100%; padding: 14px 12px; font-size: .95rem; line-height: 1.55; overflow-wrap: anywhere; }
+.b3d-cmp__label { position: sticky; inset-inline-start: 0; z-index: 2; padding: 14px 12px; background: #1f1f1f; color: rgba(255,255,255,.78); font-size: .88rem; font-weight: 700; line-height: 1.5; }
+.b3d-cmp__head .b3d-cmp__label { background: none; z-index: 0; }
+.b3d-cmp__cell.b3d-cmp__card { padding: 0; }
+.b3d-cmp__box { position: relative; display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 14px; border: 1px solid rgba(255,255,255,.14); border-radius: 18px; background: rgba(255,255,255,.05); }
+.b3d-cmp__img { display: block; aspect-ratio: 1; border-radius: 12px; background: #fff; overflow: hidden; }
+.b3d-cmp__img img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 10px; }
+.b3d-cmp__x { position: absolute; z-index: 1; top: 4px; inset-inline-end: 4px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; cursor: pointer; }
+.b3d-cmp__x span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #2b2b2b; box-shadow: 0 0 0 2px #fff; color: #fff; font-size: 1.25rem; line-height: 1; }
+.b3d-cmp__x:hover span { background: #b3261e; }
+.b3d-cmp__select { width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 12px; background: #161616; color: #fff; font-family: inherit; font-size: 1rem; font-weight: 700; text-overflow: ellipsis; cursor: pointer; }
+.b3d-cmp__name { display: flex; align-items: center; min-height: 46px; color: #fff; font-weight: 800; }
+.b3d-cmp__opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.b3d-cmp__opts button { flex: 1 1 auto; min-height: 44px; padding: 6px 8px; border: 1px solid rgba(255,255,255,.28); border-radius: 10px; background: none; color: #fff; font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer; }
+.b3d-cmp__opts button[aria-pressed="true"] { border-color: var(--clr-accent); box-shadow: inset 0 0 0 1px var(--clr-accent); }
+.b3d-cmp__opts .is-out { text-decoration: line-through; color: rgba(255,255,255,.7); }
+.b3d-cmp__buy { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; margin-top: auto; padding: 8px 12px; border: 0; border-radius: 12px; background: var(--clr-accent); color: #1a1a1a !important; font: inherit; font-weight: 800; text-decoration: none; cursor: pointer; }
+.b3d-cmp__buy svg { width: 18px; height: 18px; flex: none; }
+.b3d-cmp__buy:disabled { background: rgba(255,255,255,.14); color: rgba(255,255,255,.8) !important; cursor: not-allowed; }
+.b3d-cmp__more { padding: 4px; text-align: center; color: rgba(255,255,255,.8); font-size: .88rem; text-decoration: underline; }
+.b3d-cmp__box--empty { align-items: center; justify-content: center; gap: 14px; border: 2px dashed rgba(255,255,255,.28); background: none; text-align: center; cursor: pointer; }
+.b3d-cmp__plus { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: rgba(245,158,11,.16); color: var(--clr-accent); font-size: 1.9rem; line-height: 1; }
+.b3d-cmp__price { font-size: 1.15rem; white-space: nowrap; }
+.b3d-cmp__cell s { color: rgba(255,255,255,.65); white-space: nowrap; }
+.b3d-cmp__off { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--clr-accent); color: #1a1a1a; font-size: .8rem; font-weight: 800; }
+.b3d-cmp__stock { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(255,255,255,.12); font-size: .85rem; font-weight: 800; }
+.b3d-cmp__stock.is-in { background: rgba(16,185,129,.18); color: #5ee0b0; }
+.b3d-cmp__stock.is-pre, .b3d-cmp__stock.is-soon { background: rgba(245,158,11,.18); color: #fbbf4d; }
+.b3d-cmp__stock.is-out { background: rgba(239,68,68,.18); color: #ff9d95; }
+.b3d-cmp__hint { margin-top: 18px; text-align: center; color: rgba(255,255,255,.8); }
+.b3d-cmp__bar { position: fixed; z-index: 90; overflow: hidden; visibility: hidden; background: #111; box-shadow: 0 8px 18px rgba(0,0,0,.45); }
+.b3d-cmp__bar.is-on { visibility: visible; }
+.b3d-cmp__bar-in { display: grid; grid-template-columns: var(--label) repeat(var(--cols), var(--colw)); column-gap: var(--gap); min-width: 100%; width: max-content; }
+.b3d-cmp__bar-in span { width: 0; min-width: 100%; padding: 10px 12px; font-size: .9rem; font-weight: 800; line-height: 1.3; }
+.b3d-cmp-pill { position: fixed; bottom: calc(18px + env(safe-area-inset-bottom)); left: 50%; z-index: 1100; display: flex; align-items: center; gap: 14px; padding: 8px; padding-inline-start: 18px; border: 1px solid var(--clr-accent); border-radius: 999px; background: #1a1a1a; color: #fff; font-weight: 700; white-space: nowrap; box-shadow: 0 10px 28px rgba(0,0,0,.45); transform: translateX(-50%); visibility: hidden; }
+.b3d-cmp-pill.is-on { visibility: visible; }
+.b3d-cmp-pill a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: var(--clr-accent); color: #1a1a1a !important; font-weight: 800; text-decoration: none; }
+body.b3d-has-sticky-atc .b3d-cmp-pill { bottom: calc(84px + env(safe-area-inset-bottom)); }
+@media (max-width: 900px) {
+  /* Phones and small tablets: the row's name sits above its values, so two printers fit side by side. */
+  .b3d-cmp { --gap: 10px; --colw: calc((var(--w, 100vw) - 10px) / 2); }
+  .b3d-cmp__row, .b3d-cmp__bar-in { grid-template-columns: repeat(var(--filled), var(--colw)); }
+  .b3d-cmp .is-extra, .b3d-cmp__bar-pad, .b3d-cmp__head .b3d-cmp__label { display: none; }
+  .b3d-cmp__label { position: static; grid-column: 1 / -1; padding: 12px 8px 0; background: none; color: #fbbf4d; font-size: .84rem; }
+  .b3d-cmp__label span { position: sticky; inset-inline-start: 8px; display: inline-block; }
+  .b3d-cmp__cell { padding: 4px 8px 12px; font-size: .92rem; }
+  .b3d-cmp__box { padding: 8px; gap: 8px; border-radius: 14px; }
+  .b3d-cmp__select { padding: 8px; font-size: 16px; }
+  .b3d-cmp__buy { font-size: .92rem; padding: 8px 6px; }
+  .b3d-cmp__bar-in span { padding: 10px 8px; font-size: .84rem; }
+}
+@media (min-width: 620px) and (max-width: 900px) { .b3d-cmp { --colw: calc((var(--w, 100vw) - 20px) / 3); } }
