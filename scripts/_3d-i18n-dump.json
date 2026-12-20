@@ -599,13 +599,45 @@
     "en": "Tabuk",
     "ar": "تبوك"
   },
+  "cmp_add": {
+    "en": "Add a printer",
+    "ar": "أضف طابعة"
+  },
+  "cmp_add_other": {
+    "en": "Add a product",
+    "ar": "أضف منتجًا"
+  },
+  "cmp_back": {
+    "en": "Back to my comparison",
+    "ar": "العودة إلى مقارنتي"
+  },
+  "cmp_choose": {
+    "en": "Choose a printer",
+    "ar": "اختر طابعة"
+  },
+  "cmp_choose_other": {
+    "en": "Choose a product",
+    "ar": "اختر منتجًا"
+  },
+  "cmp_del_other": {
+    "en": "Khobar, Dammam and Dhahran: free, same day. Other Saudi cities: 4–6 business days.",
+    "ar": "الخبر والدمام والظهران: مجانًا في اليوم نفسه. باقي مدن المملكة: 4–6 أيام عمل."
+  },
+  "cmp_del_printer": {
+    "en": "Free delivery. Khobar, Dammam and Dhahran: same day. Other Saudi cities: 4–6 business days.",
+    "ar": "توصيل مجاني. الخبر والدمام والظهران: في اليوم نفسه. باقي مدن المملكة: 4–6 أيام عمل."
+  },
+  "cmp_diff": {
+    "en": "Show differences only",
+    "ar": "اعرض الفروقات فقط"
+  },
   "cmp_faq1_a": {
-    "en": "Press the ⇄ button on any product card in the shop. Up to four products are compared side by side; adding a fifth replaces the oldest one.",
-    "ar": "اضغط زر ⇄ على أي منتج في المتجر. تتم مقارنة حتى أربعة منتجات جنباً إلى جنب، وإضافة منتج خامس تستبدل أقدمها."
+    "en": "Choose a printer from any list at the top of this page, or press the ⇄ button on a product card in the shop. Up to four are compared side by side, and you can share the page link with someone else.",
+    "ar": "اختر طابعة من أي قائمة في أعلى هذه الصفحة، أو اضغط زر ⇄ على بطاقة المنتج في المتجر. يمكنك مقارنة حتى أربع طابعات جنبًا إلى جنب، ومشاركة رابط الصفحة مع غيرك."
   },
   "cmp_faq1_q": {
-    "en": "How do I add products to compare?",
-    "ar": "كيف أضيف منتجات للمقارنة؟"
+    "en": "How do I add printers to compare?",
+    "ar": "كيف أضيف طابعات للمقارنة؟"
   },
   "cmp_faq2_a": {
     "en": "Start with the Bambu Lab A1 mini and A1: both level the bed automatically and work with the AMS lite for multicolour printing. Then compare build volume against the size of the parts you want to print.",
@@ -622,6 +654,10 @@
   "cmp_faq3_q": {
     "en": "Do the prices include VAT?",
     "ar": "هل الأسعار شاملة ضريبة القيمة المضافة؟"
+  },
+  "cmp_full": {
+    "en": "Full details",
+    "ar": "كل التفاصيل"
   },
   "cmp_help_1": {
     "en": "Build volume: the largest part you can print in one piece.",
@@ -664,8 +700,96 @@
     "ar": "اقرأ: مقارنة Bambu Lab A1 وA1 mini وA2L"
   },
   "cmp_help_p": {
-    "en": "Use the compare button on any printer in the shop to see printers side by side. These are the specifications that matter most:",
-    "ar": "استخدم زر المقارنة في أي طابعة داخل المتجر لعرض الطابعات جنبًا إلى جنب. هذه أهم المواصفات:"
+    "en": "Choose the printers at the top of this page, or press the compare button on any printer in the shop. These are the specifications that matter most:",
+    "ar": "اختر الطابعات من أعلى هذه الصفحة، أو اضغط زر المقارنة في أي طابعة داخل المتجر. هذه أهم المواصفات:"
+  },
+  "cmp_hint": {
+    "en": "Choose at least two printers to compare them.",
+    "ar": "اختر طابعتين على الأقل للمقارنة بينهما."
+  },
+  "cmp_pill": {
+    "en": "Compare list: {n} of 4",
+    "ar": "قائمة المقارنة: {n} من 4"
+  },
+  "cmp_printer_only": {
+    "en": "Printer only",
+    "ar": "الطابعة فقط"
+  },
+  "cmp_r_accel": {
+    "en": "Max acceleration",
+    "ar": "أقصى تسارع"
+  },
+  "cmp_r_bed": {
+    "en": "Max bed temperature",
+    "ar": "أقصى حرارة للسرير"
+  },
+  "cmp_r_chamber": {
+    "en": "Chamber",
+    "ar": "الحجرة"
+  },
+  "cmp_r_connect": {
+    "en": "Connectivity",
+    "ar": "الاتصال"
+  },
+  "cmp_r_delivery": {
+    "en": "Delivery",
+    "ar": "التوصيل"
+  },
+  "cmp_r_display": {
+    "en": "Display",
+    "ar": "الشاشة"
+  },
+  "cmp_r_filament": {
+    "en": "Supported filament",
+    "ar": "الخامات المناسبة"
+  },
+  "cmp_r_filter": {
+    "en": "Air filter",
+    "ar": "فلتر الهواء"
+  },
+  "cmp_r_hotend": {
+    "en": "Max nozzle temperature",
+    "ar": "أقصى حرارة للفوهة"
+  },
+  "cmp_r_level": {
+    "en": "Bed levelling",
+    "ar": "تسوية السرير"
+  },
+  "cmp_r_multi": {
+    "en": "Multicolour printing",
+    "ar": "الطباعة متعددة الألوان"
+  },
+  "cmp_r_nozzle": {
+    "en": "Nozzle",
+    "ar": "الفوهة"
+  },
+  "cmp_r_size": {
+    "en": "Printer size",
+    "ar": "أبعاد الطابعة"
+  },
+  "cmp_r_software": {
+    "en": "Software",
+    "ar": "البرنامج"
+  },
+  "cmp_r_spec": {
+    "en": "Specification",
+    "ar": "المواصفة"
+  },
+  "cmp_r_speed": {
+    "en": "Max speed",
+    "ar": "السرعة القصوى"
+  },
+  "cmp_r_volume": {
+    "en": "Build volume",
+    "ar": "حجم الطباعة"
+  },
+  "cmp_r_weight": {
+    "en": "Weight",
+    "ar": "الوزن"
+  },
+  "cmp_remove": {
+    "en": "Remove",
+    "ar": "إزالة"
   },
   "co_addr_bh": {
     "en": "Bahrain address",
@@ -796,12 +920,16 @@
     "ar": "تابي متاح للطلبات حتى 2,000 ريال. لهذا الطلب يمكنك الدفع لاحقًا مع تمارا."
   },
   "compare_h1": {
-    "en": "Compare Products",
-    "ar": "مقارنة المنتجات"
+    "en": "Compare 3D printers",
+    "ar": "قارن بين الطابعات ثلاثية الأبعاد"
   },
   "compare_overline": {
-    "en": "Side by Side",
-    "ar": "جنباً إلى جنب"
+    "en": "Spec comparison",
+    "ar": "مقارنة المواصفات"
+  },
+  "compare_sub": {
+    "en": "Pick up to 4 printers and see size, speed, temperatures, colours, price and stock side by side.",
+    "ar": "اختر حتى 4 طابعات وقارن الحجم والسرعة والحرارة والألوان والسعر والتوفر جنبًا إلى جنب."
   },
   "coupon_apply": {
     "en": "Apply",

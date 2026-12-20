@@ -193,8 +193,12 @@
           "Up to 65 °C"
         ],
         [
-          "Max Speed / Acceleration",
-          "1,400 mm/s / 25,000 mm/s²"
+          "Max Speed",
+          "1,400 mm/s"
+        ],
+        [
+          "Max Acceleration",
+          "25,000 mm/s²"
         ],
         [
           "Nozzle",
@@ -219,6 +223,22 @@
         [
           "Filtration",
           "HEPA H11"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Display",
+          "5-inch touchscreen"
+        ],
+        [
+          "Connectivity",
+          "Wi-Fi 6, USB"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
         ],
         [
           "Dimensions",
@@ -276,8 +296,12 @@
           "حتى 65 °م"
         ],
         [
-          "السرعة / التسارع",
-          "1,400 مم/ث / 25,000 مم/ث²"
+          "السرعة القصوى",
+          "حتى 1,400 مم/ث"
+        ],
+        [
+          "التسارع",
+          "حتى 25,000 مم/ث²"
         ],
         [
           "الفوهة",
@@ -302,6 +326,22 @@
         [
           "الفلترة",
           "HEPA H11"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 5 بوصة"
+        ],
+        [
+          "الاتصال",
+          "Wi-Fi 6، USB"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
         ],
         [
           "الأبعاد",
@@ -458,6 +498,34 @@
           "HEPA H11"
         ],
         [
+          "Max Speed",
+          "1,400 mm/s"
+        ],
+        [
+          "Max Acceleration",
+          "25,000 mm/s²"
+        ],
+        [
+          "Chamber",
+          "Enclosed"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Display",
+          "5-inch touchscreen"
+        ],
+        [
+          "Connectivity",
+          "Wi-Fi 6, USB"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "413 × 538 × 540 mm"
         ],
@@ -527,6 +595,34 @@
         [
           "الفلترة",
           "HEPA H11"
+        ],
+        [
+          "السرعة القصوى",
+          "حتى 1,400 مم/ث"
+        ],
+        [
+          "التسارع",
+          "حتى 25,000 مم/ث²"
+        ],
+        [
+          "الحجرة",
+          "مغلقة"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 5 بوصة"
+        ],
+        [
+          "الاتصال",
+          "Wi-Fi 6، USB"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
         ],
         [
           "الأبعاد",
@@ -715,8 +811,20 @@
           "Orca-Flashforge, OrcaSlicer"
         ],
         [
+          "Chamber",
+          "Open frame; enclosure kit sold separately by Flashforge"
+        ],
+        [
+          "Display",
+          "4.3-inch touchscreen"
+        ],
+        [
           "Dimensions",
           "363 × 402 × 448 mm (with spools)"
+        ],
+        [
+          "Weight",
+          "11.4 kg"
         ]
       ],
       "seoTitle": "Flashforge AD5X Price in Saudi Arabia (Pre-Order) | 4-Colour",
@@ -798,8 +906,20 @@
           "Orca-Flashforge وOrcaSlicer"
         ],
         [
+          "الحجرة",
+          "هيكل مفتوح؛ تبيع Flashforge طقم الحجرة المغلقة منفصلًا"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 4.3 بوصة"
+        ],
+        [
           "الأبعاد",
           "363 × 402 × 448 مم (مع البكرات)"
+        ],
+        [
+          "الوزن",
+          "11.4 كجم"
         ]
       ]
     },
@@ -956,6 +1076,26 @@
           "Micro SD Card"
         ],
         [
+          "Multi-Color Printing",
+          "AMS lite in the Combo (up to 4 colors)"
+        ],
+        [
+          "Chamber",
+          "Open frame (no enclosure)"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Filtration",
+          "None (open frame)"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "347 x 315 x 365 mm"
         ],
@@ -1027,6 +1167,26 @@
           "بطاقة Micro SD"
         ],
         [
+          "الطباعة متعددة الألوان",
+          "مع AMS lite في الكومبو (حتى 4 ألوان)"
+        ],
+        [
+          "الحجرة",
+          "هيكل مفتوح (بدون حجرة مغلقة)"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الفلترة",
+          "لا يوجد (هيكل مفتوح)"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
+        ],
+        [
           "أبعاد الطابعة",
           "347 × 315 × 365 مم"
         ],
@@ -1044,7 +1204,9 @@
         "لوح PEI بامبو الأملس",
         "لوح PEI بامبو ثنائي الملمس",
         "وحدة AMS lite (الباقة)"
-      ]
+      ],
+      "preorderEta": "Pre-order: delivery expected about 20 days after order confirmation",
+      "preorderEta_ar": "طلب مسبق: التسليم المتوقع خلال 20 يومًا تقريبًا من تأكيد الطلب"
     },
     {
       "id": "bambu-lab-a1",
@@ -1192,6 +1354,26 @@
           "Wi-Fi / Micro SD / app control"
         ],
         [
+          "Chamber",
+          "Open frame (no enclosure)"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Filtration",
+          "None (open frame)"
+        ],
+        [
+          "Display",
+          "3.5-inch touchscreen"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "465 x 410 x 430 mm"
         ],
@@ -1241,6 +1423,26 @@
           "Wi-Fi / Micro SD / التحكم عبر التطبيق"
         ],
         [
+          "الحجرة",
+          "هيكل مفتوح (بدون حجرة مغلقة)"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الفلترة",
+          "لا يوجد (هيكل مفتوح)"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 3.5 بوصة"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
+        ],
+        [
           "أبعاد الطابعة",
           "465 × 410 × 430 مم"
         ],
@@ -1248,7 +1450,9 @@
           "الوزن",
           "8.3 كجم"
         ]
-      ]
+      ],
+      "preorderEta": "Pre-order: delivery expected about 20 days after order confirmation",
+      "preorderEta_ar": "طلب مسبق: التسليم المتوقع خلال 20 يومًا تقريبًا من تأكيد الطلب"
     },
     {
       "id": "bambu-lab-a2l",
@@ -1380,6 +1584,22 @@
           "Wi-Fi"
         ],
         [
+          "Chamber",
+          "Open frame (no enclosure)"
+        ],
+        [
+          "Filtration",
+          "None (open frame)"
+        ],
+        [
+          "Display",
+          "3.5-inch touchscreen"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "544 x 529 x 505 mm"
         ],
@@ -1439,6 +1659,22 @@
         [
           "الاتصال",
           "Wi-Fi"
+        ],
+        [
+          "الحجرة",
+          "هيكل مفتوح (بدون حجرة مغلقة)"
+        ],
+        [
+          "الفلترة",
+          "لا يوجد (هيكل مفتوح)"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 3.5 بوصة"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
         ],
         [
           "أبعاد الطابعة",
@@ -1561,15 +1797,51 @@
         ],
         [
           "Multi-Color Printing",
-          "Depending on configuration"
+          "AMS 2 Pro included (4 colors, drying up to 65 °C)"
         ],
         [
           "Supported Filament",
-          "PLA / PETG / TPU / ABS / ASA / PA and similar, depending on settings"
+          "PLA / PETG / TPU / ABS / ASA / PC / PA / PET / PVA / PPS and CF/GF composites"
         ],
         [
           "Max Speed",
           "1,000 mm/s"
+        ],
+        [
+          "Nozzle",
+          "Dual, 0.4 mm hardened steel (0.2 / 0.6 / 0.8 mm supported)"
+        ],
+        [
+          "Max Acceleration",
+          "20,000 mm/s²"
+        ],
+        [
+          "Max Bed Temperature",
+          "120 °C"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Filtration",
+          "G3 pre-filter, H12 HEPA, activated carbon"
+        ],
+        [
+          "Display",
+          "5-inch touchscreen"
+        ],
+        [
+          "Connectivity",
+          "Wi-Fi (2.4 / 5 GHz), USB"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
+          "Dimensions",
+          "492 x 514 x 626 mm"
         ],
         [
           "Weight",
@@ -1594,15 +1866,51 @@
         ],
         [
           "الطباعة متعددة الألوان",
-          "حسب التجهيز"
+          "تشمل AMS 2 Pro (4 ألوان، تجفيف حتى 65 °م)"
         ],
         [
           "الخامات المناسبة",
-          "PLA / PETG / TPU / ABS / ASA / PA وخامات مشابهة حسب الإعدادات"
+          "PLA / PETG / TPU / ABS / ASA / PC / PA / PET / PVA / PPS والخامات المدعمة CF/GF"
         ],
         [
           "السرعة القصوى",
           "حتى 1,000 مم/ث"
+        ],
+        [
+          "الفوهة",
+          "فوهتان، 0.4 مم فولاذ مقوّى (تدعم 0.2 / 0.6 / 0.8 مم)"
+        ],
+        [
+          "التسارع",
+          "حتى 20,000 مم/ث²"
+        ],
+        [
+          "حرارة السرير",
+          "حتى 120 °م"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الفلترة",
+          "فلتر أولي G3، HEPA H12، كربون نشط"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 5 بوصة"
+        ],
+        [
+          "الاتصال",
+          "Wi-Fi (2.4 / 5 GHz)، USB"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
+        ],
+        [
+          "أبعاد الطابعة",
+          "492 × 514 × 626 مم"
         ],
         [
           "الوزن",
@@ -1721,7 +2029,7 @@
         ],
         [
           "Nozzle",
-          "0.4 mm standard"
+          "0.4 mm hardened steel (0.2 / 0.6 / 0.8 mm supported)"
         ],
         [
           "Multi-Color Printing",
@@ -1729,11 +2037,11 @@
         ],
         [
           "Supported Filament",
-          "PLA / PETG / TPU and similar, depending on settings"
+          "PLA / PETG / TPU / ABS / ASA / PC / PA / PET / PVA and CF/GF composites"
         ],
         [
           "Max Speed",
-          "500 mm/s"
+          "600 mm/s"
         ],
         [
           "Max Acceleration",
@@ -1744,8 +2052,32 @@
           "Wi-Fi / Bambu Handy / Bambu Studio"
         ],
         [
+          "Chamber",
+          "Enclosed"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Filtration",
+          "Activated carbon filter"
+        ],
+        [
+          "Display",
+          "5-inch touchscreen"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
+          "Dimensions",
+          "392 x 406 x 478 mm"
+        ],
+        [
           "Weight",
-          "14.7 kg"
+          "14.9 kg"
         ]
       ],
       "name_ar": "بامبو لاب P2S",
@@ -1766,7 +2098,7 @@
         ],
         [
           "الفوهة",
-          "0.4 مم أساسي"
+          "0.4 مم فولاذ مقوّى (تدعم 0.2 / 0.6 / 0.8 مم)"
         ],
         [
           "الطباعة متعددة الألوان",
@@ -1774,11 +2106,11 @@
         ],
         [
           "الخامات المناسبة",
-          "PLA / PETG / TPU وخامات مشابهة حسب الإعدادات"
+          "PLA / PETG / TPU / ABS / ASA / PC / PA / PET / PVA والخامات المدعمة CF/GF"
         ],
         [
           "السرعة القصوى",
-          "حتى 500 مم/ث"
+          "حتى 600 مم/ث"
         ],
         [
           "التسارع",
@@ -1789,8 +2121,32 @@
           "Wi-Fi / Bambu Handy / Bambu Studio"
         ],
         [
+          "الحجرة",
+          "مغلقة"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الفلترة",
+          "فلتر كربون نشط"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 5 بوصة"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
+        ],
+        [
+          "أبعاد الطابعة",
+          "392 × 406 × 478 مم"
+        ],
+        [
           "الوزن",
-          "14.7 كجم"
+          "14.9 كجم"
         ]
       ]
     },
@@ -1897,6 +2253,22 @@
           "Wi-Fi / Bambu Handy / Bambu Studio"
         ],
         [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Filtration",
+          "Activated carbon filter"
+        ],
+        [
+          "Display",
+          "2.7-inch screen with buttons"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "389 x 389 x 458 mm"
         ],
@@ -1948,6 +2320,22 @@
         [
           "الاتصال",
           "Wi-Fi / Bambu Handy / Bambu Studio"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الفلترة",
+          "فلتر كربون نشط"
+        ],
+        [
+          "الشاشة",
+          "شاشة 2.7 بوصة مع أزرار"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
         ],
         [
           "أبعاد الطابعة",
@@ -2093,6 +2481,18 @@
           "5-inch touchscreen"
         ],
         [
+          "Supported Filament",
+          "PLA / PETG / TPU / ABS / ASA / PC / PA / PET / PVA and CF/GF composites"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "392 x 406 x 478 mm"
         ],
@@ -2148,6 +2548,18 @@
         [
           "الشاشة",
           "شاشة لمس 5 بوصة"
+        ],
+        [
+          "الخامات المناسبة",
+          "PLA / PETG / TPU / ABS / ASA / PC / PA / PET / PVA والخامات المدعمة CF/GF"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
         ],
         [
           "أبعاد الطابعة",
@@ -2287,6 +2699,14 @@
           "5-inch touchscreen"
         ],
         [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "492 x 514 x 626 mm"
         ],
@@ -2346,6 +2766,14 @@
         [
           "الشاشة",
           "شاشة لمس 5 بوصة"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
         ],
         [
           "أبعاد الطابعة",
@@ -2489,6 +2917,14 @@
           "5-inch touchscreen"
         ],
         [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
           "Dimensions",
           "492 x 514 x 626 mm"
         ],
@@ -2548,6 +2984,14 @@
         [
           "الشاشة",
           "شاشة لمس 5 بوصة"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
         ],
         [
           "أبعاد الطابعة",
@@ -2641,6 +3085,22 @@
         [
           "Supported Filament",
           "PLA / PETG / TPU / ABS / ASA / PA / PC / PET and CF/GF composites"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Software",
+          "Bambu Studio"
+        ],
+        [
+          "Dimensions",
+          "389 x 389 x 457 mm"
+        ],
+        [
+          "Weight",
+          "16 kg"
         ]
       ],
       "name_ar": "بامبو لاب X1E كومبو",
@@ -2698,6 +3158,22 @@
         [
           "الخامات المناسبة",
           "PLA / PETG / TPU / ABS / ASA / PA / PC / PET والخامات المدعمة CF/GF"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "البرامج",
+          "Bambu Studio"
+        ],
+        [
+          "أبعاد الطابعة",
+          "389 × 389 × 457 مم"
+        ],
+        [
+          "الوزن",
+          "16 كجم"
         ]
       ]
     },
@@ -2819,6 +3295,14 @@
           "2.85\" Touchscreen"
         ],
         [
+          "Chamber",
+          "Open frame (no enclosure)"
+        ],
+        [
+          "Software",
+          "Creality Print 6.3 or newer"
+        ],
+        [
           "Dimensions",
           "470 x 423 x 456 mm"
         ],
@@ -2874,6 +3358,14 @@
         [
           "الشاشة",
           "شاشة لمس 2.85 بوصة"
+        ],
+        [
+          "الحجرة",
+          "هيكل مفتوح (بدون حجرة مغلقة)"
+        ],
+        [
+          "البرامج",
+          "Creality Print 6.3 or newer"
         ],
         [
           "أبعاد الطابعة",
@@ -2968,6 +3460,14 @@
           "ElegooSlicer"
         ],
         [
+          "Chamber",
+          "Enclosed, with an automatic vent"
+        ],
+        [
+          "Filtration",
+          "HEPA + activated carbon"
+        ],
+        [
           "Dimensions",
           "398 x 404 x 490 mm"
         ],
@@ -3031,6 +3531,14 @@
         [
           "البرامج",
           "ElegooSlicer"
+        ],
+        [
+          "الحجرة",
+          "مغلقة، مع فتحة تهوية تلقائية"
+        ],
+        [
+          "الفلترة",
+          "HEPA + كربون نشط"
         ],
         [
           "أبعاد الطابعة",
@@ -3139,6 +3647,34 @@
         [
           "Connectivity",
           "Wi-Fi / USB / Snapmaker app, depending on settings"
+        ],
+        [
+          "Chamber",
+          "Side panels and front door; top cover sold separately"
+        ],
+        [
+          "Bed Leveling",
+          "Automatic"
+        ],
+        [
+          "Filtration",
+          "With the optional top cover: G3, H12 HEPA, activated carbon"
+        ],
+        [
+          "Display",
+          "3.5-inch touchscreen"
+        ],
+        [
+          "Software",
+          "Snapmaker Orca / OrcaSlicer"
+        ],
+        [
+          "Dimensions",
+          "584 x 499 x 730 mm"
+        ],
+        [
+          "Weight",
+          "18.2 kg"
         ]
       ],
       "name_ar": "سنابميكر U1",
@@ -3180,6 +3716,34 @@
         [
           "الاتصال",
           "Wi-Fi / USB / تطبيق Snapmaker حسب الإعدادات"
+        ],
+        [
+          "الحجرة",
+          "ألواح جانبية وباب أمامي؛ الغطاء العلوي يُباع منفصلًا"
+        ],
+        [
+          "التسوية",
+          "تلقائية"
+        ],
+        [
+          "الفلترة",
+          "مع الغطاء العلوي الاختياري: G3، HEPA H12، كربون نشط"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 3.5 بوصة"
+        ],
+        [
+          "البرامج",
+          "Snapmaker Orca / OrcaSlicer"
+        ],
+        [
+          "أبعاد الطابعة",
+          "584 × 499 × 730 مم"
+        ],
+        [
+          "الوزن",
+          "18.2 كجم"
         ]
       ]
     },
@@ -3272,6 +3836,14 @@
           "4.3\" Touchscreen"
         ],
         [
+          "Chamber",
+          "Open gantry frame"
+        ],
+        [
+          "Software",
+          "Anycubic Slicer Next"
+        ],
+        [
           "Dimensions",
           "706 x 640 x 753 mm"
         ],
@@ -3327,6 +3899,14 @@
         [
           "الشاشة",
           "شاشة لمس 4.3 بوصة"
+        ],
+        [
+          "الحجرة",
+          "هيكل مفتوح"
+        ],
+        [
+          "البرامج",
+          "Anycubic Slicer Next"
         ],
         [
           "أبعاد الطابعة",
@@ -3450,6 +4030,18 @@
           "Orca-Flashforge / OrcaSlicer / FlashPrint 5"
         ],
         [
+          "Multi-Color Printing",
+          "Single color (one extruder)"
+        ],
+        [
+          "Chamber",
+          "Open frame"
+        ],
+        [
+          "Filtration",
+          "None built in; HEPA filter sold separately"
+        ],
+        [
           "Dimensions",
           "363 x 402 x 448 mm"
         ],
@@ -3513,6 +4105,18 @@
         [
           "البرامج",
           "Orca-Flashforge / OrcaSlicer / FlashPrint 5"
+        ],
+        [
+          "الطباعة متعددة الألوان",
+          "لون واحد (طارد واحد)"
+        ],
+        [
+          "الحجرة",
+          "هيكل مفتوح"
+        ],
+        [
+          "الفلترة",
+          "لا يوجد مدمج؛ فلتر HEPA يُباع منفصلًا"
         ],
         [
           "أبعاد الطابعة",
@@ -3648,6 +4252,10 @@
           "HEPA13 + activated carbon"
         ],
         [
+          "Display",
+          "4-inch touchscreen"
+        ],
+        [
           "Dimensions (no spool holders)",
           "441 x 411 x 460 mm"
         ],
@@ -3727,6 +4335,10 @@
         [
           "الفلترة",
           "HEPA13 + كربون نشط"
+        ],
+        [
+          "الشاشة",
+          "شاشة لمس 4 بوصة"
         ],
         [
           "أبعاد الطابعة",
@@ -10461,7 +11073,7 @@
       "seoDescription": "eSUN ABS+ 1.75 mm, 1 kg: 80 SAR incl. VAT, 4 colours. Higher impact strength and lower odour than standard ABS. Nozzle 220-260°C, bed 90-100°C. Fast delivery across Saudi Arabia.",
       "seoTitle_ar": "فلمنت eSUN ABS+ 1 كجم: السعر في السعودية",
       "seoDescription_ar": "فلمنت eSUN ABS+ بقطر 1.75 مم وبكرة 1 كجم بسعر 80 ريالًا شامل الضريبة و4 ألوان. مقاومة صدمات أعلى ورائحة أقل من ABS العادي. حرارة 220-260 درجة وسرير 90-100 درجة. توصيل للسعودية."
-    }    ,
+    },
     {
       "id": "esun-pla-matte-filament",
       "name": "eSUN PLA-Matte Filament 1.75 mm (1 kg)",
@@ -10986,6 +11598,5 @@
       "seoTitle_ar": "فلمنت eSUN eTPU-95A 1 كجم: السعر في السعودية - قريبًا",
       "seoDescription_ar": "فلمنت eSUN eTPU-95A بقطر 1.75 مم وبكرة 1 كجم بسعر 120 ريالًا شامل الضريبة و12 لونًا. فلمنت مرن بصلابة Shore 95A للقطع القابلة للثني ومقاومة التآكل. حرارة 220-250 درجة وسرير 45-60 درجة. قريبًا في Black Arrow 3D."
     }
-
   ]
 }

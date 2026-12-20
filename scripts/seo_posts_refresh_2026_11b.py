@@ -421,12 +421,12 @@ POSTS = [
                 <tr><td>Price (SAR)</td><td><span data-b3d-price="bambu-lab-p1s">3,750</span> (printer only)</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> printer / <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> Combo</td></tr>
                 <tr><td>Stock</td><td><span data-b3d-stock="bambu-lab-p1s">In stock</span></td><td>Printer: <span data-b3d-stock="bambu-lab-p2s|Standalone (printer only)">Out of stock</span> / Combo: <span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">In stock</span></td></tr>
                 <tr><td>Build volume</td><td>256 x 256 x 256 mm</td><td>256 x 256 x 256 mm</td></tr>
-                <tr><td>Speed / acceleration</td><td>500 mm/s / 20,000 mm/s&sup2;</td><td>500 mm/s / 20,000 mm/s&sup2;</td></tr>
+                <tr><td>Speed / acceleration</td><td>500 mm/s / 20,000 mm/s&sup2;</td><td>600 mm/s / 20,000 mm/s&sup2;</td></tr>
                 <tr><td>Hot end</td><td>300 &deg;C</td><td>300 &deg;C</td></tr>
                 <tr><td>Nozzle and extruder gears</td><td>Stainless steel (hardened steel as an upgrade)</td><td>Hardened steel as standard</td></tr>
                 <tr><td>Bed</td><td>Up to 100 &deg;C</td><td>Up to 110 &deg;C</td></tr>
                 <tr><td>Multi-color</td><td>AMS (sold separately)</td><td>AMS 2 Pro in the Combo; up to 4 AMS 2 Pro + 4 AMS HT, 20 colors</td></tr>
-                <tr><td>Weight</td><td>12.95 kg</td><td>14.7 kg</td></tr>
+                <tr><td>Weight</td><td>12.95 kg</td><td>14.9 kg</td></tr>
               </tbody>
             </table>
           </div>
@@ -498,12 +498,12 @@ POSTS = [
                 <tr><td>السعر (ريال)</td><td><span data-b3d-price="bambu-lab-p1s">3,750</span> (الطابعة فقط)</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> الطابعة / <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> كومبو</td></tr>
                 <tr><td>التوفر</td><td><span data-b3d-stock="bambu-lab-p1s">متوفر</span></td><td>الطابعة: <span data-b3d-stock="bambu-lab-p2s|Standalone (printer only)">غير متوفر</span> / الكومبو: <span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">متوفر</span></td></tr>
                 <tr><td>حجم الطباعة</td><td>256×256×256 ملم</td><td>256×256×256 ملم</td></tr>
-                <tr><td>السرعة / التسارع</td><td>500 ملم/ث / 20,000 ملم/ث²</td><td>500 ملم/ث / 20,000 ملم/ث²</td></tr>
+                <tr><td>السرعة / التسارع</td><td>500 ملم/ث / 20,000 ملم/ث²</td><td>600 ملم/ث / 20,000 ملم/ث²</td></tr>
                 <tr><td>رأس الطباعة</td><td>300 °م</td><td>300 °م</td></tr>
                 <tr><td>الفوهة وتروس البثق</td><td>فولاذ مقاوم للصدأ (الفولاذ المقسّى ترقية)</td><td>فولاذ مقسّى أساسي</td></tr>
                 <tr><td>السرير</td><td>حتى 100 °م</td><td>حتى 110 °م</td></tr>
                 <tr><td>الألوان المتعددة</td><td>AMS (يُباع منفصلًا)</td><td>AMS 2 Pro في الكومبو؛ حتى 4 AMS 2 Pro و4 AMS HT، 20 لونًا</td></tr>
-                <tr><td>الوزن</td><td>12.95 كجم</td><td>14.7 كجم</td></tr>
+                <tr><td>الوزن</td><td>12.95 كجم</td><td>14.9 كجم</td></tr>
               </tbody>
             </table>
           </div>
