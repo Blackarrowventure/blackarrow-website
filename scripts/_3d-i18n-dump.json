@@ -791,6 +791,10 @@
     "en": "e.g. Al Rakah, King Saud St, building 12",
     "ar": "مثال: الراكة، شارع الملك سعود، مبنى 12"
   },
+  "co_tabby_max": {
+    "en": "Tabby is available for orders up to 2,000 SAR. For this order you can pay later with Tamara.",
+    "ar": "تابي متاح للطلبات حتى 2,000 ريال. لهذا الطلب يمكنك الدفع لاحقًا مع تمارا."
+  },
   "compare_h1": {
     "en": "Compare Products",
     "ar": "مقارنة المنتجات"
@@ -2044,8 +2048,8 @@
     "ar": "لا، هذا المنتج غير متاح بالتقسيط. يُباع بالتحويل البنكي أو البطاقة (مدى وفيزا وماستركارد) أو Apple Pay، ولا يتوفر الدفع عبر تابي أو تمارا."
   },
   "pfaq_bnpl_a_printer": {
-    "en": "Yes, with Tabby or Tamara at checkout. A small, clearly-shown pay-later fee (3.5% of your order) applies to every Tabby or Tamara order, and it is already included in the instalment amount shown on this page - no surprises at payment.",
-    "ar": "نعم، عبر تابي أو تمارا عند إتمام الطلب. وتُضاف رسوم دفع لاحق بسيطة وواضحة (3.5% من قيمة الطلب) على كل طلب عبر تابي أو تمارا، وهي مشمولة مسبقًا في مبلغ القسط المعروض في هذه الصفحة - بلا أي مفاجآت عند الدفع."
+    "en": "Yes, at checkout: with Tabby for orders up to 2,000 SAR, and with Tamara for any order. A small, clearly-shown pay-later fee (3.5% of your order) applies to every Tabby or Tamara order, and it is already included in the instalment amount shown on this page - no surprises at payment.",
+    "ar": "نعم، عند إتمام الطلب: عبر تابي للطلبات حتى 2,000 ريال، وعبر تمارا لأي طلب. وتُضاف رسوم دفع لاحق بسيطة وواضحة (3.5% من قيمة الطلب) على كل طلب عبر تابي أو تمارا، وهي مشمولة مسبقًا في مبلغ القسط المعروض في هذه الصفحة - بلا أي مفاجآت عند الدفع."
   },
   "pfaq_bnpl_q": {
     "en": "Can I pay in instalments?",
@@ -2815,6 +2819,14 @@
     "en": "Your order",
     "ar": "طلبك"
   },
+  "thanks_failed_h": {
+    "en": "Payment not completed",
+    "ar": "لم تكتمل عملية الدفع"
+  },
+  "thanks_failed_p": {
+    "en": "Your payment did not go through, so the order has not been placed. Your cart is still saved below: please try again or choose another payment method.",
+    "ar": "لم تتم عملية الدفع، لذلك لم يُسجَّل الطلب. ما زالت سلتك محفوظة في الأسفل: يرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى."
+  },
   "thanks_h1": {
     "en": "Thank you for your order!",
     "ar": "شكراً لطلبك!"
@@ -2847,6 +2859,10 @@
     "en": "Payment",
     "ar": "الدفع"
   },
+  "thanks_pending_h": {
+    "en": "Checking your payment",
+    "ar": "جارٍ التحقق من الدفع"
+  },
   "thanks_shipping": {
     "en": "Shipping",
     "ar": "الشحن"
@@ -2854,6 +2870,22 @@
   "thanks_shop": {
     "en": "Continue Shopping",
     "ar": "متابعة التسوق"
+  },
+  "thanks_tabby_cancelled": {
+    "en": "You cancelled the Tabby payment, so the order has not been placed. Your cart is still saved below: please try again or choose another payment method.",
+    "ar": "ألغيت الدفع عبر تابي، لذلك لم يُسجَّل الطلب. ما زالت سلتك محفوظة في الأسفل: يرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى."
+  },
+  "thanks_tabby_failed": {
+    "en": "Sorry, Tabby could not approve this purchase, so the order has not been placed. Your cart is still saved below: please choose another payment method.",
+    "ar": "نأسف، تابي غير قادرة على الموافقة على هذه العملية، لذلك لم يُسجَّل الطلب. ما زالت سلتك محفوظة في الأسفل: يرجى اختيار طريقة دفع أخرى."
+  },
+  "thanks_tabby_pending": {
+    "en": "We are confirming your Tabby payment and will email you as soon as it is complete.",
+    "ar": "نؤكد الآن دفعتك عبر تابي، وسنرسل لك بريدًا إلكترونيًا فور اكتمالها."
+  },
+  "thanks_tabby_unknown": {
+    "en": "We could not check your Tabby payment just now. Please check your email or contact us on WhatsApp.",
+    "ar": "تعذّر التحقق من دفعتك عبر تابي الآن. يرجى مراجعة بريدك الإلكتروني أو التواصل معنا عبر واتساب."
   },
   "thanks_wa": {
     "en": "Message us on WhatsApp",

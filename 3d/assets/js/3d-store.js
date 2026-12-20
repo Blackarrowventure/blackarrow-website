@@ -912,8 +912,13 @@
     return T('js_best_seller_badge_n').replace('{n}', rank);
   }
 
-  /* Tabby / Tamara instalment line: shown for every price. There is no amount limit of our own;
-     Tabby and Tamara approve or decline each order themselves at checkout. */
+  /* Tabby / Tamara instalment line: shown for every price. Tabby refuses every order above 2,000 SAR
+     in total (measured live 20 Dec 2026: "order_amount_too_high"), so above it only Tamara is named and
+     the Tabby button is hidden. If Tabby raises the shop's limit, change TABBY_MAX (and pfaq_bnpl_a_printer
+     in 3d-i18n.js). */
+  var TABBY_MAX = 2000;
+  function tabbyOk(total) { return total <= TABBY_MAX; }
+  function bnplMarks(total) { return '<span class="b3d-bnpl__marks">' + (tabbyOk(total) ? TABBY_MARK : '') + TAMARA_MARK + '</span>'; }
   function bnplOk(price) { return price > 0; }
   function bnplQuarter(price) { return Math.round(price / 4 * 100) / 100; }
   // Instalments always show two decimals when they have any (674.75, 1,387.50).
@@ -939,12 +944,12 @@
   function bnplHtml(price, currency, category, p) {
     if (!bnplOk(price) || (p && p.noPayLater)) return '';
     var fee = bnplFeeFor(price);
-    return '<p class="b3d-bnpl">' + T('js_bnpl_prefix') + ' <b>' + bnplMoney(price + fee, currency) + '</b> ' + T('js_bnpl_with') + ' <span class="b3d-bnpl__marks">' + TABBY_MARK + TAMARA_MARK + '</span>' + bnplFeeText(fee) + '</p>';
+    return '<p class="b3d-bnpl">' + T('js_bnpl_prefix') + ' <b>' + bnplMoney(price + fee, currency) + '</b> ' + T('js_bnpl_with') + ' ' + bnplMarks(price + fee) + bnplFeeText(fee) + '</p>';
   }
   function bnplCardHtml(price, currency, category, p) {
     if (!bnplOk(price) || (p && p.noPayLater)) return '';
     var fee = bnplFeeFor(price);
-    return '<span class="b3d-bnpl-card">' + T('js_bnpl_card') + ' ' + bnplMoney(price + fee, currency) + ' <span class="b3d-bnpl__marks">' + TABBY_MARK + TAMARA_MARK + '</span>' + bnplFeeText(fee) + '</span>';
+    return '<span class="b3d-bnpl-card">' + T('js_bnpl_card') + ' ' + bnplMoney(price + fee, currency) + ' ' + bnplMarks(price + fee) + bnplFeeText(fee) + '</span>';
   }
 
   /* Delivery estimate, counted in Saudi business days (Sun–Thu) in Riyadh time.
@@ -2894,7 +2899,9 @@
     renderRewardsRow(summaryEl);
     var rewardsUsed = rewardsDiscount();
     // 3.5% of what the order costs before the fee: items less discounts, plus the delivery picked.
-    var feeAmount = bnplFee(lastSubtotal - discount - rewardsUsed + chosenShippingPrice(checkout));
+    var payLaterBase = lastSubtotal - discount - rewardsUsed + chosenShippingPrice(checkout);
+    var feeAmount = bnplFee(payLaterBase);
+    tabbyTooBig = !tabbyOk(Math.round((payLaterBase + feeAmount) * 100) / 100);
     updateBnplUi(feeAmount);
     var fee = (currentPayMethod === 'tabby' || currentPayMethod === 'tamara') ? feeAmount : 0;
     var feeRow = summaryEl.querySelector('[data-b3d-bnpl-row]');
@@ -2965,8 +2972,9 @@
     document.body.classList.toggle('b3d-is-pickup', !!(checkedRadio && checkedRadio.value === 'pickup'));
     syncPickupFields(checkout, !!(checkedRadio && checkedRadio.value === 'pickup'));
     syncLocalDeliveryNotice(checkout);
-    // Tabby / Tamara: not for Bahrain; Cash: self pickup only (see syncPayButtons).
-    syncPayButtons();
+    // Tabby / Tamara: not for Bahrain; Tabby: up to TABBY_MAX; Cash: self pickup only (see
+    // syncPayButtons). Unpicking a method has already worked the totals out again without it.
+    if (syncPayButtons()) return;
     document.querySelectorAll('[data-ship-price-display="regular"]').forEach(function (el) {
       if (el.dataset.originalHtml !== undefined) el.innerHTML = regularFree() ? T('js_free_ship_label') : el.dataset.originalHtml;
     });
@@ -3025,7 +3033,7 @@
   // Some products (e.g. a high-value pre-order) are sold with bank transfer, card and Apple Pay
   // only: no Tabby, Tamara or Cash at Pickup. The server refuses those methods for them too
   // (api/_lib/pricing.js buildOrder, api/bank-order.js).
-  var lastNoPayLater = false;
+  var lastNoPayLater = false, tabbyTooBig = false;
   function syncRestrictedPayments(restricted) {
     lastNoPayLater = restricted;
     syncPayButtons();
@@ -3105,7 +3113,7 @@
     ['tabby', 'tamara', 'cash'].forEach(function (m) {
       var btn = document.querySelector('[data-pm="' + m + '"]');
       if (!btn) return;
-      var hide = lastNoPayLater || (m === 'cash' ? !pickup : bh);
+      var hide = lastNoPayLater || (m === 'cash' ? !pickup : bh) || (m === 'tabby' && tabbyTooBig);
       btn.hidden = hide;
       if (hide && btn.getAttribute('aria-pressed') === 'true') { btn.setAttribute('aria-pressed', 'false'); dropped = true; }
     });
@@ -3113,6 +3121,9 @@
       document.querySelectorAll('[data-pm-detail]').forEach(function (d) { d.hidden = true; });
       updateCheckoutFields(null);
     }
+    var tabbyNote = document.querySelector('[data-b3d-tabby-max]');
+    if (tabbyNote) tabbyNote.hidden = !tabbyTooBig || bh || lastNoPayLater;
+    return dropped;
   }
 
   // Address fields: Saudi (National Address short code, building, apartment) or Bahrain (flat,
@@ -3506,6 +3517,30 @@
     window.scrollTo(0, 0);
   }
 
+  // The heading of the page a customer lands on after paying online: 'pending' while the payment is
+  // being checked, 'paid', or 'failed' (declined / cancelled: nothing about delivery is shown).
+  function setThanksState(view, state) {
+    var h = view.querySelector('h2');
+    var key = state === 'paid' ? 'thanks_h1' : state === 'failed' ? 'thanks_failed_h' : 'thanks_pending_h';
+    h.setAttribute('data-i18n', key);
+    h.textContent = T(key);
+    view.classList.toggle('is-failed', state === 'failed');
+    view.classList.toggle('is-pending', state === 'pending');
+  }
+  // Not paid: say so, and put the saved cart back under the message.
+  function showPayFailed(view, leadKey) {
+    setThanksState(view, 'failed');
+    var lead = view.querySelector('[data-b3d-thanks-lead]');
+    lead.setAttribute('data-i18n', leadKey);
+    lead.textContent = T(leadKey);
+    var layout = document.querySelector('.b3d-cart-layout');
+    if (layout) layout.style.display = '';
+    var hdr = document.querySelector('[data-b3d-cart-header]');
+    if (hdr) hdr.hidden = false;
+    view.hidden = false;
+    window.scrollTo(0, 0);
+  }
+
   function fillOnlineThanks(view, ref) {
     var o = readPendingOrder();
     if (!o || o.ref !== ref || !o.fields) return;
@@ -3563,6 +3598,7 @@
     lead.removeAttribute('data-i18n');
     var ar = document.documentElement.lang === 'ar';
     lead.textContent = ar ? 'جارٍ تأكيد الدفع…' : 'Confirming your payment…';
+    setThanksState(view, 'pending');
     showOnlineThanks(view);
 
     // Pass on Paymob's signed result (id, success, hmac...) so the server can
@@ -3576,6 +3612,7 @@
       fetch(statusUrl).then(function (r) { return r.json(); }).catch(function () { return {}; }).then(function (d) {
         if (d.orderNumber) orderIdEl.textContent = d.orderNumber;
         if (d.status === 'paid') {
+          setThanksState(view, 'paid');
           lead.textContent = ar
             ? 'تم استلام طلبك ودفعتك. أرسلنا تفاصيل الطلب إلى بريدك الإلكتروني، وستصلك رسالة تأكيد فور اعتماد فريقنا للطلب.'
             : 'We have received your order and your payment. We have emailed you the order details, and you will get a confirmation email once our team approves the order.';
@@ -3586,13 +3623,7 @@
           saveCart({});
           confirmWhenServerDone(ref, method, d.emailsSent, '/api/paymob/status?ref=' + ref);
         } else if (d.status === 'failed') {
-          lead.textContent = ar
-            ? 'لم تكتمل عملية الدفع ولم يتم تقديم الطلب. ما زالت سلتك محفوظة، يرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى.'
-            : 'Your payment was not completed, so the order has not been placed. Your cart is still saved. Please try again or choose another payment method.';
-          var layout = document.querySelector('.b3d-cart-layout');
-          if (layout) layout.style.display = '';
-          var hdr = document.querySelector('[data-b3d-cart-header]');
-          if (hdr) hdr.hidden = false;
+          showPayFailed(view, 'thanks_failed_p');
         } else if (tries < 40) {
           if (tries === 8) {
             lead.textContent = ar
@@ -3609,10 +3640,14 @@
   // Tabby sends the customer back with ?tabby=<order ref>. The server checks the
   // payment with Tabby before anything is shown as paid.
   function showTabbyReturn() {
-    var ref = new URLSearchParams(window.location.search).get('tabby');
-    if (!ref || !/^[a-f0-9]{24}$/.test(ref)) return;
+    var params = new URLSearchParams(window.location.search);
+    var ref = params.get('tabby');
     var view = document.querySelector('[data-b3d-thanks]');
     if (!view) return;
+    // Cancelled on Tabby's page, or refused by Tabby: the cart is still there, say what happened.
+    if (params.get('tabby_cancelled')) { showPayFailed(view, 'thanks_tabby_cancelled'); return; }
+    if (params.get('tabby_failed')) { showPayFailed(view, 'thanks_tabby_failed'); return; }
+    if (!ref || !/^[a-f0-9]{24}$/.test(ref)) return;
     var lead = view.querySelector('[data-b3d-thanks-lead]');
     lead.removeAttribute('data-i18n');
     fetch('/api/tabby/verify?ref=' + encodeURIComponent(ref)).then(function (res) {
@@ -3621,16 +3656,13 @@
       var status = data.status;
       var display = data.orderNumber || ref;
       if (status === 'failed') {
-        lead.textContent = isAr()
-          ? 'لم تكتمل عملية الدفع عبر تابي ولم يتم تقديم الطلب. ما زالت سلتك محفوظة، يرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى.'
-          : 'Your Tabby payment was not completed. Your order has not been placed. Your cart is still saved. Please try again or choose another payment method.';
         view.querySelector('[data-b3d-thanks-order-id]').textContent = display;
-        view.hidden = false;
-        window.scrollTo(0, 0);
+        showPayFailed(view, 'thanks_failed_p');
         return;
       }
       view.querySelector('[data-b3d-thanks-order-id]').textContent = display;
       view.querySelector('[data-b3d-thanks-payment]').textContent = 'Tabby (Pay in 4)';
+      setThanksState(view, status === 'paid' ? 'paid' : 'pending');
       var snapPayload = snapCartPayload();
       try {
         var sum = JSON.parse(sessionStorage.getItem('b3d-tabby-summary') || 'null');
@@ -3654,7 +3686,7 @@
       lead.textContent = status === 'paid'
         ? (isAr() ? 'شكرًا لطلبك. تمت عملية الدفع عبر تابي. أرسلنا تفاصيل الطلب إلى بريدك الإلكتروني، وستصلك رسالة تأكيد فور اعتماد فريقنا للطلب.'
           : 'Thank you for your order. Your Tabby payment went through. We have emailed you the order details, and you will get a confirmation email once our team approves the order.')
-        : 'Thank you for your order. We are confirming your Tabby payment and will email you once it is complete.';
+        : T('thanks_tabby_pending');
       ['[data-b3d-cart-header]', '[data-b3d-cart-empty]'].forEach(function (sel) {
         var el = document.querySelector(sel);
         if (el) el.hidden = true;
@@ -3664,7 +3696,8 @@
       view.hidden = false;
       window.scrollTo(0, 0);
     }).catch(function () {
-      lead.textContent = 'We could not confirm your Tabby payment just now. Please check your email or contact us on WhatsApp.';
+      setThanksState(view, 'pending');
+      lead.textContent = T('thanks_tabby_unknown');
       view.hidden = false;
     });
   }
@@ -4406,7 +4439,8 @@
       if (ids.length === 0) {
         listEl.hidden = true;
         summaryEl.hidden = true;
-        emptyEl.hidden = false;
+        // Emptied because the order went through: the thank-you message stands alone.
+        emptyEl.hidden = !!document.querySelector('[data-b3d-thanks]:not([hidden]):not(.is-failed)');
         var coEmpty = document.querySelector('[data-b3d-co]');
         if (coEmpty) coEmpty.hidden = true;
         return;

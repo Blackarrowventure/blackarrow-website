@@ -4492,3 +4492,13 @@ main.b3d-light .b3d-shipping-note.is-unlocked { color: #065f46; }
   .b3d-grid .b3d-card__pills > * { flex: 0 0 auto !important; width: auto !important; max-width: none !important; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) { .b3d-toast, a.wa-float { transition: none !important; } }
+
+/* Back from an online payment: not paid (or still being checked) must not look like a placed order. */
+.b3d-thanks.is-failed .b3d-thanks__icon { background: #b3261e; box-shadow: 0 0 0 8px rgba(179,38,30,.22); }
+.b3d-thanks.is-pending .b3d-thanks__icon { background: #9a6200; box-shadow: 0 0 0 8px rgba(245,158,11,.2); }
+.b3d-thanks.is-failed .b3d-thanks__icon svg, .b3d-thanks.is-pending .b3d-thanks__icon svg { display: none; }
+.b3d-thanks.is-failed .b3d-thanks__icon::before { content: "!"; font: 800 2.4rem/1 sans-serif; }
+.b3d-thanks.is-pending .b3d-thanks__icon::before { content: "\2026"; font: 800 2.4rem/1 sans-serif; }
+.b3d-thanks.is-failed .b3d-shipping-note, .b3d-thanks.is-pending .b3d-shipping-note, .b3d-thanks.is-failed .b3d-thanks__card, .b3d-thanks.is-failed .b3d-thanks__next, .b3d-thanks.is-failed .b3d-thanks__account, .b3d-thanks.is-failed [data-b3d-thanks-email] { display: none; }
+.b3d-thanks.is-failed .b3d-thanks__lead { margin-bottom: 18px; }
+.b3d-paylater-note[hidden] { display: none; }

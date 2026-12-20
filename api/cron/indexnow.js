@@ -9,6 +9,9 @@
 // Needs, in Vercel: CRON_SECRET (already set for the birthday job). The IndexNow key is public by
 // design: it is the file /75f0d41bdcdc770501cf2d9723a86ede.txt at the site root, which proves to
 // IndexNow that the submission comes from the site owner. ?dry=1 lists the URLs without sending.
+// The same daily run also settles Tabby orders whose customer paid but never came back to the site
+// (settlePending; on this job because the Vercel Hobby plan is at its 12 functions).
+const { settlePending } = require('../_lib/tabby-orders');
 const SITE = 'https://www.blackarrowksa.com';
 const HOST = 'www.blackarrowksa.com';
 const KEY = '75f0d41bdcdc770501cf2d9723a86ede';
@@ -18,6 +21,10 @@ module.exports = async (req, res) => {
   const secret = process.env.CRON_SECRET;
   const auth = String(req.headers.authorization || '');
   if (!secret || auth !== 'Bearer ' + secret) return res.status(401).json({ error: 'unauthorized' });
+
+  if (!(req.query && req.query.dry)) {
+    try { console.log('tabby daily check:', JSON.stringify(await settlePending())); } catch (e) { console.error('tabby daily check failed:', e.message); }
+  }
 
   let xml;
   try {
