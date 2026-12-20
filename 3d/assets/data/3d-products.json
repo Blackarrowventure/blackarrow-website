@@ -7988,7 +7988,7 @@
         ],
         [
           "Colours",
-          "Black, Aqua, Peak Green, RGB Red, Barbie Pink, Brown, White, Grey, Gold, Blue, Dark Blue, Green, Yellow, Orange, Pink, Purple, Fire Engine Red, Bone White, Holly Green - pick one"
+          "Black, Aqua, Peak Green, RGB Red, Barbie Pink, Brown, White, Grey, Gold, Blue, Dark Blue, Green, Yellow, Orange, Pink, Purple, Fire Engine Red, Bone White, Holly Green, Silver, Light Blue, Beige, Concrete Grey, Olive Green, Grape Purple - pick one"
         ]
       ],
       "name_ar": "فيلامنت eSUN PLA Basic بقطر 1.75 مم (1 كغ)",
@@ -8037,7 +8037,7 @@
         ],
         [
           "الألوان",
-          "أسود، أزرق مائي، أخضر فاتح، أحمر RGB، باربي وردي، بني، أبيض، رمادي، ذهبي، أزرق، أزرق داكن، أخضر، أصفر، برتقالي، وردي، بنفسجي ، أحمر ناري، أبيض عظمي، أخضر هولي — اختر واحدًا"
+          "أسود، أزرق مائي، أخضر فاتح، أحمر RGB، باربي وردي، بني، أبيض، رمادي، ذهبي، أزرق، أزرق داكن، أخضر، أصفر، برتقالي، وردي، بنفسجي ، أحمر ناري، أبيض عظمي، أخضر هولي، فضي، أزرق فاتح، بيج، رمادي خرساني، أخضر زيتي، بنفسجي عنبي — اختر واحدًا"
         ]
       ],
       "variants": [
@@ -8173,6 +8173,54 @@
           "price": 65,
           "swatch": "#1f5d3a",
           "image": "/3d/assets/images/products/esun-pla-basic-holly-green.webp"
+        },
+        {
+          "label": "Silver",
+          "label_ar": "فضي",
+          "price": 65,
+          "swatch": "#b0b2b5",
+          "image": "/3d/assets/images/products/esun-pla-basic-silver.webp",
+          "available": false
+        },
+        {
+          "label": "Light Blue",
+          "label_ar": "أزرق فاتح",
+          "price": 65,
+          "swatch": "#7fb8e0",
+          "image": "/3d/assets/images/products/esun-pla-basic-light-blue.webp",
+          "available": false
+        },
+        {
+          "label": "Beige",
+          "label_ar": "بيج",
+          "price": 65,
+          "swatch": "#d9c6a5",
+          "image": "/3d/assets/images/products/esun-pla-basic-beige.webp",
+          "available": false
+        },
+        {
+          "label": "Concrete Grey",
+          "label_ar": "رمادي خرساني",
+          "price": 65,
+          "swatch": "#8d8d85",
+          "image": "/3d/assets/images/products/esun-pla-basic-concrete-grey.webp",
+          "available": false
+        },
+        {
+          "label": "Olive Green",
+          "label_ar": "أخضر زيتي",
+          "price": 65,
+          "swatch": "#6b6f3a",
+          "image": "/3d/assets/images/products/esun-pla-basic-olive-green.webp",
+          "available": false
+        },
+        {
+          "label": "Grape Purple",
+          "label_ar": "بنفسجي عنبي",
+          "price": 65,
+          "swatch": "#5c3a63",
+          "image": "/3d/assets/images/products/esun-pla-basic-grape-purple.webp",
+          "available": false
         }
       ],
       "features": [
@@ -8180,7 +8228,7 @@
         "Rated by eSUN for high-speed printing up to 300 mm/s",
         "Works with Bambu Lab printers: eSUN publishes Bambu Lab default settings",
         "Stiff and strong for its price: 64 MPa tensile and 107 MPa flexural strength (XY) in eSUN's data",
-        "19 colours, from basics to Barbie Pink, RGB Red, Fire Engine Red and Holly Green",
+        "25 colours, from basics to Barbie Pink, RGB Red, Fire Engine Red, Holly Green and newly added Silver, Light Blue, Beige, Concrete Grey, Olive Green and Grape Purple",
         "60 SAR per 1 kg at Black Arrow 3D, about 0.06 SAR per gram"
       ],
       "features_ar": [
@@ -10413,6 +10461,531 @@
       "seoDescription": "eSUN ABS+ 1.75 mm, 1 kg: 80 SAR incl. VAT, 4 colours. Higher impact strength and lower odour than standard ABS. Nozzle 220-260°C, bed 90-100°C. Fast delivery across Saudi Arabia.",
       "seoTitle_ar": "فلمنت eSUN ABS+ 1 كجم: السعر في السعودية",
       "seoDescription_ar": "فلمنت eSUN ABS+ بقطر 1.75 مم وبكرة 1 كجم بسعر 80 ريالًا شامل الضريبة و4 ألوان. مقاومة صدمات أعلى ورائحة أقل من ABS العادي. حرارة 220-260 درجة وسرير 90-100 درجة. توصيل للسعودية."
+    }    ,
+    {
+      "id": "esun-pla-matte-filament",
+      "name": "eSUN PLA-Matte Filament 1.75 mm (1 kg)",
+      "brand": "eSUN",
+      "category": "Filament",
+      "boughtTogether": [
+        "esun-pla-basic-filament",
+        "esun-petg-basic-filament"
+      ],
+      "price": 85,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": false,
+      "newArrival": true,
+      "images": [
+        "/3d/assets/images/products/esun-pla-matte-deep-black.webp",
+        "/3d/assets/images/products/esun-pla-matte-milky-white.webp",
+        "/3d/assets/images/products/esun-pla-matte-morandi-purple.webp",
+        "/3d/assets/images/products/esun-pla-matte-almond-yellow.webp",
+        "/3d/assets/images/products/esun-pla-matte-light-blue.webp",
+        "/3d/assets/images/products/esun-pla-matte-rainbow.webp"
+      ],
+      "shortDesc": "eSUN PLA-Matte, 1.75 mm, 1 kg spool: a non-glossy, fine-grain finish that hides layer lines, in 22 colours including rainbow gradients. Coming soon.",
+      "description": "eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.",
+      "specs": [
+        [
+          "Material",
+          "PLA-Matte (eSUN)"
+        ],
+        [
+          "Filament Diameter",
+          "1.75 mm"
+        ],
+        [
+          "Weight",
+          "1 kg"
+        ],
+        [
+          "Finish",
+          "Matte - fine-grain, hides layer lines"
+        ],
+        [
+          "Nozzle Temperature",
+          "200-230°C"
+        ],
+        [
+          "Bed Temperature",
+          "45-60°C (heated bed required)"
+        ],
+        [
+          "Part Cooling Fan",
+          "100%"
+        ],
+        [
+          "Drying",
+          "45-50°C for 8 hours"
+        ],
+        [
+          "Density",
+          "about 1.20-1.30 g/cm³ (lower than standard PLA)"
+        ],
+        [
+          "Colours",
+          "Deep Black, Milky White, Dark Gray, Almond Yellow, Mint Green, Peach Pink, Light Khaki Beige, Light Blue, Lilac Lavender, Matcha Light Green, Morandi Dark Green, Morandi Purple, Strawberry Red, Fire Engine Red, Tangerine Orange, Brown, plus the Rainbow gradient colourways Rainbow, Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy - pick one"
+        ]
+      ],
+      "name_ar": "فيلامنت eSUN PLA-Matte بقطر 1.75 مم (1 كغ)",
+      "shortDesc_ar": "فلمنت eSUN PLA-Matte بقطر 1.75 مم، بكرة 1 كجم: ملمس غير لامع ناعم يخفي خطوط الطباعة، بـ22 لونًا منها تدرجات قوس قزح. قريبًا.",
+      "description_ar": "فلمنت eSUN PLA-Matte يستبدل لمعان PLA المعتاد بسطح غير لامع ناعم الملمس يخفي خطوط الطباعة بشكل أفضل بكثير من الفلمنتات اللامعة، فتبدو القطع أقرب لمنتج نهائي مباشرة من الطابعة - مناسب للمجسمات والديكور والدعائم. كما أنه أقل كثافة من PLA العادي، فتطبع البكرة قطعًا أكثر من حيث الحجم. تنفصل الدعامات بسهولة بفضل الملمس الخشن. تضم السلسلة ألوانًا صلبة (أسود عميق، أبيض حليبي، بنفسجي موراندي وغيرها) وتدرجات قوس قزح من eSUN (أوشن، صن رايز، ماكرون، بادي فيلد، فروت كاندي، رينبو) التي تتدرج بسلاسة بين الألوان ضمن نفس القطعة. الإعدادات الرسمية: حرارة الفوهة 200-230 درجة، والسرير 45-60 درجة، ومروحة التبريد 100%. جففه على 45-50 درجة لمدة 8 ساعات إذا امتص الرطوبة، واحفظ البكرات المفتوحة مغلقة مع مادة مجففة، خاصة في المدن الرطبة مثل جدة والدمام والخبر. هذه السلسلة قادمة قريبًا إلى Black Arrow 3D - تابعنا للتوفر.",
+      "specs_ar": [
+        [
+          "الخامة",
+          "PLA-Matte (eSUN)"
+        ],
+        [
+          "قطر الفلمنت",
+          "1.75 مم"
+        ],
+        [
+          "الوزن",
+          "1 كجم"
+        ],
+        [
+          "اللمسة النهائية",
+          "غير لامعة - ناعمة الملمس، تخفي خطوط الطباعة"
+        ],
+        [
+          "درجة حرارة الفوهة",
+          "200-230 درجة"
+        ],
+        [
+          "درجة حرارة السرير",
+          "45-60 درجة (سرير ساخن مطلوب)"
+        ],
+        [
+          "مروحة التبريد",
+          "100%"
+        ],
+        [
+          "التجفيف",
+          "45-50 درجة لمدة 8 ساعات"
+        ],
+        [
+          "الكثافة",
+          "حوالي 1.20-1.30 غ/سم³ (أقل من PLA العادي)"
+        ],
+        [
+          "الألوان",
+          "أسود عميق، أبيض حليبي، رمادي داكن، أصفر لوزي، أخضر نعناعي، وردي خوخي، بيج كاكي فاتح، أزرق فاتح، ليلك بنفسجي، أخضر ماتشا فاتح، أخضر موراندي داكن، بنفسجي موراندي، أحمر فراولة، أحمر ناري، برتقالي يوسفي، بني، إضافة لتدرجات قوس قزح رينبو وأوشن وصن رايز وماكرون وبادي فيلد وفروت كاندي — اختر واحدًا"
+        ]
+      ],
+      "variants": [
+        {
+          "label": "Deep Black",
+          "label_ar": "أسود عميق",
+          "price": 85,
+          "swatch": "#161616",
+          "image": "/3d/assets/images/products/esun-pla-matte-deep-black.webp",
+          "available": false
+        },
+        {
+          "label": "Milky White",
+          "label_ar": "أبيض حليبي",
+          "price": 85,
+          "swatch": "#f1ede3",
+          "image": "/3d/assets/images/products/esun-pla-matte-milky-white.webp",
+          "available": false
+        },
+        {
+          "label": "Dark Gray",
+          "label_ar": "رمادي داكن",
+          "price": 85,
+          "swatch": "#58595b",
+          "image": "/3d/assets/images/products/esun-pla-matte-dark-gray.webp",
+          "available": false
+        },
+        {
+          "label": "Almond Yellow",
+          "label_ar": "أصفر لوزي",
+          "price": 85,
+          "swatch": "#d9b96a",
+          "image": "/3d/assets/images/products/esun-pla-matte-almond-yellow.webp",
+          "available": false
+        },
+        {
+          "label": "Mint Green",
+          "label_ar": "أخضر نعناعي",
+          "price": 85,
+          "swatch": "#8fd1b5",
+          "image": "/3d/assets/images/products/esun-pla-matte-mint-green.webp",
+          "available": false
+        },
+        {
+          "label": "Peach Pink",
+          "label_ar": "وردي خوخي",
+          "price": 85,
+          "swatch": "#f0b6a4",
+          "image": "/3d/assets/images/products/esun-pla-matte-peach-pink.webp",
+          "available": false
+        },
+        {
+          "label": "Light Khaki Beige",
+          "label_ar": "بيج كاكي فاتح",
+          "price": 85,
+          "swatch": "#cdbb94",
+          "image": "/3d/assets/images/products/esun-pla-matte-light-khaki-beige.webp",
+          "available": false
+        },
+        {
+          "label": "Light Blue",
+          "label_ar": "أزرق فاتح",
+          "price": 85,
+          "swatch": "#7fa8c9",
+          "image": "/3d/assets/images/products/esun-pla-matte-light-blue.webp",
+          "available": false
+        },
+        {
+          "label": "Lilac Lavender",
+          "label_ar": "ليلك بنفسجي",
+          "price": 85,
+          "swatch": "#b79bc7",
+          "image": "/3d/assets/images/products/esun-pla-matte-lilac-lavender.webp",
+          "available": false
+        },
+        {
+          "label": "Matcha Light Green",
+          "label_ar": "أخضر ماتشا فاتح",
+          "price": 85,
+          "swatch": "#9bb36a",
+          "image": "/3d/assets/images/products/esun-pla-matte-matcha-light-green.webp",
+          "available": false
+        },
+        {
+          "label": "Morandi Dark Green",
+          "label_ar": "أخضر موراندي داكن",
+          "price": 85,
+          "swatch": "#4f6b57",
+          "image": "/3d/assets/images/products/esun-pla-matte-morandi-dark-green.webp",
+          "available": false
+        },
+        {
+          "label": "Morandi Purple",
+          "label_ar": "بنفسجي موراندي",
+          "price": 85,
+          "swatch": "#7c6788",
+          "image": "/3d/assets/images/products/esun-pla-matte-morandi-purple.webp",
+          "available": false
+        },
+        {
+          "label": "Strawberry Red",
+          "label_ar": "أحمر فراولة",
+          "price": 85,
+          "swatch": "#b23a2e",
+          "image": "/3d/assets/images/products/esun-pla-matte-strawberry-red.webp",
+          "available": false
+        },
+        {
+          "label": "Fire Engine Red",
+          "label_ar": "أحمر ناري",
+          "price": 85,
+          "swatch": "#b3271e",
+          "image": "/3d/assets/images/products/esun-pla-matte-fire-engine-red.webp",
+          "available": false
+        },
+        {
+          "label": "Tangerine Orange",
+          "label_ar": "برتقالي يوسفي",
+          "price": 85,
+          "swatch": "#e07b2a",
+          "image": "/3d/assets/images/products/esun-pla-matte-tangerine-orange.webp",
+          "available": false
+        },
+        {
+          "label": "Brown",
+          "label_ar": "بني",
+          "price": 85,
+          "swatch": "#6b4a33",
+          "image": "/3d/assets/images/products/esun-pla-matte-brown.webp",
+          "available": false
+        },
+        {
+          "label": "Rainbow",
+          "label_ar": "رينبو",
+          "price": 85,
+          "swatch": "#8e6fae",
+          "image": "/3d/assets/images/products/esun-pla-matte-rainbow.webp",
+          "available": false
+        },
+        {
+          "label": "Ocean",
+          "label_ar": "أوشن",
+          "price": 85,
+          "swatch": "#2f7f8c",
+          "image": "/3d/assets/images/products/esun-pla-matte-ocean.webp",
+          "available": false
+        },
+        {
+          "label": "Sunrise",
+          "label_ar": "صن رايز",
+          "price": 85,
+          "swatch": "#e8784f",
+          "image": "/3d/assets/images/products/esun-pla-matte-sunrise.webp",
+          "available": false
+        },
+        {
+          "label": "Macaron",
+          "label_ar": "ماكرون",
+          "price": 85,
+          "swatch": "#f2b5c4",
+          "image": "/3d/assets/images/products/esun-pla-matte-macaron.webp",
+          "available": false
+        },
+        {
+          "label": "Paddy Field",
+          "label_ar": "بادي فيلد",
+          "price": 85,
+          "swatch": "#7a9c4e",
+          "image": "/3d/assets/images/products/esun-pla-matte-paddy-field.webp",
+          "available": false
+        },
+        {
+          "label": "Fruit Candy",
+          "label_ar": "فروت كاندي",
+          "price": 85,
+          "swatch": "#e85a8a",
+          "image": "/3d/assets/images/products/esun-pla-matte-fruit-candy.webp",
+          "available": false
+        }
+      ],
+      "features": [
+        "Fine-grain matte finish hides layer lines and masks supports better than glossy PLA",
+        "Lower density than standard PLA - a spool prints more parts by volume",
+        "22 colours, including solid shades and eSUN's gradient Rainbow colourways",
+        "Easy to print: nozzle 200-230°C, bed 45-60°C, no enclosure needed",
+        "85 SAR per 1 kg at Black Arrow 3D - coming soon, not yet in stock"
+      ],
+      "features_ar": [
+        "لمسة نهائية غير لامعة ناعمة الملمس تخفي خطوط الطباعة وتُظهر الدعامات بشكل أقل وضوحًا من PLA اللامع",
+        "كثافة أقل من PLA العادي - تطبع البكرة قطعًا أكثر من حيث الحجم",
+        "22 لونًا، تشمل ألوانًا صلبة وتدرجات قوس قزح من eSUN",
+        "سهل الطباعة: حرارة فوهة 200-230 درجة، وسرير 45-60 درجة، دون الحاجة لغرفة مغلقة",
+        "85 ريالًا للكيلو في Black Arrow 3D - قادم قريبًا، غير متوفر بعد"
+      ],
+      "seoTitle": "eSUN PLA-Matte 1kg Filament Price in Saudi Arabia - Coming Soon",
+      "seoDescription": "eSUN PLA-Matte 1.75 mm, 1 kg: 85 SAR incl. VAT, 22 colours including gradient Rainbow shades. Fine matte finish hides layer lines. Nozzle 200-230°C, bed 45-60°C. Coming soon to Black Arrow 3D.",
+      "seoTitle_ar": "فلمنت eSUN PLA-Matte 1 كجم: السعر في السعودية - قريبًا",
+      "seoDescription_ar": "فلمنت eSUN PLA-Matte بقطر 1.75 مم وبكرة 1 كجم بسعر 85 ريالًا شامل الضريبة و22 لونًا منها تدرجات قوس قزح. لمسة مطفية تخفي خطوط الطباعة. حرارة 200-230 درجة وسرير 45-60 درجة. قريبًا في Black Arrow 3D."
+    },
+    {
+      "id": "esun-tpu-95a-filament",
+      "name": "eSUN eTPU-95A Filament 1.75 mm (1 kg)",
+      "brand": "eSUN",
+      "category": "Filament",
+      "boughtTogether": [
+        "esun-pla-basic-filament"
+      ],
+      "price": 120,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": false,
+      "newArrival": true,
+      "images": [
+        "/3d/assets/images/products/esun-tpu-95a-black.webp",
+        "/3d/assets/images/products/esun-tpu-95a-white.webp",
+        "/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp",
+        "/3d/assets/images/products/esun-tpu-95a-grey.webp"
+      ],
+      "shortDesc": "eSUN eTPU-95A, 1.75 mm, 1 kg spool: Shore 95A flexible filament for durable, bendable parts, in 12 colours. Coming soon.",
+      "description": "eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.",
+      "specs": [
+        [
+          "Material",
+          "TPU (Shore 95A, eSUN eTPU-95A)"
+        ],
+        [
+          "Filament Diameter",
+          "1.75 mm"
+        ],
+        [
+          "Weight",
+          "1 kg"
+        ],
+        [
+          "Density",
+          "1.21 g/cm³"
+        ],
+        [
+          "Nozzle Temperature",
+          "220-250°C"
+        ],
+        [
+          "Bed Temperature",
+          "45-60°C"
+        ],
+        [
+          "Print Speed",
+          "20-50 mm/s"
+        ],
+        [
+          "Compatibility",
+          "Best on a direct-drive or short-range extruder built for flexible filament"
+        ],
+        [
+          "Colours",
+          "Black, White, Grey, Clear, Transparent Blue, Transparent Green, Transparent Orange, Transparent Pink, Transparent Red, Transparent Yellow, Rainbow, Color Change by Temperature - pick one"
+        ]
+      ],
+      "name_ar": "فيلامنت eSUN eTPU-95A بقطر 1.75 مم (1 كغ)",
+      "shortDesc_ar": "فلمنت eSUN eTPU-95A بقطر 1.75 مم، بكرة 1 كجم: فلمنت مرن بصلابة Shore 95A للقطع المتينة القابلة للثني، بـ12 لونًا. قريبًا.",
+      "description_ar": "فلمنت eSUN eTPU-95A فلمنت مرن بصلابة Shore 95A: ناعم ومرن بما يكفي للقطع القابلة للثني وأغطية الحماية، ومع ذلك متين بما يكفي لمقاومة التآكل والانثناء المتكرر. يناسب أغطية الجوالات والحشيات والقطع القابلة للارتداء والعجلات وأي قطعة تحتاج للثني أو امتصاص الصدمات دون أن تتشقق. لكونه مرنًا، غذّه عبر إكسترودر مباشر أو بمسار قصير - فالمسار الطويل (bowden) يجعل الفلمنت ينثني بدلًا من أن يُدفع - واطبعه بسرعة أبطأ من الفلمنتات الصلبة، عادة 20-50 مم/ث. الإعدادات الرسمية: حرارة الفوهة 220-250 درجة، والسرير 45-60 درجة، وتبريد ضعيف جدًا أو معدوم. جففه قبل الاستخدام إذا امتص رطوبة، واحفظ البكرات المفتوحة مغلقة مع مادة مجففة، خاصة في المدن الرطبة مثل جدة والدمام والخبر. هذه السلسلة قادمة قريبًا إلى Black Arrow 3D - تابعنا للتوفر.",
+      "specs_ar": [
+        [
+          "الخامة",
+          "TPU (صلابة Shore 95A، eSUN eTPU-95A)"
+        ],
+        [
+          "قطر الفلمنت",
+          "1.75 مم"
+        ],
+        [
+          "الوزن",
+          "1 كجم"
+        ],
+        [
+          "الكثافة",
+          "1.21 غ/سم³"
+        ],
+        [
+          "درجة حرارة الفوهة",
+          "220-250 درجة"
+        ],
+        [
+          "درجة حرارة السرير",
+          "45-60 درجة"
+        ],
+        [
+          "سرعة الطباعة",
+          "20-50 مم/ث"
+        ],
+        [
+          "التوافق",
+          "الأفضل مع إكسترودر مباشر أو بمسار قصير مخصص للفلمنتات المرنة"
+        ],
+        [
+          "الألوان",
+          "أسود، أبيض، رمادي، شفاف، أزرق شفاف، أخضر شفاف، برتقالي شفاف، وردي شفاف، أحمر شفاف، أصفر شفاف، رينبو، متغير اللون بالحرارة — اختر واحدًا"
+        ]
+      ],
+      "variants": [
+        {
+          "label": "Black",
+          "label_ar": "أسود",
+          "price": 120,
+          "swatch": "#1a1a1a",
+          "image": "/3d/assets/images/products/esun-tpu-95a-black.webp",
+          "available": false
+        },
+        {
+          "label": "White",
+          "label_ar": "أبيض",
+          "price": 120,
+          "swatch": "#f4f3ef",
+          "image": "/3d/assets/images/products/esun-tpu-95a-white.webp",
+          "available": false
+        },
+        {
+          "label": "Grey",
+          "label_ar": "رمادي",
+          "price": 120,
+          "swatch": "#8a8f94",
+          "image": "/3d/assets/images/products/esun-tpu-95a-grey.webp",
+          "available": false
+        },
+        {
+          "label": "Clear",
+          "label_ar": "شفاف",
+          "price": 120,
+          "swatch": "#e8e8e4",
+          "image": "/3d/assets/images/products/esun-tpu-95a-clear.webp",
+          "available": false
+        },
+        {
+          "label": "Transparent Blue",
+          "label_ar": "أزرق شفاف",
+          "price": 120,
+          "swatch": "#3b6fa0",
+          "image": "/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp",
+          "available": false
+        },
+        {
+          "label": "Transparent Green",
+          "label_ar": "أخضر شفاف",
+          "price": 120,
+          "swatch": "#4f9b6a",
+          "image": "/3d/assets/images/products/esun-tpu-95a-transparent-green.webp",
+          "available": false
+        },
+        {
+          "label": "Transparent Orange",
+          "label_ar": "برتقالي شفاف",
+          "price": 120,
+          "swatch": "#d97a3a",
+          "image": "/3d/assets/images/products/esun-tpu-95a-transparent-orange.webp",
+          "available": false
+        },
+        {
+          "label": "Transparent Pink",
+          "label_ar": "وردي شفاف",
+          "price": 120,
+          "swatch": "#d98bb0",
+          "image": "/3d/assets/images/products/esun-tpu-95a-transparent-pink.webp",
+          "available": false
+        },
+        {
+          "label": "Transparent Red",
+          "label_ar": "أحمر شفاف",
+          "price": 120,
+          "swatch": "#c0392b",
+          "image": "/3d/assets/images/products/esun-tpu-95a-transparent-red.webp",
+          "available": false
+        },
+        {
+          "label": "Transparent Yellow",
+          "label_ar": "أصفر شفاف",
+          "price": 120,
+          "swatch": "#d9c14a",
+          "image": "/3d/assets/images/products/esun-tpu-95a-transparent-yellow.webp",
+          "available": false
+        },
+        {
+          "label": "Rainbow",
+          "label_ar": "رينبو",
+          "price": 120,
+          "swatch": "#8e6fae",
+          "available": false
+        },
+        {
+          "label": "Color Change by Temperature",
+          "label_ar": "متغير اللون بالحرارة",
+          "price": 120,
+          "swatch": "#c9516b",
+          "image": "/3d/assets/images/products/esun-tpu-95a-color-change-by-temperature.webp",
+          "available": false
+        }
+      ],
+      "features": [
+        "Shore 95A flexible TPU: bendable and abrasion-resistant for cases, gaskets and wearable parts",
+        "12 colours, including transparent shades, a colour-change-by-temperature option and Rainbow",
+        "Best on a direct-drive or short-range extruder, printed slower than rigid filaments (20-50 mm/s)",
+        "Nozzle 220-250°C, bed 45-60°C, little to no part cooling",
+        "120 SAR per 1 kg at Black Arrow 3D - coming soon, not yet in stock"
+      ],
+      "features_ar": [
+        "فلمنت TPU مرن بصلابة Shore 95A: قابل للثني ومقاوم للتآكل للأغطية والحشيات والقطع القابلة للارتداء",
+        "12 لونًا، تشمل ألوانًا شفافة وخيار متغير اللون بالحرارة ورينبو",
+        "الأفضل مع إكسترودر مباشر أو بمسار قصير، ويُطبع أبطأ من الفلمنتات الصلبة (20-50 مم/ث)",
+        "حرارة فوهة 220-250 درجة، وسرير 45-60 درجة، وتبريد ضعيف جدًا أو معدوم",
+        "120 ريالًا للكيلو في Black Arrow 3D - قادم قريبًا، غير متوفر بعد"
+      ],
+      "seoTitle": "eSUN eTPU-95A 1kg Filament Price in Saudi Arabia - Coming Soon",
+      "seoDescription": "eSUN eTPU-95A 1.75 mm, 1 kg: 120 SAR incl. VAT, 12 colours. Shore 95A flexible filament for bendable, abrasion-resistant parts. Nozzle 220-250°C, bed 45-60°C. Coming soon to Black Arrow 3D.",
+      "seoTitle_ar": "فلمنت eSUN eTPU-95A 1 كجم: السعر في السعودية - قريبًا",
+      "seoDescription_ar": "فلمنت eSUN eTPU-95A بقطر 1.75 مم وبكرة 1 كجم بسعر 120 ريالًا شامل الضريبة و12 لونًا. فلمنت مرن بصلابة Shore 95A للقطع القابلة للثني ومقاومة التآكل. حرارة 220-250 درجة وسرير 45-60 درجة. قريبًا في Black Arrow 3D."
     }
+
   ]
 }
