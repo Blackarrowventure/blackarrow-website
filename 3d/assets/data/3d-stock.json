@@ -304,7 +304,13 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Barbie Pink",
-   "available": true,
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Beige",
+   "available": false,
    "preorder": false
   },
   {
@@ -333,6 +339,12 @@
   },
   {
    "id": "esun-pla-basic-filament",
+   "variant": "Concrete Grey",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
    "variant": "Dark Blue",
    "available": true,
    "preorder": false
@@ -351,6 +363,12 @@
   },
   {
    "id": "esun-pla-basic-filament",
+   "variant": "Grape Purple",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
    "variant": "Green",
    "available": false,
    "preorder": false
@@ -358,13 +376,25 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Grey",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "esun-pla-basic-filament",
    "variant": "Holly Green",
    "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Light Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
+   "variant": "Olive Green",
+   "available": false,
    "preorder": false
   },
   {
@@ -399,6 +429,12 @@
   },
   {
    "id": "esun-pla-basic-filament",
+   "variant": "Silver",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-basic-filament",
    "variant": "White",
    "available": true,
    "preorder": false
@@ -407,6 +443,210 @@
    "id": "esun-pla-basic-filament",
    "variant": "Yellow",
    "available": true,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Almond Yellow",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Brown",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Dark Gray",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Deep Black",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Fire Engine Red",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Fruit Candy",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Light Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Light Khaki Beige",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Lilac Lavender",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Macaron",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Matcha Light Green",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Milky White",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Mint Green",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Morandi Dark Green",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Morandi Purple",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Ocean",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Paddy Field",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Peach Pink",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Rainbow",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Strawberry Red",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Sunrise",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-pla-matte-filament",
+   "variant": "Tangerine Orange",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Black",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Clear",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Color Change by Temperature",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Grey",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Rainbow",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Transparent Blue",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Transparent Green",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Transparent Orange",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Transparent Pink",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Transparent Red",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "Transparent Yellow",
+   "available": false,
+   "preorder": false
+  },
+  {
+   "id": "esun-tpu-95a-filament",
+   "variant": "White",
+   "available": false,
    "preorder": false
   },
   {
@@ -454,7 +694,7 @@
   {
    "id": "kingroon-petg-basic-filament",
    "variant": "Gray",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -704,210 +944,6 @@
    "preorder": false
   },
   {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Almond Yellow",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Brown",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Dark Gray",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Deep Black",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Fire Engine Red",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Fruit Candy",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Light Blue",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Light Khaki Beige",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Lilac Lavender",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Macaron",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Matcha Light Green",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Milky White",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Mint Green",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Morandi Dark Green",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Morandi Purple",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Ocean",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Paddy Field",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Peach Pink",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Rainbow",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Strawberry Red",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Sunrise",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
-   "variant": "Tangerine Orange",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Black",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Clear",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Color Change by Temperature",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Grey",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Rainbow",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Transparent Blue",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Transparent Green",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Transparent Orange",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Transparent Pink",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Transparent Red",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "Transparent Yellow",
-   "available": false,
-   "preorder": false
-  },
-  {
-   "id": "manual-esun-tpu-95a-filament-1-75mm-1kg",
-   "variant": "White",
-   "available": false,
-   "preorder": false
-  },
-  {
    "id": "snapmaker-u1",
    "variant": "",
    "available": false,
@@ -928,7 +964,7 @@
   {
    "id": "sunlu-pla-classic-filament",
    "variant": "Grey",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
