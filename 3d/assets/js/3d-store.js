@@ -793,7 +793,7 @@
   }
 
   // Blog instalment tables: <span data-b3d-bnpl="product-id|Option|fee|total|each"> shows the
-  // pay-later fee (3.5%), the total with it, or one of 4 payments, worked out from the live price
+  // pay-later fee (5%), the total with it, or one of 4 payments, worked out from the live price
   // (printer orders ship free on regular delivery, so delivery adds nothing).
   function paintLiveBnpl(els) {
     Array.prototype.forEach.call(els, function (el) {
@@ -929,11 +929,11 @@
   }
   var TABBY_MARK = '<span class="b3d-bnpl__tabby"><img src="/3d/assets/images/payment/tabby.png" alt="" width="16" height="16">tabby</span>';
   var TAMARA_MARK = '<img class="b3d-bnpl__tamara" src="/3d/assets/images/payment/tamara.png" alt="tamara" width="62" height="20">';
-  // Pay-later (Tabby / Tamara) service fee: 3.5% of the order (items less rewards, plus delivery),
+  // Pay-later (Tabby / Tamara) service fee: 5% of the order (items less rewards, plus delivery),
   // rounded to the halala; same rule as bnplFee() below and api/_lib/pricing.js. On product pages
   // and cards it is worked out on the price alone (delivery is not known yet); the instalment
   // shown includes it, and the fee is named next to it.
-  var BNPL_FEE_RATE = 0.035;
+  var BNPL_FEE_RATE = 0.05;
   function bnplFeeFor(amount) {
     var cents = Math.round((Number(amount) || 0) * 100);
     return cents > 0 ? Math.round(cents * BNPL_FEE_RATE) / 100 : 0;
@@ -2574,7 +2574,7 @@
     }
   }
 
-  // Pay-later (Tabby / Tamara) service fee, per order: 3.5% of the items (less rewards) plus
+  // Pay-later (Tabby / Tamara) service fee, per order: 5% of the items (less rewards) plus
   // delivery. The server (api/_lib/pricing.js, used by api/paymob/create-intention.js and
   // api/tabby/create-session.js) charges the same.
   var currentPayMethod = '';
@@ -2857,8 +2857,8 @@
       }
       note.hidden = !fee;
       note.textContent = ar
-        ? 'تُضاف رسوم خدمة الدفع لاحقًا بقيمة ' + bnplFeeStr(fee) + ' ريال (3.5% من الطلب) على هذا الطلب. لا تُضاف هذه الرسوم عند الدفع بالبطاقة أو Apple Pay أو التحويل البنكي.'
-        : 'A pay-later service fee of ' + bnplFeeStr(fee) + ' SAR (3.5% of the order) is added to this order. Card, Apple Pay and bank transfer have no extra fee.';
+        ? 'تُضاف رسوم خدمة الدفع لاحقًا بقيمة ' + bnplFeeStr(fee) + ' ريال (5% من الطلب) على هذا الطلب. لا تُضاف هذه الرسوم عند الدفع بالبطاقة أو Apple Pay أو التحويل البنكي.'
+        : 'A pay-later service fee of ' + bnplFeeStr(fee) + ' SAR (5% of the order) is added to this order. Card, Apple Pay and bank transfer have no extra fee.';
     });
     ['card', 'applepay'].forEach(function (m) {
       var btn = document.querySelector('[data-pm="' + m + '"]');
@@ -2899,7 +2899,7 @@
     var discountLine = discount ? '\nDiscount (' + appliedCoupon.code + (appliedCoupon.redemption ? ', redemption ' + appliedCoupon.redemption : '') + '): -' + discount + ' SAR' : '';
     renderRewardsRow(summaryEl);
     var rewardsUsed = rewardsDiscount();
-    // 3.5% of what the order costs before the fee: items less discounts, plus the delivery picked.
+    // 5% of what the order costs before the fee: items less discounts, plus the delivery picked.
     var payLaterBase = lastSubtotal - discount - rewardsUsed + chosenShippingPrice(checkout);
     var feeAmount = bnplFee(payLaterBase);
     tabbyTooBig = !tabbyOk(Math.round((payLaterBase + feeAmount) * 100) / 100);

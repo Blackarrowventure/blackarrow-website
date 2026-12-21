@@ -276,7 +276,7 @@ POSTS = [
               </tbody>
             </table>
           </div>
-          <p>The A1 mini printer-only option is currently out of stock, so the Combo is the version available now. A 1&nbsp;kg spool of KINGROON PLA Basic or PETG Basic is currently <span data-b3d-price="kingroon-petg-basic-filament">65</span> SAR, enough for many small project parts. Every printer order qualifies for free regular delivery, and you can pay by card (Visa, Mastercard, mada), Apple Pay, bank transfer, or split the payment with Tabby or Tamara; a pay-later service fee applies to orders that include printers or filament. For a wider comparison, see the <a href="/3d/blog/best-3d-printer-for-beginners-saudi-arabia/">best 3D printer for beginners</a> and the <a href="/3d/blog/buy-3d-printer-saudi-arabia-price-guide/">3D printer price guide</a>.</p>
+          <p>The A1 mini printer-only option is currently out of stock, so the Combo is the version available now. A 1&nbsp;kg spool of KINGROON PLA Basic or PETG Basic is currently <span data-b3d-price="kingroon-petg-basic-filament">65</span> SAR, enough for many small project parts. Every printer order qualifies for free regular delivery, and you can pay by card (Visa, Mastercard, mada), Apple Pay, bank transfer, or split the payment with Tabby or Tamara; a pay-later service fee of 5% applies to every Tabby or Tamara order. For a wider comparison, see the <a href="/3d/blog/best-3d-printer-for-beginners-saudi-arabia/">best 3D printer for beginners</a> and the <a href="/3d/blog/buy-3d-printer-saudi-arabia-price-guide/">3D printer price guide</a>.</p>
 
           <h2>File formats: STL, 3MF and STEP</h2>
           <ul>
@@ -392,7 +392,7 @@ POSTS = [
               </tbody>
             </table>
           </div>
-          <p>خيار A1 mini دون AMS غير متوفر حاليًا، لذلك نسخة الكومبو هي المتاحة الآن. وسعر بكرة KINGROON PLA Basic أو PETG Basic بوزن 1 كجم حاليًا <span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا، وتكفي لقطع مشاريع صغيرة كثيرة. وتحصل كل طلبات الطابعات على توصيل عادي مجاني، ويمكنك الدفع بالبطاقة (Visa وMastercard ومدى) أو Apple Pay أو التحويل البنكي، أو تقسيط المبلغ عبر تابي أو تمارا، مع رسوم خدمة للدفع الآجل على الطلبات التي تشمل طابعات أو فلمنت. ولمقارنة أوسع، اقرأ <a href="/3d/ar/blog/best-3d-printer-for-beginners-saudi-arabia/">أفضل طابعة ثلاثية الأبعاد للمبتدئين</a> و<a href="/3d/ar/blog/buy-3d-printer-saudi-arabia-price-guide/">دليل أسعار الطابعات ثلاثية الأبعاد</a>.</p>
+          <p>خيار A1 mini دون AMS غير متوفر حاليًا، لذلك نسخة الكومبو هي المتاحة الآن. وسعر بكرة KINGROON PLA Basic أو PETG Basic بوزن 1 كجم حاليًا <span data-b3d-price="kingroon-petg-basic-filament">65</span> ريالًا، وتكفي لقطع مشاريع صغيرة كثيرة. وتحصل كل طلبات الطابعات على توصيل عادي مجاني، ويمكنك الدفع بالبطاقة (Visa وMastercard ومدى) أو Apple Pay أو التحويل البنكي، أو تقسيط المبلغ عبر تابي أو تمارا، مع رسوم خدمة للدفع الآجل بنسبة 5% على كل طلب عبر تابي أو تمارا. ولمقارنة أوسع، اقرأ <a href="/3d/ar/blog/best-3d-printer-for-beginners-saudi-arabia/">أفضل طابعة ثلاثية الأبعاد للمبتدئين</a> و<a href="/3d/ar/blog/buy-3d-printer-saudi-arabia-price-guide/">دليل أسعار الطابعات ثلاثية الأبعاد</a>.</p>
 
           <h2>صيغ الملفات: STL و3MF وSTEP</h2>
           <ul>
@@ -551,7 +551,7 @@ POSTS = [
           <h3>Which filament is safest for children?</h3>
           <p>PLA. It prints at lower temperatures than most materials, has a mild smell and does not need an enclosure. Avoid ABS and ASA around young children.</p>
           <h3>How can I pay for a printer?</h3>
-          <p>By card (Visa, Mastercard, mada), Apple Pay, bank transfer, Tabby or Tamara. A pay-later service fee applies to orders that include printers or filament. The manufacturer warranty covers defects, and we help with any claim.</p>
+          <p>By card (Visa, Mastercard, mada), Apple Pay, bank transfer, Tabby or Tamara. A pay-later service fee of 5% applies to every Tabby or Tamara order. The manufacturer warranty covers defects, and we help with any claim.</p>
           <h3>Can you help us choose?</h3>
           <p>Yes. Message us on WhatsApp at +966 56 022 4715 or email 3dsales@blackarrowksa.com, in Arabic or English, and tell us the age group and room you have in mind.</p>
 
@@ -662,7 +662,7 @@ POSTS = [
           <h3>ما أكثر خامات الفلمنت أمانًا للأطفال؟</h3>
           <p>PLA، فهو يُطبع بحرارة أقل من معظم الخامات، ورائحته خفيفة، ولا يحتاج إلى طابعة مغلقة. وتجنب ABS وASA بالقرب من الأطفال الصغار.</p>
           <h3>كيف أدفع ثمن الطابعة؟</h3>
-          <p>بالبطاقة (Visa وMastercard ومدى) أو Apple Pay أو التحويل البنكي أو تابي أو تمارا، مع رسوم خدمة للدفع الآجل على الطلبات التي تشمل طابعات أو فلمنت. وتغطي ضمانة الشركة المصنعة عيوب التصنيع، ونساعدك في أي مطالبة.</p>
+          <p>بالبطاقة (Visa وMastercard ومدى) أو Apple Pay أو التحويل البنكي أو تابي أو تمارا، مع رسوم خدمة للدفع الآجل بنسبة 5% على كل طلب عبر تابي أو تمارا. وتغطي ضمانة الشركة المصنعة عيوب التصنيع، ونساعدك في أي مطالبة.</p>
           <h3>هل يمكنكم مساعدتنا في الاختيار؟</h3>
           <p>نعم. راسلنا عبر واتساب على +966 56 022 4715 أو على البريد 3dsales@blackarrowksa.com، بالعربية أو الإنجليزية، وأخبرنا بالفئة العمرية والمكان الذي تفكر فيه.</p>
 
@@ -743,7 +743,7 @@ POSTS = [
             <li><strong>Made to order:</strong> printed items take 3–5 business days, then ship from Dammam.</li>
             <li><strong>Delivery:</strong> Standard 4–6 business days (30 SAR) or Fast 2–3 business days (50 SAR), anywhere in Saudi Arabia.</li>
             <li><strong>Free regular delivery</strong> on 100 SAR or more of 3D printed items. Example: a Synapse USB Lamp (<span data-b3d-price="synapse-usb-lamp">60</span> SAR), a Saudi Pride Gift Set (<span data-b3d-price="saudi-pride-gift-set">35</span> SAR) and a Saudi Map Keychain (<span data-b3d-price="saudi-map-keychain">10</span> SAR) come to 105 SAR.</li>
-            <li><strong>Payment:</strong> card (Visa, Mastercard, mada), Apple Pay, bank transfer, Tabby or Tamara. There is no pay-later service fee on 3D printed items.</li>
+            <li><strong>Payment:</strong> card (Visa, Mastercard, mada), Apple Pay, bank transfer, Tabby or Tamara. A pay-later service fee of 5% applies to Tabby and Tamara orders.</li>
           </ul>
           <p>Browse everything in one place at <a href="/3d/">Black Arrow 3D</a>, or go straight to the <a href="/3d/shop/3d-artwork/">3D Artwork shop</a>.</p>
 

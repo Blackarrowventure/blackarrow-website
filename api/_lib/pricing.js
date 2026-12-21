@@ -140,10 +140,10 @@ function stockProblem(items, products) {
   return null;
 }
 
-// Pay-later (Tabby / Tamara) service fee (26 Nov 2026, Afzal): 3.5% of the whole order
+// Pay-later (Tabby / Tamara) service fee (Afzal: 3.5% from 26 Nov 2026, 5% from 21 Dec 2026): 5% of the whole order
 // (items less rewards, plus delivery) on every pay-later order, rounded to the halala.
 // The cart (3d-store.js bnplFee / bnplFeeFor) shows the same.
-const BNPL_FEE_RATE = 0.035;
+const BNPL_FEE_RATE = 0.05;
 function bnplFeeCents(baseCents) {
   return baseCents > 0 ? Math.round(baseCents * BNPL_FEE_RATE) : 0;
 }
