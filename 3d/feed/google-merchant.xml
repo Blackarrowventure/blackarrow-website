@@ -2471,7 +2471,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-fluorescent-yellow.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-pink.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -4602,7 +4602,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -4689,7 +4689,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -5009,6 +5009,180 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:availability>in_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-silver</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Silver</g:title>
+      <g:description>eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-silver.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-light-blue</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Light Blue</g:title>
+      <g:description>eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-light-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-beige</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Beige</g:title>
+      <g:description>eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-beige.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-concrete-grey</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Concrete Grey</g:title>
+      <g:description>eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-concrete-grey.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-olive-green</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Olive Green</g:title>
+      <g:description>eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-olive-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-basic-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-basic-filament-grape-purple</g:id>
+      <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Grape Purple</g:title>
+      <g:description>eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-basic-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grape-purple.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-aqua.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-peak-green.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-rgb-red.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-barbie-pink.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-brown.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -5873,7 +6047,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-cherry-red.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sakura-pink.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sky-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>70.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>SUNLU</g:brand>
@@ -6783,6 +6957,821 @@
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>3D Printing &gt; Filament</g:product_type>
       <g:item_group_id>esun-abs-plus-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-deep-black</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Deep Black</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-milky-white</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Milky White</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-dark-gray</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Dark Gray</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-dark-gray.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-almond-yellow</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Almond Yellow</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-mint-green</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Mint Green</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-mint-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-peach-pink</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Peach Pink</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-peach-pink.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-light-khaki-beige</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Light Khaki Beige</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-khaki-beige.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-light-blue</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Light Blue</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-lilac-lavender</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Lilac Lavender</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-lilac-lavender.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-matcha-light-green</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Matcha Light Green</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-matcha-light-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-morandi-dark-green</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Morandi Dark Green</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-dark-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-morandi-purple</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Morandi Purple</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-strawberry-red</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Strawberry Red</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-strawberry-red.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-fire-engine-red</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Fire Engine Red</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-fire-engine-red.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-tangerine-orange</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Tangerine Orange</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-tangerine-orange.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-brown</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Brown</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-brown.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-rainbow</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Rainbow</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-ocean</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Ocean</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-ocean.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-sunrise</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Sunrise</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-sunrise.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-macaron</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Macaron</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-macaron.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-paddy-field</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Paddy Field</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-paddy-field.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-pla-matte-filament-fruit-candy</g:id>
+      <g:title>eSUN PLA-Matte Filament 1.75 mm (1 kg) - Fruit Candy</g:title>
+      <g:description>eSUN PLA-Matte swaps the usual PLA shine for a soft, fine-grain matte surface that hides layer lines far better than glossy filaments, so prints look closer to a finished product straight off the plate - good for figurines, display pieces, props and decor. It is also lower density than standard PLA, so a spool prints noticeably more parts by volume. Supports in PLA-Matte snap off cleanly thanks to the textured surface. The line spans solid colours (Deep Black, Milky White, Morandi Purple and more) and eSUN's gradient Rainbow colourways (Ocean, Sunrise, Macaron, Paddy Field, Fruit Candy, Rainbow), which shift smoothly between tones along the same print. Official settings: nozzle 200-230°C, bed 45-60°C, part fan 100%. Dry at 45-50°C for 8 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-fruit-candy.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-deep-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-milky-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-pla-matte-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-black</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Black</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-white</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - White</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-grey</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Grey</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-clear</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Clear</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-clear.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-transparent-blue</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Transparent Blue</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-transparent-green</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Transparent Green</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-transparent-orange</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Transparent Orange</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-orange.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-transparent-pink</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Transparent Pink</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-pink.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-transparent-red</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Transparent Red</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-red.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-transparent-yellow</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Transparent Yellow</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-yellow.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-rainbow</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Rainbow</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>esun-tpu-95a-filament-color-change-by-temperature</g:id>
+      <g:title>eSUN eTPU-95A Filament 1.75 mm (1 kg) - Color Change by Temperature</g:title>
+      <g:description>eSUN eTPU-95A is a Shore 95A flexible filament: soft and elastic enough for bendable parts and protective cases, while staying tough enough for abrasion and repeated flexing. It suits phone cases, gaskets, wearable parts, wheels and anything that needs to bend or absorb impact without cracking. Because it is flexible, feed it through a direct-drive or short-range extruder - a long bowden path lets the filament buckle instead of pushing through - and print slower than a rigid filament, typically 20-50 mm/s. Official settings: nozzle 220-250°C, bed 45-60°C, little to no part cooling needed. Dry before use if the spool has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar. This line is on its way to Black Arrow 3D - check back soon for stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-color-change-by-temperature.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>eSUN</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
       <g:shipping>
         <g:country>SA</g:country>
         <g:service>Standard</g:service>
