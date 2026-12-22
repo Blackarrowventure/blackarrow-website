@@ -41,7 +41,7 @@
    "id": "bambu-lab-a1",
    "variant": "Combo (printer + AMS Lite)",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "bambu-lab-a1-mini",
@@ -262,7 +262,7 @@
   {
    "id": "esun-petg-basic-filament",
    "variant": "Black",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -274,7 +274,7 @@
   {
    "id": "esun-petg-basic-filament",
    "variant": "Grey",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -304,7 +304,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Barbie Pink",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -370,13 +370,13 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Green",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "esun-pla-basic-filament",
    "variant": "Grey",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -448,7 +448,7 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Almond Yellow",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -466,13 +466,13 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Deep Black",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "esun-pla-matte-filament",
    "variant": "Fire Engine Red",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -484,7 +484,7 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Light Blue",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -496,7 +496,7 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Lilac Lavender",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -508,13 +508,13 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Matcha Light Green",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "esun-pla-matte-filament",
    "variant": "Milky White",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -526,13 +526,13 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Morandi Dark Green",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "esun-pla-matte-filament",
    "variant": "Morandi Purple",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -562,7 +562,7 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Strawberry Red",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -574,7 +574,7 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Tangerine Orange",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -598,7 +598,7 @@
   {
    "id": "esun-tpu-95a-filament",
    "variant": "Grey",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -610,7 +610,7 @@
   {
    "id": "esun-tpu-95a-filament",
    "variant": "Transparent Blue",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -646,7 +646,7 @@
   {
    "id": "esun-tpu-95a-filament",
    "variant": "White",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -940,6 +940,12 @@
   {
    "id": "manual-3d-filament-storage-bag-vacuum-kit",
    "variant": "10/pc",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
+   "variant": "Dark Grey",
    "available": true,
    "preorder": false
   },
