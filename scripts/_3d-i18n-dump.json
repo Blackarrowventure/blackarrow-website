@@ -1584,12 +1584,12 @@
     "ar": "شاملة رسوم الدفع الآجل {n} ريال"
   },
   "js_bnpl_prefix": {
-    "en": "or 4 interest-free payments of",
-    "ar": "أو 4 دفعات بدون فوائد بقيمة"
+    "en": "or pay in instalments from",
+    "ar": "أو قسّطها بدفعات تبدأ من"
   },
   "js_bnpl_tabby12": {
-    "en": "Tabby: also up to 12 monthly payments",
-    "ar": "تابي: أيضًا حتى 12 دفعة شهرية"
+    "en": "Tabby: also up to 24 monthly payments",
+    "ar": "تابي: أيضًا حتى 24 دفعة شهرية"
   },
   "js_bnpl_tamara": {
     "en": "Tamara also available at checkout",
@@ -2180,8 +2180,8 @@
     "ar": "لا، هذا المنتج غير متاح بالتقسيط. يُباع بالتحويل البنكي أو البطاقة (مدى وفيزا وماستركارد) أو Apple Pay، ولا يتوفر الدفع عبر تابي أو تمارا."
   },
   "pfaq_bnpl_a_printer": {
-    "en": "Yes, at checkout, with Tabby or Tamara. Approval is decided by Tabby or Tamara for each customer. A clearly-shown pay-later fee (5% of your order) applies to every Tabby or Tamara order, and it is already included in the instalment amount shown on this page - no surprises at payment. Tabby also offers monthly plans of up to 12 months; on those longer plans Tabby adds its own fee, shown on Tabby’s page before you agree.",
-    "ar": "نعم، عند إتمام الطلب عبر تابي أو تمارا، وتعود الموافقة لتابي أو تمارا حسب كل عميل. وتُضاف رسوم دفع لاحق واضحة (5% من قيمة الطلب) على كل طلب عبر تابي أو تمارا، وهي مشمولة مسبقًا في مبلغ القسط المعروض في هذه الصفحة - بلا أي مفاجآت عند الدفع. ويقدّم تابي أيضًا خططًا شهرية حتى 12 شهرًا، وفي هذه الخطط الأطول يضيف تابي رسومه الخاصة التي تظهر في صفحة تابي قبل موافقتك."
+    "en": "Yes, at checkout, with Tabby or Tamara. Approval is decided by Tabby or Tamara for each customer. A clearly-shown pay-later fee (5% of your order) applies to every Tabby or Tamara order, and it is already included in the instalment amount shown on this page - no surprises at payment. Tabby also offers monthly plans of up to 24 months; on those longer plans Tabby adds its own fee, shown on Tabby’s page before you agree.",
+    "ar": "نعم، عند إتمام الطلب عبر تابي أو تمارا، وتعود الموافقة لتابي أو تمارا حسب كل عميل. وتُضاف رسوم دفع لاحق واضحة (5% من قيمة الطلب) على كل طلب عبر تابي أو تمارا، وهي مشمولة مسبقًا في مبلغ القسط المعروض في هذه الصفحة - بلا أي مفاجآت عند الدفع. ويقدّم تابي أيضًا خططًا شهرية حتى 24 شهرًا، وفي هذه الخطط الأطول يضيف تابي رسومه الخاصة التي تظهر في صفحة تابي قبل موافقتك."
   },
   "pfaq_bnpl_q": {
     "en": "Can I pay in instalments?",
@@ -2352,12 +2352,12 @@
     "ar": "قريباً"
   },
   "pm_tabby_label": {
-    "en": "Pay with Tabby, up to 12 months",
-    "ar": "ادفع مع تابي، حتى 12 شهرًا"
+    "en": "Pay with Tabby, up to 24 months",
+    "ar": "ادفع مع تابي، حتى 24 شهرًا"
   },
   "pm_tabby_p": {
-    "en": "When you press Place Order, you'll be taken to Tabby's secure page to split your payment, then returned here. Tabby offers interest-free short plans and monthly plans of up to 12 months; on the longer plans Tabby adds its own fee, shown on Tabby's page before you agree.",
-    "ar": "عند الضغط على إرسال الطلب، ستنتقل إلى صفحة تابي الآمنة لتقسيم المبلغ، ثم تعود إلى هنا. يقدّم تابي خططًا قصيرة بدون فوائد وخططًا شهرية حتى 12 شهرًا، وفي الخطط الأطول يضيف تابي رسومه الخاصة التي تظهر في صفحة تابي قبل موافقتك."
+    "en": "When you press Place Order, you'll be taken to Tabby's secure page to split your payment, then returned here. Tabby offers interest-free short plans and monthly plans of up to 24 months; on the longer plans Tabby adds its own fee, shown on Tabby's page before you agree.",
+    "ar": "عند الضغط على إرسال الطلب، ستنتقل إلى صفحة تابي الآمنة لتقسيم المبلغ، ثم تعود إلى هنا. يقدّم تابي خططًا قصيرة بدون فوائد وخططًا شهرية حتى 24 شهرًا، وفي الخطط الأطول يضيف تابي رسومه الخاصة التي تظهر في صفحة تابي قبل موافقتك."
   },
   "pm_tamara_label": {
     "en": "Pay Later with Tamara",

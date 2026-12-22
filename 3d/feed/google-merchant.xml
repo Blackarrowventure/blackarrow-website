@@ -7778,5 +7778,23 @@
         <g:price>30.00 SAR</g:price>
       </g:shipping>
     </item>
+    <item>
+      <g:id>prounik-nozzle-06mm-p2s-x2d</g:id>
+      <g:title>PROUNIK 0.6mm Stainless Steel Nozzle - Bambu Lab P2S / X2D</g:title>
+      <g:description>A 0.6mm stainless steel nozzle from PROUNIK, a third-party replacement part compatible with the Bambu Lab P2S and X2D printer series. The larger 0.6mm opening increases flow rate for faster printing with everyday filaments such as PLA, PETG and ABS, at some cost to fine-detail resolution compared to a 0.4mm nozzle. Stainless steel suits standard filaments; abrasive or fibre-filled materials (carbon fibre, glass fibre) need a hardened-steel nozzle instead. This is a third-party compatible part, not manufactured or endorsed by Bambu Lab.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/prounik-nozzle-06mm-stainless-steel.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>99.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>PROUNIK</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
   </channel>
 </rss>

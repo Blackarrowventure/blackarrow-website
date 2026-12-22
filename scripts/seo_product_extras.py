@@ -696,11 +696,45 @@ def printers_compare_html(printers, lang, brand=None):
             + '<h2>' + esc(title) + '</h2><p>' + esc(note) + '</p>' + compare_table(printers, lang, 'printer') + '</section>')
 
 
+BRAND_AR = {'Bambu Lab': 'بامبو لاب', 'Flashforge': 'فلاش فورج Flashforge', 'KINGROON': 'كينغرون KINGROON'}
+
+
+def filament_brand_faq(brand, prods, lang):
+    """Buyer FAQ for a filament-only brand page (eSUN, KINGROON): prices, stock, compatibility, delivery."""
+    fil = sorted([q for q in prods if q.get('category') == 'Filament' and price_of(q)], key=lambda q: price_of(q) or 0)
+    if not fil:
+        return []
+    bname = tx(lang, brand, BRAND_AR.get(brand, brand))
+    T = _g('T')
+    sep = tx(lang, ', ', '، ')
+    instock = [name_of(q, lang) for q in fil if any_in_stock(q)]
+    lo, hi = fil[0], fil[-1]
+    faq = [
+        (tx(lang, 'How much is ' + bname + ' filament in Saudi Arabia?', 'كم سعر فلمنت ' + bname + ' في السعودية؟'),
+         tx(lang, 'At Black Arrow 3D, ' + bname + ' 1 kg spools cost from ' + sar(price_of(lo), lang) + ' to ' + sar(price_of(hi), lang)
+            + ', VAT included. Each product page shows the price of every colour.',
+            'لدى Black Arrow 3D تبدأ أسعار بكرات ' + bname + ' بوزن 1 كغ من ' + sar(price_of(lo), lang) + ' إلى ' + sar(price_of(hi), lang)
+            + ' شامل الضريبة، وتعرض صفحة كل منتج سعر كل لون.')),
+    ]
+    if instock:
+        faq.append((tx(lang, 'Which ' + bname + ' filaments are in stock?', 'ما أنواع فلمنت ' + bname + ' المتوفرة حاليًا؟'),
+                    tx(lang, 'In stock now: ' + sep.join(instock) + '. Stock is updated every day.',
+                       'المتوفر الآن: ' + sep.join(instock) + '. ونحدّث المخزون يوميًا.')))
+    faq += [
+        (tx(lang, 'Does ' + bname + ' filament work with Bambu Lab printers?', 'هل يعمل فلمنت ' + bname + ' مع طابعات بامبو لاب؟'),
+         tx(lang, 'Yes. ' + bname + ' filament is 1.75 mm, the size Bambu Lab, Creality, Elegoo, Anycubic and Flashforge printers use. Load it in an AMS unit or on the spool holder and pick the matching generic material profile in the slicer. The spools have no Bambu RFID tag, so set the colour and material by hand.',
+            'نعم. قطر فلمنت ' + bname + ' هو 1.75 مم، وهو المقاس الذي تستخدمه طابعات بامبو لاب وCreality وElegoo وAnycubic وFlashforge. ركّب البكرة في وحدة AMS أو على حامل البكرة واختر ملف الخامة العام المناسب في برنامج التقطيع. لا تحمل البكرات شريحة RFID الخاصة ببامبو لاب، لذا حدّد اللون والخامة يدويًا.')),
+        (tx(lang, 'Do you deliver ' + bname + ' filament across Saudi Arabia?', 'هل توصلون فلمنت ' + bname + ' لكل مدن السعودية؟'),
+         T('pfaq_delivery_a_other', lang)),
+    ]
+    return faq
+
+
 def brand_faq(brand, prods, lang):
     printers = sorted([q for q in prods if is_printer(q)], key=lambda q: price_of(q) or 0)
     if not printers:
-        return []
-    bname = tx(lang, brand, 'بامبو لاب' if brand == 'Bambu Lab' else brand)
+        return filament_brand_faq(brand, prods, lang)
+    bname = tx(lang, brand, BRAND_AR.get(brand, brand))
     T = _g('T')
     instock = [name_of(q, lang) for q in printers if any_in_stock(q)]
     pre = [name_of(q, lang) for q in printers if stock_state(q) == 'pre']
@@ -732,6 +766,6 @@ def brand_faq(brand, prods, lang):
 def brand_faq_html(brand, faq, lang):
     if not faq:
         return ''
-    bname = tx(lang, brand, 'بامبو لاب' if brand == 'Bambu Lab' else brand)
+    bname = tx(lang, brand, BRAND_AR.get(brand, brand))
     return ('<section class="b3d-pg"><h2>' + esc(tx(lang, 'Questions about buying ' + bname + ' in Saudi Arabia', 'أسئلة عن شراء ' + bname + ' في السعودية')) + '</h2>'
             + ''.join('<details><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>' for q, a in faq) + '</section>')

@@ -1385,7 +1385,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/shop/accessories/</loc>
-    <lastmod>2026-12-01</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/shop/accessories/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/shop/accessories/"/>
@@ -1393,7 +1393,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/shop/accessories/</loc>
-    <lastmod>2026-12-01</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/shop/accessories/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/shop/accessories/"/>
@@ -1430,6 +1430,54 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/bambu-lab/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/bambu-lab/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/brands/bambu-lab/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/brands/flashforge/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/flashforge/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/flashforge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/brands/flashforge/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/ar/brands/flashforge/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/flashforge/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/flashforge/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/brands/flashforge/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/brands/esun/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/esun/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/esun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/brands/esun/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/ar/brands/esun/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/esun/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/esun/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/brands/esun/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/brands/kingroon/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/kingroon/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/kingroon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/brands/kingroon/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/ar/brands/kingroon/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/kingroon/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/kingroon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/brands/kingroon/"/>
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/product/bambu-lab-h3c/</loc>
@@ -2904,6 +2952,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/"/>
   </url>
   <url>
+    <loc>https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/prounik-nozzle-06mm-p2s-x2d/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/"/>
+  </url>
+  <url>
+    <loc>https://www.blackarrowksa.com/3d/ar/product/prounik-nozzle-06mm-p2s-x2d/</loc>
+    <lastmod>2026-12-22</lastmod>    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/prounik-nozzle-06mm-p2s-x2d/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/"/>
+  </url>
+  <url>
     <loc>https://www.blackarrowksa.com/3d/gifts/anime-fans/</loc>
     <lastmod>2026-11-05</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3267,7 +3331,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/blog/anycubic-kobra-3-max-review-saudi-arabia/</loc>
-    <lastmod>2026-12-14</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/anycubic-kobra-3-max-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/anycubic-kobra-3-max-review-saudi-arabia/"/>
@@ -3275,7 +3339,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/blog/anycubic-kobra-3-max-review-saudi-arabia/</loc>
-    <lastmod>2026-12-14</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/anycubic-kobra-3-max-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/anycubic-kobra-3-max-review-saudi-arabia/"/>
@@ -3315,7 +3379,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/blog/bambu-lab-a1-mini-combo-review/</loc>
-    <lastmod>2026-12-19</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/bambu-lab-a1-mini-combo-review/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/bambu-lab-a1-mini-combo-review/"/>
@@ -3323,7 +3387,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/blog/bambu-lab-a1-mini-combo-review/</loc>
-    <lastmod>2026-12-19</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/bambu-lab-a1-mini-combo-review/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/bambu-lab-a1-mini-combo-review/"/>
@@ -3619,7 +3683,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/blog/creality-sparkx-i7-review-saudi-arabia/</loc>
-    <lastmod>2026-12-17</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/creality-sparkx-i7-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/creality-sparkx-i7-review-saudi-arabia/"/>
@@ -3627,7 +3691,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/blog/creality-sparkx-i7-review-saudi-arabia/</loc>
-    <lastmod>2026-12-17</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/creality-sparkx-i7-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/creality-sparkx-i7-review-saudi-arabia/"/>
@@ -3651,7 +3715,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/blog/elegoo-centauri-carbon-2-review-saudi-arabia/</loc>
-    <lastmod>2026-12-17</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/elegoo-centauri-carbon-2-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/elegoo-centauri-carbon-2-review-saudi-arabia/"/>
@@ -3659,7 +3723,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/blog/elegoo-centauri-carbon-2-review-saudi-arabia/</loc>
-    <lastmod>2026-12-17</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/elegoo-centauri-carbon-2-review-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/elegoo-centauri-carbon-2-review-saudi-arabia/"/>
@@ -3699,7 +3763,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/blog/flashforge-ad5x-price-saudi-arabia/</loc>
-    <lastmod>2026-12-17</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/flashforge-ad5x-price-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/flashforge-ad5x-price-saudi-arabia/"/>
@@ -3707,7 +3771,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/blog/flashforge-ad5x-price-saudi-arabia/</loc>
-    <lastmod>2026-12-17</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-22</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/blog/flashforge-ad5x-price-saudi-arabia/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/blog/flashforge-ad5x-price-saudi-arabia/"/>

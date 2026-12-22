@@ -862,7 +862,7 @@ CATEGORY_SEO = {
 }
 
 
-BRAND_SLUGS = {'Bambu Lab': 'bambu-lab'}
+BRAND_SLUGS = {'Bambu Lab': 'bambu-lab', 'Flashforge': 'flashforge', 'eSUN': 'esun', 'KINGROON': 'kingroon'}
 # A brand only gets an indexable page when it has enough stock and its own
 # copy here (thin one-product brand pages are just duplicate filter pages).
 BRAND_MIN_PRODUCTS = 3
@@ -874,6 +874,30 @@ BRAND_SEO = {
         'ar': ('بامبو لاب Bambu Lab في السعودية: طابعات 3D وفلمنت | Black Arrow 3D',
                'اشترِ طابعات بامبو لاب Bambu Lab ثلاثية الأبعاد ووحدات AMS والفلمنت وقطع الغيار في السعودية من Black Arrow 3D. الأسعار بالريال مع التوصيل لكل مناطق المملكة.',
                'طابعات Bambu Lab ثلاثية الأبعاد وقطع الغيار بالريال السعودي مع التوصيل لكل مناطق المملكة. قارن الموديلات بالسعر وحجم الطباعة في المتجر.'),
+    },
+    'Flashforge': {
+        'en': ('Flashforge 3D Printers in KSA: AD5X, Adventurer 5M | Black Arrow 3D',
+               'Buy Flashforge 3D printers in Saudi Arabia: the AD5X multicolour printer, Adventurer 5M and Creator 5 Pro. Prices in SAR incl. VAT, delivery across KSA.',
+               'Flashforge 3D printers priced in Saudi riyals including VAT and delivered across Saudi Arabia.'),
+        'ar': ('طابعات فلاش فورج Flashforge في السعودية: AD5X وAdventurer 5M | Black Arrow 3D',
+               'اشترِ طابعات فلاش فورج Flashforge ثلاثية الأبعاد في السعودية: AD5X متعددة الألوان وAdventurer 5M وCreator 5 Pro. الأسعار بالريال شامل الضريبة مع التوصيل لكل المملكة.',
+               'طابعات Flashforge ثلاثية الأبعاد بالريال السعودي شامل الضريبة مع التوصيل لكل مناطق المملكة.'),
+    },
+    'eSUN': {
+        'en': ('eSUN Filament in KSA: PLA, PETG, ABS+, ASA+, TPU | Black Arrow 3D',
+               'Buy eSUN 3D printer filament in Saudi Arabia: PLA Basic, PLA-Matte, PETG-Basic, ABS+, ASA+ and eTPU-95A, 1.75 mm 1 kg spools. Prices in SAR, delivery across KSA.',
+               'eSUN 1.75 mm filament in 1 kg spools, priced in Saudi riyals and delivered across Saudi Arabia.'),
+        'ar': ('فلمنت eSUN في السعودية: PLA وPETG وABS+ وASA+ وTPU | Black Arrow 3D',
+               'اشترِ فلمنت eSUN للطابعات ثلاثية الأبعاد في السعودية: PLA Basic وPLA-Matte وPETG-Basic وABS+ وASA+ وeTPU-95A، بكرات 1 كغ بقطر 1.75 مم. الأسعار بالريال مع التوصيل لكل المملكة.',
+               'فلمنت eSUN بقطر 1.75 مم في بكرات 1 كغ بالريال السعودي مع التوصيل لكل مناطق المملكة.'),
+    },
+    'KINGROON': {
+        'en': ('KINGROON Filament in KSA: PLA, Matte PLA, PETG | Black Arrow 3D',
+               'Buy KINGROON 3D printer filament in Saudi Arabia: PLA Basic, Matte PLA, PETG Basic and PETG HS high-speed, 1.75 mm 1 kg spools from 65 SAR. Delivery across KSA.',
+               'KINGROON 1.75 mm filament in 1 kg spools, priced in Saudi riyals and delivered across Saudi Arabia.'),
+        'ar': ('فلمنت كينغرون KINGROON في السعودية: PLA وPETG | Black Arrow 3D',
+               'اشترِ فلمنت KINGROON للطابعات ثلاثية الأبعاد في السعودية: PLA Basic وMatte PLA وPETG Basic وPETG HS عالي السرعة، بكرات 1 كغ بقطر 1.75 مم من 65 ريالًا مع التوصيل لكل المملكة.',
+               'فلمنت KINGROON بقطر 1.75 مم في بكرات 1 كغ بالريال السعودي مع التوصيل لكل مناطق المملكة.'),
     },
 }
 
@@ -1102,6 +1126,9 @@ CATEGORY_H1 = {
     '3D Printers': {'en': '3D Printers in Saudi Arabia (KSA)', 'ar': 'طابعات 3D ثلاثية الأبعاد في السعودية'},
     'Filament': {'en': '3D Printer Filament in Saudi Arabia', 'ar': 'فلمنت الطباعة 3D في السعودية'},
     'brand:Bambu Lab': {'en': 'Bambu Lab 3D Printers in Saudi Arabia', 'ar': 'طابعات بامبو لاب Bambu Lab في السعودية'},
+    'brand:Flashforge': {'en': 'Flashforge 3D Printers in Saudi Arabia', 'ar': 'طابعات فلاش فورج Flashforge في السعودية'},
+    'brand:eSUN': {'en': 'eSUN Filament in Saudi Arabia', 'ar': 'فلمنت eSUN في السعودية'},
+    'brand:KINGROON': {'en': 'KINGROON Filament in Saudi Arabia', 'ar': 'فلمنت كينغرون KINGROON في السعودية'},
 }
 
 ART_ICON_PATHS = {
@@ -1494,6 +1521,90 @@ CATEGORY_GUIDE['brand:Bambu Lab'] = {
         ],
         'vol': 'حجم الطباعة',
         'shop_link': 'قارن كل المنتجات في المتجر',
+    },
+}
+
+
+CATEGORY_GUIDE['brand:Flashforge'] = {
+    'en': {
+        'intro': [
+            "Buy Flashforge 3D printers in Saudi Arabia from Black Arrow 3D. The Flashforge AD5X prints in up to 4 colours with its built-in IFS system on a fast CoreXY frame, the Adventurer 5M is a compact 220 x 220 x 220 mm printer for everyday PLA and PETG, and the Creator 5 Pro has 4 independent toolheads and a heated chamber for multi-material work.",
+            "Every price is in Saudi riyals including VAT, with delivery across Saudi Arabia, a 1-year warranty on printers, and payment by card, Apple Pay, bank transfer or instalments with Tabby or Tamara.",
+        ],
+        'sections': [
+            ('Flashforge Multicolour Printers', "Print in several colours without changing spools by hand.", ['flashforge-ad5x', 'flashforge-creator-5-pro']),
+            ('Flashforge Printers for Beginners', "A compact, easy first printer for PLA and PETG.", ['flashforge-adventurer-5m']),
+        ],
+        'vol': 'build volume',
+        'shop_link': 'Compare all 3D printers in the shop',
+    },
+    'ar': {
+        'intro': [
+            "اشترِ طابعات فلاش فورج Flashforge ثلاثية الأبعاد في السعودية من Black Arrow 3D. تطبع Flashforge AD5X حتى 4 ألوان بنظام IFS المدمج على هيكل CoreXY سريع، وAdventurer 5M طابعة صغيرة بحجم طباعة 220 × 220 × 220 مم لخامات PLA وPETG اليومية، وCreator 5 Pro بأربعة رؤوس طباعة مستقلة وحجرة مدفأة للطباعة بعدة خامات.",
+            "كل الأسعار بالريال السعودي شامل الضريبة، مع التوصيل لكل مناطق المملكة وضمان سنة على الطابعات، والدفع بالبطاقة أو Apple Pay أو التحويل البنكي أو بالتقسيط عبر تابي أو تمارا.",
+        ],
+        'sections': [
+            ('طابعات فلاش فورج متعددة الألوان', "اطبع بعدة ألوان دون تبديل البكرات يدويًا.", None),
+            ('طابعات فلاش فورج للمبتدئين', "طابعة صغيرة وسهلة كأول طابعة لخامات PLA وPETG.", None),
+        ],
+        'vol': 'حجم الطباعة',
+        'shop_link': 'قارن كل الطابعات في المتجر',
+    },
+}
+
+CATEGORY_GUIDE['brand:eSUN'] = {
+    'en': {
+        'intro': [
+            "Buy eSUN filament in Saudi Arabia from Black Arrow 3D. eSUN makes 1.75 mm filament in 1 kg spools for most FDM printers, including Bambu Lab, Creality, Elegoo, Anycubic and Flashforge machines.",
+            "Choose PLA Basic or PLA-Matte for easy everyday prints, PETG-Basic for tougher parts, ABS+ and ASA+ for heat- and sun-resistant parts (best in an enclosed printer), and eTPU-95A for flexible parts. The print temperatures for each spool are on its product page.",
+        ],
+        'sections': [
+            ('eSUN PLA Filament', "Easy to print, the best start for beginners and display pieces.", ['esun-pla-basic-filament', 'esun-pla-matte-filament']),
+            ('eSUN PETG, ABS+ and ASA+', "Stronger, more heat-resistant materials for functional parts and outdoor use.", ['esun-petg-basic-filament', 'esun-abs-plus-filament', 'esun-asa-plus-filament']),
+            ('eSUN Flexible Filament', "Shore 95A TPU for phone cases, grips and seals.", ['esun-tpu-95a-filament']),
+        ],
+        'vol': 'build volume',
+        'shop_link': 'Compare all filament in the shop',
+    },
+    'ar': {
+        'intro': [
+            "اشترِ فلمنت eSUN في السعودية من Black Arrow 3D. تصنع eSUN فلمنت بقطر 1.75 مم في بكرات 1 كغ يناسب معظم طابعات FDM، ومنها طابعات Bambu Lab وCreality وElegoo وAnycubic وFlashforge.",
+            "اختر PLA Basic أو PLA-Matte للطباعة اليومية السهلة، وPETG-Basic للقطع الأقوى، وABS+ وASA+ للقطع التي تتحمل الحرارة والشمس (الأفضل في طابعة مغلقة)، وeTPU-95A للقطع المرنة. درجات حرارة الطباعة لكل بكرة في صفحة المنتج.",
+        ],
+        'sections': [
+            ('فلمنت eSUN PLA', "سهل الطباعة، أفضل بداية للمبتدئين وقطع العرض.", None),
+            ('فلمنت eSUN PETG وABS+ وASA+', "خامات أقوى وتتحمل الحرارة للقطع العملية والاستخدام الخارجي.", None),
+            ('فلمنت eSUN المرن', "TPU بصلابة 95A لأغطية الجوال والمقابض والحشوات.", None),
+        ],
+        'vol': 'حجم الطباعة',
+        'shop_link': 'قارن كل الفلمنت في المتجر',
+    },
+}
+
+CATEGORY_GUIDE['brand:KINGROON'] = {
+    'en': {
+        'intro': [
+            "Buy KINGROON filament in Saudi Arabia from Black Arrow 3D: 1.75 mm filament in 1 kg spools from 65 SAR including VAT, for most FDM printers including Bambu Lab, Creality, Elegoo, Anycubic and Flashforge machines.",
+            "PLA Basic and Matte PLA are easy everyday materials, PETG Basic is tougher and more heat-resistant, and PETG HS is made for high-speed printers. The print temperatures for each spool are on its product page.",
+        ],
+        'sections': [
+            ('KINGROON PLA Filament', "Easy to print, for everyday models, gifts and display pieces.", ['kingroon-pla-basic-filament', 'kingroon-pla-matte-filament']),
+            ('KINGROON PETG Filament', "Tougher parts; the HS version is made for fast printers.", ['kingroon-petg-basic-filament', 'kingroon-petg-hs-filament']),
+        ],
+        'vol': 'build volume',
+        'shop_link': 'Compare all filament in the shop',
+    },
+    'ar': {
+        'intro': [
+            "اشترِ فلمنت كينغرون KINGROON في السعودية من Black Arrow 3D: فلمنت بقطر 1.75 مم في بكرات 1 كغ من 65 ريالًا شامل الضريبة، يناسب معظم طابعات FDM ومنها طابعات Bambu Lab وCreality وElegoo وAnycubic وFlashforge.",
+            "PLA Basic وMatte PLA خامات سهلة للاستخدام اليومي، وPETG Basic أقوى ويتحمل الحرارة أكثر، وPETG HS مصمم للطابعات السريعة. درجات حرارة الطباعة لكل بكرة في صفحة المنتج.",
+        ],
+        'sections': [
+            ('فلمنت كينغرون PLA', "سهل الطباعة للمجسمات اليومية والهدايا وقطع العرض.", None),
+            ('فلمنت كينغرون PETG', "قطع أقوى، ونسخة HS مصممة للطابعات السريعة.", None),
+        ],
+        'vol': 'حجم الطباعة',
+        'shop_link': 'قارن كل الفلمنت في المتجر',
     },
 }
 

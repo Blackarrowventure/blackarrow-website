@@ -4559,3 +4559,12 @@ body.b3d-has-sticky-atc .b3d-cmp-pill { bottom: calc(84px + env(safe-area-inset-
   .b3d-cmp__bar-in span { padding: 10px 8px; font-size: .84rem; }
 }
 @media (min-width: 620px) and (max-width: 900px) { .b3d-cmp { --colw: calc((var(--w, 100vw) - 20px) / 3); } }
+
+/* ---- Phone home first screen (22 Dec 2026 audit): show products before the intro text.
+   The decorative welcome band is hidden on phones and the hero slider comes first, so a
+   visitor sees printers and prices without scrolling. Desktop is unchanged. ---- */
+@media (max-width: 700px) {
+  .b3d-welcome { display: none; }
+  .b3d-hero--split .b3d-hero__media { order: -1; }
+  .b3d-hero--split .b3d-hero__grid { gap: 18px; }
+}
