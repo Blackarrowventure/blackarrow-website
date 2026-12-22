@@ -912,11 +912,10 @@
     return T('js_best_seller_badge_n').replace('{n}', rank);
   }
 
-  /* Tabby / Tamara instalment line: shown for every price. Tabby refuses every order above 2,000 SAR
-     in total (measured live 20 Dec 2026: "order_amount_too_high"), so above it only Tamara is named and
-     the Tabby button is hidden. If Tabby raises the shop's limit, change TABBY_MAX (and pfaq_bnpl_a_printer
-     in 3d-i18n.js). */
-  var TABBY_MAX = 2000;
+  /* Tabby / Tamara instalment line: shown for every price. Tabby told us (22 Dec 2026) there is no
+     shop-wide amount limit: approval depends on each customer, and a refusal comes back as
+     tabby_rejected (message js_tabby_rejected). Set TABBY_MAX to a number to cap Tabby again. */
+  var TABBY_MAX = Infinity;
   function tabbyOk(total) { return total <= TABBY_MAX; }
   function bnplMarks(total) { return '<span class="b3d-bnpl__marks">' + (tabbyOk(total) ? TABBY_MARK : '') + TAMARA_MARK + '</span>'; }
   function bnplOk(price) { return price > 0; }

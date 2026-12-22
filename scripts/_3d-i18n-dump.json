@@ -2180,8 +2180,8 @@
     "ar": "لا، هذا المنتج غير متاح بالتقسيط. يُباع بالتحويل البنكي أو البطاقة (مدى وفيزا وماستركارد) أو Apple Pay، ولا يتوفر الدفع عبر تابي أو تمارا."
   },
   "pfaq_bnpl_a_printer": {
-    "en": "Yes, at checkout: with Tabby for orders up to 2,000 SAR, and with Tamara for any order. A clearly-shown pay-later fee (5% of your order) applies to every Tabby or Tamara order, and it is already included in the instalment amount shown on this page - no surprises at payment. Tabby also offers monthly plans of up to 12 months; on those longer plans Tabby adds its own fee, shown on Tabby’s page before you agree.",
-    "ar": "نعم، عند إتمام الطلب: عبر تابي للطلبات حتى 2,000 ريال، وعبر تمارا لأي طلب. وتُضاف رسوم دفع لاحق واضحة (5% من قيمة الطلب) على كل طلب عبر تابي أو تمارا، وهي مشمولة مسبقًا في مبلغ القسط المعروض في هذه الصفحة - بلا أي مفاجآت عند الدفع. ويقدّم تابي أيضًا خططًا شهرية حتى 12 شهرًا، وفي هذه الخطط الأطول يضيف تابي رسومه الخاصة التي تظهر في صفحة تابي قبل موافقتك."
+    "en": "Yes, at checkout, with Tabby or Tamara. Approval is decided by Tabby or Tamara for each customer. A clearly-shown pay-later fee (5% of your order) applies to every Tabby or Tamara order, and it is already included in the instalment amount shown on this page - no surprises at payment. Tabby also offers monthly plans of up to 12 months; on those longer plans Tabby adds its own fee, shown on Tabby’s page before you agree.",
+    "ar": "نعم، عند إتمام الطلب عبر تابي أو تمارا، وتعود الموافقة لتابي أو تمارا حسب كل عميل. وتُضاف رسوم دفع لاحق واضحة (5% من قيمة الطلب) على كل طلب عبر تابي أو تمارا، وهي مشمولة مسبقًا في مبلغ القسط المعروض في هذه الصفحة - بلا أي مفاجآت عند الدفع. ويقدّم تابي أيضًا خططًا شهرية حتى 12 شهرًا، وفي هذه الخطط الأطول يضيف تابي رسومه الخاصة التي تظهر في صفحة تابي قبل موافقتك."
   },
   "pfaq_bnpl_q": {
     "en": "Can I pay in instalments?",
