@@ -575,10 +575,10 @@
           v.preorder = !!(row && row.preorder);
         });
         var buyable = p.variants.filter(function (v) { return v.available !== false; });
-        if (buyable.length && buyable.every(function (v) { return v.preorder; })) p.preorder = true;
+        p.preorder = !!(buyable.length && buyable.every(function (v) { return v.preorder; }));
       } else {
         p.available = !!(whole && whole.available !== false);
-        if (whole && whole.preorder) p.preorder = true;
+        p.preorder = !!(whole && whole.preorder);
         if (whole && whole.maxQty != null) p.maxQty = whole.maxQty;
         if (whole && whole.price != null) {
           if (whole.oldPrice != null && whole.oldPrice >= whole.price * 1.01) {
