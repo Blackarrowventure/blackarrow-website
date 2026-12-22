@@ -11,6 +11,7 @@ then paste https://www.blackarrowksa.com/3d/feed/google-merchant.xml and fetch d
 
 Usage: python scripts/build_merchant_feed.py
 """
+import datetime
 import io
 import os
 import re
@@ -73,6 +74,32 @@ def ship_fee(p, price):
     return SHIPPING_FEE
 
 
+MONTHS = {m: i for i, m in enumerate(['january', 'february', 'march', 'april', 'may', 'june', 'july',
+                                       'august', 'september', 'october', 'november', 'december'], 1)}
+PREORDER_DEFAULT_DAYS = 30   # used when the product gives no delivery estimate
+
+
+def availability_date(p):
+    """Google requires a date for pre-order items. Read it from the product's own pre-order
+    wording ('about 20 days', 'about 2 weeks', 'first week of February 2027'), else 30 days."""
+    today = datetime.date.today()
+    eta = (p.get('preorderEta') or '').lower()
+    m = re.search(r'(\d+)\s*(day|week)', eta)
+    if m:
+        days = int(m.group(1)) * (7 if m.group(2) == 'week' else 1)
+        d = today + datetime.timedelta(days=days)
+    else:
+        m = re.search(r'(' + '|'.join(MONTHS) + r')\s*(\d{4})?', eta)
+        if m:
+            year = int(m.group(2)) if m.group(2) else today.year
+            d = datetime.date(year, MONTHS[m.group(1)], 7)
+            if d <= today:
+                d = today + datetime.timedelta(days=PREORDER_DEFAULT_DAYS)
+        else:
+            d = today + datetime.timedelta(days=PREORDER_DEFAULT_DAYS)
+    return d.strftime('%Y-%m-%dT12:00+03:00')
+
+
 def item(p, item_id, title, price, old_price, available, preorder, images, group=None):
     link = SITE + '/3d/product/' + p['id'] + '/'
     on_sale = old_price is not None and old_price > price
@@ -88,6 +115,8 @@ def item(p, item_id, title, price, old_price, available, preorder, images, group
         ('g:availability', availability(available, preorder)),
         ('g:price', money(old_price if on_sale else price)),
     ]
+    if available and preorder:
+        tags.append(('g:availability_date', availability_date(p)))
     if on_sale:
         tags.append(('g:sale_price', money(price)))
     tags += [
