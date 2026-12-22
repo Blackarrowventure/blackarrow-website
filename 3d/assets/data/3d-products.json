@@ -11586,6 +11586,70 @@
       "seoDescription": "eSUN eTPU-95A 1.75 mm, 1 kg: 120 SAR incl. VAT, 12 colours. Shore 95A flexible filament for bendable, abrasion-resistant parts. Nozzle 220-250°C, bed 45-60°C. Coming soon to Black Arrow 3D.",
       "seoTitle_ar": "فلمنت eSUN eTPU-95A 1 كجم: السعر في السعودية - قريبًا",
       "seoDescription_ar": "فلمنت eSUN eTPU-95A بقطر 1.75 مم وبكرة 1 كجم بسعر 120 ريالًا شامل الضريبة و12 لونًا. فلمنت مرن بصلابة Shore 95A للقطع القابلة للثني ومقاومة التآكل. حرارة 220-250 درجة وسرير 45-60 درجة. قريبًا في Black Arrow 3D."
+    },
+    {
+      "id": "prounik-nozzle-06mm-p2s-x2d",
+      "name": "PROUNIK 0.6mm Stainless Steel Nozzle - Bambu Lab P2S / X2D",
+      "brand": "PROUNIK",
+      "category": "Accessories",
+      "sku": "PROUNIK-NZL-06-P2SX2D",
+      "price": 99,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": true,
+      "stockQty": 1,
+      "images": [
+        "/3d/assets/images/products/prounik-nozzle-06mm-stainless-steel.webp"
+      ],
+      "shortDesc": "0.6mm stainless steel nozzle, compatible with Bambu Lab P2S and X2D.",
+      "description": "A 0.6mm stainless steel nozzle from PROUNIK, a third-party replacement part compatible with the Bambu Lab P2S and X2D printer series. The larger 0.6mm opening increases flow rate for faster printing with everyday filaments such as PLA, PETG and ABS, at some cost to fine-detail resolution compared to a 0.4mm nozzle. Stainless steel suits standard filaments; abrasive or fibre-filled materials (carbon fibre, glass fibre) need a hardened-steel nozzle instead. This is a third-party compatible part, not manufactured or endorsed by Bambu Lab.",
+      "specs": [
+        [
+          "Size",
+          "0.6 mm"
+        ],
+        [
+          "Material",
+          "Stainless Steel"
+        ],
+        [
+          "Compatibility",
+          "Bambu Lab P2S"
+        ],
+        [
+          "Compatibility",
+          "Bambu Lab X2D"
+        ]
+      ],
+      "compatibility": [
+        "Bambu Lab P2S",
+        "Bambu Lab X2D"
+      ],
+      "name_ar": "نوزل PROUNIK ستانلس ستيل 0.6 مم - متوافق مع Bambu Lab P2S / X2D",
+      "shortDesc_ar": "نوزل ستانلس ستيل 0.6 مم، متوافق مع طابعات Bambu Lab P2S وX2D.",
+      "description_ar": "نوزل ستانلس ستيل 0.6 مم من PROUNIK، قطعة بديلة من جهة خارجية متوافقة مع طابعات Bambu Lab من سلسلة P2S وX2D. فتحة 0.6 مم الأكبر تزيد معدل تدفق الفلمنت لطباعة أسرع بالخامات الشائعة مثل PLA وPETG وABS، مقابل دقة أقل في التفاصيل الدقيقة مقارنة بنوزل 0.4 مم. النوزل من ستانلس ستيل مناسب للخامات العادية؛ أما الخامات الكاشطة أو المقواة بالألياف (كربون أو زجاج) فتحتاج نوزل من الفولاذ المقسّى بدلًا من ذلك. هذه قطعة متوافقة من جهة خارجية، وليست من تصنيع أو اعتماد Bambu Lab.",
+      "specs_ar": [
+        [
+          "المقاس",
+          "0.6 مم"
+        ],
+        [
+          "الخامة",
+          "ستانلس ستيل"
+        ],
+        [
+          "التوافق",
+          "Bambu Lab P2S"
+        ],
+        [
+          "التوافق",
+          "Bambu Lab X2D"
+        ]
+      ],
+      "compatibility_ar": [
+        "Bambu Lab P2S",
+        "Bambu Lab X2D"
+      ]
     }
   ]
 }
