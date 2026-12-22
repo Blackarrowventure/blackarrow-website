@@ -1623,9 +1623,17 @@
   // Base material only, so filament series/finish variants like "PLA (Matte finish)" or
   // "PLA (eSUN Basic Series)" group under one "PLA" chip instead of each getting its own
   // (Afzal, 16 Dec 2026: the detailed variant belongs to a brand, not to the top Material row).
+  // Matte filaments from every brand group under one "PLA Matte" chip, however the brand
+  // writes it ("PLA-Matte", "PLA (Matte finish)", "Matte" in the name) (Afzal, 23 Dec 2026).
+  // Matte goes by the product NAME ("KINGROON Matte PLA", "Bambu Lab PLA Matte", "eSUN PLA-Matte"),
+  // not the description, so e.g. SUNLU PLA Classic stays under PLA. Products without a Material
+  // row (Bambu Lab filaments) take the material from the name.
   function filamentMaterialOf(p) {
-    var v = specValue(p, /^material$/i);
-    return v ? v.replace(/\s*\([^)]*\)\s*$/, '').trim() : v;
+    var name = p.name || '', v = specValue(p, /^material$/i);
+    if (!v) { var m = /\b(PLA\+?|PETG|ABS\+?|ASA\+?|TPU)\b/i.exec(name); v = m ? m[1].toUpperCase() : v; }
+    if (!v) return v;
+    var base = v.replace(/\s*\([^)]*\)\s*$/, '').replace(/[-\s]*matte$/i, '').trim();
+    return /matte/i.test(name) ? base + ' Matte' : base;
   }
 
   // Bambu Lab printer lines, read from the model name: A1 mini/A1/A2L -> A, P1S/P2S -> P,
@@ -1640,7 +1648,7 @@
   // The chip rows a product list gets: Bambu Lab series when it holds printers from two or
   // more series; material and brand when it is all filament. Each facet is
   // { key, label, options: [[value, text]], test(p, value) }.
-  var MATERIAL_ORDER = ['PLA', 'PLA+', 'PETG', 'ASA+', 'ABS+', 'TPU'];
+  var MATERIAL_ORDER = ['PLA', 'PLA Matte', 'PLA+', 'PETG', 'ASA+', 'ABS+', 'TPU'];
   // current: the chosen values ({ brand }); the series row only shows once Bambu Lab is the
   // chosen brand, or when the list is all Bambu Lab (Afzal, 14 Dec 2026: brand first, then
   // that brand's own series).
