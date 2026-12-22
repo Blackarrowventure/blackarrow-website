@@ -185,20 +185,20 @@ POSTS = [
         'en': {
             'headline': 'Bambu Lab H3C vs P3C: Which Tool Changer Should You Buy?',
             'title': 'Bambu Lab H3C vs P3C: Which to Buy in Saudi Arabia | Black Arrow 3D',
-            'desc': 'Bambu Lab H3C vs P3C compared for Saudi buyers: price (17,899 vs 7,949 SAR), build volume, tools, temperatures, drying, size and which tool changer to choose.',
+            'desc': 'Bambu Lab H3C vs P3C compared for Saudi buyers: price (18,199 vs 7,949 SAR), build volume, tools, temperatures, drying, size and which tool changer to choose.',
             'meta_line': 'Comparison &middot; ' + EN_DATE + ' &middot; 5 min read',
             'lead': 'Bambu Lab now makes two tool-changing printers. Both swap PrintTools in about 6 seconds instead of purging, but they are built for different buyers. Here is the difference in plain terms.',
             'card': ('Comparison', '5 min read', 'Bambu Lab H3C vs P3C: price, size, tools, temperatures and which tool changer to buy.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>Buy the <a href="''' + P3C + '''">P3C</a> (7,949&nbsp;SAR) if you want fast, low-waste multi-colour printing in PLA, PETG and TPU at a sensible price. Buy the <a href="''' + H3C + '''">H3C</a> (17,899&nbsp;SAR) if you need bigger parts, nine tools, a heated chamber and higher temperatures for engineering materials. Both are on pre-order at Black Arrow 3D with delivery across Saudi Arabia.</p>
+          <p>Buy the <a href="''' + P3C + '''">P3C</a> (7,949&nbsp;SAR) if you want fast, low-waste multi-colour printing in PLA, PETG and TPU at a sensible price. Buy the <a href="''' + H3C + '''">H3C</a> (18,199&nbsp;SAR) if you need bigger parts, nine tools, a heated chamber and higher temperatures for engineering materials. The H3C is in stock and the P3C is on pre-order at Black Arrow 3D, with delivery across Saudi Arabia.</p>
 
           <h2>Side by side</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th></th><th>H3C</th><th>P3C</th></tr></thead>
               <tbody>
-                <tr><td>Price at Black Arrow 3D</td><td>17,899&nbsp;SAR</td><td>7,949&nbsp;SAR</td></tr>
+                <tr><td>Price at Black Arrow 3D</td><td>18,199&nbsp;SAR</td><td>7,949&nbsp;SAR</td></tr>
                 <tr><td>Build volume</td><td>330 × 320 × 325&nbsp;mm</td><td>256 × 256 × 260&nbsp;mm</td></tr>
                 <tr><td>PrintTools</td><td>9 included</td><td>7 slots, 5 included</td></tr>
                 <tr><td>Material change</td><td>About 6 seconds</td><td>About 6 seconds</td></tr>
@@ -236,12 +236,12 @@ POSTS = [
           <h3>Can I add tools to the P3C later?</h3>
           <p>Yes. It has seven slots and the Combo fills five, so two more PrintTools can be added.</p>
           <h3>When do they arrive?</h3>
-          <p>H3C delivery is expected in mid-February 2027. P3C delivery is expected in the first week of February 2027.</p>
+          <p>The H3C is in stock now. P3C delivery is expected in the first week of February 2027.</p>
 
           <div class="b3d-article__cta">
             <p>Both tool changers are on pre-order now.</p>
             <a href="''' + P3C + '''" class="btn btn-primary">Bambu Lab P3C, 7,949 SAR</a>
-            <a href="''' + H3C + '''" class="btn btn-outline">Bambu Lab H3C, 17,899 SAR</a>
+            <a href="''' + H3C + '''" class="btn btn-outline">Bambu Lab H3C, 18,199 SAR</a>
           </div>
 
           <h2>Related</h2>
@@ -256,20 +256,20 @@ POSTS = [
         'ar': {
             'headline': 'بامبو لاب H3C مقابل P3C: أي طابعة لتغيير الأدوات تشتري؟',
             'title': 'مقارنة بامبو لاب H3C وP3C: أيهما تشتري في السعودية | Black Arrow 3D',
-            'desc': 'مقارنة بامبو لاب H3C وP3C للمشترين في السعودية: السعر (17,899 مقابل 7,949 ريال)، وحجم الطباعة، والأدوات، والحرارة، والتجفيف، وأيهما تختار.',
+            'desc': 'مقارنة بامبو لاب H3C وP3C للمشترين في السعودية: السعر (18,199 مقابل 7,949 ريال)، وحجم الطباعة، والأدوات، والحرارة، والتجفيف، وأيهما تختار.',
             'meta_line': 'مقارنة &middot; ' + AR_DATE + ' &middot; 5 دقائق قراءة',
             'lead': 'أصبحت لدى بامبو لاب طابعتان لتغيير الأدوات. كلتاهما تبدّل أدوات الطباعة في نحو 6 ثوانٍ بدل التنظيف، لكن كل واحدة مصممة لمشترٍ مختلف. إليك الفرق بوضوح.',
             'card': ('مقارنة', '5 دقائق قراءة', 'بامبو لاب H3C مقابل P3C: السعر والحجم والأدوات والحرارة وأيهما تشتري.'),
             'body': '''
           <h2>الإجابة السريعة</h2>
-          <p>اشترِ <a href="''' + P3C_AR + '''">P3C</a> (7,949 ريال) إن كنت تريد طباعة متعددة الألوان سريعة وقليلة الهدر بخامات PLA وPETG وTPU بسعر معقول. واشترِ <a href="''' + H3C_AR + '''">H3C</a> (17,899 ريال) إن كنت تحتاج إلى قطع أكبر وتسع أدوات وحجرة مسخّنة وحرارة أعلى للخامات الهندسية. كلتاهما متاحة للطلب المسبق في Black Arrow 3D مع التوصيل لجميع مناطق السعودية.</p>
+          <p>اشترِ <a href="''' + P3C_AR + '''">P3C</a> (7,949 ريال) إن كنت تريد طباعة متعددة الألوان سريعة وقليلة الهدر بخامات PLA وPETG وTPU بسعر معقول. واشترِ <a href="''' + H3C_AR + '''">H3C</a> (18,199 ريال) إن كنت تحتاج إلى قطع أكبر وتسع أدوات وحجرة مسخّنة وحرارة أعلى للخامات الهندسية. H3C متوفرة الآن وP3C متاحة للطلب المسبق في Black Arrow 3D، مع التوصيل لجميع مناطق السعودية.</p>
 
           <h2>جنبًا إلى جنب</h2>
           <div class="b3d-table-wrap">
             <table>
               <thead><tr><th></th><th>H3C</th><th>P3C</th></tr></thead>
               <tbody>
-                <tr><td>السعر في Black Arrow 3D</td><td>17,899 ريال</td><td>7,949 ريال</td></tr>
+                <tr><td>السعر في Black Arrow 3D</td><td>18,199 ريال</td><td>7,949 ريال</td></tr>
                 <tr><td>حجم الطباعة</td><td>330 × 320 × 325 مم</td><td>256 × 256 × 260 مم</td></tr>
                 <tr><td>أدوات الطباعة</td><td>9 مرفقة</td><td>7 خانات، 5 مرفقة</td></tr>
                 <tr><td>تبديل المادة</td><td>نحو 6 ثوانٍ</td><td>نحو 6 ثوانٍ</td></tr>
@@ -307,12 +307,12 @@ POSTS = [
           <h3>هل يمكنني إضافة أدوات إلى P3C لاحقًا؟</h3>
           <p>نعم، فيها سبع خانات وتملأ باقة Combo خمسًا منها، فيمكن إضافة أداتي طباعة.</p>
           <h3>متى تصلان؟</h3>
-          <p>التسليم المتوقع لطابعة H3C في منتصف فبراير 2027. أما P3C فالتسليم المتوقع في الأسبوع الأول من فبراير 2027.</p>
+          <p>طابعة H3C متوفرة الآن. أما P3C فالتسليم المتوقع في الأسبوع الأول من فبراير 2027.</p>
 
           <div class="b3d-article__cta">
             <p>طابعتا تغيير الأدوات متاحتان للطلب المسبق الآن.</p>
             <a href="''' + P3C_AR + '''" class="btn btn-primary">بامبو لاب P3C، 7,949 ريال</a>
-            <a href="''' + H3C_AR + '''" class="btn btn-outline">بامبو لاب H3C، 17,899 ريال</a>
+            <a href="''' + H3C_AR + '''" class="btn btn-outline">بامبو لاب H3C، 18,199 ريال</a>
           </div>
 
           <h2>مقالات ذات صلة</h2>
