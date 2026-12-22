@@ -103,7 +103,6 @@
       "vatIncluded": true,
       "available": true,
       "preorder": false,
-      "noPayLater": true,
       "featured": true,
       "boughtTogether": [
         "bambu-lab-pla-basic-filament",

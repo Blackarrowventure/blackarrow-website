@@ -944,7 +944,7 @@
   function bnplHtml(price, currency, category, p) {
     if (!bnplOk(price) || (p && p.noPayLater)) return '';
     var fee = bnplFeeFor(price);
-    return '<p class="b3d-bnpl">' + T('js_bnpl_prefix') + ' <b>' + bnplMoney(price + fee, currency) + '</b> ' + T('js_bnpl_with') + ' ' + bnplMarks(price + fee) + bnplFeeText(fee) + '</p>';
+    return '<p class="b3d-bnpl">' + T('js_bnpl_prefix') + ' <b>' + bnplMoney(price + fee, currency) + '</b> ' + T('js_bnpl_with') + ' ' + bnplMarks(price + fee) + bnplFeeText(fee) + (tabbyOk(price + fee) ? '<span class="b3d-bnpl__more">' + T('js_bnpl_tabby12') + '</span>' : '') + '</p>';
   }
   function bnplCardHtml(price, currency, category, p) {
     if (!bnplOk(price) || (p && p.noPayLater)) return '';

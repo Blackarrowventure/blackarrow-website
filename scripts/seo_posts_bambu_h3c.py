@@ -95,7 +95,7 @@ POSTS = [
           <p>For a first printer, start with our <a href="/3d/blog/best-3d-printer-for-beginners-saudi-arabia/">beginner's guide</a> instead; the H3C is a lot of machine.</p>
 
           <h2>Price and availability in Saudi Arabia</h2>
-          <p>Bambu Lab's international price for the H3C with AMS 3H is US$2,499 before tax. At Black Arrow 3D the <a href="''' + H3C + '''">Bambu Lab H3C with AMS 3H</a> is <strong>18,199&nbsp;SAR including VAT</strong>, with delivery across Saudi Arabia. It is <strong>in stock now</strong>. It is paid by bank transfer, card (mada, Visa, Mastercard) or Apple Pay; Tabby and Tamara are not available for this printer. Questions? <a href="''' + WA + '''" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>.</p>
+          <p>Bambu Lab's international price for the H3C with AMS 3H is US$2,499 before tax. At Black Arrow 3D the <a href="''' + H3C + '''">Bambu Lab H3C with AMS 3H</a> is <strong>18,199&nbsp;SAR including VAT</strong>, with delivery across Saudi Arabia. It is <strong>in stock now</strong>. Pay by bank transfer, card (mada, Visa, Mastercard) or Apple Pay, or in instalments with Tamara. Questions? <a href="''' + WA + '''" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>.</p>
 
           <h2>FAQ</h2>
           <h3>What is the Bambu Lab H3C?</h3>
@@ -199,7 +199,7 @@ POSTS = [
           <p>أما لأول طابعة فابدأ بـ <a href="/3d/ar/blog/best-3d-printer-for-beginners-saudi-arabia/">دليل المبتدئين</a>؛ فطابعة H3C إمكاناتها كبيرة جدًا.</p>
 
           <h2>السعر والتوفر في السعودية</h2>
-          <p>السعر الدولي من بامبو لاب لطابعة H3C مع AMS 3H هو 2,499 دولارًا قبل الضريبة. وفي Black Arrow 3D سعر <a href="''' + H3C_AR + '''">بامبو لاب H3C مع AMS 3H</a> <strong>18,199 ريالًا شامل الضريبة</strong>، مع التوصيل لجميع مناطق السعودية. وهي <strong>متوفرة الآن</strong>. وتُدفع بالتحويل البنكي أو البطاقة (مدى، فيزا، ماستركارد) أو Apple Pay، ولا يتوفر تابي أو تمارا لهذه الطابعة. لديك سؤال؟ <a href="''' + WA + '''" target="_blank" rel="noopener noreferrer">راسلنا عبر واتساب</a>.</p>
+          <p>السعر الدولي من بامبو لاب لطابعة H3C مع AMS 3H هو 2,499 دولارًا قبل الضريبة. وفي Black Arrow 3D سعر <a href="''' + H3C_AR + '''">بامبو لاب H3C مع AMS 3H</a> <strong>18,199 ريالًا شامل الضريبة</strong>، مع التوصيل لجميع مناطق السعودية. وهي <strong>متوفرة الآن</strong>. ويمكنك الدفع بالتحويل البنكي أو البطاقة (مدى، فيزا، ماستركارد) أو Apple Pay، أو بالتقسيط عبر تمارا. لديك سؤال؟ <a href="''' + WA + '''" target="_blank" rel="noopener noreferrer">راسلنا عبر واتساب</a>.</p>
 
           <h2>الأسئلة الشائعة</h2>
           <h3>ما هي طابعة بامبو لاب H3C؟</h3>
