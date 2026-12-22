@@ -3,7 +3,7 @@
   <channel>
     <title>Black Arrow 3D</title>
     <link>https://www.blackarrowksa.com/3d/</link>
-    <description>3D printers and filament - delivered across Saudi Arabia.</description>
+    <description>3D printers, filament, parts and accessories - delivered across Saudi Arabia.</description>
     <item>
       <g:id>bambu-lab-h3c</g:id>
       <g:title>Bambu Lab H3C with AMS 3H</g:title>
@@ -596,6 +596,251 @@
       <g:brand>Flashforge</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>3D Printing &gt; 3D Printers</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>0.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>BAMBU-A1-HOTEND-02-SS</g:id>
+      <g:title>Bambu Hotend — A1 Series - 0.2mm Stainless Steel</g:title>
+      <g:description>A hot end made for the Bambu Lab A1 series, designed for a quick and easy swap when you need to change nozzle size or replace a worn hot end. Helps you maintain print quality and reduce maintenance time between jobs. Why you need it: quick replacement when swapping nozzle sizes or replacing the part, consistent print quality from stable filament flow for cleaner results, a practical maintenance option when there's clogging, wear, or weak nozzle performance, and available in several sizes depending on what's in stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-hotend-a1-series/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-01.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-04.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-05.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-07.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>100.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:item_group_id>bambu-hotend-a1-series</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>BAMBU-A1-HOTEND-04-SS</g:id>
+      <g:title>Bambu Hotend — A1 Series - 0.4mm Stainless Steel</g:title>
+      <g:description>A hot end made for the Bambu Lab A1 series, designed for a quick and easy swap when you need to change nozzle size or replace a worn hot end. Helps you maintain print quality and reduce maintenance time between jobs. Why you need it: quick replacement when swapping nozzle sizes or replacing the part, consistent print quality from stable filament flow for cleaner results, a practical maintenance option when there's clogging, wear, or weak nozzle performance, and available in several sizes depending on what's in stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-hotend-a1-series/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-02.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-01.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-04.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-05.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-07.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>100.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:item_group_id>bambu-hotend-a1-series</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>BAMBU-A1-HOTEND-06-SS</g:id>
+      <g:title>Bambu Hotend — A1 Series - 0.6mm Stainless Steel</g:title>
+      <g:description>A hot end made for the Bambu Lab A1 series, designed for a quick and easy swap when you need to change nozzle size or replace a worn hot end. Helps you maintain print quality and reduce maintenance time between jobs. Why you need it: quick replacement when swapping nozzle sizes or replacing the part, consistent print quality from stable filament flow for cleaner results, a practical maintenance option when there's clogging, wear, or weak nozzle performance, and available in several sizes depending on what's in stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-hotend-a1-series/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-03.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-01.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-04.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-05.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-07.jpg</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>110.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:item_group_id>bambu-hotend-a1-series</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>BAMBU-A1-HOTEND-08-SS</g:id>
+      <g:title>Bambu Hotend — A1 Series - 0.8mm Stainless Steel</g:title>
+      <g:description>A hot end made for the Bambu Lab A1 series, designed for a quick and easy swap when you need to change nozzle size or replace a worn hot end. Helps you maintain print quality and reduce maintenance time between jobs. Why you need it: quick replacement when swapping nozzle sizes or replacing the part, consistent print quality from stable filament flow for cleaner results, a practical maintenance option when there's clogging, wear, or weak nozzle performance, and available in several sizes depending on what's in stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-hotend-a1-series/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-04.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-01.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-05.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-07.jpg</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>110.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:item_group_id>bambu-hotend-a1-series</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>BAMBU-A1-HOTEND-04-HS</g:id>
+      <g:title>Bambu Hotend — A1 Series - 0.4mm Hardened Steel</g:title>
+      <g:description>A hot end made for the Bambu Lab A1 series, designed for a quick and easy swap when you need to change nozzle size or replace a worn hot end. Helps you maintain print quality and reduce maintenance time between jobs. Why you need it: quick replacement when swapping nozzle sizes or replacing the part, consistent print quality from stable filament flow for cleaner results, a practical maintenance option when there's clogging, wear, or weak nozzle performance, and available in several sizes depending on what's in stock.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-hotend-a1-series/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-04mm-hardened-steel.png</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-01.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-04.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-05.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-06.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-hotend-a1-07.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>100.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:item_group_id>bambu-hotend-a1-series</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>a1-series-extruder-unit</g:id>
+      <g:title>A1 Series Extruder Unit</g:title>
+      <g:description>The extruder unit for the Bambu Lab A1 series is built to feed filament into the hot end with strength and stability. It uses hardened-steel dual gears to increase feed force, reduce slipping, and raise wear resistance during printing. This unit helps the printer handle tougher, more abrasive materials such as carbon-fiber-reinforced nylon or glass-fiber nylon, depending on printer settings and material. Why you need it: hardened-steel gears for higher feed force and better wear resistance, reduced filament slipping for stable material flow while printing, suited to tougher materials like Carbon Fiber Nylon and Glass Fiber Nylon depending on settings, a built-in filament cutter to help purge or swap filament, and a built-in extruder motor that provides the power needed for feeding. Box contents: 1x Extruder Unit (including filament cutter and extruder motor), 2x M2-2 Screws, 2x BT2-3 Screws, 2x M3-10 Screws.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/a1-series-extruder-unit/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/a1-extruder-unit-01.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/a1-extruder-unit-02.jpg</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>268.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>filament-cutter-lever</g:id>
+      <g:title>Filament Cutter Lever</g:title>
+      <g:description>The filament cutter lever mounts on the extruder assembly and is used to hold the cutter and the cut-detection magnet in place. During the cutting action, the lever is pressed, and after the filament is cut, the lever returns to its original position. Why you need it: holds the cutter in place during operation, supports cut detection by carrying the detection magnet, automatically returns to its base position after cutting, and is an important maintenance part to replace if it breaks or cutting issues appear. Box contents: 1x Filament Cutter Lever. Note: it's best to inspect and replace the filament cutter lever when signs of breakage appear or when there are issues with the cutting process — follow Bambu Lab's official installation steps when replacing it.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/filament-cutter-lever/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/filament-cutter-lever-01.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/filament-cutter-lever-02.jpg</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>56.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>hotend-heating-assembly-a1-series</g:id>
+      <g:title>Hotend Heating Assembly — A1 Series</g:title>
+      <g:description>The heating assembly for the Bambu Lab A1 series is built to support the hot end's quick-swap system. It uses a quick-fit mechanism to secure the heating block and heating base, making it easy to separate the thermal part from the electronic components during maintenance or replacement. The assembly can heat the hot end up to 300°C and instantly measures hot end temperature through its included thermistor. Why you need it: supports quick swapping for easy hot end removal and installation, heats up to 300°C suited to the temperatures A1 series materials need, instant temperature reading via a built-in thermistor while printing, and easier maintenance by separating the thermal part from the electronics practically. Box contents: 1x Hotend Heating Assembly, 3x BT3-10 Screws.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/hotend-heating-assembly-a1-series/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/hotend-heating-a1-01.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/hotend-heating-a1-02.jpg</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>179.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>bambu-ams-2-pro</g:id>
+      <g:title>Bambu Lab AMS 2 Pro</g:title>
+      <g:description>The AMS 2 Pro is Bambu Lab's automatic material system for multi-color and multi-material printing. It holds four spools in a sealed box and switches between them automatically during a print, with RFID to recognise Bambu filament. It also dries filament with active moisture discharge at up to 65 °C, and shows temperature and humidity on the printer, in Bambu Studio and in Bambu Handy. A brushless servo feed motor makes it quieter and more reliable. Connect up to 4 AMS 2 Pro and 8 AMS HT units for up to 24 filaments. Works with Bambu Lab printers; some models need extra accessories, sold separately.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-ams-2-pro/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-2-pro-01.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-2-pro-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-2-pro-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-2-pro-04.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>2299.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>0.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>bambu-ams-ht</g:id>
+      <g:title>Bambu Lab AMS HT</g:title>
+      <g:description>The AMS HT is Bambu Lab's single-spool automatic material unit for high-temperature drying. It keeps one spool sealed and dries it at up to 85 °C with active moisture discharge and a rotating drying mode, which suits moisture-sensitive engineering filaments such as PA, PC and PET. A screen shows temperature, humidity and the drying time left. Like the AMS 2 Pro it feeds filament to the printer automatically, with RFID and a brushless servo feed motor, and a bypass outlet for flexible and fiber-filled filaments. Chain up to 8 AMS HT with up to 4 AMS 2 Pro for up to 24 filaments. Some printers need extra accessories, sold separately.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-ams-ht/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-ht-01.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-ht-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-ht-03.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-ht-04.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>999.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>0.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>bambu-ams-lite</g:id>
+      <g:title>Bambu Lab AMS lite</g:title>
+      <g:description>The AMS lite is Bambu Lab's automatic material system for the A-series. It holds four spools on an open, compact stand and switches between them automatically during a print, so an A1, A1 mini or A2L can print in up to four colors or materials without you changing spools by hand. RFID reads Bambu Lab filament and fills in the settings for you. Add it to a printer you already own to turn it into a Combo.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/bambu-ams-lite/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-lite-01.jpg</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-lite-02.jpg</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-ams-lite-03.jpg</g:additional_image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>1499.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>Bambu Lab</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
       <g:shipping>
         <g:country>SA</g:country>
         <g:service>Standard</g:service>
@@ -5741,6 +5986,24 @@
       <g:identifier_exists>no</g:identifier_exists>
       <g:product_type>3D Printing &gt; Filament</g:product_type>
       <g:item_group_id>esun-tpu-95a-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>prounik-nozzle-06mm-p2s-x2d</g:id>
+      <g:title>PROUNIK 0.6mm Stainless Steel Nozzle - Bambu Lab P2S / X2D</g:title>
+      <g:description>A 0.6mm stainless steel nozzle from PROUNIK, a third-party replacement part compatible with the Bambu Lab P2S and X2D printer series. The larger 0.6mm opening increases flow rate for faster printing with everyday filaments such as PLA, PETG and ABS, at some cost to fine-detail resolution compared to a 0.4mm nozzle. Stainless steel suits standard filaments; abrasive or fibre-filled materials (carbon fibre, glass fibre) need a hardened-steel nozzle instead. This is a third-party compatible part, not manufactured or endorsed by Bambu Lab.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/prounik-nozzle-06mm-stainless-steel.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>99.00 SAR</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>PROUNIK</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Printer Parts &amp; Accessories</g:product_type>
       <g:shipping>
         <g:country>SA</g:country>
         <g:service>Standard</g:service>
