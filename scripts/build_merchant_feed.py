@@ -32,6 +32,10 @@ SHIPPING_FEE = 30
 # logo. Google treats those as counterfeit and can suspend the whole Merchant account.
 FEED_EXCLUDE = {'spiderman-mask-clicker', 'sports-duffel-bag-keychain', 'demon-slayer-logo-keychain', 'f1-2027-calendar-plaque', 'gta-vi-logo-keychain', 'rockstar-logo-keycap-clicker-keychain', 'gta-vi-phone-stand', 'gta-phrase-keychains', 'gta-vi-relief-controller-stand', 'ps5-dualsense-controller-stand'}
 
+# Google Shopping carries only the core range (22 Dec 2026): printers and filament.
+# Artwork and accessories stay on the site but are left out of the feed.
+FEED_CATEGORIES = {'3D Printers', 'Filament'}
+
 PRODUCT_TYPE = {
     '3D Printers': '3D Printing > 3D Printers',
     'Filament': '3D Printing > Filament',
@@ -107,6 +111,8 @@ def build(products):
     items = []
     for p in products:
         images = p.get('images') or []
+        if p.get('category') not in FEED_CATEGORIES:
+            continue
         if p['id'] in FEED_EXCLUDE or p.get('comingSoon'):   # not orderable yet
             continue
         if not images:
@@ -131,7 +137,7 @@ def build(products):
             '  <channel>\n'
             '    <title>Black Arrow 3D</title>\n'
             '    <link>%s/3d/</link>\n'
-            '    <description>3D printers, filament, parts and 3D printed gifts - delivered across Saudi Arabia.</description>\n'
+            '    <description>3D printers and filament - delivered across Saudi Arabia.</description>\n'
             '%s\n'
             '  </channel>\n'
             '</rss>\n') % (SITE, '\n'.join(items)), len(items)
