@@ -61,6 +61,7 @@
     if ((r.photos || []).length) btns += '<button class="btn btn-outline" data-act="nophotos">Remove photos</button>';
     return '<article class="b3d-review" data-id="' + r.id + '">' +
       '<div class="b3d-review__head">' + stars(r.rating) + '<strong class="b3d-review__name">' + esc(r.name) + '</strong>' +
+      (r.product_id && r.product_id !== 'service' ? '<a class="b3d-review__product" href="/3d/product/' + encodeURIComponent(r.product_id) + '/" target="_blank" rel="noopener">Product: ' + esc(r.product_id) + '</a>' : '<span class="b3d-review__product">Shop review</span>') +
       '<span class="b3d-review__date">' + esc(new Date(r.created_at).toLocaleString('en-GB')) + ' &middot; written in ' + (r.lang === 'ar' ? 'Arabic' : 'English') + '</span></div>' +
       '<p class="b3d-review__text" dir="auto">' + esc(r.comment) + '</p>' +
       (photos ? '<div class="b3d-review__photos">' + photos + '</div>' : '') +

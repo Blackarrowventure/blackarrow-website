@@ -4568,3 +4568,12 @@ body.b3d-has-sticky-atc .b3d-cmp-pill { bottom: calc(84px + env(safe-area-inset-
   .b3d-hero--split .b3d-hero__media { order: -1; }
   .b3d-hero--split .b3d-hero__grid { gap: 18px; }
 }
+
+/* Account orders: "Review this product" under each delivered item (22 Dec 2026) */
+.b3d-ord__review { grid-column: 2 / -1; justify-self: start; font-size: .85rem; font-weight: 600; color: #b45309; text-decoration: underline; }
+.b3d-review__product { display: inline-block; margin-inline-start: 8px; font-size: .8rem; font-weight: 600; color: #b45309; }
+/* Review form on light product pages: readable messages, photo picker stays inside the card */
+main.b3d-light .b3d-rv-msg.is-ok { background: #d1fae5; color: #065f46; }
+main.b3d-light .b3d-rv-msg.is-err { background: #fee2e2; color: #991b1b; }
+.b3d-rv-field input[type="file"] { max-width: 100%; min-width: 0; }
+.b3d-reviews__form, .b3d-rv-field { min-width: 0; overflow-wrap: anywhere; }

@@ -227,11 +227,14 @@
   function itemName(l) { return (isAr() && l.nameAr) ? l.nameAr : l.name; }
 
   function lineRows(o) {
+    var done = stageOf(o).step >= 4; // delivered or collected: ask for a review of each product
     return '<ul class="b3d-ord__lines">' + o.lines.map(function (l) {
       var img = l.image ? '<img src="' + esc(l.image) + '" alt="" loading="lazy" width="56" height="56">' : '<span class="b3d-ord__noimg"></span>';
       var name = esc(itemName(l)) + (l.variant ? '<small>' + esc(l.variant) + '</small>' : '');
       return '<li>' + img + '<span class="b3d-ord__lname">' + (l.url ? '<a href="' + esc((isAr() ? '/3d/ar' : '/3d') + l.url.slice(3)) + '">' + name + '</a>' : name) + '</span>'
-        + '<span class="b3d-ord__lqty">' + l.qty + ' × ' + money(l.price) + '</span></li>';
+        + '<span class="b3d-ord__lqty">' + l.qty + ' × ' + money(l.price) + '</span>'
+        + (done && l.url ? '<a class="b3d-ord__review" href="' + esc((isAr() ? '/3d/ar' : '/3d') + l.url.slice(3)) + '?review=1#b3d-pd-product-reviews">' + L('Review this product', 'قيّم هذا المنتج') + '</a>' : '')
+        + '</li>';
     }).join('') + '</ul>';
   }
 

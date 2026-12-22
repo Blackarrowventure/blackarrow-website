@@ -12,6 +12,8 @@
   var STR = {
     en: {
       title: 'Latest reviews',
+      productTitle: 'Customer reviews of this product',
+      productNone: 'No reviews of this product yet. Bought it from us? Be the first to review it.',
       teaserTitle: 'What our customers say',
       none: 'No reviews yet. Be the first to share your experience.',
       based: function (n) { return n === 1 ? 'Based on 1 review' : 'Based on ' + n + ' reviews'; },
@@ -45,6 +47,8 @@
     },
     ar: {
       title: 'أحدث التقييمات',
+      productTitle: 'تقييمات العملاء لهذا المنتج',
+      productNone: 'لا توجد تقييمات لهذا المنتج بعد. اشتريته منا؟ كن أول من يقيّمه.',
       teaserTitle: 'ماذا يقول عملاؤنا',
       none: 'لا توجد تقييمات بعد. كن أول من يشاركنا تجربته.',
       based: function (n) { return n === 1 ? 'بناءً على تقييم واحد' : 'بناءً على ' + n + ' تقييمات'; },
@@ -257,13 +261,13 @@
       '<p class="b3d-rv-note">' + esc(S.note) + '</p></form>';
   }
 
-  function buildPage(host, list) {
+  function buildPage(host, list, product) {
     host.classList.add('b3d-reviews');
     host.setAttribute('aria-labelledby', 'b3d-reviews-title');
     host.innerHTML =
-      '<div class="b3d-reviews__top"><h2 id="b3d-reviews-title">' + esc(S.title) + '</h2>' +
+      '<div class="b3d-reviews__top"><h2 id="b3d-reviews-title">' + esc(product ? S.productTitle : S.title) + '</h2>' +
       '<button type="button" class="btn btn-outline" data-rv-open aria-expanded="false" aria-controls="b3d-rv-form-wrap">' + esc(S.write) + '</button></div>' +
-      summaryHtml(list) +
+      (product && !list.length ? '<p class="b3d-reviews__none">' + esc(S.productNone) + '</p>' : summaryHtml(list)) +
       '<div id="b3d-rv-form-wrap">' + formHtml() + '</div>' +
       '<div class="b3d-reviews__list">' + list.map(function (r) { return reviewHtml(r); }).join('') + '</div>';
 
@@ -332,7 +336,9 @@
       function reset() { btn.textContent = S.submit; btn.disabled = false; }
       Promise.all(chosen.map(function (ready) { return ready.then(uploadPhoto); }))
         .then(function (files) {
-          return rpc('submit_review', { p_name: name, p_rating: rating, p_comment: comment, p_lang: rvlang, p_photos: files });
+          var body = { p_name: name, p_rating: rating, p_comment: comment, p_lang: rvlang, p_photos: files };
+          if (product) body.p_product = product;
+          return rpc(product ? 'submit_product_review' : 'submit_review', body);
         })
         .then(function (r) {
           if (r && r.reason === 'limit') throw new Error('limit');
@@ -367,7 +373,15 @@
   }
 
   function init() {
-    var host = document.querySelector('[data-b3d-reviews]');
+    // Product pages: reviews of that product (static copy from the build is replaced by the live list).
+    var ph = document.querySelector('[data-b3d-reviews="product"]');
+    if (ph) {
+      var pid = ph.getAttribute('data-product') || '';
+      rpc('get_product_reviews', { p_product: pid })
+        .then(function (list) { buildPage(ph, Array.isArray(list) ? list : [], pid); })
+        .catch(function () {}); // keep the static copy
+    }
+    var host = document.querySelector('[data-b3d-reviews="page"], [data-b3d-reviews="teaser"]');
     if (!host) return;
     var mode = host.getAttribute('data-b3d-reviews');
     rpc('get_reviews', {})

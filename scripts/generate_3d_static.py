@@ -765,6 +765,7 @@ def build_product_page(p, lang):
         'image': [abs_url(i) for i in (p.get('images') or [])],
         'offers': offer,
     }
+    json_ld.update(product_review_ld(p, lang))
     faq_ld = extras.product_jsonld(p, lang, json_ld)
     breadcrumb_ld = {
         '@context': 'https://schema.org',
@@ -818,7 +819,7 @@ def build_product_page(p, lang):
     html = re.sub(
         r'<div class="b3d-pd" data-b3d-product>.*?</div>\s*\n\s*(<div data-b3d-related></div>)',
         lambda m: ('<div class="b3d-pd" data-b3d-product>' + detail_html + '</div>\n\n        '
-                   + extras.product_block(p, lang) + '\n\n        ' + related_products_html(p, lang)),
+                   + extras.product_block(p, lang) + '\n\n        ' + product_reviews_html(p, lang) + '\n\n        ' + related_products_html(p, lang)),
         html, count=1, flags=re.DOTALL
     )
 
@@ -900,6 +901,94 @@ BRAND_SEO = {
                'فلمنت KINGROON بقطر 1.75 مم في بكرات 1 كغ بالريال السعودي مع التوصيل لكل مناطق المملكة.'),
     },
 }
+
+
+# ---- Product reviews (22 Dec 2026): approved reviews of each product, shown on its page and in
+# its Product JSON-LD (aggregateRating + review) so Google can show stars. Read from Supabase at
+# build time (public read-only RPC); if that fails the last good copy in
+# scripts/product-reviews-cache.json is used, so a network hiccup never drops the stars.
+_PRODUCT_REVIEWS = None
+REVIEWS_CACHE = os.path.join(ROOT, 'scripts', 'product-reviews-cache.json')
+
+
+def product_reviews(pid):
+    global _PRODUCT_REVIEWS
+    if _PRODUCT_REVIEWS is None:
+        rows = None
+        try:
+            import urllib.request
+            cfg = open(os.path.join(ROOT, '3d', 'assets', 'js', '3d-supabase-config.js'), encoding='utf-8').read()
+            url = re.search(r"url:\s*'([^']+)'", cfg).group(1)
+            key = re.search(r"anonKey:\s*'([^']+)'", cfg).group(1)
+            req = urllib.request.Request(url + '/rest/v1/rpc/get_all_product_reviews', data=b'{}', method='POST',
+                                         headers={'Content-Type': 'application/json', 'apikey': key, 'Authorization': 'Bearer ' + key})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                rows = json.loads(r.read().decode('utf-8'))
+            if not isinstance(rows, list):
+                rows = None
+            else:
+                with open(REVIEWS_CACHE, 'w', encoding='utf-8', newline='\n') as f:
+                    json.dump(rows, f, ensure_ascii=False, indent=1)
+        except Exception as e:  # function not created yet, offline, ...
+            print('product reviews: live read failed (' + type(e).__name__ + '), using cache')
+        if rows is None:
+            try:
+                rows = json.load(open(REVIEWS_CACHE, encoding='utf-8'))
+            except Exception:
+                rows = []
+        _PRODUCT_REVIEWS = {}
+        for r in rows:
+            if r.get('product_id') and isinstance(r.get('rating'), int) and 1 <= r['rating'] <= 5:
+                _PRODUCT_REVIEWS.setdefault(r['product_id'], []).append(r)
+    return _PRODUCT_REVIEWS.get(pid, [])
+
+
+def _review_text(r, lang):
+    return (r.get('comment_ar') if lang == 'ar' else r.get('comment_en')) or r.get('comment') or ''
+
+
+def product_review_ld(p, lang):
+    revs = product_reviews(p['id'])
+    if not revs:
+        return {}
+    avg = sum(r['rating'] for r in revs) / len(revs)
+    return {
+        'aggregateRating': {'@type': 'AggregateRating', 'ratingValue': round(avg, 1), 'reviewCount': len(revs),
+                            'bestRating': 5, 'worstRating': 1},
+        'review': [{'@type': 'Review', 'author': {'@type': 'Person', 'name': r['name']},
+                    'reviewRating': {'@type': 'Rating', 'ratingValue': r['rating'], 'bestRating': 5, 'worstRating': 1},
+                    'reviewBody': _review_text(r, lang), 'datePublished': str(r.get('created_at', ''))[:10]}
+                   for r in revs[:5]],
+    }
+
+
+def product_reviews_html(p, lang):
+    """Static reviews section; 3d-reviews.js swaps in the live list and the review form."""
+    revs = product_reviews(p['id'])
+    ar = lang == 'ar'
+    title = 'تقييمات العملاء لهذا المنتج' if ar else 'Customer reviews of this product'
+    write_lbl = 'اكتب تقييمًا' if ar else 'Write a review'
+    head = ('<div class="b3d-reviews__top"><h2 id="b3d-reviews-title">' + esc(title) + '</h2>'
+            + '<a class="btn btn-outline" href="?review=1#b3d-pd-product-reviews">' + esc(write_lbl) + '</a></div>')
+    if revs:
+        avg = sum(r['rating'] for r in revs) / len(revs)
+        n = len(revs)
+        based = (('بناءً على تقييم واحد' if n == 1 else 'بناءً على ' + str(n) + ' تقييمات') if ar
+                 else ('Based on 1 review' if n == 1 else 'Based on ' + str(n) + ' reviews'))
+        body = ('<div class="b3d-reviews__summary"><span class="b3d-reviews__avg">' + ('%.1f' % avg) + '</span>'
+                + '<span class="b3d-stars" aria-label="' + ('%.1f' % avg) + (' من 5' if ar else ' out of 5') + '">'
+                + '★' * int(round(avg)) + '☆' * (5 - int(round(avg))) + '</span>'
+                + '<span class="b3d-reviews__count">' + esc(based) + '</span></div><div class="b3d-reviews__list">'
+                + ''.join('<article class="b3d-review"><div class="b3d-review__head"><strong>' + esc(r['name']) + '</strong>'
+                          + '<span class="b3d-stars" aria-label="' + str(r['rating']) + (' من 5' if ar else ' out of 5') + '">'
+                          + '★' * r['rating'] + '☆' * (5 - r['rating']) + '</span></div>'
+                          + '<p dir="auto">' + esc(_review_text(r, lang)) + '</p></article>' for r in revs[:10])
+                + '</div>')
+    else:
+        body = '<p class="b3d-reviews__none">' + esc('لا توجد تقييمات لهذا المنتج بعد. اشتريته منا؟ كن أول من يقيّمه.' if ar
+                                                    else 'No reviews of this product yet. Bought it from us? Be the first to review it.') + '</p>'
+    return ('<section class="container b3d-hub-section b3d-reviews" id="b3d-pd-product-reviews" data-b3d-reviews="product" data-product="'
+            + esc(p['id']) + '" aria-labelledby="b3d-reviews-title">' + head + body + '</section>')
 
 
 def brand_url(brand, lang):
