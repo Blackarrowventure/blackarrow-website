@@ -47,7 +47,7 @@
    "id": "bambu-lab-a1-mini",
    "variant": "Combo (printer + AMS lite)",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "bambu-lab-a1-mini",
@@ -197,7 +197,7 @@
    "id": "bambu-lab-x2d-combo",
    "variant": "",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "elegoo-centauri-carbon-2",
@@ -316,7 +316,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Black",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -736,7 +736,7 @@
   {
    "id": "kingroon-petg-hs-filament",
    "variant": "Green",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -946,6 +946,12 @@
   {
    "id": "manual-esun-pla-matte-filament-1-75mm-1kg",
    "variant": "Dark Grey",
+   "available": true,
+   "preorder": false
+  },
+  {
+   "id": "prounik-nozzle-06mm-p2s-x2d",
+   "variant": "",
    "available": true,
    "preorder": false
   },

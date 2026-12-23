@@ -69,7 +69,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-06.webp</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>2399.00 SAR</g:price>
-      <g:availability_date>2027-01-05T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-06T12:00+03:00</g:availability_date>
       <g:sale_price>1999.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
@@ -114,9 +114,8 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-mini-lifestyle.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-mini-nozzle-light.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-a1-mini-screen.webp</g:additional_image_link>
-      <g:availability>preorder</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>2670.00 SAR</g:price>
-      <g:availability_date>2027-01-11T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -330,9 +329,8 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x2d-06.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x2d-07.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x2d-08.jpg</g:additional_image_link>
-      <g:availability>preorder</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>7899.00 SAR</g:price>
-      <g:availability_date>2027-01-21T12:00+03:00</g:availability_date>
       <g:sale_price>7800.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -358,7 +356,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2s-07.jpg</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>9999.00 SAR</g:price>
-      <g:availability_date>2027-01-21T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-22T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -383,7 +381,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2d-07.jpg</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>13999.00 SAR</g:price>
-      <g:availability_date>2027-01-21T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-22T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -406,7 +404,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x1e-05.jpg</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>11999.00 SAR</g:price>
-      <g:availability_date>2027-01-21T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-22T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -599,7 +597,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-c5pro-01.jpg</g:image_link>
       <g:availability>preorder</g:availability>
       <g:price>3999.00 SAR</g:price>
-      <g:availability_date>2027-01-21T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-22T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1642,7 +1640,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-hs-yellow.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-hs-red.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-petg-sky-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -2747,7 +2745,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -6006,7 +6004,7 @@
       <g:description>A 0.6mm stainless steel nozzle from PROUNIK, a third-party replacement part compatible with the Bambu Lab P2S and X2D printer series. The larger 0.6mm opening increases flow rate for faster printing with everyday filaments such as PLA, PETG and ABS, at some cost to fine-detail resolution compared to a 0.4mm nozzle. Stainless steel suits standard filaments; abrasive or fibre-filled materials (carbon fibre, glass fibre) need a hardened-steel nozzle instead. This is a third-party compatible part, not manufactured or endorsed by Bambu Lab.</g:description>
       <g:link>https://www.blackarrowksa.com/3d/product/prounik-nozzle-06mm-p2s-x2d/</g:link>
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/prounik-nozzle-06mm-stainless-steel.webp</g:image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>99.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>PROUNIK</g:brand>
