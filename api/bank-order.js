@@ -202,12 +202,14 @@ module.exports = async (req, res) => {
   // rounded to the NEAREST even whole riyal; an order that is already even goes to the next even
   // riyal down, so every order gets a discount (130 -> 128, 20 -> 18). Delivery fees are even, so
   // the total is too. The cart (3d-store.js bankSaving) shows the same.
-  const savingBase = order.itemsCents - discountCents;
+  // Printer Starter Deal order (printer + filament): the filament already has its deal, so the saving
+  // is worked out on the rest of the order only (owner's rule, 24 Dec 2026; was: no saving at all).
+  const printerDeal = !!(order.offer && order.offer.kind === 'printer');
+  const filamentCents = printerDeal ? order.lines.filter((l) => l.category === 'Filament').reduce((t, l) => t + l.unitCents * l.qty, 0) : 0;
+  const savingBase = order.itemsCents - filamentCents - discountCents;
   let evenPay = Math.round((savingBase - savingBase * 0.01) / 200) * 200;
   if (evenPay >= savingBase) evenPay = Math.ceil(savingBase / 200) * 200 - 200;
-  // No bank / cash saving on an order with the Printer Starter Deal (owner's rule, 29 Nov 2026).
-  const printerDeal = !!(order.offer && order.offer.kind === 'printer');
-  const savingCents = printerDeal || savingBase <= 0 || evenPay <= 0 ? 0 : savingBase - evenPay;
+  const savingCents = savingBase <= 0 || evenPay <= 0 ? 0 : savingBase - evenPay;
   const totalCents = order.itemsCents - discountCents - savingCents + shippingCents;
 
   const details = crmDetails(Object.assign({}, order, { discountCents: discountCents + savingCents, shippingCents, totalCents, feeCents: 0 }));

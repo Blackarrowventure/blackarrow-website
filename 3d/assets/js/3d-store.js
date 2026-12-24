@@ -2081,6 +2081,7 @@
     return 'Items: ' + parts.join(' · ') + ' (' + all + ' in total)';
   }
   var lastSubtotal = 0;
+  var lastFilamentSubtotal = 0;
   var shippingPlaceholderText = null;
   // Free delivery thresholds: either qualifies the whole order.
   var FREE_SHIP_ARTWORK_MIN = 100;
@@ -2602,9 +2603,11 @@
   // Shown to the customer only as the amount saved. The server (api/bank-order.js) works out the same.
   var BANK_SAVE_RATE = 0.01;
   function bankSaving() {
-    // No bank / cash saving on an order with the Printer Starter Deal (same as api/bank-order.js).
-    if (lastOffer && lastOffer.kind === 'printer') return 0;
-    var cents = Math.round((lastSubtotal - couponDiscount() - rewardsDiscount()) * 100);
+    // Printer Starter Deal order (printer + filament): the filament already has its deal, so the
+    // bank / cash saving is worked out on the rest of the order only (Afzal, 24 Dec 2026; same as api/bank-order.js).
+    var base = lastSubtotal;
+    if (lastOffer && lastOffer.kind === 'printer') base -= lastFilamentSubtotal;
+    var cents = Math.round((base - couponDiscount() - rewardsDiscount()) * 100);
     if (cents <= 0) return 0;
     var pay = Math.round((cents - cents * BANK_SAVE_RATE) / 200) * 200;
     if (pay >= cents) pay = Math.ceil(cents / 200) * 200 - 200;
@@ -4465,6 +4468,7 @@
 
       var subtotal = 0;
       var artworkSubtotal = 0;
+      var filamentSubtotal = 0;
       lastCashbackLines = [];
       var summaryLines = [];
       var hasPreorder = false;
@@ -4487,6 +4491,7 @@
         var lineTotal = Math.round(unit * paidN * 100) / 100;
         subtotal += lineTotal;
         if (p.category === '3D Artwork') artworkSubtotal += lineTotal;
+        if (p.category === 'Filament') filamentSubtotal += lineTotal;
         lastCashbackLines.push({ kind: cashbackKind(p), amount: lineTotal, qty: qty });
         if (p.preorder) hasPreorder = true;
         if (p.noPayLater) noPayLater = true;
@@ -4598,6 +4603,7 @@
 
       lastSubtotal = subtotal;
       lastArtworkSubtotal = artworkSubtotal;
+      lastFilamentSubtotal = Math.round(filamentSubtotal * 100) / 100;
       lastStaffCart = { v: 1, lines: staffLines, offer: offer.kind && offer.saved ? { kind: offer.kind, saved: offer.saved } : null, gift: offer.gift.total ? { spools: offer.gift.total, saved: Math.round(offer.gift.saved * 100) / 100 } : null };
       renderStaffInvoiceButton(summaryEl);
       // Free Regular delivery with any 3D printer in the order (same rule as api/_lib/pricing.js).

@@ -2046,7 +2046,7 @@ STATIC_PAGES = {
                 ('How does the free eSUN spool with the A1 Combo work?', 'Every Bambu Lab A1 Combo comes with one 1 kg eSUN spool free, PLA or PETG, in any colour in stock. Add the A1 Combo to your cart and pick your colour there, or add any eSUN PLA or PETG spool and the cart makes one free for each A1 Combo. The A1 printer on its own (Standalone) does not include the gift.'),
                 ('Can I use two offers together?', 'No. If your order has a 3D printer, the Printer Starter Deal (5 SAR off every spool) applies. If it is filament only, the Starter, Maker or Pro Pack applies once you reach 5, 10 or 15 spools.'),
                 ('Do different brands count towards one pack?', 'Yes. Every filament spool in your cart counts, whatever the brand or colour. TPU is the only filament that does not count towards a pack.'),
-                ('Do I still get the bank transfer or cash saving?', 'Yes on Starter, Maker and Pro Packs. No on orders with a 3D printer: the Printer Starter Deal replaces it.'),
+                ('Do I still get the bank transfer or cash saving?', 'Yes. On Starter, Maker and Pro Packs it applies to the whole order. On orders with a 3D printer it applies to the printer (and any other items), not to the filament, which already has the Printer Starter Deal.'),
                 ('Can I pay with Tabby or Tamara?', 'Yes. The saving is taken off the spool prices before you pay, whichever way you pay.'),
                 ('What if a colour is out of stock?', 'Packs are built from the colours in stock. Pick another colour, or message us on WhatsApp and we will tell you when it is back.'),
             ],
@@ -2062,7 +2062,7 @@ STATIC_PAGES = {
                 ('كيف تعمل بكرة eSUN المجانية مع A1 كومبو؟', 'كل طابعة بامبو لاب A1 كومبو تأتي معها بكرة eSUN وزن 1 كجم مجانًا، PLA أو PETG وبأي لون متوفر. أضف A1 كومبو إلى السلة واختر اللون هناك، أو أضف أي بكرة eSUN من PLA أو PETG وستجعل السلة بكرة واحدة مجانية لكل طابعة A1 كومبو. طابعة A1 وحدها (منفردة) لا تشمل الهدية.'),
                 ('هل يمكنني استخدام عرضين معًا؟', 'لا. إذا كان طلبك يحتوي على طابعة ثلاثية الأبعاد فيُطبَّق عرض بداية الطابعة (5 ريالات على كل بكرة). وإذا كان فلمنت فقط فتُطبَّق باقة البداية أو الصانع أو المحترفين عند وصولك إلى 5 أو 10 أو 15 بكرة.'),
                 ('هل تُحسب العلامات المختلفة في باقة واحدة؟', 'نعم. كل بكرة فلمنت في سلتك تُحسب مهما كانت العلامة أو اللون. فلمنت TPU وحده لا يُحسب في الباقات.'),
-                ('هل أحصل على خصم التحويل البنكي أو الدفع النقدي؟', 'نعم مع باقات البداية والصانع والمحترفين. ولا مع الطلبات التي تحتوي على طابعة، لأن عرض بداية الطابعة يحل محله.'),
+                ('هل أحصل على خصم التحويل البنكي أو الدفع النقدي؟', 'نعم. مع باقات البداية والصانع والمحترفين يشمل الطلب كله. ومع الطلبات التي تحتوي على طابعة يشمل الطابعة (وأي منتجات أخرى)، ولا يشمل الفلمنت لأن عليه عرض بداية الطابعة.'),
                 ('هل يمكنني الدفع بتابي أو تمارا؟', 'نعم. يُخصم التوفير من أسعار البكرات قبل الدفع، أيًّا كانت طريقة الدفع.'),
                 ('ماذا لو كان اللون غير متوفر؟', 'تُكوَّن الباقات من الألوان المتوفرة. اختر لونًا آخر، أو راسلنا عبر واتساب وسنخبرك عند توفره.'),
             ],
@@ -2809,7 +2809,7 @@ def offers_main_html(lang):
                         '<p class="b3d-of__big">5 ريالات <span>خصم على كل بكرة</span></p>'
                         '<p>اشترِ أي طابعة ثلاثية الأبعاد وتصبح كل بكرة فلمنت في الطلب نفسه أرخص بـ5 ريالات. أي علامة وأي لون وأي كمية، وفلمنت TPU مشمول.</p>'
                         '<p class="b3d-of__example">فلمنت KINGROON PLA <s>' + _offer_num(kr) + '</s> <strong>' + _offer_num(kr - 5) + ' ريال</strong> للبكرة مع طابعتك</p>'
-                        '<p class="b3d-of__small">لا يُضاف خصم التحويل البنكي أو الدفع النقدي (حوالي 1%) على طلبات الطابعات.</p>'
+                        '<p class="b3d-of__small">خصم التحويل البنكي أو الدفع النقدي (حوالي 1%) يشمل الطابعة فقط، ولا يشمل الفلمنت الذي عليه هذا العرض.</p>'
                         '<a class="btn btn-primary" href="' + printers + '">تسوّق الطابعات</a></article>')
         packs_card = ('<article class="b3d-of__card"><p class="b3d-of__label">باقات الفلمنت · اخلط أي علامات</p><div class="b3d-of__packs">'
                       '<div class="b3d-of__pack"><p class="b3d-of__pack-name">باقة البداية</p><p class="b3d-of__pack-n">5 بكرات</p><p class="b3d-of__pack-save">وفّر 10 ريالات</p><p class="b3d-of__pack-n">2 ريال على كل بكرة</p></div>'
@@ -2832,7 +2832,7 @@ def offers_main_html(lang):
                         '<p class="b3d-of__big">−5 SAR <span>on every spool</span></p>'
                         '<p>Buy any 3D printer and every filament spool in the same order is 5 SAR cheaper. Any brand, any colour, any amount, TPU included.</p>'
                         '<p class="b3d-of__example">KINGROON PLA <s>' + _offer_num(kr) + '</s> <strong>' + _offer_num(kr - 5) + ' SAR</strong> per spool with your printer</p>'
-                        '<p class="b3d-of__small">The bank transfer / cash saving (about 1%) is not added on printer orders.</p>'
+                        '<p class="b3d-of__small">The bank transfer / cash saving (about 1%) still applies to the printer, just not to the filament on this deal.</p>'
                         '<a class="btn btn-primary" href="' + printers + '">Shop 3D printers</a></article>')
         packs_card = ('<article class="b3d-of__card"><p class="b3d-of__label">Filament packs · mix any brands</p><div class="b3d-of__packs">'
                       '<div class="b3d-of__pack"><p class="b3d-of__pack-name">Starter Pack</p><p class="b3d-of__pack-n">5 spools</p><p class="b3d-of__pack-save">Save 10 SAR</p><p class="b3d-of__pack-n">2 SAR off every spool</p></div>'
