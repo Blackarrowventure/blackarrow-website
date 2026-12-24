@@ -869,8 +869,8 @@ BRAND_SLUGS = {'Bambu Lab': 'bambu-lab', 'Flashforge': 'flashforge', 'eSUN': 'es
 BRAND_MIN_PRODUCTS = 3
 BRAND_SEO = {
     'Bambu Lab': {
-        'en': ('Bambu Lab in KSA: 3D Printers, AMS & Filament | Black Arrow 3D',
-               'Buy Bambu Lab 3D printers in KSA: A1 mini, P1S, P2S, H2 series, AMS units, filament and spare parts. Prices in SAR with delivery across Saudi Arabia.',
+        'en': ('Bambu Lab Saudi Arabia (KSA): 3D Printers, AMS & Filament',
+               'Buy Bambu Lab in Saudi Arabia: A1, A1 mini, P2S, P3C, H2 and H3C printers, AMS units, PLA Basic filament and spare parts. SAR prices, delivery across KSA.',
                'Bambu Lab 3D printers and spare parts, priced in Saudi riyals and delivered across Saudi Arabia. Compare models by price and build volume in the shop.'),
         'ar': ('بامبو لاب Bambu Lab في السعودية: طابعات 3D وفلمنت | Black Arrow 3D',
                'اشترِ طابعات بامبو لاب Bambu Lab ثلاثية الأبعاد ووحدات AMS والفلمنت وقطع الغيار في السعودية من Black Arrow 3D. الأسعار بالريال مع التوصيل لكل مناطق المملكة.',

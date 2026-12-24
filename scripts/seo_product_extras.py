@@ -21,6 +21,9 @@ BLOG_INDEX = {}  # lang -> product id -> [(slug, title, link count)]
 BLOG_POSTS = {}  # lang -> [(path, slug, title, html)]
 
 
+import bambu_editorial  # noqa: E402
+
+
 def init(ns):
     G.update(ns)
     _index_blog('en')
@@ -495,6 +498,13 @@ def product_block(p, lang):
                          'Black Arrow 3D، تديرها شركة Black Arrow Venture (سجل تجاري 7054542985) ويُشحن الطلب من الدمام. مساعدة بالعربية والإنجليزية قبل الشراء وبعده.'),
                       ' <a href="' + base + '/about/">' + tx(lang, 'About us', 'من نحن') + '</a> · <a href="' + base + '/reviews/">' + tx(lang, 'Customer reviews', 'آراء العملاء') + '</a>'))
     out.append('<ul class="b3d-pg__facts">' + ''.join('<li><strong>' + esc(a) + '</strong>' + esc(b) + ('<span class="b3d-pg__more">' + extra.strip() + '</span>' if extra else '') + '</li>' for a, b, extra in facts) + '</ul>')
+
+    # Hand-written buyer advice (Bambu Lab products, scripts/bambu_editorial.py).
+    byid = {q['id']: q for q in _g('PRODUCTS')}
+    out.append(bambu_editorial.block(
+        p['id'], lang, name, tx, esc,
+        lambda pid, lg: _g('product_url')(byid[pid], lg),
+        lambda pid, lg: (name_of(byid[pid], lg) if pid in byid and byid[pid].get('available') is not False else None)))
 
     if is_printer(p) or is_filament(p):
         rows = neighbours(p)
