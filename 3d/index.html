@@ -200,8 +200,8 @@
   }
   </script>
 
-  <link rel="preload" as="image" media="(max-width: 700px)" href="/3d/assets/images/promo/saudi-filament-banner-mobile.webp" imagesrcset="/3d/assets/images/promo/saudi-filament-banner-mobile-600w.webp 600w, /3d/assets/images/promo/saudi-filament-banner-mobile.webp 1080w" imagesizes="calc(100vw - 32px)" fetchpriority="high">
-  <link rel="preload" as="image" media="(min-width: 701px)" href="/3d/assets/images/promo/saudi-filament-banner.webp" imagesrcset="/3d/assets/images/promo/saudi-filament-banner-960w.webp 960w, /3d/assets/images/promo/saudi-filament-banner.webp 1920w" imagesizes="(max-width: 1240px) calc(100vw - 32px), 1200px" fetchpriority="high">
+  <link rel="preload" as="image" media="(max-width: 700px)" href="/3d/assets/images/promo/p3c-arrival-banner-mobile.webp" imagesrcset="/3d/assets/images/promo/p3c-arrival-banner-mobile-600w.webp 600w, /3d/assets/images/promo/p3c-arrival-banner-mobile.webp 1080w" imagesizes="calc(100vw - 32px)" fetchpriority="high">
+  <link rel="preload" as="image" media="(min-width: 701px)" href="/3d/assets/images/promo/p3c-arrival-banner.webp" imagesrcset="/3d/assets/images/promo/p3c-arrival-banner-960w.webp 960w, /3d/assets/images/promo/p3c-arrival-banner.webp 1920w" imagesizes="(max-width: 1240px) calc(100vw - 32px), 1200px" fetchpriority="high">
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=20261126">
   <link rel="stylesheet" href="/assets/css/styles-3d.min.css?v=20261215e">
   <link rel="stylesheet" href="/3d/assets/css/3d-store.min.css?v=20261222e">
@@ -277,13 +277,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <main id="main">
 
+    <!-- P3C arrival banner (shown before the YARN banner). -->
+    <section class="b3d-teaser" aria-label="Bambu Lab P3C Combo arriving early January">
+      <div class="container">
+        <a class="b3d-teaser__frame b3d-teaser__link" href="/3d/product/bambu-lab-p3c/">
+          <picture>
+            <source media="(max-width: 700px)" srcset="/3d/assets/images/promo/p3c-arrival-banner-mobile-600w.webp 600w, /3d/assets/images/promo/p3c-arrival-banner-mobile.webp 1080w" sizes="calc(100vw - 32px)" width="1080" height="720">
+            <img src="/3d/assets/images/promo/p3c-arrival-banner.webp" srcset="/3d/assets/images/promo/p3c-arrival-banner-960w.webp 960w, /3d/assets/images/promo/p3c-arrival-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Bambu Lab P3C Combo, limited units, arriving early January: 8,299 SAR. Reserve yours, احجز الآن" loading="eager" fetchpriority="high" decoding="async">
+          </picture>
+        </a>
+      </div>
+    </section>
+
     <!-- YARN launch banner: 3d-store.js removes it after data-b3d-until. -->
     <section class="b3d-teaser" data-b3d-until="2027-01-01T00:00:00+03:00" aria-label="YARN launch offer">
       <div class="container">
         <a class="b3d-teaser__frame b3d-teaser__link" href="/3d/product/yarn-pla-filament/">
           <picture>
             <source media="(max-width: 700px)" srcset="/3d/assets/images/promo/yarn-launch-banner-mobile-600w.webp 600w, /3d/assets/images/promo/yarn-launch-banner-mobile.webp 1080w" sizes="calc(100vw - 32px)" width="1080" height="720">
-            <img src="/3d/assets/images/promo/yarn-launch-banner.webp" srcset="/3d/assets/images/promo/yarn-launch-banner-960w.webp 960w, /3d/assets/images/promo/yarn-launch-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Meet YARN, Saudi-made PLA filament: 79 SAR instead of 84 for a limited time. Shop YARN now, تسوّق الآن" loading="eager" fetchpriority="high" decoding="async">
+            <img src="/3d/assets/images/promo/yarn-launch-banner.webp" srcset="/3d/assets/images/promo/yarn-launch-banner-960w.webp 960w, /3d/assets/images/promo/yarn-launch-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Meet YARN, Saudi-made PLA filament: 79 SAR instead of 84 for a limited time. Shop YARN now, تسوّق الآن" loading="eager" decoding="async">
           </picture>
         </a>
       </div>
