@@ -221,6 +221,18 @@ def best_seller_label(rank, lang):
     return T('js_best_seller_badge_n', lang)
 
 
+SPOOL_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="8" cy="8" r="2.1" fill="currentColor"/></svg>'
+
+
+def spool_badge(p, lang, v=None):
+    """Same tag as spoolBadgeHtml() in 3d-store.js: filament photos say 'With spool' (Refill option: 'Refill - no spool')."""
+    if p.get('category') != 'Filament':
+        return ''
+    refill = bool(v and 'refill' in str(v.get('option') or '').lower())
+    return ('<span class="b3d-spool-badge' + (' is-refill' if refill else '') + '" data-spool-badge>'
+            + ('' if refill else SPOOL_SVG) + T('js_refill_no_spool' if refill else 'js_with_spool', lang) + '</span>')
+
+
 def corner_badges(p, lang):
     out = ''
     if p.get('bestSeller'):
@@ -458,7 +470,7 @@ def product_detail_html(p, lang):
     html = (
         '<div>'
         + '<div class="b3d-pd__visual' + (' b3d-pd__visual--art' if is_art else '') + '">'
-        + corner_badges(p, lang) + main_visual + '</div>'
+        + corner_badges(p, lang) + main_visual + spool_badge(p, lang) + '</div>'
         + thumbs_html + '</div>'
         + '<div>'
         + '<div class="b3d-pd__cat">' + (('<a href="' + brand_url(p['brand'], lang) + '" style="color:inherit">' + esc(p['brand']) + '</a>' if p['brand'] in BRAND_SLUGS else esc(p['brand'])) + ' &middot; ' if p.get('brand') else '') + category_label(p.get('category'), lang) + '</div>'
@@ -1032,6 +1044,7 @@ def landing_card(p, lang):
             + (('<span class="b3d-corner-badge b3d-corner-badge--sale">' + T('js_sale_badge', lang) + '</span>') if p.get('onSale') else '')
             + ('<img src="' + img + '"' + (' srcset="' + img_srcset(img) + '" sizes="(max-width: 480px) 45vw, 300px"' if img_srcset(img) else '')
                + ' alt="' + esc(name) + '" loading="lazy" decoding="async" width="300" height="300">' if img else '')
+            + (spool_badge(p, lang) if img else '')
             + '<span class="b3d-cat-landing__name">' + esc(name) + '</span>'
             + '<span class="b3d-cat-landing__price">' + price_block(p, lang) + '</span>'
             + vat_note_html(p, lang)

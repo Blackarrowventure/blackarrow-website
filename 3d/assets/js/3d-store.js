@@ -104,6 +104,7 @@
     var colorLabel = card.querySelector('[data-card-color-label] strong');
     if (colorLabel) colorLabel.textContent = LVariant(v) + (out ? ' · ' + outText(p) : '');
     syncStockBadge(card, p, v);
+    syncSpoolBadge(card, p, v);
     var priceEl = card.querySelector('[data-card-price]');
     if (priceEl) priceEl.innerHTML = variantPriceHtml(v, p);
     var btn = card.querySelector('[data-card-add]');
@@ -1190,6 +1191,19 @@
 
   // All of a card's badges in one wrapping row: deal badges on the left, stock on the right.
   // When the card is too narrow for both they wrap to a new line instead of overlapping.
+  /* Filament photos: a small 'With spool' tag (or 'Refill - no spool' when the Refill option is picked),
+     because photos like YARN were being mistaken for refills. Overlay only: the photo files stay clean
+     for Google Merchant, which rejects text on product images. */
+  var SPOOL_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="8" cy="8" r="2.1" fill="currentColor"/></svg>';
+  function spoolBadgeHtml(p, v) {
+    if (!p || p.category !== 'Filament') return '';
+    var refill = !!(v && /refill/i.test(v.option || ''));
+    return '<span class="b3d-spool-badge' + (refill ? ' is-refill' : '') + '" data-spool-badge>' + (refill ? '' : SPOOL_SVG) + T(refill ? 'js_refill_no_spool' : 'js_with_spool') + '</span>';
+  }
+  function syncSpoolBadge(root, p, v) {
+    var b = root && root.querySelector('[data-spool-badge]');
+    if (b) b.outerHTML = spoolBadgeHtml(p, v);
+  }
   function badgesHtml(p, v) {
     return '<div class="b3d-badges">' + cornerBadges(p) + statusBadge(p, v) + '</div>';
   }
@@ -1297,6 +1311,7 @@
         '<div class="b3d-card__visual">' +
           badgesHtml(p, colorProduct ? p.variants[colorIdx] : pillProduct ? p.variants[pillIdx] : null) +
           visual(p) +
+          spoolBadgeHtml(p, colorProduct ? p.variants[colorIdx] : pillProduct ? p.variants[pillIdx] : null) +
         '</div>' +
         '<div class="b3d-card__body">' +
           '<div class="b3d-card__cat">' + (p.brand ? p.brand + '<span class="b3d-card__cat-type"> &middot; ' + categoryLabel(p.category) + '</span>' : categoryLabel(p.category)) + '</div>' +
@@ -5101,6 +5116,7 @@
           '<div class="b3d-pd__visual' + (p.category === '3D Artwork' ? ' b3d-pd__visual--art' : '') + '" data-pd-zoom>' +
             badgesHtml(p, hasVariants ? initV : null) +
             mainVisual +
+            spoolBadgeHtml(p, hasVariants ? initV : null) +
           '</div>' +
           thumbsHtml +
         '</div>' +
@@ -5278,6 +5294,7 @@
             var buyBtn = container.querySelector('[data-pd-add]');
             if (buyBtn) { var bs = buyState(v); buyBtn.disabled = bs.disabled; setLabel(buyBtn, bs.label); }
             refreshStockUi();
+            syncSpoolBadge(container, p, v);
             if (v.image) {
               var mainImg = container.querySelector('[data-pd-main-img]');
               if (mainImg) setMainImg(mainImg, v.image);

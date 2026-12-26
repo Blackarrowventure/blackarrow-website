@@ -1919,6 +1919,10 @@
     "en": "Read more",
     "ar": "اقرأ المزيد"
   },
+  "js_refill_no_spool": {
+    "en": "Refill · no spool",
+    "ar": "تعبئة (بدون بكرة)"
+  },
   "js_related_products": {
     "en": "Related Products",
     "ar": "منتجات ذات صلة"
@@ -2074,6 +2078,10 @@
   "js_wishlist_save": {
     "en": "Save to wishlist",
     "ar": "حفظ في المفضلة"
+  },
+  "js_with_spool": {
+    "en": "With spool",
+    "ar": "مع بكرة"
   },
   "js_you_save": {
     "en": "You save",

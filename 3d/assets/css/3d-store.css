@@ -4582,3 +4582,22 @@ main.b3d-light .b3d-rv-msg.is-ok { background: #d1fae5; color: #065f46; }
 main.b3d-light .b3d-rv-msg.is-err { background: #fee2e2; color: #991b1b; }
 .b3d-rv-field input[type="file"] { max-width: 100%; min-width: 0; }
 .b3d-reviews__form, .b3d-rv-field { min-width: 0; overflow-wrap: anywhere; }
+
+/* Filament photos: small "With spool" / "Refill - no spool" tag on the picture (spoolBadgeHtml in 3d-store.js) */
+.b3d-spool-badge { position: absolute; left: 10px; bottom: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 5px; max-width: calc(100% - 20px); padding: 4px 9px 4px 7px; border-radius: 999px; background: rgba(17, 27, 46, .86); color: #fff; font-size: .72rem; font-weight: 700; line-height: 1.25; letter-spacing: .01em; white-space: nowrap; pointer-events: none; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+html[dir="rtl"] .b3d-spool-badge { left: auto; right: 10px; padding: 4px 7px 4px 9px; }
+.b3d-spool-badge.is-refill { background: #b45309; padding-inline: 9px; }
+.b3d-card__visual .b3d-spool-badge svg, .b3d-pd__visual .b3d-spool-badge svg, .b3d-spool-badge svg { width: 12px; height: 12px; flex: 0 0 12px; opacity: 1; color: #f59e0b; }
+.b3d-pd__visual .b3d-spool-badge { left: 14px; bottom: 14px; font-size: .82rem; padding: 6px 12px 6px 9px; }
+html[dir="rtl"] .b3d-pd__visual .b3d-spool-badge { left: auto; right: 14px; padding: 6px 9px 6px 12px; }
+.b3d-pd__visual .b3d-spool-badge svg { width: 14px; height: 14px; flex-basis: 14px; }
+.b3d-cat-landing__card .b3d-spool-badge { top: 22px; bottom: auto; left: auto; right: 22px; }
+html[dir="rtl"] .b3d-cat-landing__card .b3d-spool-badge { right: auto; left: 22px; }
+main.b3d-light .b3d-cat-landing__card .b3d-spool-badge { color: #fff; }
+main.b3d-light .b3d-cat-landing__card .b3d-spool-badge svg { color: #f59e0b; }
+@media (max-width: 600px) { .b3d-spool-badge { left: 6px; bottom: 6px; font-size: .66rem; padding: 3px 7px 3px 5px; } html[dir="rtl"] .b3d-spool-badge { left: auto; right: 6px; } }
+/* light pages colour every card's text dark; keep the spool tag readable */
+.b3d-spool-badge, main .b3d-spool-badge, main .b3d-spool-badge * { color: #fff !important; }
+main .b3d-spool-badge svg, .b3d-spool-badge svg { color: #f59e0b !important; }
+main.b3d-light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge, .b3d-band--light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge { color: #fff !important; }
+main.b3d-light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge svg, .b3d-band--light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge svg { color: #f59e0b !important; }
