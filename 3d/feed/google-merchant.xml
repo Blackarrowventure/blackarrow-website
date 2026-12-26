@@ -2730,6 +2730,72 @@
       </g:shipping>
     </item>
     <item>
+      <g:id>kingroon-pla-silk-filament-gold</g:id>
+      <g:title>KINGROON Silk PLA Filament 1.75 mm (1 kg) - Gold</g:title>
+      <g:description>KINGROON Silk PLA swaps PLA's usual matte-to-satin look for a high-gloss, silky sheen with a subtle metallic shimmer - a favourite for vases, ornaments, trophies and display models where shine sells the print. Prints with the same ease as standard PLA, just a touch slower and hotter for the best shine. Prints at 200-230°C on a 40-60°C bed; slowing down and increasing the nozzle temperature a little from your usual PLA settings brings out more shine. Dry before use and store sealed with desiccant to keep the shine consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-silk-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silk-gold.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
+      <g:availability>preorder</g:availability>
+      <g:price>75.00 SAR</g:price>
+      <g:availability_date>2027-01-25T12:00+03:00</g:availability_date>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-pla-silk-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-pla-silk-filament-silver</g:id>
+      <g:title>KINGROON Silk PLA Filament 1.75 mm (1 kg) - Silver</g:title>
+      <g:description>KINGROON Silk PLA swaps PLA's usual matte-to-satin look for a high-gloss, silky sheen with a subtle metallic shimmer - a favourite for vases, ornaments, trophies and display models where shine sells the print. Prints with the same ease as standard PLA, just a touch slower and hotter for the best shine. Prints at 200-230°C on a 40-60°C bed; slowing down and increasing the nozzle temperature a little from your usual PLA settings brings out more shine. Dry before use and store sealed with desiccant to keep the shine consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-silk-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silk-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
+      <g:availability>preorder</g:availability>
+      <g:price>75.00 SAR</g:price>
+      <g:availability_date>2027-01-25T12:00+03:00</g:availability_date>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-pla-silk-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>kingroon-pla-silk-filament-green</g:id>
+      <g:title>KINGROON Silk PLA Filament 1.75 mm (1 kg) - Green</g:title>
+      <g:description>KINGROON Silk PLA swaps PLA's usual matte-to-satin look for a high-gloss, silky sheen with a subtle metallic shimmer - a favourite for vases, ornaments, trophies and display models where shine sells the print. Prints with the same ease as standard PLA, just a touch slower and hotter for the best shine. Prints at 200-230°C on a 40-60°C bed; slowing down and increasing the nozzle temperature a little from your usual PLA settings brings out more shine. Dry before use and store sealed with desiccant to keep the shine consistent.</g:description>
+      <g:link>https://www.blackarrowksa.com/3d/product/kingroon-pla-silk-filament/</g:link>
+      <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silk-gold.webp</g:additional_image_link>
+      <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
+      <g:availability>preorder</g:availability>
+      <g:price>75.00 SAR</g:price>
+      <g:availability_date>2027-01-25T12:00+03:00</g:availability_date>
+      <g:condition>new</g:condition>
+      <g:brand>KINGROON</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>3D Printing &gt; Filament</g:product_type>
+      <g:item_group_id>kingroon-pla-silk-filament</g:item_group_id>
+      <g:shipping>
+        <g:country>SA</g:country>
+        <g:service>Standard</g:service>
+        <g:price>30.00 SAR</g:price>
+      </g:shipping>
+    </item>
+    <item>
       <g:id>esun-pla-basic-filament-black</g:id>
       <g:title>eSUN PLA Basic Filament 1.75 mm (1 kg) - Black</g:title>
       <g:description>eSUN PLA Basic is the everyday PLA from eSUN's Basic Series: easy to print, stiff and clean, with rich, consistent colours. eSUN rates it for high-speed printing up to 300 mm/s, so it suits fast machines such as the Bambu Lab A1, A1 mini, P2S and the Snapmaker U1, and eSUN says its filaments work across the full Bambu Lab range. Official settings: nozzle 210-230°C, bed 45-60°C, part fan 100%. It is a good choice for models, decor, gifts, prototypes and school projects. For parts that get hot or take knocks, choose eSUN PETG-Basic instead. Dry at 50°C for 8-12 hours if it has picked up moisture, and store opened spools sealed with desiccant, especially in humid cities such as Jeddah, Dammam and Khobar.</g:description>
@@ -3606,7 +3672,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-pla-matte-sakura-pink-11201.webp</g:image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-filament-with-spool-and-refill.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-pla-matte-grass-green-11500.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>140.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -4242,7 +4308,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-cherry-red.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sakura-pink.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sky-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>70.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>SUNLU</g:brand>

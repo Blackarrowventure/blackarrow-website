@@ -8510,6 +8510,114 @@
       ]
     },
     {
+      "id": "kingroon-pla-silk-filament",
+      "name": "KINGROON Silk PLA Filament 1.75 mm (1 kg)",
+      "brand": "KINGROON",
+      "category": "Filament",
+      "boughtTogether": [
+        "kingroon-pla-basic-filament",
+        "kingroon-pla-matte-filament"
+      ],
+      "price": 75,
+      "currency": "SAR",
+      "vatIncluded": true,
+      "available": false,
+      "newArrival": true,
+      "images": [
+        "/3d/assets/images/products/kingroon-pla-silk-gold.webp",
+        "/3d/assets/images/products/kingroon-pla-silver.webp",
+        "/3d/assets/images/products/kingroon-pla-green.webp"
+      ],
+      "shortDesc": "KINGROON Silk PLA, 1.75 mm, 1 kg spool - a glossy, pearlescent shine that photographs beautifully on vases, ornaments and display pieces.",
+      "description": "KINGROON Silk PLA swaps PLA's usual matte-to-satin look for a high-gloss, silky sheen with a subtle metallic shimmer - a favourite for vases, ornaments, trophies and display models where shine sells the print. Prints with the same ease as standard PLA, just a touch slower and hotter for the best shine. Prints at 200-230°C on a 40-60°C bed; slowing down and increasing the nozzle temperature a little from your usual PLA settings brings out more shine. Dry before use and store sealed with desiccant to keep the shine consistent.",
+      "specs": [
+        [
+          "Material",
+          "PLA (Silk finish)"
+        ],
+        [
+          "Filament Diameter",
+          "1.75 mm"
+        ],
+        [
+          "Weight",
+          "1 kg"
+        ],
+        [
+          "Finish",
+          "Silk (glossy, pearlescent shine)"
+        ],
+        [
+          "Nozzle Temperature",
+          "200-230°C"
+        ],
+        [
+          "Bed Temperature",
+          "40-60°C"
+        ],
+        [
+          "Colours",
+          "Gold, Silver, Green - pick one"
+        ]
+      ],
+      "name_ar": "فيلامنت KINGROON Silk PLA بقطر 1.75 مم (1 كغ)",
+      "shortDesc_ar": "فيلامنت KINGROON Silk PLA بقطر 1.75 مم، بكرة 1 كغ - لمعان حريري براق مع بريق معدني خفيف يبرز في المزهريات والقطع التزيينية.",
+      "description_ar": "فيلامنت KINGROON Silk PLA يستبدل المظهر المطفي أو شبه اللامع المعتاد لـ PLA بلمعان حريري عالي اللمعان مع بريق معدني خفيف - خيار مفضل للمزهريات والقطع الزخرفية والكؤوس والمجسمات التي يبرزها اللمعان. يُطبع بنفس سهولة PLA العادي، فقط أبطأ قليلاً وبحرارة أعلى قليلاً لإظهار أفضل لمعان. يُطبع عند 200-230°C على سرير 40-60°C. جففه قبل الاستخدام واحفظه مغلقًا مع مادة مجففة للحفاظ على ثبات اللمعان.",
+      "specs_ar": [
+        [
+          "الخامة",
+          "PLA (لمسة حريرية)"
+        ],
+        [
+          "قطر الفيلامنت",
+          "1.75 مم"
+        ],
+        [
+          "الوزن",
+          "1 كغ"
+        ],
+        [
+          "اللمسة",
+          "حريرية (لمعان براق مع بريق لؤلؤي)"
+        ],
+        [
+          "درجة حرارة الفوهة",
+          "200-230°C"
+        ],
+        [
+          "درجة حرارة السرير",
+          "40-60°C"
+        ],
+        [
+          "الألوان",
+          "ذهبي، فضي، أخضر — اختر واحدًا"
+        ]
+      ],
+      "variants": [
+        {
+          "label": "Gold",
+          "label_ar": "ذهبي",
+          "price": 75,
+          "swatch": "#e0a81c",
+          "image": "/3d/assets/images/products/kingroon-pla-silk-gold.webp"
+        },
+        {
+          "label": "Silver",
+          "label_ar": "فضي",
+          "price": 75,
+          "swatch": "#c0c0c0",
+          "image": "/3d/assets/images/products/kingroon-pla-silver.webp"
+        },
+        {
+          "label": "Green",
+          "label_ar": "أخضر",
+          "price": 75,
+          "swatch": "#2e8b3e",
+          "image": "/3d/assets/images/products/kingroon-pla-green.webp"
+        }
+      ]
+    },
+    {
       "id": "esun-pla-basic-filament",
       "name": "eSUN PLA Basic Filament 1.75 mm (1 kg)",
       "brand": "eSUN",

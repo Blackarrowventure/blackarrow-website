@@ -178,7 +178,7 @@
   {
    "id": "bambu-lab-pla-matte-filament",
    "variant": "Sakura Pink",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -938,6 +938,24 @@
    "preorder": false
   },
   {
+   "id": "kingroon-pla-silk-filament",
+   "variant": "Gold",
+   "available": true,
+   "preorder": true
+  },
+  {
+   "id": "kingroon-pla-silk-filament",
+   "variant": "Green",
+   "available": true,
+   "preorder": true
+  },
+  {
+   "id": "kingroon-pla-silk-filament",
+   "variant": "Silver",
+   "available": true,
+   "preorder": true
+  },
+  {
    "id": "manual-3d-filament-storage-bag-vacuum-kit",
    "variant": "10/pc",
    "available": true,
@@ -964,7 +982,7 @@
   {
    "id": "sunlu-pla-classic-filament",
    "variant": "Black",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
