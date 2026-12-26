@@ -941,19 +941,19 @@
    "id": "kingroon-pla-silk-filament",
    "variant": "Gold",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Green",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Silver",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "manual-3d-filament-storage-bag-vacuum-kit",
