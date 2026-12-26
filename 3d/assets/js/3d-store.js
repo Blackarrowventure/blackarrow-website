@@ -2684,9 +2684,8 @@
   var OFFERS = { printerOff: 5, starterMin: 5, starterOff: 2, makerMin: 10, makerOff: 4, proMin: 15, proOff: 5 };
   var lastOffer = null;
   function isTpuProduct(p) { return /(^|-)tpu(-|$)/i.test(p.id || '') || /\bTPU\b/.test(p.name || ''); }
-  // Yarn PLA (15 Dec 2026, Afzal): launch stock, already at its own 84->79 SAR price - takes no
-  // pack/printer offer on top, same as TPU is excluded above.
-  function isYarnProduct(p) { return !!p && p.id === 'yarn-pla-filament'; }
+  // YARN PLA: launch price ended 27 Dec 2026 (84 SAR); it takes the pack and printer offers like other PLA.
+  function isYarnProduct(p) { return false; }
   // A1 Combo gift (2 Dec 2026, Afzal). Same rule as api/_lib/pricing.js (GIFT, applyGift): every Bambu Lab A1
   // Combo makes one 1 kg eSUN spool free (PLA or PETG, any colour). The first eSUN spools in the cart, up to one
   // per Combo, cost 0; they take no other offer and do not count towards packs or the Printer Starter Deal.

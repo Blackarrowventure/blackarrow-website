@@ -48,10 +48,9 @@ function applyGift(lines) {
 function isTpu(product) {
   return /(^|-)tpu(-|$)/i.test(product.id || '') || /\bTPU\b/.test(product.name || '');
 }
-// Yarn PLA (15 Dec 2026, Afzal): launch stock, already at its own 84->79 SAR price - takes no
-// pack/printer offer on top. Unlike TPU, excluded from every offer kind, including Printer Starter Deal.
+// YARN PLA: launch price ended 27 Dec 2026 (84 SAR); it now takes the pack and printer offers like other PLA.
 function isYarn(product) {
-  return product.id === 'yarn-pla-filament';
+  return false;
 }
 function offerFor(lines) {
   const filament = lines.filter((l) => l.category === 'Filament' && !l.gift);
