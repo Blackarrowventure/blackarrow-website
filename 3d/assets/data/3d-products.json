@@ -378,7 +378,7 @@
         ],
         [
           "When will my pre-order arrive?",
-          "Delivery is expected in early January 2027, and we confirm the exact date with you on WhatsApp. Bambu Lab ships the printer and the AMS 3P in separate boxes, so they can arrive on different days."
+          "Delivery is expected by 7 January 2027. Pay half by bank transfer to reserve and the rest before delivery, and we confirm the exact date with you on WhatsApp. Bambu Lab ships the printer and the AMS 3P in separate boxes, so they can arrive on different days."
         ]
       ],
       "faq_ar": [
@@ -396,7 +396,7 @@
         ],
         [
           "متى يصل طلبي المسبق؟",
-          "التسليم المتوقع في أوائل يناير 2027، ونؤكد معك الموعد الدقيق عبر واتساب. تشحن بامبو لاب الطابعة ووحدة AMS 3P في صندوقين منفصلين، لذا قد يصلان في يومين مختلفين."
+          "التسليم المتوقع بحلول 7 يناير 2027. ادفع النصف بالتحويل البنكي للحجز والباقي قبل التسليم، ونؤكد معك الموعد الدقيق عبر واتساب. تشحن بامبو لاب الطابعة ووحدة AMS 3P في صندوقين منفصلين، لذا قد يصلان في يومين مختلفين."
         ]
       ],
       "name": "Bambu Lab P3C Combo with AMS 3P",
@@ -410,8 +410,8 @@
       "available": true,
       "preorder": true,
       "noPayLater": true,
-      "preorderEta": "Pre-order now: limited units, arriving in early January 2027",
-      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: كمية محدودة، والتسليم المتوقع في أوائل يناير 2027",
+      "preorderEta": "Pre-order now: pay half by bank transfer to reserve, the rest before delivery. Delivery expected by 7 January 2027, limited units",
+      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: ادفع النصف بالتحويل البنكي للحجز والباقي قبل التسليم. التسليم المتوقع بحلول 7 يناير 2027، كمية محدودة",
       "featured": true,
       "newArrival": true,
       "boughtTogether": [

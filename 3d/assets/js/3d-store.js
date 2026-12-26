@@ -2586,6 +2586,53 @@
   // delivery. The server (api/_lib/pricing.js, used by api/paymob/create-intention.js and
   // api/tabby/create-session.js) charges the same.
   var currentPayMethod = '';
+  // Pay half to reserve (Afzal, 26 Dec 2026): an order with one of these pre-order products, paid by
+  // bank transfer, pays half the grand total now and the rest before delivery. Same list as
+  // api/_lib/pricing.js DEPOSIT_PRODUCTS. Card / Apple Pay / Tabby / Tamara / cash still pay in full.
+  var DEPOSIT_PRODUCTS = ['bambu-lab-p3c'];
+  function cartHasDepositItem() {
+    var cart = getCart();
+    return Object.keys(cart).some(function (id) { return DEPOSIT_PRODUCTS.indexOf(parseLineId(id).productId) !== -1; });
+  }
+  function depositSplit(grand) {
+    if (currentPayMethod !== 'bank' || !cartHasDepositItem() || !(grand > 0)) return null;
+    var now = Math.ceil(grand / 2);
+    return { now: now, later: Math.round((grand - now) * 100) / 100 };
+  }
+  // Two rows under the total, and a note in the Bank Transfer box, while the split applies.
+  function updateDepositUi(summaryEl, grand) {
+    var ar = isAr();
+    var split = depositSplit(grand);
+    var box = summaryEl.querySelector('[data-b3d-deposit-rows]');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'b3d-deposit-rows';
+      box.setAttribute('data-b3d-deposit-rows', '');
+      var total = summaryEl.querySelector('.b3d-cart-summary__total');
+      total.parentNode.insertBefore(box, total.nextSibling);
+    }
+    box.hidden = !split;
+    if (split) {
+      box.innerHTML = '<div class="b3d-cart-summary__row b3d-deposit-now"><span>' + (ar ? 'ادفع الآن للحجز (50%)' : 'Pay now to reserve (50%)') + '</span><span>' + money(split.now, 'SAR') + '</span></div>'
+        + '<div class="b3d-cart-summary__row"><span>' + (ar ? 'الباقي قبل التسليم' : 'Pay before delivery') + '</span><span>' + money(split.later, 'SAR') + '</span></div>';
+    }
+    var detail = document.querySelector('[data-pm-detail="bank"]');
+    if (detail) {
+      var note = detail.querySelector('[data-b3d-deposit-note]');
+      if (!note) {
+        note = document.createElement('p');
+        note.className = 'b3d-deposit-note';
+        note.setAttribute('data-b3d-deposit-note', '');
+        var bd = detail.querySelector('[data-b3d-bank-details]');
+        detail.insertBefore(note, bd || detail.firstChild);
+      }
+      note.hidden = !split;
+      if (split) note.innerHTML = ar
+        ? 'حوّل <strong>' + money(split.now, 'SAR') + '</strong> الآن (نصف المبلغ) لحجز طلبك، وادفع الباقي <strong>' + money(split.later, 'SAR') + '</strong> قبل التسليم.'
+        : 'Transfer <strong>' + money(split.now, 'SAR') + '</strong> now (half) to reserve your order, and pay the other <strong>' + money(split.later, 'SAR') + '</strong> before delivery.';
+    }
+    return split;
+  }
   function bnplFee(base) { return bnplFeeFor(base); }
 
   // Delivery price of the option picked at checkout (0 while the checkout is not open or delivery is free).
@@ -2972,6 +3019,7 @@
     if (!showShipping) {
       if (shippingEl) shippingEl.textContent = shippingPlaceholderText;
       if (totalEl) totalEl.innerHTML = money(after, 'SAR');
+      updateDepositUi(summaryEl, after);
       return;
     }
 
@@ -2994,6 +3042,7 @@
     var label = checkedRadio ? checkedRadio.getAttribute('data-shipping-label') : '';
     if (shippingEl) shippingEl.innerHTML = shipFree ? T('js_free_ship_label') : money(price, 'SAR');
     if (totalEl) totalEl.innerHTML = money(after + price, 'SAR');
+    var depositSplitNow = updateDepositUi(summaryEl, after + price);
 
     var shipField = checkout.querySelector('[data-b3d-shipping-field]');
     if (shipField) shipField.value = label + ' — ' + (shipFree ? T('js_free_ship_label') : price + ' SAR');
@@ -3001,7 +3050,9 @@
     if (summaryField) {
       summaryField.value = lastOrderSummaryText + discountLine + feeLine +
         '\nShipping: ' + label + ' — ' + (shipFree ? T('js_free_ship_label') : price + ' SAR') +
-        '\nGrand Total: ' + (after + price).toLocaleString('en-US') + ' SAR';
+        '\nGrand Total: ' + (after + price).toLocaleString('en-US') + ' SAR' +
+        (depositSplitNow ? '\nPay now to reserve (50%, bank transfer): ' + depositSplitNow.now.toLocaleString('en-US') + ' SAR' +
+          '\nPay before delivery: ' + depositSplitNow.later.toLocaleString('en-US') + ' SAR' : '');
     }
     renderCheckoutRecap(summaryEl, checkout);
     var barTotal = document.querySelector('[data-b3d-co-bar-total]');

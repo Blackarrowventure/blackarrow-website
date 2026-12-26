@@ -5,7 +5,7 @@
 // spent on this order; member free delivery by the signed-in account. Anything that cannot be
 // checked is flagged in the order notes. The order waits in the CRM until it is confirmed (as an
 // Unpaid invoice) or rejected.
-const { buildOrder, stockProblem, hasNoPayLater } = require('./_lib/pricing');
+const { buildOrder, stockProblem, hasNoPayLater, DEPOSIT_PRODUCTS } = require('./_lib/pricing');
 const { liveProducts } = require('./_lib/crm-catalog');
 const { crmDetails, sendBankOrder } = require('./_lib/crm-orders');
 const rewards = require('./_lib/rewards');
@@ -227,9 +227,18 @@ module.exports = async (req, res) => {
     notes.push(receipt ? 'TRANSFER RECEIPT: ' + receipt : 'CHECK: no transfer receipt was attached');
     if (ref) notes.push('Transfer reference: ' + ref);
   }
+  // Pay half to reserve: half the total by bank transfer now, the rest before delivery.
+  const deposit = !cash && order.lines.some((l) => DEPOSIT_PRODUCTS.includes(l.id));
+  const depositNowCents = deposit ? Math.ceil(totalCents / 200) * 100 : 0;
+  if (deposit) {
+    notes.push('PAY HALF TO RESERVE: customer transfers ' + depositNowCents / 100 + ' SAR now (50%), and pays the other ' +
+      (totalCents - depositNowCents) / 100 + ' SAR before delivery. Do not deliver until the full ' + totalCents / 100 + ' SAR is paid.');
+  }
   notes.push(cash
     ? 'CASH AT PICKUP: collect ' + totalCents / 100 + ' SAR in cash when the customer picks up, then mark the invoice Paid.'
-    : 'Bank transfer: check the amount reached the bank before marking the invoice Paid.');
+    : deposit
+      ? 'Bank transfer: check the first ' + depositNowCents / 100 + ' SAR reached the bank; mark the invoice Paid only when the whole amount is in.'
+      : 'Bank transfer: check the amount reached the bank before marking the invoice Paid.');
 
   const order_ = Object.assign(details, {
     order_ref: orderId,

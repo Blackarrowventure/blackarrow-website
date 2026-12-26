@@ -274,4 +274,8 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
   return Object.assign({}, priced, { shippingCents, shippingLabel, feeCents, discountCents, totalCents, summary });
 }
 
-module.exports = { GIFTS, buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN, OFFERS };
+// Pay half to reserve (owner, 26 Dec 2026): an order with one of these products, paid by bank transfer,
+// pays half the grand total now and the rest before delivery. Same list as 3d-store.js DEPOSIT_PRODUCTS.
+const DEPOSIT_PRODUCTS = ['bambu-lab-p3c'];
+
+module.exports = { GIFTS, DEPOSIT_PRODUCTS, buildOrder, hasNoPayLater, groupedSummary, stockProblem, freeCity, FREE_SHIP_ARTWORK_MIN, FREE_SHIP_ORDER_MIN, OFFERS };
