@@ -940,19 +940,19 @@
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Gold",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Green",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Silver",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
