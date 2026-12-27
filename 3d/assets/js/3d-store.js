@@ -4115,7 +4115,11 @@
       });
     }).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (data) {
-        if (!res.ok || !data.checkoutUrl) { var failErr = new Error(data.error || 'failed'); failErr.item = data.item; throw failErr; }
+        if (!res.ok || !data.checkoutUrl) {
+          var failErr = new Error(data.error || 'failed');
+          failErr.item = data.item; failErr.itemId = data.itemId; failErr.variantIndex = data.variantIndex; failErr.max = data.max;
+          throw failErr;
+        }
         try { sessionStorage.setItem('b3d-tabby-summary', JSON.stringify({ total: data.amount_sar, shipping: (form.querySelector('[data-b3d-shipping-field]') || {}).value || '' })); } catch (e) {}
         // No email is sent here on purpose: a customer who starts checkout but
         // never finishes paying (closes the gateway tab, card declined, abandons
@@ -4140,7 +4144,23 @@
       if (code === 'tabby_rejected') showCoProblem(form, T('js_tabby_rejected'));
       else if (code === 'not_enough_stock' || code === 'invalid_cart') {
         var itemName = err && err.item;
-        showCoProblem(form, T('js_cart_stock_changed') + (itemName ? ' (' + itemName + ')' : ''));
+        // Fix the cart right now, from what the server just told us, instead of waiting on a
+        // reload to notice: a customer who sees "removed" and "running out of stock" happen
+        // at the same moment as the error trusts it more than a vague "please try again".
+        var removed = false;
+        if (err && err.itemId) {
+          var cart = getCart();
+          var lid = lineId(err.itemId, err.variantIndex == null ? null : err.variantIndex);
+          if (cart[lid] != null) {
+            if (code === 'not_enough_stock' && err.max > 0) { cart[lid] = err.max; }
+            else { delete cart[lid]; removed = true; }
+            saveCart(cart);
+          }
+        }
+        var msg = itemName
+          ? itemName + ' ' + T(removed ? 'js_item_removed_oos' : 'js_item_qty_reduced')
+          : T('js_cart_stock_changed');
+        showCoProblem(form, msg);
         setTimeout(function () { location.reload(); }, 3500);
       } else showCoProblem(form, payProblemText(code));
       if (btn) { btn.textContent = label; btn.disabled = false; }

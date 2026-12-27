@@ -134,7 +134,7 @@ function stockProblem(items, products) {
     const key = product.id + '|' + vi;
     const qty = (wanted.get(key) || 0) + (Number(item.qty) || 0);
     wanted.set(key, qty);
-    if (qty > max) return { name: variant && variant.label ? product.name + ' - ' + variant.label : product.name, max };
+    if (qty > max) return { name: variant && variant.label ? product.name + ' - ' + variant.label : product.name, max, id: product.id, variantIndex: vi };
   }
   return null;
 }
@@ -252,7 +252,7 @@ function unavailableCartItem(items, products) {
     const variantIndex = item.variantIndex == null ? null : Number(item.variantIndex);
     if (unitPrice(product, variantIndex == null ? 0 : variantIndex) != null) continue;
     const variant = product.variants && product.variants.length ? product.variants[variantIndex] : null;
-    return { name: variant && variant.label ? product.name + ' - ' + variant.label : product.name };
+    return { name: variant && variant.label ? product.name + ' - ' + variant.label : product.name, id: product.id, variantIndex };
   }
   return null;
 }
@@ -261,7 +261,7 @@ function buildOrder(items, shipping, payLater, rewards, products, city) {
   const priced = priceCart(items, products);
   if (!priced) {
     const bad = unavailableCartItem(items, products);
-    return bad ? { error: 'invalid_cart', item: bad.name } : { error: 'invalid_cart' };
+    return bad ? { error: 'invalid_cart', item: bad.name, itemId: bad.id, variantIndex: bad.variantIndex } : { error: 'invalid_cart' };
   }
   // Products sold without pay-later (catalog "noPayLater", e.g. a high-value pre-order): no Tabby / Tamara.
   if (payLater && hasNoPayLater(items, products)) return { error: 'pay_later_not_available' };
