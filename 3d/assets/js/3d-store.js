@@ -262,6 +262,25 @@
     btn.textContent = text;
   }
 
+  // Drops or caps any cart line that's no longer available/in enough stock. Called from
+  // fetchProducts() so it runs once the catalog is known on every page, not only the cart
+  // page - a stale line sitting in the cart otherwise made the checkout page's own
+  // "please refresh" reload loop forever, since reloading the checkout page never touched
+  // the cart that caused the error in the first place.
+  function trimCart() {
+    var cart = getCart();
+    var changed = false;
+    Object.keys(cart).forEach(function (id) {
+      if (unavailableOf(id)) { delete cart[id]; changed = true; return; }
+      var max = maxQtyOf(id);
+      if (max == null || cart[id] <= max) return;
+      if (max > 0) cart[id] = max; else delete cart[id];
+      changed = true;
+    });
+    if (changed) saveCart(cart);
+    return changed;
+  }
+
   function addToCart(id, qty) {
     qty = qty || 1;
     var cart = getCart();
@@ -652,6 +671,7 @@
         p.preorder = false;
         (p.variants || []).forEach(function (v) { v.available = false; v.preorder = false; });
       });
+      trimCart();
       return list;
     });
   }
@@ -4513,18 +4533,8 @@
 
   function renderCartPage(listEl, summaryEl, emptyEl) {
     fetchProducts().then(function (products) {
+      // Already trimmed by fetchProducts() itself; re-read in case it changed something.
       var cart = getCart();
-      // A line added before stock dropped is trimmed to what is in hand; one that sold out
-      // completely since it was added is dropped outright, not just left to fail at checkout.
-      var trimmed = false;
-      Object.keys(cart).forEach(function (id) {
-        if (unavailableOf(id)) { delete cart[id]; trimmed = true; return; }
-        var max = maxQtyOf(id);
-        if (max == null || cart[id] <= max) return;
-        if (max > 0) cart[id] = max; else delete cart[id];
-        trimmed = true;
-      });
-      if (trimmed) saveCart(cart);
       var ids = Object.keys(cart);
       if (ids.length === 0) {
         listEl.hidden = true;
