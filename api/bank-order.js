@@ -158,7 +158,7 @@ module.exports = async (req, res) => {
     return res.status(503).json({ error: 'crm_unavailable' });
   }
   const order = buildOrder(body.items, body.shipping, false, member ? { freeDelivery: rewards.freeDelivery(member) } : null, products, b.city);
-  if (order.error) return res.status(400).json({ error: order.error });
+  if (order.error) return res.status(400).json({ error: order.error, item: order.item });
   // The order is already placed (bank transfer), so a short item is flagged for staff, not refused.
   const short = stockProblem(body.items, products);
   if (short) checks.push('More than in hand: ' + short.name + ' (only ' + short.max + ' in stock)');

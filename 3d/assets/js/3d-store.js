@@ -235,6 +235,17 @@
     return typeof m === 'number' ? m : null;
   }
 
+  // True once a line's product/variant has sold out entirely (CRM available: false) - unlike
+  // maxQtyOf, this catches an uncapped item (maxQty null) that still went to zero, e.g. one
+  // marked "Sold out" by hand rather than by running out of a counted stock number.
+  function unavailableOf(id) {
+    var parsed = parseLineId(id);
+    var p = __b3dProductsById[parsed.productId];
+    if (!p) return false;
+    var v = parsed.variantIndex != null && p.variants ? p.variants[parsed.variantIndex] : null;
+    return v ? v.available === false : p.available === false;
+  }
+
   // Returns how many were actually added (fewer when stock runs out).
   /* Shows a short message on a button, then puts its own label back. The label is remembered once,
      so quick repeated clicks can never leave the message stuck on the button. */
@@ -4084,7 +4095,7 @@
       });
     }).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (data) {
-        if (!res.ok || !data.checkoutUrl) throw new Error(data.error || 'failed');
+        if (!res.ok || !data.checkoutUrl) { var failErr = new Error(data.error || 'failed'); failErr.item = data.item; throw failErr; }
         try { sessionStorage.setItem('b3d-tabby-summary', JSON.stringify({ total: data.amount_sar, shipping: (form.querySelector('[data-b3d-shipping-field]') || {}).value || '' })); } catch (e) {}
         // No email is sent here on purpose: a customer who starts checkout but
         // never finishes paying (closes the gateway tab, card declined, abandons
@@ -4107,8 +4118,9 @@
       if (err && err.name === 'TypeError') code = 'network'; // fetch could not reach the site
       // Said by the button they pressed, in plain words, with what to do next.
       if (code === 'tabby_rejected') showCoProblem(form, T('js_tabby_rejected'));
-      else if (code === 'not_enough_stock') {
-        showCoProblem(form, T('js_cart_stock_changed'));
+      else if (code === 'not_enough_stock' || code === 'invalid_cart') {
+        var itemName = err && err.item;
+        showCoProblem(form, T('js_cart_stock_changed') + (itemName ? ' (' + itemName + ')' : ''));
         setTimeout(function () { location.reload(); }, 3500);
       } else showCoProblem(form, payProblemText(code));
       if (btn) { btn.textContent = label; btn.disabled = false; }
@@ -4502,9 +4514,11 @@
   function renderCartPage(listEl, summaryEl, emptyEl) {
     fetchProducts().then(function (products) {
       var cart = getCart();
-      // A line added before stock dropped is trimmed to what is in hand.
+      // A line added before stock dropped is trimmed to what is in hand; one that sold out
+      // completely since it was added is dropped outright, not just left to fail at checkout.
       var trimmed = false;
       Object.keys(cart).forEach(function (id) {
+        if (unavailableOf(id)) { delete cart[id]; trimmed = true; return; }
         var max = maxQtyOf(id);
         if (max == null || cart[id] <= max) return;
         if (max > 0) cart[id] = max; else delete cart[id];

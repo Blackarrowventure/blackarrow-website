@@ -240,9 +240,29 @@ function hasNoPayLater(items, products) {
   return (Array.isArray(items) ? items : []).some((i) => { const p = byId.get(i && i.productId); return !!(p && p.noPayLater); });
 }
 
+// Which cart line made priceCart refuse the whole cart, when it's identifiable: a product/variant
+// that was available when the customer added it but has since sold out (available: false). Malformed
+// requests (bad productId, bad qty, missing variant) stay unnamed - there's nothing a customer could
+// remove to fix those, so the generic invalid_cart message is all that applies.
+function unavailableCartItem(items, products) {
+  const byId = new Map((products || catalog.products).map((p) => [p.id, p]));
+  for (const item of Array.isArray(items) ? items : []) {
+    const product = byId.get(item && item.productId);
+    if (!product) continue;
+    const variantIndex = item.variantIndex == null ? null : Number(item.variantIndex);
+    if (unitPrice(product, variantIndex == null ? 0 : variantIndex) != null) continue;
+    const variant = product.variants && product.variants.length ? product.variants[variantIndex] : null;
+    return { name: variant && variant.label ? product.name + ' - ' + variant.label : product.name };
+  }
+  return null;
+}
+
 function buildOrder(items, shipping, payLater, rewards, products, city) {
   const priced = priceCart(items, products);
-  if (!priced) return { error: 'invalid_cart' };
+  if (!priced) {
+    const bad = unavailableCartItem(items, products);
+    return bad ? { error: 'invalid_cart', item: bad.name } : { error: 'invalid_cart' };
+  }
   // Products sold without pay-later (catalog "noPayLater", e.g. a high-value pre-order): no Tabby / Tamara.
   if (payLater && hasNoPayLater(items, products)) return { error: 'pay_later_not_available' };
   // Bahrain orders: no Tabby / Tamara, for Bahrain delivery and for a Bahrain customer's self pickup
