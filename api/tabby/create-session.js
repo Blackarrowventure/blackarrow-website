@@ -60,7 +60,7 @@ module.exports = async (req, res) => {
     return res.status(503).json({ error: 'crm_unavailable' });
   }
   const draft = buildOrder(body.items, body.shipping, true, null, products, body.billing && body.billing.city);
-  if (draft.error) return res.status(400).json({ error: draft.error, item: draft.item, itemId: draft.itemId, variantIndex: draft.variantIndex });
+  if (draft.error) return res.status(400).json({ error: draft.error, item: draft.item, itemId: draft.itemId, variantIndex: draft.variantIndex, max: draft.max });
   const short = stockProblem(body.items, products);
   if (short) return res.status(409).json({ error: 'not_enough_stock', item: short.name, max: short.max, itemId: short.id, variantIndex: short.variantIndex });
   const rw = await rewards.checkoutRewards(body.authToken, body.useRewards === true, draft.itemsCents);

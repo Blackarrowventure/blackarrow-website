@@ -257,11 +257,36 @@ function unavailableCartItem(items, products) {
   return null;
 }
 
+// Why priceCart refused the cart, when it isn't "this item sold out" (see
+// unavailableCartItem): too many distinct lines, or more of one line than a single
+// order may hold (MAX_QTY, a per-order cap - unrelated to the CRM's real stock
+// count, which stockProblem checks separately). Named so the customer is told to
+// split the order, not left with a generic "please refresh" for a cap that
+// refreshing can never fix - the cart page never shows or enforces this cap itself.
+function cartProblem(items, products) {
+  if (!Array.isArray(items) || items.length === 0) return null;
+  if (items.length > MAX_LINES) return { reason: 'too_many_lines', max: MAX_LINES };
+  const byId = new Map((products || catalog.products).map((p) => [p.id, p]));
+  for (const item of items) {
+    const product = byId.get(item && item.productId);
+    const qty = Number(item && item.qty);
+    if (!product || !Number.isInteger(qty) || qty <= MAX_QTY) continue;
+    const variantIndex = item.variantIndex == null ? null : Number(item.variantIndex);
+    const variant = variantIndex != null && product.variants ? product.variants[variantIndex] : null;
+    return { reason: 'qty_limit', max: MAX_QTY, name: variant && variant.label ? product.name + ' - ' + variant.label : product.name, id: product.id, variantIndex };
+  }
+  return null;
+}
+
 function buildOrder(items, shipping, payLater, rewards, products, city) {
   const priced = priceCart(items, products);
   if (!priced) {
     const bad = unavailableCartItem(items, products);
-    return bad ? { error: 'invalid_cart', item: bad.name, itemId: bad.id, variantIndex: bad.variantIndex } : { error: 'invalid_cart' };
+    if (bad) return { error: 'invalid_cart', item: bad.name, itemId: bad.id, variantIndex: bad.variantIndex };
+    const cp = cartProblem(items, products);
+    if (cp && cp.reason === 'qty_limit') return { error: 'qty_limit', item: cp.name, itemId: cp.id, variantIndex: cp.variantIndex, max: cp.max };
+    if (cp && cp.reason === 'too_many_lines') return { error: 'too_many_lines', max: cp.max };
+    return { error: 'invalid_cart' };
   }
   // Products sold without pay-later (catalog "noPayLater", e.g. a high-value pre-order): no Tabby / Tamara.
   if (payLater && hasNoPayLater(items, products)) return { error: 'pay_later_not_available' };

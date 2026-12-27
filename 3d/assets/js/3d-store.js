@@ -8,6 +8,15 @@
 
   var CART_KEY = 'b3d_cart_v1';
   var MOTION_KEY = 'b3d_motion_v1';
+  // Per-order cap, same as MAX_QTY in api/_lib/pricing.js - a per-order limit, not the CRM's
+  // real stock count (maxQtyOf/unavailableOf already cover that). The cart UI never let this
+  // actually be exceeded, but it also never enforced it, so a bulk add (e.g. holding "+") could
+  // build a cart the server would then silently refuse at checkout with no indication why.
+  var CHECKOUT_MAX_QTY = 10;
+  function lineCap(id) {
+    var max = maxQtyOf(id);
+    return max == null ? CHECKOUT_MAX_QTY : Math.min(max, CHECKOUT_MAX_QTY);
+  }
   // Product and compare pages need the full catalog (descriptions, FAQ, every spec row); every other
   // page loads the lite copy that scripts/generate_3d_static.py writes on each build (PageSpeed, 26 Nov 2026).
   var DATA_URL = document.querySelector('[data-b3d-product],[data-b3d-compare]')
@@ -272,9 +281,9 @@
     var changed = false;
     Object.keys(cart).forEach(function (id) {
       if (unavailableOf(id)) { delete cart[id]; changed = true; return; }
-      var max = maxQtyOf(id);
-      if (max == null || cart[id] <= max) return;
-      if (max > 0) cart[id] = max; else delete cart[id];
+      var cap = lineCap(id);
+      if (cart[id] <= cap) return;
+      if (cap > 0) cart[id] = cap; else delete cart[id];
       changed = true;
     });
     if (changed) saveCart(cart);
@@ -285,8 +294,7 @@
     qty = qty || 1;
     var cart = getCart();
     var have = cart[id] || 0;
-    var max = maxQtyOf(id);
-    if (max != null) qty = Math.max(0, Math.min(qty, max - have));
+    qty = Math.max(0, Math.min(qty, lineCap(id) - have));
     if (!qty) return 0;
     cart[id] = have + qty;
     saveCart(cart);
@@ -518,8 +526,8 @@
 
   function setQty(id, qty) {
     var cart = getCart();
-    var max = maxQtyOf(id);
-    if (max != null && qty > max) qty = max;
+    var cap = lineCap(id);
+    if (qty > cap) qty = cap;
     if (qty <= 0) { delete cart[id]; } else { cart[id] = qty; }
     saveCart(cart);
   }
@@ -3992,6 +4000,7 @@
     crm_unavailable: ['We could not start your order just now. Please try again in a moment.', 'تعذّر بدء طلبك الآن. يرجى المحاولة مرة أخرى بعد قليل.'],
     order_store_unavailable: ['We could not start your order just now. Please try again in a moment.', 'تعذّر بدء طلبك الآن. يرجى المحاولة مرة أخرى بعد قليل.'],
     invalid_cart: ['Something in your cart has changed. Please refresh the page and try again.', 'تغيّر شيء في سلتك. يرجى تحديث الصفحة والمحاولة مرة أخرى.'],
+    too_many_lines: ['Your cart has too many different items for one order. Please remove some items, or split this into more than one order.', 'سلتك تحتوي على عدد كبير جدًا من المنتجات المختلفة لطلب واحد. يرجى إزالة بعض المنتجات أو تقسيم الطلب إلى أكثر من طلب.'],
     invalid_shipping: ['Please choose a delivery option above.', 'يرجى اختيار طريقة التوصيل في الأعلى.'],
     pay_later_not_available: ['Tabby and Tamara are not available for this order. Please choose card, Apple Pay or bank transfer.', 'تابي وتمارا غير متاحتين لهذا الطلب. يرجى اختيار البطاقة أو Apple Pay أو التحويل البنكي.'],
     amount_out_of_range: ['This order total is outside what Tabby allows. Please choose another payment method.', 'مبلغ الطلب خارج الحد المسموح في تابي. يرجى اختيار وسيلة دفع أخرى.'],
@@ -4142,17 +4151,19 @@
       if (err && err.name === 'TypeError') code = 'network'; // fetch could not reach the site
       // Said by the button they pressed, in plain words, with what to do next.
       if (code === 'tabby_rejected') showCoProblem(form, T('js_tabby_rejected'));
-      else if (code === 'not_enough_stock' || code === 'invalid_cart') {
+      else if (code === 'not_enough_stock' || code === 'invalid_cart' || code === 'qty_limit') {
         var itemName = err && err.item;
         // Fix the cart right now, from what the server just told us, instead of waiting on a
         // reload to notice: a customer who sees "removed" and "running out of stock" happen
         // at the same moment as the error trusts it more than a vague "please try again".
+        // qty_limit is a per-order cap (MAX_QTY in pricing.js), not real stock, so it's capped
+        // the same way as not_enough_stock rather than treated as sold out.
         var removed = false;
         if (err && err.itemId) {
           var cart = getCart();
           var lid = lineId(err.itemId, err.variantIndex == null ? null : err.variantIndex);
           if (cart[lid] != null) {
-            if (code === 'not_enough_stock' && err.max > 0) { cart[lid] = err.max; }
+            if ((code === 'not_enough_stock' || code === 'qty_limit') && err.max > 0) { cart[lid] = err.max; }
             else { delete cart[lid]; removed = true; }
             saveCart(cart);
           }
