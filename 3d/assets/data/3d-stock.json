@@ -328,13 +328,13 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Bone White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
    "id": "esun-pla-basic-filament",
    "variant": "Brown",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -358,7 +358,7 @@
   {
    "id": "esun-pla-basic-filament",
    "variant": "Gold",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -646,7 +646,7 @@
   {
    "id": "esun-tpu-95a-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -712,7 +712,7 @@
   {
    "id": "kingroon-petg-basic-filament",
    "variant": "Red",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -1018,7 +1018,7 @@
   {
    "id": "sunlu-pla-classic-filament",
    "variant": "White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
