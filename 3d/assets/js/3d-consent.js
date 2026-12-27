@@ -43,6 +43,9 @@
     bar.querySelector('.b3d-consent__yes').addEventListener('click', function () { set('yes'); close(); loadSnap(); });
     bar.querySelector('.b3d-consent__no').addEventListener('click', function () { set('no'); close(); });
   }
+  // Not on the cart/checkout page (28 Dec 2026): on phones the bar covered the delivery options.
+  // Nothing loads without consent, so the bar simply asks on the next page instead.
+  if (/^\/3d\/cart\/?/.test(location.pathname)) return;
   // Shown after the page has loaded, so it never delays the first paint.
   if (document.readyState === 'complete') setTimeout(show, 1200);
   else window.addEventListener('load', function () { setTimeout(show, 1200); }, { once: true });

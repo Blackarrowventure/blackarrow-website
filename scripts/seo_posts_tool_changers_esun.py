@@ -130,7 +130,7 @@ POSTS = [
                 <tr><td>نظام الفلمنت</td><td>وحدة AMS 3P مدمجة؛ تجفيف اختياري لخانتين حتى 75 °م</td></tr>
                 <tr><td>الخامات</td><td>PLA وPETG وPCTG وTPU وABS وASA وPA وPC وPET وPPA، والأنواع المقوّاة بألياف الكربون والزجاج، ودعامات PVA وBVOH</td></tr>
                 <tr><td>فلترة الهواء</td><td>HEPA H11</td></tr>
-                <tr><td>الحجم والوزن</td><td>413 × 538 × 540 مم، و26.5 كغ مع وحدة AMS 3P</td></tr>
+                <tr><td>الحجم والوزن</td><td>413 × 538 × 540 مم، و26.5 كجم مع وحدة AMS 3P</td></tr>
               </tbody>
             </table>
           </div>
@@ -278,7 +278,7 @@ POSTS = [
                 <tr><td>نظام الفلمنت</td><td>AMS 3H بتسع خانات وخانتي تجفيف حتى 85 °م</td><td>AMS 3P مع تجفيف اختياري لخانتين حتى 75 °م</td></tr>
                 <tr><td>السرعة القصوى</td><td>1,400 مم/ث</td><td>لم تُنشر بعد</td></tr>
                 <tr><td>الفلترة</td><td>HEPA H11</td><td>HEPA H11</td></tr>
-                <tr><td>الوزن</td><td>36.28 كغ مع AMS 3H</td><td>26.5 كغ مع AMS 3P</td></tr>
+                <tr><td>الوزن</td><td>36.28 كجم مع AMS 3H</td><td>26.5 كجم مع AMS 3P</td></tr>
               </tbody>
             </table>
           </div>

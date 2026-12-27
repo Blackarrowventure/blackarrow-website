@@ -546,7 +546,7 @@
         var m = w.member;
         var rwd = document.getElementById('b3d-welcome-reward');
         if (m && m.balance > 0) {
-          document.getElementById('b3d-welcome-amount').textContent = (isAr() ? m.balance + ' ر.س' : m.balance + ' SAR');
+          document.getElementById('b3d-welcome-amount').textContent = (isAr() ? m.balance + ' ريال' : m.balance + ' SAR');
           rwd.hidden = false;
         }
       }

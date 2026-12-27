@@ -4601,3 +4601,9 @@ main.b3d-light .b3d-cat-landing__card .b3d-spool-badge svg { color: #f59e0b; }
 main .b3d-spool-badge svg, .b3d-spool-badge svg { color: #f59e0b !important; }
 main.b3d-light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge, .b3d-band--light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge { color: #fff !important; }
 main.b3d-light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge svg, .b3d-band--light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge svg { color: #f59e0b !important; }
+
+/* Checkout fixes (28 Dec 2026): coupon box folded behind a link until needed. */
+.b3d-coupon__open { display: none; background: none; border: 0; padding: 4px 0; color: var(--b3d-accent, #f59e0b); font: inherit; font-size: .9rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: start; }
+.b3d-coupon.is-folded .b3d-coupon__open { display: inline-block; }
+.b3d-coupon.is-folded > label, .b3d-coupon.is-folded .b3d-coupon__row { display: none; }
+.b3d-coupon__open:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }

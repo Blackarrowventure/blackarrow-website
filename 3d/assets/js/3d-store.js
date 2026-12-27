@@ -2357,6 +2357,17 @@
     var applyBtn = box.querySelector('[data-b3d-coupon-apply]');
     var msg = box.querySelector('[data-b3d-coupon-msg]');
     var removeBtn = summaryEl.querySelector('[data-b3d-coupon-remove]');
+    // 28 Dec 2026: folded behind "Have a coupon or redeem code?" so the summary is shorter; opens by
+    // itself when a code is already applied or saved.
+    if (!box.querySelector('[data-b3d-coupon-open]')) {
+      var opener = document.createElement('button');
+      opener.type = 'button'; opener.className = 'b3d-coupon__open'; opener.setAttribute('data-b3d-coupon-open', '');
+      opener.textContent = T('coupon_open');
+      box.insertBefore(opener, box.firstChild);
+      box.classList.add('is-folded');
+      opener.addEventListener('click', function () { box.classList.remove('is-folded'); if (input) input.focus(); });
+      try { if (input && (input.value || sessionStorage.getItem(COUPON_KEY))) box.classList.remove('is-folded'); } catch (e) {}
+    }
 
     function say(text, ok) {
       msg.textContent = text || '';
@@ -2411,6 +2422,8 @@
   function renderCartShipProgress(text, pct, unlocked) {
     var summary = document.querySelector('[data-b3d-cart-summary]');
     if (!summary) return;
+    // 28 Dec 2026: shown once only, in the Delivery step of the checkout (it was on screen twice).
+    if (document.querySelector('[data-b3d-checkout]')) text = null;
     var box = summary.querySelector('[data-b3d-ship-progress]');
     if (text == null) { if (box) box.hidden = true; return; }
     if (!box) {
@@ -3365,7 +3378,9 @@
        links store the cart as the page to come back to after signing in (3d-account.js). */
     var gate = root.querySelector('[data-b3d-checkout-gate]');
     var GUEST_KEY = 'b3d_guest_checkout';
-    function guestChosen() { try { return sessionStorage.getItem(GUEST_KEY) === '1'; } catch (e) { return false; } }
+    // 28 Dec 2026 (Afzal, checkout fixes): the gate is off - guests see the form straight away; the
+    // "Already have an account? Log in" line above the form stays. Return the sessionStorage test to bring it back.
+    function guestChosen() { return true; }
     function setGate(on) {
       if (gate) gate.hidden = !on;
       document.body.classList.toggle('b3d-login-gate', !!on);

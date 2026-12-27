@@ -673,7 +673,7 @@ def build_product_page(p, lang):
             head = name + ' بسعر ' + price_ar + '. '
             tail = ' نطبعها في السعودية، والتوصيل مجاني للطلبات فوق 100 ريال.'
         else:
-            short = re.sub(r'\s*بقطر 1\.75 مم \(1 كغ\)', '', lead)  # filament: keep "في السعودية" inside 60 characters
+            short = re.sub(r'\s*بقطر 1\.75 مم \(1 كجم\)', '', lead)  # filament: keep "في السعودية" inside 60 characters
             if combo_named:  # Saudi buyers search "... combo" (GSC, Dec 2026): name it in the title
                 lead = short = lead + ' كومبو'
             seo_title = _fit('سعر ' + lead + ' في السعودية | Black Arrow 3D', lead + ' في السعودية | Black Arrow 3D',
@@ -703,7 +703,7 @@ def build_product_page(p, lang):
                     else ' Free delivery across Saudi Arabia, or split it with Tabby or Tamara.' if printer
                     else ' Fast delivery across Saudi Arabia.')
     if p.get('category') == 'Filament':  # "... 1.75 mm (1 kg)" in the name leaves no room for colours and temperature
-        dname = re.sub(r'\s*بقطر 1\.75 مم \(1 كغ\)', ' 1 كغ', name) if lang == 'ar' else name.replace(' 1.75 mm (1 kg)', ' 1 kg')
+        dname = re.sub(r'\s*بقطر 1\.75 مم \(1 كجم\)', ' 1 كجم', name) if lang == 'ar' else name.replace(' 1.75 mm (1 kg)', ' 1 kg')
         head = head.replace(name, dname, 1)
     room = LIMIT - len(head) - len(tail) - 1
     hooks = [h for h in extras.meta_hook(p, lang).split('\n') if h]
@@ -901,16 +901,16 @@ BRAND_SEO = {
                'Buy eSUN 3D printer filament in Saudi Arabia: PLA Basic, PLA-Matte, PETG-Basic, ABS+, ASA+ and eTPU-95A, 1.75 mm 1 kg spools. Prices in SAR, delivery across KSA.',
                'eSUN 1.75 mm filament in 1 kg spools, priced in Saudi riyals and delivered across Saudi Arabia.'),
         'ar': ('فلمنت eSUN في السعودية: PLA وPETG وABS+ وASA+ وTPU | Black Arrow 3D',
-               'اشترِ فلمنت eSUN للطابعات ثلاثية الأبعاد في السعودية: PLA Basic وPLA-Matte وPETG-Basic وABS+ وASA+ وeTPU-95A، بكرات 1 كغ بقطر 1.75 مم. الأسعار بالريال مع التوصيل لكل المملكة.',
-               'فلمنت eSUN بقطر 1.75 مم في بكرات 1 كغ بالريال السعودي مع التوصيل لكل مناطق المملكة.'),
+               'اشترِ فلمنت eSUN للطابعات ثلاثية الأبعاد في السعودية: PLA Basic وPLA-Matte وPETG-Basic وABS+ وASA+ وeTPU-95A، بكرات 1 كجم بقطر 1.75 مم. الأسعار بالريال مع التوصيل لكل المملكة.',
+               'فلمنت eSUN بقطر 1.75 مم في بكرات 1 كجم بالريال السعودي مع التوصيل لكل مناطق المملكة.'),
     },
     'KINGROON': {
         'en': ('KINGROON Filament in KSA: PLA, Matte PLA, PETG | Black Arrow 3D',
                'Buy KINGROON 3D printer filament in Saudi Arabia: PLA Basic, Matte PLA, PETG Basic and PETG HS high-speed, 1.75 mm 1 kg spools from 65 SAR. Delivery across KSA.',
                'KINGROON 1.75 mm filament in 1 kg spools, priced in Saudi riyals and delivered across Saudi Arabia.'),
         'ar': ('فلمنت كينغرون KINGROON في السعودية: PLA وPETG | Black Arrow 3D',
-               'اشترِ فلمنت KINGROON للطابعات ثلاثية الأبعاد في السعودية: PLA Basic وMatte PLA وPETG Basic وPETG HS عالي السرعة، بكرات 1 كغ بقطر 1.75 مم من 65 ريالًا مع التوصيل لكل المملكة.',
-               'فلمنت KINGROON بقطر 1.75 مم في بكرات 1 كغ بالريال السعودي مع التوصيل لكل مناطق المملكة.'),
+               'اشترِ فلمنت KINGROON للطابعات ثلاثية الأبعاد في السعودية: PLA Basic وMatte PLA وPETG Basic وPETG HS عالي السرعة، بكرات 1 كجم بقطر 1.75 مم من 65 ريالًا مع التوصيل لكل المملكة.',
+               'فلمنت KINGROON بقطر 1.75 مم في بكرات 1 كجم بالريال السعودي مع التوصيل لكل مناطق المملكة.'),
     },
 }
 
@@ -1670,7 +1670,7 @@ CATEGORY_GUIDE['brand:eSUN'] = {
     },
     'ar': {
         'intro': [
-            "اشترِ فلمنت eSUN في السعودية من Black Arrow 3D. تصنع eSUN فلمنت بقطر 1.75 مم في بكرات 1 كغ يناسب معظم طابعات FDM، ومنها طابعات Bambu Lab وCreality وElegoo وAnycubic وFlashforge.",
+            "اشترِ فلمنت eSUN في السعودية من Black Arrow 3D. تصنع eSUN فلمنت بقطر 1.75 مم في بكرات 1 كجم يناسب معظم طابعات FDM، ومنها طابعات Bambu Lab وCreality وElegoo وAnycubic وFlashforge.",
             "اختر PLA Basic أو PLA-Matte للطباعة اليومية السهلة، وPETG-Basic للقطع الأقوى، وABS+ وASA+ للقطع التي تتحمل الحرارة والشمس (الأفضل في طابعة مغلقة)، وeTPU-95A للقطع المرنة. درجات حرارة الطباعة لكل بكرة في صفحة المنتج.",
         ],
         'sections': [
@@ -1698,7 +1698,7 @@ CATEGORY_GUIDE['brand:KINGROON'] = {
     },
     'ar': {
         'intro': [
-            "اشترِ فلمنت كينغرون KINGROON في السعودية من Black Arrow 3D: فلمنت بقطر 1.75 مم في بكرات 1 كغ من 65 ريالًا شامل الضريبة، يناسب معظم طابعات FDM ومنها طابعات Bambu Lab وCreality وElegoo وAnycubic وFlashforge.",
+            "اشترِ فلمنت كينغرون KINGROON في السعودية من Black Arrow 3D: فلمنت بقطر 1.75 مم في بكرات 1 كجم من 65 ريالًا شامل الضريبة، يناسب معظم طابعات FDM ومنها طابعات Bambu Lab وCreality وElegoo وAnycubic وFlashforge.",
             "PLA Basic وMatte PLA خامات سهلة للاستخدام اليومي، وPETG Basic أقوى ويتحمل الحرارة أكثر، وPETG HS مصمم للطابعات السريعة. درجات حرارة الطباعة لكل بكرة في صفحة المنتج.",
         ],
         'sections': [

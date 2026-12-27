@@ -350,7 +350,7 @@ def buyer_faq(p, lang):
             a = tx(lang, 'The ' + name + ' supports ' + mats + '.', 'تدعم ' + name + ' خيوط: ' + mats + '.')
             if cheapest:
                 a += tx(lang, ' Most people start with PLA; our 1 kg PLA spools start at ' + sar(cheapest, lang) + '.',
-                        ' ويبدأ أغلب المستخدمين بخيوط PLA، وتبدأ بكرات PLA بوزن 1 كغ لدينا من ' + sar(cheapest, lang) + '.')
+                        ' ويبدأ أغلب المستخدمين بخيوط PLA، وتبدأ بكرات PLA بوزن 1 كجم لدينا من ' + sar(cheapest, lang) + '.')
             out.append((tx(lang, 'Which filament can I use with the ' + name + '?', 'ما الخيوط (الفلمنت) المناسبة لطابعة ' + name + '؟'), a))
         pw = spec(p, r'^input power$|^power$', 'en')
         if pw and re.search(r'(100|110|200)\s*[-–]\s*240', pw) and '60' in pw:
@@ -723,7 +723,7 @@ def filament_brand_faq(brand, prods, lang):
         (tx(lang, 'How much is ' + bname + ' filament in Saudi Arabia?', 'كم سعر فلمنت ' + bname + ' في السعودية؟'),
          tx(lang, 'At Black Arrow 3D, ' + bname + ' 1 kg spools cost from ' + sar(price_of(lo), lang) + ' to ' + sar(price_of(hi), lang)
             + ', VAT included. Each product page shows the price of every colour.',
-            'لدى Black Arrow 3D تبدأ أسعار بكرات ' + bname + ' بوزن 1 كغ من ' + sar(price_of(lo), lang) + ' إلى ' + sar(price_of(hi), lang)
+            'لدى Black Arrow 3D تبدأ أسعار بكرات ' + bname + ' بوزن 1 كجم من ' + sar(price_of(lo), lang) + ' إلى ' + sar(price_of(hi), lang)
             + ' شامل الضريبة، وتعرض صفحة كل منتج سعر كل لون.')),
     ]
     if instock:
