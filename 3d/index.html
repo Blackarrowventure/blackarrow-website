@@ -277,6 +277,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <main id="main">
 
+    <!-- Year End Sale banner (29 Dec 2026 - 4 Jan 2027): 3d-store.js hides it before data-b3d-from and removes it after data-b3d-until. -->
+    <section class="b3d-teaser" data-b3d-from="2026-12-29T00:00:00+03:00" data-b3d-until="2027-01-05T00:00:00+03:00" aria-label="Year End Sale">
+      <div class="container">
+        <a class="b3d-teaser__frame b3d-teaser__link" href="/3d/shop/?sale=1">
+          <picture>
+            <source media="(max-width: 700px)" srcset="/3d/assets/images/promo/year-end-sale-banner-mobile-600w.webp 600w, /3d/assets/images/promo/year-end-sale-banner-mobile.webp 1080w" sizes="calc(100vw - 32px)" width="1080" height="720">
+            <img src="/3d/assets/images/promo/year-end-sale-banner.webp" srcset="/3d/assets/images/promo/year-end-sale-banner-960w.webp 960w, /3d/assets/images/promo/year-end-sale-banner.webp 1920w" sizes="(max-width: 1240px) calc(100vw - 32px), 1200px" width="1920" height="600" alt="Year End Sale, 29 December to 4 January: printers and filament up to 16% off. Shop the sale, تخفيضات نهاية العام، تسوّق الآن" loading="eager" decoding="async">
+          </picture>
+        </a>
+      </div>
+    </section>
+
     <!-- P3C arrival banner. -->
     <section class="b3d-teaser" aria-label="Bambu Lab P3C Combo: pay half to reserve">
       <div class="container">
@@ -801,7 +813,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <script src="/assets/js/app.min.js?v=20261110" defer></script>
   <script src="/3d/assets/js/3d-i18n.min.js?v=20261228a" defer></script>
   <script src="/3d/assets/js/3d-brands.js?v=20261215b" defer></script>
-  <script src="/3d/assets/js/3d-store.min.js?v=20261228a" defer></script>
+  <script src="/3d/assets/js/3d-store.min.js?v=20261228b" defer></script>
   <script src="/3d/assets/js/3d-welcome.min.js?v=20261110" defer></script>
   <script src="/3d/assets/js/3d-supabase-config.js" defer></script>
   <script src="/3d/assets/js/3d-reviews.min.js?v=20261110" defer></script>

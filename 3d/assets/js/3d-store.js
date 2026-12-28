@@ -1838,6 +1838,12 @@
     if (params.get('q')) state.q = params.get('q');
     if (params.get('material')) state.filamentMaterial = params.get('material');
     if (params.get('series')) state.series = params.get('series').charAt(0).toUpperCase();
+    // ?sale=1 (sale banners) opens the shop with "On sale" ticked.
+    if (params.get('sale') === '1') {
+      state.saleOnly = true;
+      var saleBox = document.querySelector('[name="f-sale"]');
+      if (saleBox) saleBox.checked = true;
+    }
 
     // Filtered views are for visitors, not the search index (the server also
     // sends X-Robots-Tag: noindex for these); the clean /shop/<category>/ and
@@ -1891,7 +1897,10 @@
       if (state.inStockOnly) list = list.filter(function (p) { return p.available !== false; });
       if (state.featuredOnly) list = list.filter(function (p) { return !!p.featured; });
       if (state.preorderOnly) list = list.filter(function (p) { return !!p.preorder; });
-      if (state.saleOnly) list = list.filter(function (p) { return !!p.onSale; });
+      // On sale: the whole product, or any option with a 'was' price from the CRM (filament colours, combos).
+      if (state.saleOnly) list = list.filter(function (p) {
+        return !!p.onSale || (p.variants || []).some(function (v) { return v.oldPrice && v.oldPrice > v.price; });
+      });
       if (state.printerType !== 'All') list = list.filter(function (p) { return p.printerType === state.printerType; });
       if (state.buildVolume !== 'All') list = list.filter(function (p) { return buildVolumeBucket(p) === state.buildVolume; });
       if (state.filamentMaterial !== 'All') list = list.filter(function (p) { return filamentMaterialOf(p) === state.filamentMaterial; });
