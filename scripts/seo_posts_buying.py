@@ -84,7 +84,7 @@ POSTS = [
                 <tr><td><a href="/3d/product/anycubic-kobra-3-max/">Anycubic Kobra 3 Max</a></td><td>420 x 420 x 500 mm</td><td><span data-b3d-price="anycubic-kobra-3-max|Anycubic Kobra 3 Max">2,999</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-a2l/">Bambu Lab A2L Combo</a></td><td>330 x 320 x 325 mm</td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td></tr>
                 <tr><td><a href="/3d/product/snapmaker-u1/">Snapmaker U1</a></td><td>270 x 270 x 270 mm</td><td><span data-b3d-price="snapmaker-u1">5,499</span></td></tr>
-                <tr><td><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a></td><td>256 x 256 x 256 mm</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td></tr>
+                <tr><td><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a></td><td>256 x 256 x 256 mm</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -187,7 +187,7 @@ POSTS = [
                 <tr><td><a href="/3d/ar/product/anycubic-kobra-3-max/">Anycubic Kobra 3 Max</a></td><td>420 x 420 x 500 مم</td><td><span data-b3d-price="anycubic-kobra-3-max|Anycubic Kobra 3 Max">2,999</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a2l/">Bambu Lab A2L كومبو</a></td><td>330 x 320 x 325 مم</td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td></tr>
                 <tr><td><a href="/3d/ar/product/snapmaker-u1/">Snapmaker U1</a></td><td>270 x 270 x 270 مم</td><td><span data-b3d-price="snapmaker-u1">5,499</span></td></tr>
-                <tr><td><a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a></td><td>256 x 256 x 256 مم</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td></tr>
+                <tr><td><a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a></td><td>256 x 256 x 256 مم</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -255,7 +255,7 @@ POSTS = [
           <p>If a purchase is declined, it is usually because the order is above your current limit with that provider. You can try the other provider, reduce the order, or pay by card, mada, Apple Pay or bank transfer instead.</p>
 
           <h2>Typical limits</h2>
-          <p>There is no single limit that applies to everyone. Each provider sets a spending limit per customer, and it can differ between customers and change over time; new users often start lower and see limits grow with on-time repayments. Because 3D printers cost thousands of riyals, check the limit shown in your Tabby or Tamara app before you order a larger machine such as the <a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> (currently <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR).</p>
+          <p>There is no single limit that applies to everyone. Each provider sets a spending limit per customer, and it can differ between customers and change over time; new users often start lower and see limits grow with on-time repayments. Because 3D printers cost thousands of riyals, check the limit shown in your Tabby or Tamara app before you order a larger machine such as the <a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> (currently <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span>&nbsp;SAR).</p>
 
           <h2>A real example: splitting a printer into 4 payments</h2>
           <p>The table uses current catalog prices (SAR, VAT included) and an even split into 4 payments, which is how Tabby’s pay-in-4 plan works. Your exact schedule, and any provider-side fees, are shown by the provider at checkout.</p>
@@ -267,7 +267,7 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/product/bambu-lab-a2l/">Bambu Lab A2L Combo</a></td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td><td>Free (regular)</td><td><span data-b3d-bnpl="bambu-lab-a2l|Combo (printer + AMS lite)|fee">215</span></td><td><span data-b3d-bnpl="bambu-lab-a2l|Combo (printer + AMS lite)|total">4,515</span></td><td><span data-b3d-bnpl="bambu-lab-a2l|Combo (printer + AMS lite)|each">1,128.75</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a></td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span></td><td>Free (regular)</td><td><span data-b3d-bnpl="bambu-lab-a1-mini|Combo (printer + AMS lite)|fee">133.50</span></td><td><span data-b3d-bnpl="bambu-lab-a1-mini|Combo (printer + AMS lite)|total">2,803.50</span></td><td><span data-b3d-bnpl="bambu-lab-a1-mini|Combo (printer + AMS lite)|each">700.88</span></td></tr>
-                <tr><td><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a></td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td><td>Free (regular)</td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|fee">314.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|total">6,613.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|each">1,653.49</span></td></tr>
+                <tr><td><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a></td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td><td>Free (regular)</td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|fee">314.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|total">6,613.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|each">1,653.49</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -358,7 +358,7 @@ POSTS = [
           <p>إذا رُفض الطلب فغالبًا يكون السبب أن المبلغ أعلى من حدك الحالي لدى ذلك المزود. يمكنك تجربة المزود الآخر، أو تقليل الطلب، أو الدفع بالبطاقة أو مدى أو Apple Pay أو التحويل البنكي.</p>
 
           <h2>الحدود المعتادة</h2>
-          <p>لا يوجد حد واحد ينطبق على الجميع. كل مزود يحدد حد إنفاق لكل عميل، وقد يختلف من عميل لآخر ويتغير مع الوقت، وغالبًا يبدأ المستخدم الجديد بحد أقل يرتفع مع الالتزام بالسداد. ولأن الطابعات ثلاثية الأبعاد تكلف آلاف الريالات، تحقق من الحد الظاهر في تطبيق تابي أو تمارا قبل طلب طابعة أكبر مثل <a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> (سعرها الحالي <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريالًا).</p>
+          <p>لا يوجد حد واحد ينطبق على الجميع. كل مزود يحدد حد إنفاق لكل عميل، وقد يختلف من عميل لآخر ويتغير مع الوقت، وغالبًا يبدأ المستخدم الجديد بحد أقل يرتفع مع الالتزام بالسداد. ولأن الطابعات ثلاثية الأبعاد تكلف آلاف الريالات، تحقق من الحد الظاهر في تطبيق تابي أو تمارا قبل طلب طابعة أكبر مثل <a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> (سعرها الحالي <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span> ريالًا).</p>
 
           <h2>مثال حقيقي: تقسيم سعر الطابعة على 4 دفعات</h2>
           <p>يعتمد الجدول على أسعار الكتالوج الحالية (بالريال، شاملة الضريبة) وعلى تقسيم متساوٍ إلى 4 دفعات، وهي طريقة خطة الدفع على 4 لدى تابي. الجدول الدقيق وأي رسوم من جهة المزود يعرضها المزود عند إتمام الطلب.</p>
@@ -370,7 +370,7 @@ POSTS = [
               <tbody>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a2l/">Bambu Lab A2L كومبو</a></td><td><span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td><td>مجاني (عادي)</td><td><span data-b3d-bnpl="bambu-lab-a2l|Combo (printer + AMS lite)|fee">215</span></td><td><span data-b3d-bnpl="bambu-lab-a2l|Combo (printer + AMS lite)|total">4,515</span></td><td><span data-b3d-bnpl="bambu-lab-a2l|Combo (printer + AMS lite)|each">1,128.75</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a1-mini/">Bambu Lab A1 mini كومبو</a></td><td><span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span></td><td>مجاني (عادي)</td><td><span data-b3d-bnpl="bambu-lab-a1-mini|Combo (printer + AMS lite)|fee">133.50</span></td><td><span data-b3d-bnpl="bambu-lab-a1-mini|Combo (printer + AMS lite)|total">2,803.50</span></td><td><span data-b3d-bnpl="bambu-lab-a1-mini|Combo (printer + AMS lite)|each">700.88</span></td></tr>
-                <tr><td><a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a></td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td><td>مجاني (عادي)</td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|fee">314.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|total">6,613.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|each">1,653.49</span></td></tr>
+                <tr><td><a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a></td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td><td>مجاني (عادي)</td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|fee">314.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|total">6,613.95</span></td><td><span data-b3d-bnpl="bambu-lab-p2s|Combo (printer + AMS 2 Pro)|each">1,653.49</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -458,12 +458,12 @@ POSTS = [
                 <tr><td><a href="/3d/product/bambu-lab-a1/">A1</a></td><td>256 x 256 x 256 mm</td><td>Standalone / Combo (AMS Lite)</td><td><span data-b3d-price="bambu-lab-a1|Standalone (printer only)">2,700</span> / <span data-b3d-price="bambu-lab-a1|Combo (printer + AMS Lite)">3,399</span></td><td><span data-b3d-stock="bambu-lab-a1">Currently out of stock</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-a2l/">A2L</a></td><td>330 x 320 x 325 mm</td><td>Standalone / Combo (AMS lite)</td><td><span data-b3d-price="bambu-lab-a2l|Standalone (printer only)">3,350</span> / <span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td><td><span data-b3d-stock="bambu-lab-a2l">In stock</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-p1s/">P1S</a></td><td>256 x 256 x 256 mm</td><td>Standalone</td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td><td><span data-b3d-stock="bambu-lab-p1s">In stock</span></td></tr>
-                <tr><td><a href="/3d/product/bambu-lab-p2s/">P2S</a></td><td>256 x 256 x 256 mm</td><td>Combo (printer + AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td><td><span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">In stock</span></td></tr>
+                <tr><td><a href="/3d/product/bambu-lab-p2s/">P2S</a></td><td>256 x 256 x 256 mm</td><td>Combo (printer + AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td><td><span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">In stock</span></td></tr>
                 <tr><td>P2S</td><td>256 x 256 x 256 mm</td><td>Standalone</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span></td><td><span data-b3d-stock="bambu-lab-p2s|Standalone (printer only)">Currently out of stock</span></td></tr>
-                <tr><td><a href="/3d/product/bambu-lab-x2d-combo/">X2D</a></td><td>256 x 256 x 260 mm (dual nozzle)</td><td>AMS Combo (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-x2d-combo">7,800</span></td><td><span data-b3d-stock="bambu-lab-x2d-combo">In stock</span></td></tr>
-                <tr><td><a href="/3d/product/bambu-lab-h2s-combo/">H2S</a></td><td>340 x 320 x 340 mm</td><td>AMS Combo (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2s-combo">9,999</span></td><td><span data-b3d-stock="bambu-lab-h2s-combo">Pre-order</span></td></tr>
+                <tr><td><a href="/3d/product/bambu-lab-x2d-combo/">X2D</a></td><td>256 x 256 x 260 mm (dual nozzle)</td><td>AMS Combo (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-x2d-combo">7,399</span></td><td><span data-b3d-stock="bambu-lab-x2d-combo">In stock</span></td></tr>
+                <tr><td><a href="/3d/product/bambu-lab-h2s-combo/">H2S</a></td><td>340 x 320 x 340 mm</td><td>AMS Combo (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2s-combo">8,999</span></td><td><span data-b3d-stock="bambu-lab-h2s-combo">Pre-order</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-x1e-combo/">X1E</a></td><td>256 x 256 x 256 mm</td><td>Combo (AMS)</td><td><span data-b3d-price="bambu-lab-x1e-combo">11,999</span></td><td><span data-b3d-stock="bambu-lab-x1e-combo">In stock</span></td></tr>
-                <tr><td><a href="/3d/product/bambu-lab-h2d-combo/">H2D</a></td><td>350 x 320 x 325 mm (dual nozzle)</td><td>AMS Combo (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,999</span></td><td><span data-b3d-stock="bambu-lab-h2d-combo">Pre-order</span></td></tr>
+                <tr><td><a href="/3d/product/bambu-lab-h2d-combo/">H2D</a></td><td>350 x 320 x 325 mm (dual nozzle)</td><td>AMS Combo (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2d-combo">12,690</span></td><td><span data-b3d-stock="bambu-lab-h2d-combo">Pre-order</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-h2c-combo/">H2C</a></td><td>330 x 320 x 325 mm</td><td>Combo</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span></td><td><span data-b3d-stock="bambu-lab-h2c-combo">In stock</span></td></tr>
                 <tr><td><a href="/3d/product/bambu-lab-h3c/">H3C</a></td><td>330 x 320 x 325 mm (tool changer)</td><td>With AMS 3H</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span></td><td><span data-b3d-stock="bambu-lab-h3c">In stock</span></td></tr>
               </tbody>
@@ -516,7 +516,7 @@ POSTS = [
           <p><strong>Who it is for:</strong> studios and engineering users who print many colours or materials in one job and want less purge waste than a single-nozzle printer.</p>
 
           <h2>Combo vs standalone</h2>
-          <p>A <strong>standalone</strong> printer prints one filament at a time. A <strong>Combo</strong> bundles the printer with an AMS unit that holds several spools and switches between them automatically, so you can print in multiple colors or materials and swap spools without unloading by hand. On current prices the A1 mini is <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span>&nbsp;SAR on its own or <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span>&nbsp;SAR with the AMS lite, and the P2S is <span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span>&nbsp;SAR on its own or <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR with the AMS 2 Pro. The table above shows which versions are in stock today.</p>
+          <p>A <strong>standalone</strong> printer prints one filament at a time. A <strong>Combo</strong> bundles the printer with an AMS unit that holds several spools and switches between them automatically, so you can print in multiple colors or materials and swap spools without unloading by hand. On current prices the A1 mini is <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span>&nbsp;SAR on its own or <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span>&nbsp;SAR with the AMS lite, and the P2S is <span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span>&nbsp;SAR on its own or <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span>&nbsp;SAR with the AMS 2 Pro. The table above shows which versions are in stock today.</p>
 
           <h2>AMS lite vs AMS 2 Pro</h2>
           <ul>
@@ -534,7 +534,7 @@ POSTS = [
           <h3>Which Bambu Lab printer is best for beginners?</h3>
           <p>The A1 mini Combo for small items and the A2L Combo if you want larger prints. Both use automatic calibration and the AMS lite for up to 4 colors.</p>
           <h3>Is the Bambu Lab P2S enclosed?</h3>
-          <p>Yes. The P2S is an enclosed printer with a 256 x 256 x 256&nbsp;mm build volume and a 110&nbsp;°C bed, currently <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR as a Combo with the AMS 2 Pro.</p>
+          <p>Yes. The P2S is an enclosed printer with a 256 x 256 x 256&nbsp;mm build volume and a 110&nbsp;°C bed, currently <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span>&nbsp;SAR as a Combo with the AMS 2 Pro.</p>
           <h3>Can I buy a Bambu Lab printer in instalments?</h3>
           <p>Yes, with Tabby or Tamara at checkout, subject to approval. A pay-later service fee of 5% of the order applies. See the <a href="/3d/blog/3d-printer-installments-tabby-tamara-saudi/">instalments guide</a>.</p>
 
@@ -575,12 +575,12 @@ POSTS = [
                 <tr><td><a href="/3d/ar/product/bambu-lab-a1/">A1</a></td><td>256 x 256 x 256 مم</td><td>منفردة / كومبو (AMS Lite)</td><td><span data-b3d-price="bambu-lab-a1|Standalone (printer only)">2,700</span> / <span data-b3d-price="bambu-lab-a1|Combo (printer + AMS Lite)">3,399</span></td><td><span data-b3d-stock="bambu-lab-a1">غير متوفرة حاليًا</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-a2l/">A2L</a></td><td>330 x 320 x 325 مم</td><td>منفردة / كومبو (AMS lite)</td><td><span data-b3d-price="bambu-lab-a2l|Standalone (printer only)">3,350</span> / <span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td><td><span data-b3d-stock="bambu-lab-a2l">متوفرة</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-p1s/">P1S</a></td><td>256 x 256 x 256 مم</td><td>منفردة</td><td><span data-b3d-price="bambu-lab-p1s">3,750</span></td><td><span data-b3d-stock="bambu-lab-p1s">متوفرة</span></td></tr>
-                <tr><td><a href="/3d/ar/product/bambu-lab-p2s/">P2S</a></td><td>256 x 256 x 256 مم</td><td>كومبو (الطابعة + AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td><td><span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">متوفرة</span></td></tr>
+                <tr><td><a href="/3d/ar/product/bambu-lab-p2s/">P2S</a></td><td>256 x 256 x 256 مم</td><td>كومبو (الطابعة + AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td><td><span data-b3d-stock="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">متوفرة</span></td></tr>
                 <tr><td>P2S</td><td>256 x 256 x 256 مم</td><td>منفردة</td><td><span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span></td><td><span data-b3d-stock="bambu-lab-p2s|Standalone (printer only)">غير متوفرة حاليًا</span></td></tr>
-                <tr><td><a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D</a></td><td>256 x 256 x 260 مم (فوهتان)</td><td>AMS كومبو (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-x2d-combo">7,800</span></td><td><span data-b3d-stock="bambu-lab-x2d-combo">متوفرة</span></td></tr>
-                <tr><td><a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a></td><td>340 x 320 x 340 مم</td><td>AMS كومبو (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2s-combo">9,999</span></td><td><span data-b3d-stock="bambu-lab-h2s-combo">طلب مسبق</span></td></tr>
+                <tr><td><a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D</a></td><td>256 x 256 x 260 مم (فوهتان)</td><td>AMS كومبو (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-x2d-combo">7,399</span></td><td><span data-b3d-stock="bambu-lab-x2d-combo">متوفرة</span></td></tr>
+                <tr><td><a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a></td><td>340 x 320 x 340 مم</td><td>AMS كومبو (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2s-combo">8,999</span></td><td><span data-b3d-stock="bambu-lab-h2s-combo">طلب مسبق</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-x1e-combo/">X1E</a></td><td>256 x 256 x 256 مم</td><td>كومبو (AMS)</td><td><span data-b3d-price="bambu-lab-x1e-combo">11,999</span></td><td><span data-b3d-stock="bambu-lab-x1e-combo">متوفرة</span></td></tr>
-                <tr><td><a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a></td><td>350 x 320 x 325 مم (فوهتان)</td><td>AMS كومبو (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,999</span></td><td><span data-b3d-stock="bambu-lab-h2d-combo">طلب مسبق</span></td></tr>
+                <tr><td><a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a></td><td>350 x 320 x 325 مم (فوهتان)</td><td>AMS كومبو (AMS 2 Pro)</td><td><span data-b3d-price="bambu-lab-h2d-combo">12,690</span></td><td><span data-b3d-stock="bambu-lab-h2d-combo">طلب مسبق</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-h2c-combo/">H2C</a></td><td>330 x 320 x 325 مم</td><td>كومبو</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span></td><td><span data-b3d-stock="bambu-lab-h2c-combo">متوفرة</span></td></tr>
                 <tr><td><a href="/3d/ar/product/bambu-lab-h3c/">H3C</a></td><td>330 x 320 x 325 مم (تغيير أدوات)</td><td>مع AMS 3H</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span></td><td><span data-b3d-stock="bambu-lab-h3c">متوفرة</span></td></tr>
               </tbody>
@@ -633,7 +633,7 @@ POSTS = [
           <p><strong>لمن تناسب:</strong> الاستوديوهات والمستخدمين الهندسيين الذين يطبعون ألواناً أو خامات كثيرة في مهمة واحدة ويريدون هدراً أقل من الطابعات أحادية الفوهة.</p>
 
           <h2>الكومبو أم المنفردة</h2>
-          <p>الطابعة <strong>المنفردة</strong> تطبع بفلمنت واحد في كل مرة. أما <strong>الكومبو</strong> فيضم الطابعة مع وحدة AMS تحمل عدة بكرات وتبدّل بينها تلقائيًا، فتطبع بعدة ألوان أو خامات وتغيّر البكرات دون فكها يدويًا. وفق الأسعار الحالية سعر A1 mini هو <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span> ريالًا منفردة أو <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> ريالًا مع AMS lite، وسعر P2S هو <span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> ريالًا منفردة أو <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريالًا مع AMS 2 Pro. ويعرض الجدول أعلاه النسخ المتوفرة اليوم.</p>
+          <p>الطابعة <strong>المنفردة</strong> تطبع بفلمنت واحد في كل مرة. أما <strong>الكومبو</strong> فيضم الطابعة مع وحدة AMS تحمل عدة بكرات وتبدّل بينها تلقائيًا، فتطبع بعدة ألوان أو خامات وتغيّر البكرات دون فكها يدويًا. وفق الأسعار الحالية سعر A1 mini هو <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span> ريالًا منفردة أو <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span> ريالًا مع AMS lite، وسعر P2S هو <span data-b3d-price="bambu-lab-p2s|Standalone (printer only)">4,399</span> ريالًا منفردة أو <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span> ريالًا مع AMS 2 Pro. ويعرض الجدول أعلاه النسخ المتوفرة اليوم.</p>
 
           <h2>AMS lite أم AMS 2 Pro</h2>
           <ul>
@@ -651,7 +651,7 @@ POSTS = [
           <h3>ما أفضل طابعة Bambu Lab للمبتدئين؟</h3>
           <p>A1 mini كومبو للقطع الصغيرة، وA2L كومبو إذا أردت مطبوعات أكبر. كلتاهما بمعايرة تلقائية ومع AMS lite حتى 4 ألوان.</p>
           <h3>هل طابعة Bambu Lab P2S مغلقة؟</h3>
-          <p>نعم. P2S طابعة مغلقة بحجم طباعة 256 x 256 x 256 مم وسرير حتى 110 °م، وسعرها الحالي <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريالًا ككومبو مع AMS 2 Pro.</p>
+          <p>نعم. P2S طابعة مغلقة بحجم طباعة 256 x 256 x 256 مم وسرير حتى 110 °م، وسعرها الحالي <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span> ريالًا ككومبو مع AMS 2 Pro.</p>
           <h3>هل يمكن شراء طابعة Bambu Lab بالتقسيط؟</h3>
           <p>نعم، عبر تابي أو تمارا عند إتمام الطلب بشرط الموافقة، وتُضاف رسوم خدمة دفع آجل قدرها 5% من قيمة الطلب. راجع <a href="/3d/ar/blog/3d-printer-installments-tabby-tamara-saudi/">دليل التقسيط</a>.</p>
 
@@ -706,7 +706,7 @@ POSTS = [
               <tbody>
                 <tr><td>Starter: small items, multi-color</td><td><a href="/3d/product/bambu-lab-a1-mini/">Bambu Lab A1 mini Combo</a> <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span></td><td>6 x PLA at 65 = 390</td><td>3,089</td></tr>
                 <tr><td>Bigger prints and cosplay</td><td><a href="/3d/product/bambu-lab-a2l/">Bambu Lab A2L Combo</a> <span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td><td>8 x PLA + 2 x PETG at 65 = 650</td><td>4,950</td></tr>
-                <tr><td>Enclosed daily production</td><td><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td><td>8 x PLA + 2 x PETG at 65 = 650</td><td>6,949</td></tr>
+                <tr><td>Enclosed daily production</td><td><a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td><td>8 x PLA + 2 x PETG at 65 = 650</td><td>6,949</td></tr>
               </tbody>
             </table>
           </div>
@@ -805,7 +805,7 @@ POSTS = [
               <tbody>
                 <tr><td>بداية: قطع صغيرة متعددة الألوان</td><td><a href="/3d/ar/product/bambu-lab-a1-mini/">Bambu Lab A1 mini كومبو</a> <span data-b3d-price="bambu-lab-a1-mini|Combo (printer + AMS lite)">2,670</span></td><td>6 بكرات PLA × 65 = 390</td><td>3,089</td></tr>
                 <tr><td>مطبوعات أكبر وكوسبلاي</td><td><a href="/3d/ar/product/bambu-lab-a2l/">Bambu Lab A2L كومبو</a> <span data-b3d-price="bambu-lab-a2l|Combo (printer + AMS lite)">4,300</span></td><td>8 PLA + 2 PETG × 65 = 650</td><td>4,950</td></tr>
-                <tr><td>إنتاج يومي بطابعة مغلقة</td><td><a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span></td><td>8 PLA + 2 PETG × 65 = 650</td><td>6,949</td></tr>
+                <tr><td>إنتاج يومي بطابعة مغلقة</td><td><a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> <span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span></td><td>8 PLA + 2 PETG × 65 = 650</td><td>6,949</td></tr>
               </tbody>
             </table>
           </div>
@@ -912,7 +912,7 @@ POSTS = [
           </div>
 
           <h3>3. Enclosed or open frame (heat matters in Saudi Arabia)</h3>
-          <p>Open-frame printers are simpler and print PLA, PETG and TPU very well. Enclosed printers keep heat in, which materials like ABS and ASA need to avoid warping and cracking. In a hot Saudi summer, keep any printer in an air-conditioned room, away from direct sun and AC drafts. For PLA in an enclosed printer, opening the door or lid in a warm room helps avoid heat-related clogs. Enclosed options currently in stock include the <a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR) and the Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span>&nbsp;SAR).</p>
+          <p>Open-frame printers are simpler and print PLA, PETG and TPU very well. Enclosed printers keep heat in, which materials like ABS and ASA need to avoid warping and cracking. In a hot Saudi summer, keep any printer in an air-conditioned room, away from direct sun and AC drafts. For PLA in an enclosed printer, opening the door or lid in a warm room helps avoid heat-related clogs. Enclosed options currently in stock include the <a href="/3d/product/bambu-lab-p2s/">Bambu Lab P2S Combo</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span>&nbsp;SAR) and the Elegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span>&nbsp;SAR).</p>
 
           <h3>4. Multi-color printing</h3>
           <p>If you want colorful figures, logos or name plates, choose a printer that supports a multi-color system: Bambu Lab’s AMS lite or AMS 2 Pro, Elegoo’s CANVAS (up to 4 filaments) or the Snapmaker U1 with 4 independent toolheads. Multi-color prints take longer and use extra filament for purging between colors. Read <a href="/3d/blog/multi-color-3d-printing-explained/">multi-color 3D printing explained</a>.</p>
@@ -998,7 +998,7 @@ POSTS = [
           </div>
 
           <h3>3. مغلقة أم مفتوحة (الحرارة مهمة في السعودية)</h3>
-          <p>الطابعات المفتوحة أبسط وتطبع PLA وPETG وTPU بشكل ممتاز. أما الطابعات المغلقة فتحتفظ بالحرارة، وهذا ما تحتاجه خامات مثل ABS وASA لتجنب الالتواء والتشقق. في صيف السعودية الحار، ضع أي طابعة في غرفة مكيفة بعيدًا عن الشمس المباشرة وتيار المكيف. وعند طباعة PLA في طابعة مغلقة داخل غرفة دافئة، يساعد فتح الباب أو الغطاء على تجنب الانسداد الناتج عن الحرارة. من الخيارات المغلقة المتوفرة حاليًا <a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريالًا) وElegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريالًا).</p>
+          <p>الطابعات المفتوحة أبسط وتطبع PLA وPETG وTPU بشكل ممتاز. أما الطابعات المغلقة فتحتفظ بالحرارة، وهذا ما تحتاجه خامات مثل ABS وASA لتجنب الالتواء والتشقق. في صيف السعودية الحار، ضع أي طابعة في غرفة مكيفة بعيدًا عن الشمس المباشرة وتيار المكيف. وعند طباعة PLA في طابعة مغلقة داخل غرفة دافئة، يساعد فتح الباب أو الغطاء على تجنب الانسداد الناتج عن الحرارة. من الخيارات المغلقة المتوفرة حاليًا <a href="/3d/ar/product/bambu-lab-p2s/">Bambu Lab P2S كومبو</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span> ريالًا) وElegoo Centauri Carbon 2 (<span data-b3d-price="elegoo-centauri-carbon-2">3,999</span> ريالًا).</p>
 
           <h3>4. الطباعة متعددة الألوان</h3>
           <p>إذا أردت مجسمات ملونة أو شعارات أو لوحات أسماء، فاختر طابعة تدعم نظامًا متعدد الألوان: AMS lite أو AMS 2 Pro من Bambu Lab، أو نظام CANVAS من Elegoo (حتى 4 بكرات)، أو Snapmaker U1 بأربعة رؤوس طباعة مستقلة. الطباعة متعددة الألوان تستغرق وقتًا أطول وتستهلك فلمنت إضافيًا لتنظيف الفوهة بين الألوان. اقرأ <a href="/3d/ar/blog/multi-color-3d-printing-explained/">شرح الطباعة متعددة الألوان</a>.</p>

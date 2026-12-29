@@ -69,7 +69,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-06.webp</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>2399.00 SAR</g:price>
-      <g:availability_date>2027-01-11T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-12T12:00+03:00</g:availability_date>
       <g:sale_price>1999.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
@@ -282,7 +282,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-03.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p2s-05.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>6299.00 SAR</g:price>
+      <g:price>5999.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -330,8 +330,8 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x2d-07.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x2d-08.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>7899.00 SAR</g:price>
-      <g:sale_price>7800.00 SAR</g:sale_price>
+      <g:price>7800.00 SAR</g:price>
+      <g:sale_price>7399.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -354,9 +354,9 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2s-05.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2s-06.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2s-07.jpg</g:additional_image_link>
-      <g:availability>preorder</g:availability>
-      <g:price>9999.00 SAR</g:price>
-      <g:availability_date>2027-01-27T12:00+03:00</g:availability_date>
+      <g:availability>in_stock</g:availability>
+      <g:price>9260.00 SAR</g:price>
+      <g:sale_price>8999.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -379,9 +379,9 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2d-05.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2d-06.jpg</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-h2d-07.jpg</g:additional_image_link>
-      <g:availability>preorder</g:availability>
-      <g:price>13999.00 SAR</g:price>
-      <g:availability_date>2027-01-27T12:00+03:00</g:availability_date>
+      <g:availability>in_stock</g:availability>
+      <g:price>13099.00 SAR</g:price>
+      <g:sale_price>12690.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -404,7 +404,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x1e-05.jpg</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>11999.00 SAR</g:price>
-      <g:availability_date>2027-01-27T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-28T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -597,7 +597,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-c5pro-01.jpg</g:image_link>
       <g:availability>preorder</g:availability>
       <g:price>3999.00 SAR</g:price>
-      <g:availability_date>2027-01-27T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-28T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -1769,7 +1769,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-purple.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -1798,7 +1798,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-purple.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -1827,7 +1827,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-sky-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-purple.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -2737,7 +2737,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silk-gold.webp</g:image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>75.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -2758,7 +2758,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silk-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>75.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -2779,7 +2779,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-green.webp</g:image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silk-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-silver.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>75.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -5801,7 +5801,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>120.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>

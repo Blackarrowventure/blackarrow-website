@@ -20,8 +20,8 @@ POSTS = [
             'body': '''
           <h2>Quick answer</h2>
           <ul>
-            <li><b><a href="/3d/product/bambu-lab-h2s-combo/">H2S</a></b> (<span data-b3d-price="bambu-lab-h2s-combo">9,999</span>&nbsp;SAR with AMS 2 Pro): one nozzle and the biggest build volume of the three. The best value if you print large parts in one or a few materials.</li>
-            <li><b><a href="/3d/product/bambu-lab-h2d-combo/">H2D</a></b> (<span data-b3d-price="bambu-lab-h2d-combo">13,999</span>&nbsp;SAR with AMS 2 Pro): two nozzles, so you can print a part in one material and its supports in another, or two colors with less waste.</li>
+            <li><b><a href="/3d/product/bambu-lab-h2s-combo/">H2S</a></b> (<span data-b3d-price="bambu-lab-h2s-combo">8,999</span>&nbsp;SAR with AMS 2 Pro): one nozzle and the biggest build volume of the three. The best value if you print large parts in one or a few materials.</li>
+            <li><b><a href="/3d/product/bambu-lab-h2d-combo/">H2D</a></b> (<span data-b3d-price="bambu-lab-h2d-combo">12,690</span>&nbsp;SAR with AMS 2 Pro): two nozzles, so you can print a part in one material and its supports in another, or two colors with less waste.</li>
             <li><b><a href="/3d/product/bambu-lab-h2c-combo/">H2C</a></b> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span>&nbsp;SAR): two nozzles, and the right side changes between several hotends stored in the printer. Built for many-color work with far less filament wasted on purging.</li>
           </ul>
 
@@ -37,7 +37,7 @@ POSTS = [
                 <tr><td>Heated chamber</td><td>Up to 65 &deg;C</td><td>Up to 65 &deg;C</td><td>Up to 65 &deg;C</td></tr>
                 <tr><td>Max speed</td><td>1,000 mm/s</td><td>1,000 mm/s</td><td>1,000 mm/s</td></tr>
                 <tr><td>Weight</td><td>30 kg</td><td>31 kg</td><td>32.5 kg</td></tr>
-                <tr><td>Price (SAR)</td><td><span data-b3d-price="bambu-lab-h2s-combo">9,999</span> (AMS Combo)</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,999</span> (AMS Combo)</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span></td></tr>
+                <tr><td>Price (SAR)</td><td><span data-b3d-price="bambu-lab-h2s-combo">8,999</span> (AMS Combo)</td><td><span data-b3d-price="bambu-lab-h2d-combo">12,690</span> (AMS Combo)</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span></td></tr>
                 <tr><td>Stock</td><td><span data-b3d-stock="bambu-lab-h2s-combo">In stock</span></td><td><span data-b3d-stock="bambu-lab-h2d-combo">In stock</span></td><td><span data-b3d-stock="bambu-lab-h2c-combo">In stock</span></td></tr>
               </tbody>
             </table>
@@ -62,7 +62,7 @@ POSTS = [
           <p>The H2C keeps the dual-nozzle layout, and the right side swaps between induction-heated hotends stored in the printer. Each color can have its own hotend, so a many-color print wastes much less filament than a single-nozzle printer flushing between colors. It ships with 8 hotends and supports blade cutting, with a laser upgrade kit available.</p>
 
           <h2>Do you need an H2 at all?</h2>
-          <p>If your parts fit in 256&nbsp;mm and you mainly print PLA, PETG, ABS and ASA, a smaller enclosed printer costs far less: the <a href="/3d/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,750</span>&nbsp;SAR), the <a href="/3d/product/bambu-lab-p2s/">P2S Combo</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span>&nbsp;SAR), or the dual-nozzle <a href="/3d/product/bambu-lab-x2d-combo/">X2D Combo</a> (<span data-b3d-price="bambu-lab-x2d-combo">7,800</span>&nbsp;SAR) with a 256 x 256 x 260&nbsp;mm volume and a heated chamber. See <a href="/3d/blog/bambu-lab-p1s-vs-p2s-saudi-arabia/">P1S vs P2S</a>. For tool changing with up to 9 tools, see the <a href="/3d/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">Bambu Lab H3C</a>.</p>
+          <p>If your parts fit in 256&nbsp;mm and you mainly print PLA, PETG, ABS and ASA, a smaller enclosed printer costs far less: the <a href="/3d/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,750</span>&nbsp;SAR), the <a href="/3d/product/bambu-lab-p2s/">P2S Combo</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span>&nbsp;SAR), or the dual-nozzle <a href="/3d/product/bambu-lab-x2d-combo/">X2D Combo</a> (<span data-b3d-price="bambu-lab-x2d-combo">7,399</span>&nbsp;SAR) with a 256 x 256 x 260&nbsp;mm volume and a heated chamber. See <a href="/3d/blog/bambu-lab-p1s-vs-p2s-saudi-arabia/">P1S vs P2S</a>. For tool changing with up to 9 tools, see the <a href="/3d/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">Bambu Lab H3C</a>.</p>
 
           <h2>FAQ</h2>
           <h3>What is the difference between the H2S and H2D?</h3>
@@ -72,7 +72,7 @@ POSTS = [
           <h3>Do the H2 printers work with the AMS lite?</h3>
           <p>No. They work with the AMS 2 Pro, the AMS HT and the first-generation AMS. See <a href="/3d/blog/bambu-lab-ams-lite-vs-ams-2-pro-vs-ams-ht/">AMS lite vs AMS 2 Pro vs AMS HT</a>.</p>
           <h3>How much is the Bambu Lab H2D in Saudi Arabia?</h3>
-          <p>At Black Arrow 3D the H2D AMS Combo is <span data-b3d-price="bambu-lab-h2d-combo">13,999</span>&nbsp;SAR, VAT included.</p>
+          <p>At Black Arrow 3D the H2D AMS Combo is <span data-b3d-price="bambu-lab-h2d-combo">12,690</span>&nbsp;SAR, VAT included.</p>
 
           <div class="b3d-article__cta">
             <p>Need help choosing? We answer on WhatsApp.</p>
@@ -97,8 +97,8 @@ POSTS = [
             'body': '''
           <h2>الإجابة السريعة</h2>
           <ul>
-            <li><b><a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a></b> (<span data-b3d-price="bambu-lab-h2s-combo">9,999</span> ريال مع AMS 2 Pro): فوهة واحدة وأكبر حجم طباعة بين الثلاث. أفضل قيمة إذا كنت تطبع قطعًا كبيرة بخامة واحدة أو خامات قليلة.</li>
-            <li><b><a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a></b> (<span data-b3d-price="bambu-lab-h2d-combo">13,999</span> ريال مع AMS 2 Pro): فوهتان، فتطبع القطعة بخامة والدعامات بخامة أخرى، أو لونين بهدر أقل.</li>
+            <li><b><a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a></b> (<span data-b3d-price="bambu-lab-h2s-combo">8,999</span> ريال مع AMS 2 Pro): فوهة واحدة وأكبر حجم طباعة بين الثلاث. أفضل قيمة إذا كنت تطبع قطعًا كبيرة بخامة واحدة أو خامات قليلة.</li>
+            <li><b><a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a></b> (<span data-b3d-price="bambu-lab-h2d-combo">12,690</span> ريال مع AMS 2 Pro): فوهتان، فتطبع القطعة بخامة والدعامات بخامة أخرى، أو لونين بهدر أقل.</li>
             <li><b><a href="/3d/ar/product/bambu-lab-h2c-combo/">H2C</a></b> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريال): فوهتان، والجهة اليمنى تبدّل بين عدة رؤوس طباعة مخزنة داخل الطابعة. مصممة للأعمال كثيرة الألوان بهدر أقل بكثير من الخيط.</li>
           </ul>
 
@@ -114,7 +114,7 @@ POSTS = [
                 <tr><td>حجرة مُدفأة</td><td>حتى 65 °م</td><td>حتى 65 °م</td><td>حتى 65 °م</td></tr>
                 <tr><td>السرعة القصوى</td><td>1,000 ملم/ث</td><td>1,000 ملم/ث</td><td>1,000 ملم/ث</td></tr>
                 <tr><td>الوزن</td><td>30 كجم</td><td>31 كجم</td><td>32.5 كجم</td></tr>
-                <tr><td>السعر (ريال)</td><td><span data-b3d-price="bambu-lab-h2s-combo">9,999</span> (كومبو AMS)</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,999</span> (كومبو AMS)</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span></td></tr>
+                <tr><td>السعر (ريال)</td><td><span data-b3d-price="bambu-lab-h2s-combo">8,999</span> (كومبو AMS)</td><td><span data-b3d-price="bambu-lab-h2d-combo">12,690</span> (كومبو AMS)</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span></td></tr>
                 <tr><td>التوفر</td><td><span data-b3d-stock="bambu-lab-h2s-combo">متوفر</span></td><td><span data-b3d-stock="bambu-lab-h2d-combo">متوفر</span></td><td><span data-b3d-stock="bambu-lab-h2c-combo">متوفر</span></td></tr>
               </tbody>
             </table>
@@ -139,7 +139,7 @@ POSTS = [
           <p>تحافظ H2C على تصميم الفوهتين، وتبدّل الجهة اليمنى بين رؤوس طباعة تُسخَّن بالحث ومخزنة داخل الطابعة. يمكن أن يكون لكل لون رأسه الخاص، فتهدر الطباعة كثيرة الألوان خيطًا أقل بكثير من طابعة بفوهة واحدة تنظف بين الألوان. تأتي مع 8 رؤوس وتدعم القص بالشفرة، مع طقم ترقية لليزر.</p>
 
           <h2>هل تحتاج إلى H2 أصلًا؟</h2>
-          <p>إذا كانت قطعك ضمن 256 ملم وتطبع غالبًا PLA وPETG وABS وASA، فطابعة مغلقة أصغر تكلف أقل بكثير: <a href="/3d/ar/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,750</span> ريال)، أو <a href="/3d/ar/product/bambu-lab-p2s/">P2S كومبو</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">6,299</span> ريال)، أو <a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D كومبو</a> بفوهتين (<span data-b3d-price="bambu-lab-x2d-combo">7,800</span> ريال) بحجم 256×256×260 ملم وحجرة مُدفأة. راجع <a href="/3d/ar/blog/bambu-lab-p1s-vs-p2s-saudi-arabia/">P1S مقابل P2S</a>. ولتبديل الأدوات بحتى 9 أدوات، راجع <a href="/3d/ar/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">Bambu Lab H3C</a>.</p>
+          <p>إذا كانت قطعك ضمن 256 ملم وتطبع غالبًا PLA وPETG وABS وASA، فطابعة مغلقة أصغر تكلف أقل بكثير: <a href="/3d/ar/product/bambu-lab-p1s/">P1S</a> (<span data-b3d-price="bambu-lab-p1s">3,750</span> ريال)، أو <a href="/3d/ar/product/bambu-lab-p2s/">P2S كومبو</a> (<span data-b3d-price="bambu-lab-p2s|Combo (printer + AMS 2 Pro)">5,999</span> ريال)، أو <a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D كومبو</a> بفوهتين (<span data-b3d-price="bambu-lab-x2d-combo">7,399</span> ريال) بحجم 256×256×260 ملم وحجرة مُدفأة. راجع <a href="/3d/ar/blog/bambu-lab-p1s-vs-p2s-saudi-arabia/">P1S مقابل P2S</a>. ولتبديل الأدوات بحتى 9 أدوات، راجع <a href="/3d/ar/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">Bambu Lab H3C</a>.</p>
 
           <h2>أسئلة شائعة</h2>
           <h3>ما الفرق بين H2S وH2D؟</h3>
@@ -149,7 +149,7 @@ POSTS = [
           <h3>هل تعمل طابعات H2 مع AMS lite؟</h3>
           <p>لا. تعمل مع AMS 2 Pro وAMS HT وAMS من الجيل الأول. راجع <a href="/3d/ar/blog/bambu-lab-ams-lite-vs-ams-2-pro-vs-ams-ht/">AMS lite مقابل AMS 2 Pro مقابل AMS HT</a>.</p>
           <h3>كم سعر Bambu Lab H2D في السعودية؟</h3>
-          <p>لدى بلاك آرو 3D سعر H2D AMS Combo هو <span data-b3d-price="bambu-lab-h2d-combo">13,999</span> ريال شاملة الضريبة.</p>
+          <p>لدى بلاك آرو 3D سعر H2D AMS Combo هو <span data-b3d-price="bambu-lab-h2d-combo">12,690</span> ريال شاملة الضريبة.</p>
 
           <div class="b3d-article__cta">
             <p>تحتاج مساعدة في الاختيار؟ نرد عبر واتساب.</p>

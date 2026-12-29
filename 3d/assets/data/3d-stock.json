@@ -77,13 +77,13 @@
    "id": "bambu-lab-h2d-combo",
    "variant": "",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "bambu-lab-h2s-combo",
    "variant": "",
    "available": true,
-   "preorder": true
+   "preorder": false
   },
   {
    "id": "bambu-lab-h3c",
@@ -646,7 +646,7 @@
   {
    "id": "esun-tpu-95a-filament",
    "variant": "White",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -772,7 +772,7 @@
   {
    "id": "kingroon-pla-basic-filament",
    "variant": "Black",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -790,7 +790,7 @@
   {
    "id": "kingroon-pla-basic-filament",
    "variant": "Gray",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -862,7 +862,7 @@
   {
    "id": "kingroon-pla-basic-filament",
    "variant": "White",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
@@ -940,19 +940,19 @@
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Gold",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Green",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
    "id": "kingroon-pla-silk-filament",
    "variant": "Silver",
-   "available": false,
+   "available": true,
    "preorder": false
   },
   {
