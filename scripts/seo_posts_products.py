@@ -20,7 +20,7 @@ def meta_ar(kind_ar, mins_ar):
 
 DELIVERY_EN = ('Black Arrow 3D ships from Dammam to every city in Saudi Arabia: Regular delivery takes 4–6 business days '
                '(30&nbsp;SAR) and Fast delivery 2–3 business days (50&nbsp;SAR). Regular delivery is free on every order that '
-               'includes a 3D printer, and on any order from 3,000&nbsp;SAR.')
+               'includes a 3D printer, and on any order from 500&nbsp;SAR.')
 DELIVERY_AR = ('يشحن Black Arrow 3D من الدمام إلى جميع مدن المملكة: التوصيل العادي خلال 4–6 أيام عمل (30 ريالًا) '
                'والسريع خلال 2–3 أيام عمل (50 ريالًا). التوصيل العادي مجاني لكل طلب يحتوي على طابعة ثلاثية الأبعاد، '
                'ولأي طلب من 500 ريال.')
@@ -654,9 +654,9 @@ POSTS = [
     {
         'slug': '3d-printer-filament-price-saudi-arabia',
         'en': {
-            'headline': '3D Printer Filament Price in Saudi Arabia (2026) and What a Print Really Costs',
-            'title': '3D Printer Filament Price in Saudi Arabia 2026 | Black Arrow 3D',
-            'desc': 'How much 3D printer filament costs in Saudi Arabia in 2026: PLA, PLA+ and PETG prices per kg in SAR, how to work out the cost of any print, and how to spend less on filament.',
+            'headline': '3D Printer Filament Price in Saudi Arabia (2027) and What a Print Really Costs',
+            'title': '3D Printer Filament Price in Saudi Arabia 2027 | Black Arrow 3D',
+            'desc': 'How much 3D printer filament costs in Saudi Arabia in 2027: PLA, PLA+ and PETG prices per kg in SAR, how to work out the cost of any print, and how to spend less on filament.',
             'meta_line': meta('Price guide', '6 min read'),
             'lead': 'Filament is the running cost of 3D printing. Here are current prices per kilogram in Saudi Arabia, a simple way to work out what any print costs, and the habits that cut filament waste.',
             'card': ('Price guide', '6 min read', 'PLA, PLA+ and PETG prices per kg in SAR, and how to work out the cost of any print.'),
@@ -732,9 +732,9 @@ POSTS = [
 ''',
         },
         'ar': {
-            'headline': 'أسعار فلمنت الطابعة ثلاثية الأبعاد في السعودية 2026 وتكلفة الطبعة الفعلية',
-            'title': 'أسعار فلمنت الطباعة ثلاثية الأبعاد في السعودية 2026 | Black Arrow 3D',
-            'desc': 'كم سعر فلمنت الطابعة ثلاثية الأبعاد في السعودية 2026: أسعار PLA وPLA+ وPETG للكيلو بالريال، وطريقة حساب تكلفة أي طبعة، وكيف تنفق أقل على الفلمنت.',
+            'headline': 'أسعار فلمنت الطابعة ثلاثية الأبعاد في السعودية 2027 وتكلفة الطبعة الفعلية',
+            'title': 'أسعار فلمنت الطباعة ثلاثية الأبعاد في السعودية 2027 | Black Arrow 3D',
+            'desc': 'كم سعر فلمنت الطابعة ثلاثية الأبعاد في السعودية 2027: أسعار PLA وPLA+ وPETG للكيلو بالريال، وطريقة حساب تكلفة أي طبعة، وكيف تنفق أقل على الفلمنت.',
             'meta_line': meta_ar('دليل أسعار', '6 دقائق قراءة'),
             'lead': 'الفلمنت هو التكلفة المستمرة للطباعة ثلاثية الأبعاد. إليك الأسعار الحالية للكيلو في السعودية، وطريقة بسيطة لحساب تكلفة أي طبعة، والعادات التي تقلل هدر الفلمنت.',
             'card': ('دليل أسعار', '6 دقائق قراءة', 'أسعار PLA وPLA+ وPETG للكيلو بالريال، وكيف تحسب تكلفة أي طبعة.'),

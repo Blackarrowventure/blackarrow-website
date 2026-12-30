@@ -17,8 +17,8 @@ POSTS = [
         'slug': 'best-3d-printer-for-beginners-saudi-arabia',
         'published': '2026-09-15',
         'en': {
-            'headline': 'Best 3D Printer for Beginners in Saudi Arabia (2026 Guide)',
-            'title': 'Best 3D Printer for Beginners in Saudi Arabia (2026)',
+            'headline': 'Best 3D Printer for Beginners in Saudi Arabia (2027 Guide)',
+            'title': 'Best 3D Printer for Beginners in Saudi Arabia (2027)',
             'desc': 'The best first 3D printer in Saudi Arabia for 2026, by budget: A1 mini Combo, SparkX i7, A2L or an enclosed printer. Prices in SAR, what to check, and what else to buy.',
             'meta_line': 'Buyer&#39;s Guide &middot; Updated November 9, 2026 &middot; 9 min read',
             'lead': 'Your first 3D printer should give you a good print on day one, without hours of tuning. Here is our pick for most beginners in Saudi Arabia, the alternatives by budget and size, and what to buy with it.',
@@ -101,8 +101,8 @@ POSTS = [
 ''',
         },
         'ar': {
-            'headline': 'أفضل طابعة ثلاثية الأبعاد للمبتدئين في السعودية (دليل 2026)',
-            'title': 'أفضل طابعة 3D للمبتدئين في السعودية 2026 | Black Arrow 3D',
+            'headline': 'أفضل طابعة ثلاثية الأبعاد للمبتدئين في السعودية (دليل 2027)',
+            'title': 'أفضل طابعة 3D للمبتدئين في السعودية 2027 | Black Arrow 3D',
             'desc': 'أفضل طابعة ثلاثية الأبعاد أولى في السعودية لعام 2026 حسب الميزانية: A1 ميني كومبو أو SparkX i7 أو A2L أو طابعة مغلقة، مع الأسعار بالريال وما يجب التحقق منه.',
             'meta_line': 'دليل الشراء &middot; حُدّث في 9 نوفمبر 2026 &middot; 9 دقائق قراءة',
             'lead': 'أول طابعة ثلاثية الأبعاد لك يجب أن تعطيك طباعة جيدة من اليوم الأول دون ساعات من الضبط. إليك اختيارنا لمعظم المبتدئين في السعودية، والبدائل حسب الميزانية والحجم، وماذا تشتري معها.',
@@ -193,7 +193,7 @@ POSTS = [
         'slug': 'creality-sparkx-i7-review-saudi-arabia',
         'en': {
             'headline': 'Creality SparkX i7 Review: Price, Specs and Who It Suits in Saudi Arabia',
-            'title': 'Creality SparkX i7 Review &amp; Price in Saudi Arabia (2026)',
+            'title': 'Creality SparkX i7 Review &amp; Price in Saudi Arabia (2027)',
             'desc': 'Creality SparkX i7 review for Saudi buyers: price in SAR, Combo with CFS Lite, full specs, strengths and weak points, and how it compares with the Bambu Lab A1 mini.',
             'meta_line': 'Review &middot; November 9, 2026 &middot; 7 min read',
             'lead': 'The SparkX i7 is a budget-friendly, beginner-focused printer sold under a new brand powered by Creality. Here is what you get for the price in Saudi Arabia, what reviewers liked and disliked, and who should choose it over the Bambu Lab A1 mini.',
@@ -288,7 +288,7 @@ POSTS = [
         },
         'ar': {
             'headline': 'مراجعة Creality SparkX i7: السعر والمواصفات ولمن تناسب في السعودية',
-            'title': 'مراجعة Creality SparkX i7 وسعرها في السعودية 2026',
+            'title': 'مراجعة Creality SparkX i7 وسعرها في السعودية 2027',
             'desc': 'مراجعة Creality SparkX i7 للمشترين في السعودية: السعر بالريال، وباقة الكومبو مع CFS Lite، والمواصفات الكاملة، والمميزات والملاحظات، ومقارنتها مع Bambu Lab A1 mini.',
             'meta_line': 'مراجعة &middot; 9 نوفمبر 2026 &middot; 7 دقائق قراءة',
             'lead': '‏SparkX i7 طابعة اقتصادية موجّهة للمبتدئين تُباع تحت علامة جديدة مدعومة من Creality. إليك ما تحصل عليه مقابل سعرها في السعودية، وما أعجب المراجعين وما لم يعجبهم، ومن يناسبه اختيارها بدل Bambu Lab A1 mini.',

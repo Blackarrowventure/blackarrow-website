@@ -239,7 +239,7 @@ POSTS = [
           <p>The H3C is in stock now. P3C delivery is expected by 7 January 2027.</p>
 
           <div class="b3d-article__cta">
-            <p>Both tool changers are on pre-order now.</p>
+            <p>The H3C is in stock now and the P3C is on pre-order.</p>
             <a href="''' + P3C + '''" class="btn btn-primary">Bambu Lab P3C, 8,299 SAR</a>
             <a href="''' + H3C + '''" class="btn btn-outline">Bambu Lab H3C, 18,199 SAR</a>
           </div>
@@ -310,7 +310,7 @@ POSTS = [
           <p>طابعة H3C متوفرة الآن. أما P3C فالتسليم المتوقع بحلول 7 يناير 2027.</p>
 
           <div class="b3d-article__cta">
-            <p>طابعتا تغيير الأدوات متاحتان للطلب المسبق الآن.</p>
+            <p>طابعة H3C متوفرة الآن، وطابعة P3C متاحة للطلب المسبق.</p>
             <a href="''' + P3C_AR + '''" class="btn btn-primary">بامبو لاب P3C، 8,299 ريال</a>
             <a href="''' + H3C_AR + '''" class="btn btn-outline">بامبو لاب H3C، 18,199 ريال</a>
           </div>
@@ -330,14 +330,14 @@ POSTS = [
         'slug': 'esun-filament-price-saudi-arabia',
         'en': {
             'headline': 'eSUN Filament Price in Saudi Arabia: Colours, Settings and Pack Deals',
-            'title': 'eSUN Filament Price in Saudi Arabia (2026) | Black Arrow 3D',
-            'desc': 'eSUN filament in Saudi Arabia: PLA Basic and PETG-Basic at 60 SAR per kilo, all colours in stock, print settings, and pack prices down to 55 SAR a spool.',
+            'title': 'eSUN Filament Price in Saudi Arabia (2027) | Black Arrow 3D',
+            'desc': 'eSUN filament in Saudi Arabia: PLA Basic and PETG-Basic at 65 SAR per kilo, print settings, colours, and pack prices down to 60 SAR a spool.',
             'meta_line': 'Filament guide &middot; ' + EN_DATE + ' &middot; 4 min read',
             'lead': 'eSUN is one of the best-known filament makers, and its Basic Series is now stocked in Saudi Arabia. Here are the prices, the colours, the settings to start with, and how to pay less per spool.',
             'card': ('Filament guide', '4 min read', 'eSUN filament price in Saudi Arabia: PLA Basic and PETG-Basic, colours, settings and pack deals.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p><a href="''' + ESUN_PLA + '''">eSUN PLA Basic</a> and <a href="''' + ESUN_PETG + '''">eSUN PETG-Basic</a> are <strong>60&nbsp;SAR per 1&nbsp;kg spool</strong> at Black Arrow 3D, VAT included, with delivery across Saudi Arabia. Buy them in a pack and the price drops to as little as <strong>55&nbsp;SAR a spool</strong>.</p>
+          <p><a href="''' + ESUN_PLA + '''">eSUN PLA Basic</a> and <a href="''' + ESUN_PETG + '''">eSUN PETG-Basic</a> are <strong><span data-b3d-price="esun-pla-basic-filament">65</span>&nbsp;SAR per 1&nbsp;kg spool</strong> at Black Arrow 3D, VAT included, with delivery across Saudi Arabia. Buy them in a pack and the price drops to as little as <strong>60&nbsp;SAR a spool</strong>.</p>
 
           <h2>Pack prices</h2>
           <p>Mix any colours, and any brands, in one cart. The cart applies the pack by itself, with no code:</p>
@@ -345,10 +345,10 @@ POSTS = [
             <table>
               <thead><tr><th>Spools in your cart</th><th>Pack</th><th>eSUN price per spool</th><th>You save</th></tr></thead>
               <tbody>
-                <tr><td>1–4</td><td>Normal price</td><td>60&nbsp;SAR</td><td>–</td></tr>
-                <tr><td>5–9</td><td>Starter Pack</td><td>58&nbsp;SAR</td><td>10&nbsp;SAR on 5</td></tr>
-                <tr><td>10–14</td><td>Maker Pack</td><td>56&nbsp;SAR</td><td>40&nbsp;SAR on 10</td></tr>
-                <tr><td>15 or more</td><td>Pro Pack</td><td>55&nbsp;SAR</td><td>75&nbsp;SAR on 15</td></tr>
+                <tr><td>1–4</td><td>Normal price</td><td>65&nbsp;SAR</td><td>–</td></tr>
+                <tr><td>5–9</td><td>Starter Pack</td><td>63&nbsp;SAR</td><td>10&nbsp;SAR on 5</td></tr>
+                <tr><td>10–14</td><td>Maker Pack</td><td>61&nbsp;SAR</td><td>40&nbsp;SAR on 10</td></tr>
+                <tr><td>15 or more</td><td>Pro Pack</td><td>60&nbsp;SAR</td><td>75&nbsp;SAR on 15</td></tr>
               </tbody>
             </table>
           </div>
@@ -381,14 +381,14 @@ POSTS = [
 
           <h2>Frequently asked questions</h2>
           <h3>How much is eSUN filament in Saudi Arabia?</h3>
-          <p>60&nbsp;SAR per 1&nbsp;kg spool for PLA Basic and PETG-Basic at Black Arrow 3D, VAT included, and less in packs: 58&nbsp;SAR from 5 spools, 56&nbsp;SAR from 10 and 55&nbsp;SAR from 15.</p>
+          <p><span data-b3d-price="esun-pla-basic-filament">65</span>&nbsp;SAR per 1&nbsp;kg spool for PLA Basic and PETG-Basic at Black Arrow 3D, VAT included, and less in packs: 63&nbsp;SAR from 5 spools, 61&nbsp;SAR from 10 and 60&nbsp;SAR from 15.</p>
           <h3>Can I mix eSUN with other brands in a pack?</h3>
           <p>Yes. Every filament spool in the cart counts towards the pack, whatever the brand or colour. Only TPU is not counted.</p>
           <h3>Does eSUN work in the Bambu Lab AMS?</h3>
           <p>Yes, the 1.75&nbsp;mm, 1&nbsp;kg spools load like any standard spool.</p>
 
           <div class="b3d-article__cta">
-            <p>eSUN PLA Basic and PETG-Basic, 60 SAR, or 55 SAR in a Pro Pack.</p>
+            <p>eSUN PLA Basic and PETG-Basic, 65 SAR, or 60 SAR in a Pro Pack.</p>
             <a href="''' + ESUN_PLA + '''" class="btn btn-primary">Shop eSUN PLA Basic</a>
             <a href="''' + OFFERS + '''" class="btn btn-outline">Build your pack</a>
           </div>
@@ -404,14 +404,14 @@ POSTS = [
         },
         'ar': {
             'headline': 'سعر فلمنت eSUN في السعودية: الألوان والإعدادات وعروض الباقات',
-            'title': 'سعر فلمنت eSUN في السعودية 2026 | Black Arrow 3D',
-            'desc': 'فلمنت eSUN في السعودية: PLA Basic وPETG-Basic بسعر 60 ريال للكيلو، وكل الألوان المتوفرة، وإعدادات الطباعة، وأسعار الباقات حتى 55 ريال للبكرة.',
+            'title': 'سعر فلمنت eSUN في السعودية 2027 | Black Arrow 3D',
+            'desc': 'فلمنت eSUN في السعودية: PLA Basic وPETG-Basic بسعر 65 ريالًا للكيلو، والألوان، وإعدادات الطباعة، وأسعار الباقات حتى 60 ريالًا للبكرة.',
             'meta_line': 'دليل الفلمنت &middot; ' + AR_DATE + ' &middot; 4 دقائق قراءة',
             'lead': 'eSUN من أشهر مصنّعي الفلمنت، وسلسلة Basic منها متوفرة الآن في السعودية. إليك الأسعار والألوان والإعدادات التي تبدأ بها، وكيف تدفع أقل للبكرة.',
             'card': ('دليل الفلمنت', '4 دقائق قراءة', 'سعر فلمنت eSUN في السعودية: PLA Basic وPETG-Basic والألوان والإعدادات وعروض الباقات.'),
             'body': '''
           <h2>الإجابة السريعة</h2>
-          <p>سعر <a href="''' + ESUN_PLA_AR + '''">eSUN PLA Basic</a> و<a href="''' + ESUN_PETG_AR + '''">eSUN PETG-Basic</a> في Black Arrow 3D هو <strong>60 ريال لبكرة 1 كجم</strong> شامل الضريبة، مع التوصيل لجميع مناطق السعودية. وعند الشراء بالباقة ينخفض السعر حتى <strong>55 ريال للبكرة</strong>.</p>
+          <p>سعر <a href="''' + ESUN_PLA_AR + '''">eSUN PLA Basic</a> و<a href="''' + ESUN_PETG_AR + '''">eSUN PETG-Basic</a> في Black Arrow 3D هو <strong><span data-b3d-price="esun-pla-basic-filament">65</span> ريالًا لبكرة 1 كجم</strong> شامل الضريبة، مع التوصيل لجميع مناطق السعودية. وعند الشراء بالباقة ينخفض السعر حتى <strong>60 ريالًا للبكرة</strong>.</p>
 
           <h2>أسعار الباقات</h2>
           <p>اخلط أي ألوان وأي علامات في سلة واحدة، والسلة تطبّق الباقة تلقائيًا دون كود:</p>
@@ -419,10 +419,10 @@ POSTS = [
             <table>
               <thead><tr><th>عدد البكرات في سلتك</th><th>الباقة</th><th>سعر بكرة eSUN</th><th>توفيرك</th></tr></thead>
               <tbody>
-                <tr><td>1–4</td><td>السعر العادي</td><td>60 ريال</td><td>–</td></tr>
-                <tr><td>5–9</td><td>باقة البداية</td><td>58 ريال</td><td>10 ريالات على 5</td></tr>
-                <tr><td>10–14</td><td>باقة الصانع</td><td>56 ريال</td><td>40 ريالًا على 10</td></tr>
-                <tr><td>15 فأكثر</td><td>باقة المحترفين</td><td>55 ريال</td><td>75 ريالًا على 15</td></tr>
+                <tr><td>1–4</td><td>السعر العادي</td><td>65 ريالًا</td><td>–</td></tr>
+                <tr><td>5–9</td><td>باقة البداية</td><td>63 ريالًا</td><td>10 ريالات على 5</td></tr>
+                <tr><td>10–14</td><td>باقة الصانع</td><td>61 ريالًا</td><td>40 ريالًا على 10</td></tr>
+                <tr><td>15 فأكثر</td><td>باقة المحترفين</td><td>60 ريالًا</td><td>75 ريالًا على 15</td></tr>
               </tbody>
             </table>
           </div>
@@ -455,14 +455,14 @@ POSTS = [
 
           <h2>أسئلة شائعة</h2>
           <h3>كم سعر فلمنت eSUN في السعودية؟</h3>
-          <p>60 ريال لبكرة 1 كجم من PLA Basic وPETG-Basic في Black Arrow 3D شامل الضريبة، وأقل في الباقات: 58 ريال من 5 بكرات، و56 ريال من 10، و55 ريال من 15.</p>
+          <p><span data-b3d-price="esun-pla-basic-filament">65</span> ريالًا لبكرة 1 كجم من PLA Basic وPETG-Basic في Black Arrow 3D شامل الضريبة، وأقل في الباقات: 63 ريالًا من 5 بكرات، و61 ريالًا من 10، و60 ريالًا من 15.</p>
           <h3>هل يمكنني خلط eSUN مع علامات أخرى في الباقة؟</h3>
           <p>نعم. كل بكرة فلمنت في السلة تُحسب في الباقة مهما كانت العلامة أو اللون، ما عدا TPU.</p>
           <h3>هل يعمل eSUN في وحدة AMS من بامبو لاب؟</h3>
           <p>نعم، البكرات مقاس 1.75 مم ووزن 1 كجم تُركّب مثل أي بكرة قياسية.</p>
 
           <div class="b3d-article__cta">
-            <p>eSUN PLA Basic وPETG-Basic بسعر 60 ريال، أو 55 ريال في باقة المحترفين.</p>
+            <p>eSUN PLA Basic وPETG-Basic بسعر 65 ريالًا، أو 60 ريالًا في باقة المحترفين.</p>
             <a href="''' + ESUN_PLA_AR + '''" class="btn btn-primary">تسوّق eSUN PLA Basic</a>
             <a href="''' + OFFERS_AR + '''" class="btn btn-outline">كوّن باقتك</a>
           </div>

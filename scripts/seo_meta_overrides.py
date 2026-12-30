@@ -48,10 +48,10 @@ OVERRIDES = {
         'بامبو لاب A1 أو A1 ميني أو A2L: ما الفرق وأيها تشتري؟',
         'مقارنة A1 ميني وA1 وA2L جنبًا إلى جنب: حجم الطباعة ومقاس الطابعة وباقات AMS lite والأسعار بالريال، لتختار طابعة بامبو لاب الصحيحة من أول مرة.'),
     '3d/blog/best-3d-printer-for-beginners-saudi-arabia/index.html': (
-        'Best 3D Printer for Beginners in Saudi Arabia: 2026 Top Picks',
+        'Best 3D Printer for Beginners in Saudi Arabia: 2027 Top Picks',
         'The best first 3D printer in Saudi Arabia by budget: A1 mini Combo, SparkX i7, A2L or an enclosed printer. Prices in SAR and what else to buy.'),
     '3d/ar/blog/best-3d-printer-for-beginners-saudi-arabia/index.html': (
-        'أفضل طابعة 3D للمبتدئين في السعودية 2026: اختياراتنا',
+        'أفضل طابعة 3D للمبتدئين في السعودية 2027: اختياراتنا',
         'أفضل طابعة ثلاثية الأبعاد أولى في السعودية حسب الميزانية: A1 ميني كومبو أو SparkX i7 أو A2L أو طابعة مغلقة، مع الأسعار بالريال وماذا تشتري معها.'),
     '3d/blog/bambu-lab-a1-mini-setup-guide/index.html': (
         'Bambu Lab A1 mini Setup: 7 Steps to Your First Print',
@@ -77,8 +77,8 @@ OVERRIDES = {
         'First Layer Not Sticking? Fix Bed Adhesion | Black Arrow 3D',
         'Prints coming loose, corners lifting or spaghetti on the bed? Fix bed adhesion with a clean plate, the right first layer, bed temperature and brims.'),
     '3d/blog/3d-printer-filament-price-saudi-arabia/index.html': (
-        '3D Printer Filament Price in Saudi Arabia 2026 | Black Arrow 3D',
-        'What 3D printer filament costs in Saudi Arabia in 2026: PLA, PLA+ and PETG prices per kg in SAR, the cost of any print, and how to spend less.'),
+        '3D Printer Filament Price in Saudi Arabia 2027 | Black Arrow 3D',
+        'What 3D printer filament costs in Saudi Arabia in 2027: PLA, PLA+ and PETG prices per kg in SAR, the cost of any print, and how to spend less.'),
     '3d/blog/bambu-a1-hotend-replacement-guide/index.html': (
         'Bambu A1 / A1 mini Hot End and Nozzle Guide | Black Arrow 3D',
         'When to replace the Bambu Lab A1 or A1 mini hot end, how the tool-free swap works, and which nozzle to choose: 0.2, 0.4, 0.6 or 0.8 mm.'),
@@ -128,8 +128,8 @@ OVERRIDES = {
         'Corporate Gifts & Bulk 3D Printing in Saudi Arabia | Black Arrow',
         'Bulk 3D printing for companies, events and schools in Saudi Arabia: logo keychains, corporate gifts, National Day giveaways and trophies. Quote on WhatsApp.'),
     '3d/ar/blog/3d-printer-filament-price-saudi-arabia/index.html': (
-        'أسعار فلمنت الطباعة 3D في السعودية 2026 | Black Arrow 3D',
-        'كم سعر فلمنت الطابعة ثلاثية الأبعاد في السعودية 2026: أسعار PLA وPLA+ وPETG للكيلو بالريال، وطريقة حساب تكلفة أي طبعة، وكيف تنفق أقل على الفلمنت.'),
+        'أسعار فلمنت الطباعة 3D في السعودية 2027 | Black Arrow 3D',
+        'كم سعر فلمنت الطابعة ثلاثية الأبعاد في السعودية 2027: أسعار PLA وPLA+ وPETG للكيلو بالريال، وطريقة حساب تكلفة أي طبعة، وكيف تنفق أقل على الفلمنت.'),
     '3d/ar/blog/bambu-lab-a1-mini-combo-review/index.html': (
         'مراجعة Bambu Lab A1 Mini Combo: المميزات والعيوب | Black Arrow 3D',
         'مراجعة Bambu Lab A1 mini Combo: السعر في السعودية، محتويات الصندوق، الطباعة بأربعة ألوان مع AMS lite، المواصفات، الحدود، ومقارنتها مع SparkX i7 وA2L.'),
@@ -150,7 +150,7 @@ OVERRIDES = {
         'Anycubic Kobra 3 Max Review: Worth It in Saudi Arabia?',
         'Anycubic Kobra 3 Max review for Saudi buyers: 420 x 420 x 500 mm build volume, SAR prices for the printer and Combo, specs, and how it compares with the A2L.'),
     '3d/blog/bambu-lab-a1-combo-review-saudi/index.html': (
-        'Bambu Lab A1 Combo Review: Worth It in 2026? (KSA)',
+        'Bambu Lab A1 Combo Review: Worth It in 2027? (KSA)',
         'Bambu Lab A1 Combo review for Saudi Arabia: 256 mm build volume, AMS lite for four colours, A1 vs A1 mini, setup tips and who should buy it.'),
     '3d/blog/bambu-lab-a1-mini-combo-review/index.html': (
         'Bambu Lab A1 mini Combo Review: Pros, Cons & Verdict',
@@ -193,14 +193,14 @@ OVERRIDES = {
         'اشترِ طابعات 3D أونلاين في السعودية: بامبو لاب Bambu Lab وCreality وElegoo وAnycubic وSnapmaker وFlashforge. الأسعار بالريال مع التوصيل لكل مناطق المملكة.'),
     # ---- 3D: review posts aim at 'review' searches; 'price' searches belong to the product pages (22 Dec 2026) ----
     '3d/blog/bambu-lab-p2s-combo-review-saudi/index.html': (
-        'Bambu Lab P2S Combo Review: Worth It in 2026? (KSA)',
+        'Bambu Lab P2S Combo Review: Worth It in 2027? (KSA)',
         'Bambu Lab P2S Combo with AMS 2 Pro in Saudi Arabia: specs, price in SAR, how it compares with the A1 and A2L, which filaments it opens up and who should buy it.'),
     '3d/blog/snapmaker-u1-multicolor-3d-printer-review/index.html': (
         'Snapmaker U1 Review: Pros, Cons & Verdict (KSA)',
         'Snapmaker U1 review: price in Saudi Arabia, specs, and how its 4-toolhead SnapSwap system compares to filament-swap multicolor printers like the Bambu Lab AMS.'),
     '3d/blog/flashforge-ad5x-price-saudi-arabia/index.html': (
         'Flashforge AD5X Review & Specs (Saudi Arabia) | Black Arrow 3D',
-        'Flashforge AD5X explained: 4-colour printing with the built-in IFS, CoreXY up to 600 mm/s, 220 mm build, 300 °C nozzle, multi-colour TPU, full specs, comparison and its 1,999 SAR price in Saudi Arabia.'),
+        'Flashforge AD5X explained: 4-colour printing with the built-in IFS, CoreXY up to 600 mm/s, 220 mm build, 300 °C nozzle, multi-colour TPU, full specs, comparison and its price in Saudi Arabia.'),
     '3d/ar/blog/bambu-lab-a1-combo-review-saudi/index.html': (
         'مراجعة بامبو لاب A1 كومبو: هل تستحق الشراء؟ | Black Arrow 3D',
         'مراجعة بامبو لاب A1 كومبو للسعودية: حجم طباعة 256 مم وAMS lite لأربعة ألوان، وما تطبعه بجودة، والمقارنة مع A1 ميني، ونصائح التشغيل، ولمن تناسب.'),
@@ -212,7 +212,7 @@ OVERRIDES = {
         'مراجعة Snapmaker U1: السعر في السعودية، المواصفات، وكيف يقارَن نظام SnapSwap بأربعة رؤوس طباعة مع أنظمة تبديل الفلمنت مثل AMS من بامبو لاب.'),
     '3d/ar/blog/flashforge-ad5x-price-saudi-arabia/index.html': (
         'مراجعة فلاش فورج AD5X ومواصفاتها | Black Arrow 3D',
-        'شرح فلاش فورج AD5X: طباعة بأربعة ألوان مع نظام IFS المدمج، وCoreXY بسرعة حتى 600 مم/ث، وحجم 220 مم، وفوهة 300 درجة، وTPU متعدد الألوان، والمواصفات والمقارنة وسعرها 1,999 ريال في السعودية.'),
+        'شرح فلاش فورج AD5X: طباعة بأربعة ألوان مع نظام IFS المدمج، وCoreXY بسرعة حتى 600 مم/ث، وحجم 220 مم، وفوهة 300 درجة، وTPU متعدد الألوان، والمواصفات والمقارنة وسعرها في السعودية.'),
 }
 
 

@@ -519,7 +519,7 @@ POSTS = [
               </tbody>
             </table>
           </div>
-          <p>Stock notes: the A1 mini printer-only version and the P2S printer-only version are currently out of stock, so the Combo versions above are the ones available now. The Bambu Lab A1 is also currently out of stock. Every printer order ships with free regular delivery anywhere in Saudi Arabia. For a deeper comparison of entry-level models, read the <a href="/3d/blog/best-3d-printer-for-beginners-saudi-arabia/">best 3D printer for beginners</a> and the <a href="/3d/blog/bambu-lab-a1-mini-combo-review/">Bambu Lab A1 mini Combo review</a>.</p>
+          <p>Stock notes: the A1 mini printer-only version and the P2S printer-only version are currently out of stock, so the Combo versions above are the ones available now. The Bambu Lab A1 Combo is back in stock, with a free 1 kg eSUN spool. Every printer order ships with free regular delivery anywhere in Saudi Arabia. For a deeper comparison of entry-level models, read the <a href="/3d/blog/best-3d-printer-for-beginners-saudi-arabia/">best 3D printer for beginners</a> and the <a href="/3d/blog/bambu-lab-a1-mini-combo-review/">Bambu Lab A1 mini Combo review</a>.</p>
           <p>For filament, <a href="/3d/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> is currently <span data-b3d-price="kingroon-pla-basic-filament">65</span> SAR per 1&nbsp;kg spool in many bright colors.</p>
 
           <h2>Project ideas for kids</h2>
@@ -630,7 +630,7 @@ POSTS = [
               </tbody>
             </table>
           </div>
-          <p>ملاحظات التوفر: نسخة A1 mini دون AMS ونسخة P2S دون AMS غير متوفرتين حاليًا، لذلك نسخ الكومبو أعلاه هي المتاحة الآن. وطابعة Bambu Lab A1 غير متوفرة حاليًا أيضًا. وكل طلب طابعة يُشحن بتوصيل عادي مجاني إلى أي مكان في السعودية. ولمقارنة أعمق بين طرازات البداية، اقرأ <a href="/3d/ar/blog/best-3d-printer-for-beginners-saudi-arabia/">أفضل طابعة ثلاثية الأبعاد للمبتدئين</a> و<a href="/3d/ar/blog/bambu-lab-a1-mini-combo-review/">مراجعة Bambu Lab A1 mini Combo</a>.</p>
+          <p>ملاحظات التوفر: نسخة A1 mini دون AMS ونسخة P2S دون AMS غير متوفرتين حاليًا، لذلك نسخ الكومبو أعلاه هي المتاحة الآن. وعادت Bambu Lab A1 كومبو إلى المخزون، ومعها بكرة eSUN مجانية وزن 1 كجم. وكل طلب طابعة يُشحن بتوصيل عادي مجاني إلى أي مكان في السعودية. ولمقارنة أعمق بين طرازات البداية، اقرأ <a href="/3d/ar/blog/best-3d-printer-for-beginners-saudi-arabia/">أفضل طابعة ثلاثية الأبعاد للمبتدئين</a> و<a href="/3d/ar/blog/bambu-lab-a1-mini-combo-review/">مراجعة Bambu Lab A1 mini Combo</a>.</p>
           <p>أما الفلمنت، فسعر <a href="/3d/ar/product/kingroon-pla-basic-filament/">KINGROON PLA Basic</a> حاليًا <span data-b3d-price="kingroon-pla-basic-filament">65</span> ريالًا للبكرة بوزن 1 كجم بألوان زاهية كثيرة.</p>
 
           <h2>أفكار مشاريع للأطفال</h2>

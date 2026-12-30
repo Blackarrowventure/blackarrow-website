@@ -27,7 +27,7 @@ POSTS = [
             'card': ('Filament guide', '6 min read', 'eSUN PLA Basic vs PETG-Basic: official settings, strength and heat compared, Bambu Lab use, drying and colours.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>Buy <a href="''' + PLA + '''">eSUN PLA Basic</a> for models, decor, gifts, prototypes and school projects: it is stiffer, prints more easily and runs fast, up to <strong>300&nbsp;mm/s</strong> according to eSUN. Buy <a href="''' + PETG + '''">eSUN PETG-Basic</a> for parts that get warm, sit outside or take knocks: it takes more heat before it deforms and absorbs impacts better. Both are <strong>60&nbsp;SAR per 1&nbsp;kg spool</strong> at Black Arrow 3D, VAT included, 1.75&nbsp;mm, and eSUN says both work across the full Bambu Lab range.</p>
+          <p>Buy <a href="''' + PLA + '''">eSUN PLA Basic</a> for models, decor, gifts, prototypes and school projects: it is stiffer, prints more easily and runs fast, up to <strong>300&nbsp;mm/s</strong> according to eSUN. Buy <a href="''' + PETG + '''">eSUN PETG-Basic</a> for parts that get warm, sit outside or take knocks: it takes more heat before it deforms and absorbs impacts better. Both are <strong><span data-b3d-price="esun-pla-basic-filament">65</span>&nbsp;SAR per 1&nbsp;kg spool</strong> at Black Arrow 3D, VAT included, 1.75&nbsp;mm, and eSUN says both work across the full Bambu Lab range.</p>
 
           <h2>Official print settings</h2>
           <p>These are eSUN's recommended settings from its official product pages:</p>
@@ -75,7 +75,7 @@ POSTS = [
           <p>eSUN says its filaments are compatible with the full Bambu Lab range and publishes Bambu Lab default settings on its website. The simple route in Bambu Studio is to pick a <em>Generic PLA</em> or <em>Generic PETG</em> profile and set eSUN's temperatures from the table above. For PETG on a smooth plate, a thin layer of glue helps the part release cleanly. Our <a href="/3d/blog/best-filament-for-bambu-lab-a1-ams-lite/">filament guide for the Bambu Lab A1 and AMS lite</a> covers the A1 series in more detail.</p>
 
           <h2>Colours and price</h2>
-          <p>Both are <strong>60&nbsp;SAR per 1&nbsp;kg spool</strong> at Black Arrow 3D, VAT included, which works out at about <strong>0.06&nbsp;SAR per gram</strong>: a 50&nbsp;g phone stand uses about 3&nbsp;SAR of filament.</p>
+          <p>Both are <strong><span data-b3d-price="esun-pla-basic-filament">65</span>&nbsp;SAR per 1&nbsp;kg spool</strong> at Black Arrow 3D, VAT included, which works out at about <strong>0.065&nbsp;SAR per gram</strong>: a 50&nbsp;g phone stand uses about 3&nbsp;SAR of filament.</p>
           <ul>
             <li><strong>eSUN PLA Basic</strong>, 16 colours: Black, Aqua, Peak Green, RGB Red, Barbie Pink, Brown, White, Grey, Gold, Blue, Dark Blue, Green, Yellow, Orange, Pink and Purple.</li>
             <li><strong>eSUN PETG-Basic</strong>, 6 colours: Blue, Red, Silver, Grey, White and Black.</li>
@@ -94,10 +94,10 @@ POSTS = [
           <h3>Which is stronger, PLA Basic or PETG-Basic?</h3>
           <p>It depends on what you mean. In eSUN's data PLA Basic is stronger in pulling and bending and much stiffer; PETG-Basic absorbs more impact and takes more heat.</p>
           <h3>How much is eSUN filament in Saudi Arabia?</h3>
-          <p>At Black Arrow 3D, eSUN PLA Basic and eSUN PETG-Basic are 60&nbsp;SAR per 1&nbsp;kg spool, VAT included, with delivery across Saudi Arabia.</p>
+          <p>At Black Arrow 3D, eSUN PLA Basic and eSUN PETG-Basic are <span data-b3d-price="esun-pla-basic-filament">65</span>&nbsp;SAR per 1&nbsp;kg spool, VAT included, with delivery across Saudi Arabia.</p>
 
           <div class="b3d-article__cta">
-            <p>eSUN PLA Basic and PETG-Basic, 60 SAR per kilo.</p>
+            <p>eSUN PLA Basic and PETG-Basic, 65 SAR per kilo.</p>
             <a href="''' + PLA + '''" class="btn btn-primary">Shop eSUN PLA Basic</a>
             <a href="''' + PETG + '''" class="btn btn-outline">Shop eSUN PETG-Basic</a>
           </div>
@@ -121,7 +121,7 @@ POSTS = [
             'card': ('دليل الفلمنت', '6 دقائق قراءة', 'فلمنت eSUN PLA Basic مقابل PETG-Basic: الإعدادات الرسمية ومقارنة القوة والحرارة والاستخدام مع بامبو لاب والتجفيف والألوان.'),
             'body': '''
           <h2>الإجابة المختصرة</h2>
-          <p>اشترِ <a href="''' + PLA_AR + '''">eSUN PLA Basic</a> للمجسمات والديكور والهدايا والنماذج الأولية والمشاريع المدرسية: فهو أصلب وأسهل طباعة وسريع، حتى <strong>300 مم/ث</strong> حسب eSUN. واشترِ <a href="''' + PETG_AR + '''">eSUN PETG-Basic</a> للقطع التي تسخن أو توضع في الخارج أو تتعرض للصدمات: فهو يتحمل حرارة أعلى قبل أن يتشوه ويمتص الصدمات أفضل. سعر كل منهما <strong>60 ريالًا لبكرة 1 كجم</strong> في Black Arrow 3D شامل الضريبة، بقطر 1.75 مم، وتقول eSUN إن كليهما يعمل مع جميع طابعات بامبو لاب.</p>
+          <p>اشترِ <a href="''' + PLA_AR + '''">eSUN PLA Basic</a> للمجسمات والديكور والهدايا والنماذج الأولية والمشاريع المدرسية: فهو أصلب وأسهل طباعة وسريع، حتى <strong>300 مم/ث</strong> حسب eSUN. واشترِ <a href="''' + PETG_AR + '''">eSUN PETG-Basic</a> للقطع التي تسخن أو توضع في الخارج أو تتعرض للصدمات: فهو يتحمل حرارة أعلى قبل أن يتشوه ويمتص الصدمات أفضل. سعر كل منهما <strong><span data-b3d-price="esun-pla-basic-filament">65</span> ريالًا لبكرة 1 كجم</strong> في Black Arrow 3D شامل الضريبة، بقطر 1.75 مم، وتقول eSUN إن كليهما يعمل مع جميع طابعات بامبو لاب.</p>
 
           <h2>إعدادات الطباعة الرسمية</h2>
           <p>هذه هي الإعدادات الموصى بها من eSUN في صفحات منتجاتها الرسمية:</p>
@@ -169,7 +169,7 @@ POSTS = [
           <p>تقول eSUN إن فلمنتاتها متوافقة مع جميع طابعات بامبو لاب، وتنشر إعدادات بامبو لاب الافتراضية على موقعها. الطريقة الأسهل في Bambu Studio هي اختيار ملف <em>Generic PLA</em> أو <em>Generic PETG</em> وضبط حرارة eSUN من الجدول أعلاه. ومع PETG على اللوح الأملس تساعد طبقة رقيقة من الغراء على فصل القطعة بسهولة. ويشرح <a href="/3d/ar/blog/best-filament-for-bambu-lab-a1-ams-lite/">دليل الفلمنت لطابعة بامبو لاب A1 وAMS lite</a> سلسلة A1 بتفصيل أكثر.</p>
 
           <h2>الألوان والسعر</h2>
-          <p>سعر كل منهما <strong>60 ريالًا لبكرة 1 كجم</strong> في Black Arrow 3D شامل الضريبة، أي حوالي <strong>0.06 ريال للجرام</strong>: حامل جوال وزنه 50 جم يستهلك فلمنت بحوالي 3 ريالات.</p>
+          <p>سعر كل منهما <strong><span data-b3d-price="esun-pla-basic-filament">65</span> ريالًا لبكرة 1 كجم</strong> في Black Arrow 3D شامل الضريبة، أي حوالي <strong>0.065 ريال للجرام</strong>: حامل جوال وزنه 50 جم يستهلك فلمنت بحوالي 3 ريالات.</p>
           <ul>
             <li><strong>eSUN PLA Basic</strong> بـ16 لونًا: أسود، أزرق مائي، أخضر فاتح، أحمر RGB، وردي باربي، بني، أبيض، رمادي، ذهبي، أزرق، أزرق داكن، أخضر، أصفر، برتقالي، وردي، بنفسجي.</li>
             <li><strong>eSUN PETG-Basic</strong> بستة ألوان: أزرق، أحمر، فضي، رمادي، أبيض، أسود.</li>
@@ -188,10 +188,10 @@ POSTS = [
           <h3>أيهما أقوى، PLA Basic أم PETG-Basic؟</h3>
           <p>يعتمد على المقصود. حسب بيانات eSUN فإن PLA Basic أقوى عند الشد والانحناء وأصلب بكثير، أما PETG-Basic فيمتص صدمات أكثر ويتحمل حرارة أعلى.</p>
           <h3>كم سعر فلمنت eSUN في السعودية؟</h3>
-          <p>في Black Arrow 3D سعر eSUN PLA Basic وeSUN PETG-Basic هو 60 ريالًا لبكرة 1 كجم شامل الضريبة، مع التوصيل لكل مناطق السعودية.</p>
+          <p>في Black Arrow 3D سعر eSUN PLA Basic وeSUN PETG-Basic هو <span data-b3d-price="esun-pla-basic-filament">65</span> ريالًا لبكرة 1 كجم شامل الضريبة، مع التوصيل لكل مناطق السعودية.</p>
 
           <div class="b3d-article__cta">
-            <p>فلمنت eSUN PLA Basic وPETG-Basic بسعر 60 ريالًا للكيلو.</p>
+            <p>فلمنت eSUN PLA Basic وPETG-Basic بسعر 65 ريالًا للكيلو.</p>
             <a href="''' + PLA_AR + '''" class="btn btn-primary">تسوّق eSUN PLA Basic</a>
             <a href="''' + PETG_AR + '''" class="btn btn-outline">تسوّق eSUN PETG-Basic</a>
           </div>

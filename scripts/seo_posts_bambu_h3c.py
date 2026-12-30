@@ -31,7 +31,7 @@ POSTS = [
             'card': ('Printer guide', '7 min read', 'Bambu Lab’s first tool changer: 9 PrintTools, 6-second switch, AMS 3H drying, specs and Saudi price.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>The <a href="''' + H3C + '''">Bambu Lab H3C</a> is a multi-material printer built around a tool changer. Instead of one nozzle that purges every time the colour changes, it parks nine complete PrintTools on a rack and picks up the one it needs. Bambu Lab says a material switch takes about <strong>6 seconds</strong> with very little purge. It comes with the new <strong>AMS 3H</strong>, which holds nine spools in a sealed chamber and dries two at up to 85&nbsp;°C. It is <strong>coming soon to Black Arrow 3D at 18,199&nbsp;SAR</strong> (H3C with AMS 3H, VAT included), with delivery across Saudi Arabia.</p>
+          <p>The <a href="''' + H3C + '''">Bambu Lab H3C</a> is a multi-material printer built around a tool changer. Instead of one nozzle that purges every time the colour changes, it parks nine complete PrintTools on a rack and picks up the one it needs. Bambu Lab says a material switch takes about <strong>6 seconds</strong> with very little purge. It comes with the new <strong>AMS 3H</strong>, which holds nine spools in a sealed chamber and dries two at up to 85&nbsp;°C. It is <strong>in stock at Black Arrow 3D at <span data-b3d-price="bambu-lab-h3c">18,199</span>&nbsp;SAR</strong> (H3C with AMS 3H, VAT included), with delivery across Saudi Arabia.</p>
 
           <h2>What is new: a real tool changer</h2>
           <p>Bambu Lab calls the system <strong>Swaptek</strong>. Each of the nine PrintTools has its own filament path and its own heating, so a colour change is a tool swap, not a long purge through one hot end. Bambu Lab's <em>Active Pre-Heat</em> warms the next tool before it is needed, which is how it reaches the 6-second switch with low priming. Because each tool is independent, the H3C can also:</p>
@@ -80,7 +80,7 @@ POSTS = [
                 <tr><td>Max nozzle temperature</td><td>350&nbsp;°C</td><td>350&nbsp;°C</td><td>350&nbsp;°C</td><td>300&nbsp;°C</td></tr>
                 <tr><td>Max speed</td><td>1,400&nbsp;mm/s</td><td>1,000&nbsp;mm/s</td><td>1,000&nbsp;mm/s</td><td>500&nbsp;mm/s</td></tr>
                 <tr><td>Heated chamber</td><td>up to 65&nbsp;°C</td><td>up to 65&nbsp;°C</td><td>up to 65&nbsp;°C</td><td>not listed</td></tr>
-                <tr><td>Price at Black Arrow 3D</td><td>18,199&nbsp;SAR</td><td>15,990&nbsp;SAR</td><td>13,999&nbsp;SAR</td><td>5,699&nbsp;SAR</td></tr>
+                <tr><td>Price at Black Arrow 3D</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span>&nbsp;SAR</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span>&nbsp;SAR</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,099</span>&nbsp;SAR</td><td><span data-b3d-price="snapmaker-u1">5,499</span>&nbsp;SAR</td></tr>
               </tbody>
             </table>
           </div>
@@ -135,7 +135,7 @@ POSTS = [
             'card': ('دليل الطابعات', '7 دقائق قراءة', 'أول طابعة من بامبو لاب بتغيير الأدوات: 9 أدوات، وتبديل في 6 ثوانٍ، وتجفيف AMS 3H، والمواصفات والسعر في السعودية.'),
             'body': '''
           <h2>الإجابة المختصرة</h2>
-          <p><a href="''' + H3C_AR + '''">بامبو لاب H3C</a> طابعة متعددة المواد مبنية حول نظام تغيير الأدوات. فبدلًا من فوهة واحدة تُفرغ المادة في كل تغيير لون، تضع تسع أدوات طباعة كاملة على حامل وتلتقط الأداة التي تحتاجها. وتقول بامبو لاب إن تبديل المادة يستغرق نحو <strong>6 ثوانٍ</strong> بهدر قليل جدًا. وتأتي مع نظام <strong>AMS 3H</strong> الجديد الذي يحفظ تسع بكرات في حجرة محكمة ويجفف بكرتين على حرارة تصل إلى 85 درجة. وهي <strong>قريبًا في Black Arrow 3D بسعر 18,199 ريالًا</strong> (H3C مع AMS 3H شامل الضريبة) مع التوصيل لجميع مناطق السعودية.</p>
+          <p><a href="''' + H3C_AR + '''">بامبو لاب H3C</a> طابعة متعددة المواد مبنية حول نظام تغيير الأدوات. فبدلًا من فوهة واحدة تُفرغ المادة في كل تغيير لون، تضع تسع أدوات طباعة كاملة على حامل وتلتقط الأداة التي تحتاجها. وتقول بامبو لاب إن تبديل المادة يستغرق نحو <strong>6 ثوانٍ</strong> بهدر قليل جدًا. وتأتي مع نظام <strong>AMS 3H</strong> الجديد الذي يحفظ تسع بكرات في حجرة محكمة ويجفف بكرتين على حرارة تصل إلى 85 درجة. وهي <strong>متوفرة الآن في Black Arrow 3D بسعر <span data-b3d-price="bambu-lab-h3c">18,199</span> ريالًا</strong> (H3C مع AMS 3H شامل الضريبة) مع التوصيل لجميع مناطق السعودية.</p>
 
           <h2>الجديد: تغيير أدوات حقيقي</h2>
           <p>تسمي بامبو لاب هذا النظام <strong>Swaptek</strong>. لكل أداة من الأدوات التسع مسار فيلامنت وتسخين خاص بها، فيصبح تغيير اللون تبديلًا للأداة لا تفريغًا طويلًا عبر هوت إند واحد. وتقوم ميزة <em>Active Pre-Heat</em> بتسخين الأداة التالية قبل الحاجة إليها، وبهذا تصل إلى التبديل في 6 ثوانٍ بتحضير قليل. ولأن كل أداة مستقلة، تستطيع H3C أيضًا:</p>
@@ -184,7 +184,7 @@ POSTS = [
                 <tr><td>أقصى حرارة للفوهة</td><td>350 درجة</td><td>350 درجة</td><td>350 درجة</td><td>300 درجة</td></tr>
                 <tr><td>أقصى سرعة</td><td>1,400 مم/ث</td><td>1,000 مم/ث</td><td>1,000 مم/ث</td><td>500 مم/ث</td></tr>
                 <tr><td>حجرة مسخّنة</td><td>حتى 65 درجة</td><td>حتى 65 درجة</td><td>حتى 65 درجة</td><td>غير مذكور</td></tr>
-                <tr><td>السعر في Black Arrow 3D</td><td>18,199 ريالًا</td><td>15,990 ريالًا</td><td>13,999 ريالًا</td><td>5,699 ريالًا</td></tr>
+                <tr><td>السعر في Black Arrow 3D</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span> ريالًا</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريالًا</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,099</span> ريالًا</td><td><span data-b3d-price="snapmaker-u1">5,499</span> ريالًا</td></tr>
               </tbody>
             </table>
           </div>

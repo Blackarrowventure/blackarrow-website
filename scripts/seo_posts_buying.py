@@ -12,9 +12,9 @@ POSTS = [
     {
         'slug': 'where-to-buy-3d-printer-saudi-arabia',
         'en': {
-            'headline': 'Where to Buy a 3D Printer in Saudi Arabia: Local vs Import (2026)',
-            'title': 'Where to Buy a 3D Printer in KSA (2026) | Black Arrow 3D',
-            'desc': 'Where to buy a 3D printer in Saudi Arabia in 2026: local store vs Amazon or Noon vs overseas, and what to check on stock, plug, warranty, delivery and filament.',
+            'headline': 'Where to Buy a 3D Printer in Saudi Arabia: Local vs Import (2027)',
+            'title': 'Where to Buy a 3D Printer in KSA (2027) | Black Arrow 3D',
+            'desc': 'Where to buy a 3D printer in Saudi Arabia in 2027: local store vs Amazon or Noon vs overseas, and what to check on stock, plug, warranty, delivery and filament.',
             'meta_line': 'Buying guide &middot; October 15, 2026 &middot; 8 min read',
             'lead': 'You can buy a 3D printer in Saudi Arabia from a local specialist store, from a marketplace like Amazon.sa or Noon, or directly from overseas. Here is how the three routes compare, and the eight things to check before you pay.',
             'card': ('Buying guide', '8 min read', 'Local store, marketplace or overseas: how the three ways to buy a 3D printer in Saudi Arabia compare, and what to check first.'),
@@ -436,7 +436,7 @@ POSTS = [
     {
         'slug': 'bambu-lab-printers-saudi-arabia-prices',
         'en': {
-            'headline': 'Bambu Lab Printers in Saudi Arabia: Prices and Lineup (2026)',
+            'headline': 'Bambu Lab Printers in Saudi Arabia: Prices and Lineup (2027)',
             'title': 'Bambu Lab Printer Prices in Saudi Arabia | Black Arrow 3D',
             'desc': 'Bambu Lab printer prices in Saudi Arabia, from the A1 mini to the H2C and the new H3C: current SAR prices, stock, who each suits, and combo vs standalone.',
             'meta_line': 'Buying guide &middot; Updated November 5, 2026 &middot; 9 min read',
@@ -444,7 +444,7 @@ POSTS = [
             'card': ('Buying guide', '8 min read', 'All eleven Bambu Lab printers we sell in Saudi Arabia, including the H3C, with current SAR prices, stock and who each one is for.'),
             'body': '''
           <h2>Quick answer</h2>
-          <p>Black Arrow 3D lists eleven Bambu Lab printers, from the <strong>A1 mini</strong> (from <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span>&nbsp;SAR) to the <strong>H2C</strong> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span>&nbsp;SAR), plus the new <strong>H3C</strong> tool changer, coming soon at <span data-b3d-price="bambu-lab-h3c">18,199</span>&nbsp;SAR. Prices on this page update from our catalog and include VAT, and the table below shows today’s stock for every version. For most beginners the A1 mini Combo is the easiest start; the A2L suits anyone who needs bigger prints; the P1S and P2S are the enclosed choices for daily production; the X2D and H2D print two materials in one job; and the H2S, X1E, H2C and H3C are for large or engineering-grade work.</p>
+          <p>Black Arrow 3D lists eleven Bambu Lab printers, from the <strong>A1 mini</strong> (from <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span>&nbsp;SAR) to the <strong>H2C</strong> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span>&nbsp;SAR), plus the new <strong>H3C</strong> tool changer, in stock now at <span data-b3d-price="bambu-lab-h3c">18,199</span>&nbsp;SAR. Prices on this page update from our catalog and include VAT, and the table below shows today’s stock for every version. For most beginners the A1 mini Combo is the easiest start; the A2L suits anyone who needs bigger prints; the P1S and P2S are the enclosed choices for daily production; the X2D and H2D print two materials in one job; and the H2S, X1E, H2C and H3C are for large or engineering-grade work.</p>
 
           <h2>The lineup at a glance</h2>
           <div class="b3d-table-wrap">
@@ -484,7 +484,7 @@ POSTS = [
           <p><strong>Who it is for:</strong> cosplay makers, home decor, bigger models and small businesses that print large items. Compare it in <a href="/3d/blog/bambu-lab-a1-vs-a1-mini-vs-a2l/">A1 vs A1 mini vs A2L</a>.</p>
 
           <h2>Bambu Lab P1S: the proven enclosed printer</h2>
-          <p>The <a href="/3d/product/bambu-lab-p1s/">P1S</a> is the enclosed P-series printer with a 256 x 256 x 256&nbsp;mm build volume, a 300&nbsp;°C hot end, a 100&nbsp;°C bed, 500&nbsp;mm/s top speed and 20,000&nbsp;mm/s² acceleration, with an activated-carbon filter. We sell it as a printer only at 3,499&nbsp;SAR; add an AMS any time for multi-color printing.</p>
+          <p>The <a href="/3d/product/bambu-lab-p1s/">P1S</a> is the enclosed P-series printer with a 256 x 256 x 256&nbsp;mm build volume, a 300&nbsp;°C hot end, a 100&nbsp;°C bed, 500&nbsp;mm/s top speed and 20,000&nbsp;mm/s² acceleration, with an activated-carbon filter. We sell it as a printer only at <span data-b3d-price="bambu-lab-p1s">3,750</span>&nbsp;SAR; add an AMS any time for multi-color printing.</p>
           <p><strong>Who it is for:</strong> makers who want an enclosed printer for ABS and ASA at a lower price than the P2S.</p>
 
           <h2>Bambu Lab P2S Combo: enclosed daily production</h2>
@@ -492,24 +492,24 @@ POSTS = [
           <p><strong>Who it is for:</strong> workshops, sellers and anyone running repeat orders who wants an enclosed machine. The Combo adds the AMS 2 Pro for multi-color printing.</p>
 
           <h2>Bambu Lab X2D AMS Combo: two nozzles on a desk</h2>
-          <p>The <a href="/3d/product/bambu-lab-x2d-combo/">X2D</a> is a compact, enclosed dual-nozzle printer with a 256 x 256 x 260&nbsp;mm build volume, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. Two nozzles print two materials or colors in one job with much less waste. The AMS Combo (7,899&nbsp;SAR) includes the AMS 2 Pro.</p>
+          <p>The <a href="/3d/product/bambu-lab-x2d-combo/">X2D</a> is a compact, enclosed dual-nozzle printer with a 256 x 256 x 260&nbsp;mm build volume, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. Two nozzles print two materials or colors in one job with much less waste. The AMS Combo (<span data-b3d-price="bambu-lab-x2d-combo">7,800</span>&nbsp;SAR) includes the AMS 2 Pro.</p>
           <p><strong>Who it is for:</strong> designers and small businesses who want dual-material prints, such as dissolvable supports, without a large machine.</p>
 
           <h2>Bambu Lab H2S AMS Combo: big single-nozzle prints</h2>
-          <p>The <a href="/3d/product/bambu-lab-h2s-combo/">H2S</a> has a 340 x 320 x 340&nbsp;mm build volume, a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (9,999&nbsp;SAR) includes the AMS 2 Pro and is available to pre-order.</p>
+          <p>The <a href="/3d/product/bambu-lab-h2s-combo/">H2S</a> has a 340 x 320 x 340&nbsp;mm build volume, a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (<span data-b3d-price="bambu-lab-h2s-combo">9,260</span>&nbsp;SAR) includes the AMS 2 Pro and is in stock.</p>
           <p><strong>Who it is for:</strong> anyone printing large cosplay, props and prototypes in one piece, including engineering materials.</p>
 
           <h2>Bambu Lab X1E Combo: built for companies</h2>
-          <p>The <a href="/3d/product/bambu-lab-x1e-combo/">X1E</a> is the enterprise edition of the X1 series: a 256 x 256 x 256&nbsp;mm build volume, a 320&nbsp;°C hardened-steel hot end, a 120&nbsp;°C bed, an actively heated chamber up to 60&nbsp;°C, and Ethernet with WPA2-Enterprise and LAN-only mode for business networks. The Combo (11,999&nbsp;SAR) includes the AMS.</p>
+          <p>The <a href="/3d/product/bambu-lab-x1e-combo/">X1E</a> is the enterprise edition of the X1 series: a 256 x 256 x 256&nbsp;mm build volume, a 320&nbsp;°C hardened-steel hot end, a 120&nbsp;°C bed, an actively heated chamber up to 60&nbsp;°C, and Ethernet with WPA2-Enterprise and LAN-only mode for business networks. The Combo (<span data-b3d-price="bambu-lab-x1e-combo">11,999</span>&nbsp;SAR) includes the AMS.</p>
           <p><strong>Who it is for:</strong> companies, schools and labs that print engineering materials on a secured network.</p>
 
           <h2>Bambu Lab H2D AMS Combo: the dual-nozzle flagship</h2>
-          <p>The <a href="/3d/product/bambu-lab-h2d-combo/">H2D</a> prints with two nozzles across a 350 x 320 x 325&nbsp;mm build volume, with a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (13,999&nbsp;SAR) includes the AMS 2 Pro and is available to pre-order.</p>
+          <p>The <a href="/3d/product/bambu-lab-h2d-combo/">H2D</a> prints with two nozzles across a 350 x 320 x 325&nbsp;mm build volume, with a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (<span data-b3d-price="bambu-lab-h2d-combo">13,099</span>&nbsp;SAR) includes the AMS 2 Pro and is in stock.</p>
           <p><strong>Who it is for:</strong> studios and workshops that print large multi-material parts and engineering materials.</p>
 
           <h2>Bambu Lab H2C: professional tier</h2>
           <p>The H2C is a professional-tier, enclosed printer with a 330 x 320 x 325&nbsp;mm build volume, a 350&nbsp;°C hot end, chamber temperatures up to 65&nbsp;°C and a top speed of 1,000&nbsp;mm/s. It handles PLA, PETG, TPU, ABS, ASA, PA and similar materials depending on settings, and weighs 32.5&nbsp;kg. Multi-color and multi-material capability depends on configuration.</p>
-          <p><strong>Who it is for:</strong> workshops, retailers and engineering users who need higher output and advanced materials. It is listed at 15,990&nbsp;SAR; check the product page for availability.</p>
+          <p><strong>Who it is for:</strong> workshops, retailers and engineering users who need higher output and advanced materials. It is <span data-b3d-price="bambu-lab-h2c-combo">15,990</span>&nbsp;SAR and in stock now.</p>
 
           <h2>Bambu Lab H3C: the tool changer</h2>
           <p>The <a href="/3d/product/bambu-lab-h3c/">H3C</a> is Bambu Lab’s tool-changing printer: 9 PrintTools on a Swaptek tool changer, a material switch of about 6 seconds (Bambu Lab figure), a 330 x 320 x 325&nbsp;mm build volume, a 350&nbsp;°C hot end, a 120&nbsp;°C bed and active chamber heating up to 65&nbsp;°C. It comes with the AMS 3H, which holds 9 spools and dries filament at up to 85&nbsp;°C. It is in stock at <span data-b3d-price="bambu-lab-h3c">18,199</span>&nbsp;SAR; read the full <a href="/3d/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">H3C guide</a>.</p>
@@ -521,7 +521,7 @@ POSTS = [
           <h2>AMS lite vs AMS 2 Pro</h2>
           <ul>
             <li><strong>AMS lite</strong> pairs with the A-series (A1 mini, A1, A2L). It supports up to 4 colors or materials with automatic spool switching.</li>
-            <li><strong>AMS 2 Pro</strong> is the multi-color unit in the P2S, X2D, H2S and H2D Combos, and it also dries filament at up to 65&nbsp;°C. It is sold on its own too (<a href="/3d/product/bambu-ams-2-pro/">2,299&nbsp;SAR</a>), as is the single-spool <a href="/3d/product/bambu-ams-ht/">AMS HT</a> (<span data-b3d-price="bambu-ams-ht">999</span>&nbsp;SAR), which dries at up to 85&nbsp;°C.</li>
+            <li><strong>AMS 2 Pro</strong> is the multi-color unit in the P2S, X2D, H2S and H2D Combos, and it also dries filament at up to 65&nbsp;°C. It is sold on its own too (<a href="/3d/product/bambu-ams-2-pro/"><span data-b3d-price="bambu-ams-2-pro">2,299</span>&nbsp;SAR</a>), as is the single-spool <a href="/3d/product/bambu-ams-ht/">AMS HT</a> (<span data-b3d-price="bambu-ams-ht">999</span>&nbsp;SAR), which dries at up to 85&nbsp;°C.</li>
           </ul>
           <p>The simple rule: the AMS unit follows the printer you choose. If you are unsure, read <a href="/3d/blog/multi-color-3d-printing-explained/">multi-color 3D printing explained</a> or ask us on WhatsApp.</p>
 
@@ -553,7 +553,7 @@ POSTS = [
 ''',
         },
         'ar': {
-            'headline': 'طابعات Bambu Lab في السعودية: الأسعار والطرازات (2026)',
+            'headline': 'طابعات Bambu Lab في السعودية: الأسعار والطرازات (2027)',
             'title': 'أسعار طابعات Bambu Lab في السعودية | Black Arrow 3D',
             'desc': 'أسعار طابعات Bambu Lab في السعودية من A1 mini إلى H2C وH3C الجديدة: الأسعار الحالية بالريال والمخزون، ولمن تناسب كل طابعة، والكومبو أم المنفردة.',
             'meta_line': 'دليل شراء &middot; تحديث 5 نوفمبر 2026 &middot; 9 دقائق قراءة',
@@ -561,7 +561,7 @@ POSTS = [
             'card': ('دليل شراء', '8 دقائق قراءة', 'طابعات Bambu Lab الإحدى عشرة التي نبيعها في السعودية ومنها H3C، بالأسعار الحالية والمخزون ولمن تناسب كل واحدة.'),
             'body': '''
           <h2>الإجابة المختصرة</h2>
-          <p>يعرض Black Arrow 3D إحدى عشرة طابعة من Bambu Lab، من <strong>A1 mini</strong> (من <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span> ريالًا) إلى <strong>H2C</strong> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريالًا)، إضافة إلى طابعة تغيير الأدوات الجديدة <strong>H3C</strong> التي تتوفر قريباً بسعر <span data-b3d-price="bambu-lab-h3c">18,199</span> ريالًا. تتحدث الأسعار في هذه الصفحة من كتالوجنا وهي شاملة ضريبة القيمة المضافة، ويعرض الجدول أدناه المخزون الحالي لكل نسخة. لمعظم المبتدئين تُعد A1 mini كومبو أسهل بداية، وتناسب A2L من يحتاج إلى طبعات أكبر، وP1S وP2S هما الخياران المغلقان للإنتاج اليومي، وX2D وH2D تطبعان خامتين في مهمة واحدة، أما H2S وX1E وH2C وH3C فللأعمال الكبيرة والخامات الهندسية.</p>
+          <p>يعرض Black Arrow 3D إحدى عشرة طابعة من Bambu Lab، من <strong>A1 mini</strong> (من <span data-b3d-price="bambu-lab-a1-mini|Standalone (printer only)">1,799</span> ريالًا) إلى <strong>H2C</strong> (<span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريالًا)، إضافة إلى طابعة تغيير الأدوات الجديدة <strong>H3C</strong> المتوفرة الآن بسعر <span data-b3d-price="bambu-lab-h3c">18,199</span> ريالًا. تتحدث الأسعار في هذه الصفحة من كتالوجنا وهي شاملة ضريبة القيمة المضافة، ويعرض الجدول أدناه المخزون الحالي لكل نسخة. لمعظم المبتدئين تُعد A1 mini كومبو أسهل بداية، وتناسب A2L من يحتاج إلى طبعات أكبر، وP1S وP2S هما الخياران المغلقان للإنتاج اليومي، وX2D وH2D تطبعان خامتين في مهمة واحدة، أما H2S وX1E وH2C وH3C فللأعمال الكبيرة والخامات الهندسية.</p>
 
           <h2>الطرازات بنظرة سريعة</h2>
           <div class="b3d-table-wrap">
@@ -601,7 +601,7 @@ POSTS = [
           <p><strong>لمن تناسب:</strong> صنّاع الكوسبلاي، والديكور المنزلي، والمجسمات الكبيرة، والمشاريع الصغيرة التي تطبع قطعًا كبيرة. قارنها في <a href="/3d/ar/blog/bambu-lab-a1-vs-a1-mini-vs-a2l/">مقارنة A1 وA1 mini وA2L</a>.</p>
 
           <h2>Bambu Lab P1S: الطابعة المغلقة المجرّبة</h2>
-          <p><a href="/3d/ar/product/bambu-lab-p1s/">P1S</a> طابعة سلسلة P المغلقة بحجم طباعة 256 x 256 x 256 مم، وهوت إند حتى 300 °م، وسرير حتى 100 °م، وسرعة قصوى 500 مم/ث بتسارع 20,000 مم/ث²، مع فلتر كربون نشط. نبيعها كطابعة فقط بسعر 3,499 ريالًا، ويمكنك إضافة وحدة AMS في أي وقت للطباعة بعدة ألوان.</p>
+          <p><a href="/3d/ar/product/bambu-lab-p1s/">P1S</a> طابعة سلسلة P المغلقة بحجم طباعة 256 x 256 x 256 مم، وهوت إند حتى 300 °م، وسرير حتى 100 °م، وسرعة قصوى 500 مم/ث بتسارع 20,000 مم/ث²، مع فلتر كربون نشط. نبيعها كطابعة فقط بسعر <span data-b3d-price="bambu-lab-p1s">3,750</span> ريالًا، ويمكنك إضافة وحدة AMS في أي وقت للطباعة بعدة ألوان.</p>
           <p><strong>لمن تناسب:</strong> من يريد طابعة مغلقة لخامات ABS وASA بسعر أقل من P2S.</p>
 
           <h2>Bambu Lab P2S كومبو: إنتاج يومي في طابعة مغلقة</h2>
@@ -609,24 +609,24 @@ POSTS = [
           <p><strong>لمن تناسب:</strong> الورش والبائعون ومن لديه طلبات متكررة ويريد طابعة مغلقة. نسخة الكومبو تضيف AMS 2 Pro للطباعة متعددة الألوان.</p>
 
           <h2>Bambu Lab X2D AMS كومبو: فوهتان على المكتب</h2>
-          <p><a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D</a> طابعة مغلقة ومدمجة بفوهتين وحجم طباعة 256 x 256 x 260 مم، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تطبع الفوهتان خامتين أو لونين في عمل واحد بهدر أقل بكثير. تشمل باقة AMS كومبو (7,899 ريالًا) وحدة AMS 2 Pro.</p>
+          <p><a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D</a> طابعة مغلقة ومدمجة بفوهتين وحجم طباعة 256 x 256 x 260 مم، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تطبع الفوهتان خامتين أو لونين في عمل واحد بهدر أقل بكثير. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-x2d-combo">7,800</span> ريالًا) وحدة AMS 2 Pro.</p>
           <p><strong>لمن تناسب:</strong> المصممون والمشاريع الصغيرة التي تريد طباعة بخامتين، مثل الدعامات القابلة للذوبان، دون طابعة كبيرة.</p>
 
           <h2>Bambu Lab H2S AMS كومبو: مطبوعات كبيرة بفوهة واحدة</h2>
-          <p>حجم طباعة <a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a> هو 340 x 320 x 340 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (9,999 ريالًا) وحدة AMS 2 Pro، ومتاحة للطلب المسبق.</p>
+          <p>حجم طباعة <a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a> هو 340 x 320 x 340 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-h2s-combo">9,260</span> ريالًا) وحدة AMS 2 Pro، وهي متوفرة الآن.</p>
           <p><strong>لمن تناسب:</strong> من يطبع قطع كوسبلاي ومجسمات ونماذج أولية كبيرة في قطعة واحدة، بما في ذلك الخامات الهندسية.</p>
 
           <h2>Bambu Lab X1E كومبو: مصممة للشركات</h2>
-          <p><a href="/3d/ar/product/bambu-lab-x1e-combo/">X1E</a> هي إصدار المؤسسات من سلسلة X1: حجم طباعة 256 x 256 x 256 مم، وهوت إند من الفولاذ المقوّى حتى 320 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 60 °م، ومنفذ Ethernet مع WPA2-Enterprise ووضع الشبكة المحلية فقط لشبكات الشركات. تشمل باقة الكومبو (11,999 ريالًا) وحدة AMS.</p>
+          <p><a href="/3d/ar/product/bambu-lab-x1e-combo/">X1E</a> هي إصدار المؤسسات من سلسلة X1: حجم طباعة 256 x 256 x 256 مم، وهوت إند من الفولاذ المقوّى حتى 320 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 60 °م، ومنفذ Ethernet مع WPA2-Enterprise ووضع الشبكة المحلية فقط لشبكات الشركات. تشمل باقة الكومبو (<span data-b3d-price="bambu-lab-x1e-combo">11,999</span> ريالًا) وحدة AMS.</p>
           <p><strong>لمن تناسب:</strong> الشركات والمدارس والمختبرات التي تطبع خامات هندسية على شبكة مؤمّنة.</p>
 
           <h2>Bambu Lab H2D AMS كومبو: الطابعة الرائدة بفوهتين</h2>
-          <p>تطبع <a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a> بفوهتين بحجم طباعة 350 x 320 x 325 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (13,999 ريالًا) وحدة AMS 2 Pro، ومتاحة للطلب المسبق.</p>
+          <p>تطبع <a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a> بفوهتين بحجم طباعة 350 x 320 x 325 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-h2d-combo">13,099</span> ريالًا) وحدة AMS 2 Pro، وهي متوفرة الآن.</p>
           <p><strong>لمن تناسب:</strong> الاستوديوهات والورش التي تطبع قطعًا كبيرة متعددة الخامات وخامات هندسية.</p>
 
           <h2>Bambu Lab H2C: الفئة الاحترافية</h2>
           <p>H2C طابعة احترافية مغلقة بحجم طباعة 330 x 320 x 325 مم، وهوت إند حتى 350 °م، وحرارة حجرة تصل إلى 65 °م، وسرعة قصوى 1,000 مم/ث. تتعامل مع PLA وPETG وTPU وABS وASA وPA وخامات مشابهة بحسب الإعدادات، ووزنها 32.5 كجم. قدرات الألوان والخامات المتعددة تعتمد على الإعداد.</p>
-          <p><strong>لمن تناسب:</strong> الورش وتجار التجزئة والمستخدمون الهندسيون الذين يحتاجون إنتاجًا أعلى وخامات متقدمة. سعرها 15,990 ريالًا، وتحقق من التوفر في صفحة المنتج.</p>
+          <p><strong>لمن تناسب:</strong> الورش وتجار التجزئة والمستخدمون الهندسيون الذين يحتاجون إنتاجًا أعلى وخامات متقدمة. سعرها <span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريالًا، وهي متوفرة الآن.</p>
 
           <h2>Bambu Lab H3C: طابعة تغيير الأدوات</h2>
           <p><a href="/3d/ar/product/bambu-lab-h3c/">H3C</a> هي طابعة تغيير الأدوات من Bambu Lab: تسع أدوات طباعة بنظام Swaptek، وتبديل المادة في نحو 6 ثوانٍ (بحسب Bambu Lab)، وحجم طباعة 330 x 320 x 325 مم، وهوت إند حتى 350 °م، وسرير حتى 120 °م، وتسخين نشط للحجرة حتى 65 °م. وتأتي مع AMS 3H الذي يحمل 9 بكرات ويجفف الفلمنت حتى 85 °م. متوفرة الآن بسعر <span data-b3d-price="bambu-lab-h3c">18,199</span> ريالًا، واقرأ <a href="/3d/ar/blog/bambu-lab-h3c-tool-changer-saudi-arabia/">دليل H3C</a> الكامل.</p>
@@ -638,7 +638,7 @@ POSTS = [
           <h2>AMS lite أم AMS 2 Pro</h2>
           <ul>
             <li><strong>AMS lite</strong> يعمل مع سلسلة A (A1 mini وA1 وA2L)، ويدعم حتى 4 ألوان أو خامات مع تبديل تلقائي للبكرات.</li>
-            <li><strong>AMS 2 Pro</strong> هو وحدة الألوان المتعددة في باقات P2S وX2D وH2S وH2D، ويجفف الخيوط أيضًا حتى 65 °م. ويباع منفصلًا كذلك (<a href="/3d/ar/product/bambu-ams-2-pro/">2,299 ريالًا</a>)، وكذلك <a href="/3d/ar/product/bambu-ams-ht/">AMS HT</a> لبكرة واحدة (<span data-b3d-price="bambu-ams-ht">999</span> ريالًا) الذي يجفف حتى 85 °م.</li>
+            <li><strong>AMS 2 Pro</strong> هو وحدة الألوان المتعددة في باقات P2S وX2D وH2S وH2D، ويجفف الخيوط أيضًا حتى 65 °م. ويباع منفصلًا كذلك (<a href="/3d/ar/product/bambu-ams-2-pro/"><span data-b3d-price="bambu-ams-2-pro">2,299</span> ريالًا</a>)، وكذلك <a href="/3d/ar/product/bambu-ams-ht/">AMS HT</a> لبكرة واحدة (<span data-b3d-price="bambu-ams-ht">999</span> ريالًا) الذي يجفف حتى 85 °م.</li>
           </ul>
           <p>القاعدة ببساطة: وحدة AMS تتبع الطابعة التي تختارها. وإذا لم تكن متأكدًا، اقرأ <a href="/3d/ar/blog/multi-color-3d-printing-explained/">شرح الطباعة متعددة الألوان</a> أو اسألنا عبر واتساب.</p>
 
@@ -930,7 +930,7 @@ POSTS = [
           <p>Saudi homes use 220–230&nbsp;V. Check the printer’s input rating on the spec sheet: the A1 mini, for example, is rated 100–240&nbsp;VAC, 50/60&nbsp;Hz, 150&nbsp;W max. Also check that the plug fits your sockets (many newer Saudi buildings use UK-style three-pin sockets) or plan a good-quality adapter, and use a surge-protected power strip.</p>
 
           <h3>9. Delivery time</h3>
-          <p>From <a href="/3d/">Black Arrow 3D</a> in Dammam, in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–6 business days and Fast delivery 2–3 business days to anywhere in Saudi Arabia. Pre-order items, such as the Bambu Lab H2C currently, ship when stock arrives.</p>
+          <p>From <a href="/3d/">Black Arrow 3D</a> in Dammam, in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–6 business days and Fast delivery 2–3 business days to anywhere in Saudi Arabia. Pre-order items, such as the Bambu Lab P3C right now, ship when stock arrives.</p>
 
           <h3>10. Warranty</h3>
           <p>Printers carry the manufacturer’s warranty for defects. Ask who helps you with the claim and how the process works. Black Arrow 3D helps customers with warranty claims. Also read the <a href="/3d/returns/">return and exchange policy</a> before ordering.</p>
