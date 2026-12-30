@@ -4681,3 +4681,71 @@ main.b3d-light .b3d-grid > * .b3d-spool-badge.b3d-spool-badge svg, .b3d-band--li
   .b3d-consent__btns { flex: none; flex-direction: column; gap: 4px; }
   .b3d-consent button { min-height: 32px; padding: 4px 12px; font-size: .78rem; }
 }
+
+/* ===== LAPTOP PASS (31 Dec 2026): less scrolling on laptops/desktops (>700px) ===== */
+/* product page, all sizes: colours, quantity and Add to Cart right under the price; reward points,
+   instalments and offers after the button. "Colour: X" label on every size. */
+.b3d-pd__top { display: flex; flex-direction: column; }
+.b3d-pd__buybox { order: -1; margin-top: 14px; }
+.b3d-pd__swatch-label { font-size: .95rem !important; font-weight: 700; color: #1a1a1a; margin: 0 0 8px !important; }
+.b3d-pd__swatch-label::before { content: 'Colour: '; font-weight: 400; }
+html[lang="ar"] .b3d-pd__swatch-label::before { content: 'اللون: '; }
+/* checkout, all sizes */
+.b3d-co .b3d-bank-promo { display: none !important; }
+.b3d-co__submit { display: flex !important; justify-content: center; align-items: center; text-align: center; }
+.b3d-co .b3d-checkout__save { display: flex; align-items: center; gap: 10px; min-height: 40px; }
+.b3d-co .b3d-checkout__save input { width: 20px !important; height: 20px !important; flex: none; accent-color: var(--clr-accent); }
+.b3d-co [data-b3d-ship-bar] { display: none !important; }
+.navbar__pill--search { display: none; }
+
+@media (min-width: 701px) {
+  /* header: search opens from a button in the menu bar instead of its own row */
+  .navbar__pill--search { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; font: inherit; }
+  .navbar__pill--search svg { width: 16px; height: 16px; }
+  .b3d-searchbar { display: none; }
+  body.b3d-search-open header .b3d-searchbar { display: flex; padding: 8px 16px 12px; background: #000; border-top: 1px solid #1f1f1f; }
+  body.b3d-search-open .navbar__pill--search { border-color: var(--clr-accent); color: var(--clr-accent); }
+  .navbar__pill--search { padding-inline: 10px; }
+  .navbar__pill--search .navbar__pill-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (min-width:1500px) { .navbar__pill--search { padding-inline: 14px; } .navbar__pill--search .navbar__pill-label { position: static; width: auto; height: auto; clip: auto; } }
+  /* home: thinner welcome band */
+  .b3d-welcome__print { height: 58px !important; }
+  /* cookie bar: small card in the corner, not over the middle of the page */
+  .b3d-consent { inset-inline: 16px auto !important; bottom: 16px; max-width: 400px; margin: 0; padding: 10px 12px; font-size: .8rem; line-height: 1.4; }
+  .b3d-consent p { flex-basis: 100%; }
+  .b3d-consent button { min-height: 34px; padding: 6px 14px; }
+
+  /* shop: one toolbar row, smaller head, cards without the spec table */
+  .b3d-shop-head { padding-bottom: 0; }
+  .b3d-shop-head h1 { margin-bottom: 4px; }
+  section:has(> .container > .b3d-shop-head) { padding-top: 12px !important; padding-bottom: 8px !important; }
+  .b3d-shop-toolbar { display: flex !important; flex-wrap: wrap; align-items: center; gap: 10px 12px; padding: 12px 16px !important; }
+  .b3d-shop-toolbar > .b3d-shop-toolbar__row { display: contents !important; }
+  .b3d-shop-toolbar .b3d-cat-tabs { flex: 1 1 auto; margin: 0 !important; }
+  .b3d-shop-toolbar .b3d-shop-search { flex: 0 1 220px; width: 220px; min-width: 160px; margin: 0 !important; }
+  .b3d-shop-toolbar .b3d-toolbar__controls { margin: 0 !important; gap: 10px; display: flex; align-items: center; }
+  .b3d-shop-toolbar .b3d-toolbar__count { display: none; }
+  #b3d-catalog .b3d-trust-strip { margin-bottom: 12px; padding-block: 8px; }
+  .b3d-grid .b3d-card__specs { display: none !important; }
+  .b3d-grid .b3d-card__body > p:not([class]) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+
+  /* product page: smaller title */
+  .b3d-pd__title { font-size: 1.7rem !important; line-height: 1.25 !important; margin-bottom: 8px !important; }
+
+  /* checkout: rewards promo on one line */
+  .b3d-checkout-rewards { padding: 8px 12px; gap: 8px 12px; }
+  .b3d-checkout-rewards__text > span { display: none; }
+  .b3d-checkout-rewards__text { flex: 1 1 auto; }
+  .b3d-checkout-rewards__icon { font-size: 1.1rem; }
+  /* delivery: compact city box */
+  .b3d-co .b3d-local-delivery { padding: 8px 12px; gap: 6px; grid-template-columns: 1fr auto; align-items: center; }
+  .b3d-co .b3d-local-delivery p { font-size: .84rem; }
+  .b3d-co .b3d-local-delivery__city { padding: 5px 12px; font-size: .8rem; }
+  .b3d-co .b3d-shipping-note { padding: 8px 12px; font-size: .84rem; margin-bottom: 10px; }
+  /* payment: compact boxes with a round tick, no "Available Now" on every box */
+  .b3d-co .b3d-pm { position: relative; min-height: 86px !important; padding: 12px 10px 10px 36px !important; }
+  .b3d-co .b3d-pm .b3d-pm__note--active:not([data-i18n="pm_cash_note"]) { display: none; }
+  .b3d-co .b3d-pm::before { content: ''; position: absolute; inset-inline-start: 10px; top: 12px; width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); }
+  .b3d-co .b3d-pm[aria-pressed="true"]::before { border-color: var(--clr-accent); background: radial-gradient(circle, var(--clr-accent) 0 4px, transparent 5px); }
+  html[dir="rtl"] .b3d-co .b3d-pm { padding: 12px 36px 10px 10px !important; }
+}

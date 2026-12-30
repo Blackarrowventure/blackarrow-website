@@ -6865,3 +6865,38 @@
   s.src = '/3d/assets/js/3d-announce.min.js?v=20261213'; s.defer = true;
   (document.head || document.documentElement).appendChild(s);
 })();
+
+/* Laptops/desktops (>700px): the store search lives in the header as a search button that opens
+   the search box under the menu, instead of a full extra row on every page (saves ~75 px). */
+(function () {
+  function start() {
+    var bar = document.querySelector('.b3d-searchbar');
+    var right = document.querySelector('header .navbar__right');
+    var header = document.querySelector('header');
+    if (!bar || !right || !header || right.querySelector('[data-b3d-search-btn]') || window.innerWidth <= 700) return;
+    var ar = document.documentElement.lang === 'ar';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'navbar__pill navbar__pill--search';
+    btn.setAttribute('data-b3d-search-btn', '');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-label', ar ? 'بحث في المتجر' : 'Search the store');
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="navbar__pill-label" data-i18n="header_search_btn">' + (ar ? 'بحث' : 'Search') + '</span>';
+    right.insertBefore(btn, right.firstChild);
+    header.appendChild(bar);                       // part of the sticky header, opens under the menu
+    var input = bar.querySelector('input');
+    function set(open) {
+      document.body.classList.toggle('b3d-search-open', open);
+      btn.setAttribute('aria-expanded', String(open));
+      if (open && input) setTimeout(function () { input.focus(); }, 30);
+    }
+    btn.addEventListener('click', function () { set(!document.body.classList.contains('b3d-search-open')); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.body.classList.contains('b3d-search-open')) { set(false); btn.focus(); }
+      if (e.key === '/' && !/input|textarea|select/i.test((document.activeElement || {}).tagName || '') && window.innerWidth > 700) { e.preventDefault(); set(true); }
+    });
+    // a search already typed (results page) keeps the box open
+    if (input && new URLSearchParams(location.search).get('q')) set(true);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
