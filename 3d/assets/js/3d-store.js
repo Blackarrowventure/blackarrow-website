@@ -1289,15 +1289,18 @@
         return (p.variants[a].available === false) - (p.variants[b].available === false) || a - b;
       });
       var labelOf = function (v) { return LVariant(v) + (v.available === false ? ' · ' + outText(p) : ''); };
+      var inStockN = order.filter(function (i) { return p.variants[i].available !== false; }).length;
       colorsHtml = '<p class="b3d-card__color-label" data-card-color-label>' + T('js_colour') + ': <strong>' + labelOf(p.variants[colorIdx]) + '</strong></p>' +
         '<div class="b3d-card__colors b3d-card__colors--dots" data-card-colors="' + p.id + '" role="group" aria-label="' + T('js_colour') + '">' +
-        order.map(function (i) {
+        order.map(function (i, pos) {
           var v = p.variants[i];
           var out = v.available === false;
-          return '<button type="button" class="b3d-color-chip b3d-color-chip--dot' + (out ? ' is-out' : '') + '" data-card-color="' + i + '"' + (v.color ? ' data-color="' + v.color + '"' : '') + ' aria-pressed="' + (i === colorIdx) + '"' +
+          // Phones: 2 rows of dots max (7 + a "+N colours" link to the product page), never a sideways slider.
+          var extra = inStockN > 8 && pos >= 7;
+          return '<button type="button" class="b3d-color-chip b3d-color-chip--dot' + (out ? ' is-out' : '') + (extra ? ' is-extra' : '') + '" data-card-color="' + i + '"' + (v.color ? ' data-color="' + v.color + '"' : '') + ' aria-pressed="' + (i === colorIdx) + '"' +
             ' data-out="' + (out ? '1' : '0') + '" data-label="' + labelOf(v).replace(/"/g, '&quot;') + '" title="' + labelOf(v).replace(/"/g, '&quot;') + '" aria-label="' + labelOf(v).replace(/"/g, '&quot;') + '"' + (v.image ? ' data-img="' + v.image + '"' : '') + '>' +
             '<span class="b3d-color-chip__dot" style="background:' + v.swatch + ';"></span></button>';
-        }).join('') + '</div>';
+        }).join('') + (inStockN > 8 ? '<a class="b3d-card__more-colors" href="' + href + '">+' + (inStockN - 7) + ' ' + T('js_more_colours') + '</a>' : '') + '</div>';
       // Option row (e.g. With spool / Refill) under the colour dots; the first option is preselected.
       if (baseOption(p)) {
         var opts = [];
@@ -4410,6 +4413,49 @@
         coBar.classList.toggle('is-away', entries[0].isIntersecting);
       }).observe(submitBtn);
     }
+    // Phones: until every required box and a payment method are filled, the bar says "Continue"
+    // and jumps to the next thing that is missing; only then does it become "Place Order".
+    if (coBar) {
+      var coGo = coBar.querySelector('[data-b3d-co-go]');
+      var syncCoBar = function () {
+        var ready = form.checkValidity() && !!currentPayMethod;
+        coBar.classList.toggle('is-ready', ready);
+      };
+      if (coGo) {
+        coGo.addEventListener('click', function () {
+          var gateEl = document.querySelector('[data-b3d-checkout-gate]');
+          if (gateEl && !gateEl.hidden) return;
+          var bad = Array.prototype.filter.call(form.querySelectorAll('input, select, textarea'), function (el) {
+            return !el.disabled && el.type !== 'hidden' && !el.closest('[hidden]') && el.offsetParent !== null && !el.checkValidity();
+          })[0];
+          var target = bad || (!currentPayMethod ? form.querySelector('[data-b3d-step="4"]') : null);
+          if (!target) { syncCoBar(); return; }
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          if (bad) { try { bad.focus({ preventScroll: true }); } catch (e) { bad.focus(); } }
+        });
+      }
+      ['input', 'change', 'click'].forEach(function (ev) { form.addEventListener(ev, function () { setTimeout(syncCoBar, 0); }); });
+      syncCoBar();
+    }
+
+    // Phones: the order summary above the form folds to one line (Total + Details); the full
+    // breakdown is shown once, next to the Place Order button.
+    var sumBox = document.querySelector('.b3d-co > [data-b3d-cart-summary]');
+    if (sumBox && !sumBox.querySelector('[data-b3d-sum-toggle]')) {
+      var sumBtn = document.createElement('button');
+      sumBtn.type = 'button';
+      sumBtn.className = 'b3d-sum-toggle';
+      sumBtn.setAttribute('data-b3d-sum-toggle', '');
+      var setSumLabel = function () {
+        var open = !sumBox.classList.contains('is-folded');
+        sumBtn.setAttribute('aria-expanded', String(open));
+        sumBtn.textContent = isAr() ? (open ? 'إخفاء التفاصيل' : 'عرض التفاصيل') : (open ? 'Hide details' : 'Show details');
+      };
+      sumBtn.addEventListener('click', function () { sumBox.classList.toggle('is-folded'); setSumLabel(); });
+      sumBox.appendChild(sumBtn);
+      sumBox.classList.add('is-folded');
+      setSumLabel();
+    }
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -5026,17 +5072,17 @@
       var optionList = [];
       if (hasOptions) p.variants.forEach(function (v) { if (v.option && optionList.indexOf(v.option) < 0) optionList.push(v.option); });
       var variantSelectorHtml = hasVariants
-        ? '<div class="b3d-pd__variants' + (hasSwatches ? ' b3d-pd__swatches' : '') + '" data-pd-variants style="display:flex;gap:' + (hasSwatches ? '10px' : '8px') + ';flex-wrap:wrap;margin-bottom:20px;align-items:center;">' +
+        ? (hasSwatches ? '<div class="b3d-pd__swatch-label" data-pd-swatch-label style="color:rgba(255,255,255,.75);font-size:.85rem;margin:0 0 8px;">' + LVariant(initV) + '</div>' : '') +
+          '<div class="b3d-pd__variants' + (hasSwatches ? ' b3d-pd__swatches' : '') + '" data-pd-variants style="display:flex;gap:' + (hasSwatches ? '10px' : '8px') + ';flex-wrap:wrap;margin-bottom:20px;align-items:center;">' +
             p.variants.map(function (v, i) {
               if (hasOptions && !isBaseVariant(p, v)) return '';
               if (v.swatch) {
-                return '<button type="button" class="b3d-swatch' + (v.available === false ? ' is-unavailable' : '') + '" data-variant-idx="' + i + '"' + (v.color ? ' data-color="' + v.color + '"' : '') + ' aria-pressed="' + (i === firstOk) + '" title="' + LVariant(v) + (v.available === false ? ' (' + outText(p) + ')' : '') + '" style="background:' + v.swatch + ';"></button>';
+                return '<button type="button" class="b3d-swatch' + (v.available === false ? ' is-unavailable' : '') + '" data-variant-idx="' + i + '"' + (v.color ? ' data-color="' + v.color + '"' : '') + ' aria-pressed="' + (i === firstOk) + '" title="' + LVariant(v) + (v.available === false ? ' (' + outText(p) + ')' : '') + '" data-name="' + LVariant(v).replace(/"/g, '&quot;') + '" style="background:' + v.swatch + ';"></button>';
               }
               var pOut = v.available === false;
               return '<button type="button" class="b3d-quick-pill' + (pOut ? ' is-out' : '') + '" data-variant-idx="' + i + '" aria-pressed="' + (i === firstOk) + '">' + LVariant(v) + (pOut ? ' (' + T('js_out_of_stock') + ')' : '') + '</button>';
             }).join('') +
           '</div>' +
-          (hasSwatches ? '<div class="b3d-pd__swatch-label" data-pd-swatch-label style="color:rgba(255,255,255,.75);font-size:.85rem;margin:-12px 0 20px;">' + LVariant(initV) + '</div>' : '') +
           (hasOptions ? '<div class="b3d-pd__variants" data-pd-options role="group" aria-label="' + T('js_options') + '" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;align-items:center;">' +
             optionList.map(function (o) {
               var v = p.variants.filter(function (x) { return x.option === o && x.color === initV.color; })[0];
@@ -5254,10 +5300,33 @@
       }
       syncSold();
 
+      // Phones: swipe the main photo left/right to move through the photos (the strip becomes dots).
+      var pdVisual = container.querySelector('.b3d-pd__visual');
+      var thumbList = Array.prototype.slice.call(container.querySelectorAll('[data-thumb-src]'));
+      if (pdVisual && thumbList.length > 1) {
+        var sx = null, sy = null;
+        pdVisual.addEventListener('touchstart', function (e) { var t = e.touches[0]; sx = t.clientX; sy = t.clientY; }, { passive: true });
+        pdVisual.addEventListener('touchend', function (e) {
+          if (sx === null) return;
+          var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+          if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+          var cur = thumbList.findIndex(function (b) { return b.classList.contains('is-active'); });
+          var rtl = document.documentElement.dir === 'rtl';
+          var step = (dx < 0) !== rtl ? 1 : -1;
+          var next = thumbList[(Math.max(cur, 0) + step + thumbList.length) % thumbList.length];
+          next.click();
+        }, { passive: true });
+      }
       container.querySelectorAll('[data-thumb-src]').forEach(function (btn) {
         btn.addEventListener('click', function () {
           container.querySelectorAll('[data-thumb-src]').forEach(function (b) { b.classList.remove('is-active'); });
           btn.classList.add('is-active');
+          // A colour photo picks that colour too, so the photo and the chosen colour never disagree.
+          var src = btn.getAttribute('data-thumb-src');
+          var sw = Array.prototype.filter.call(container.querySelectorAll('.b3d-swatch[data-variant-idx]'), function (s) {
+            var vv = p.variants && p.variants[+s.getAttribute('data-variant-idx')]; return vv && vv.image === src;
+          })[0];
+          if (sw && sw.getAttribute('aria-pressed') !== 'true') sw.click();
           var mainImg = container.querySelector('[data-pd-main-img]');
           if (mainImg) setMainImg(mainImg, btn.getAttribute('data-thumb-src'));
         });
