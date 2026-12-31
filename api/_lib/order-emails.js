@@ -88,13 +88,21 @@ function emailCopy(kind, o) {
     const invoiceAr = o.invoiceUrl
       ? '\n\nفاتورتك (للعرض أو الطباعة أو الحفظ PDF):\n' + o.invoiceUrl
       : '';
+    // Set in the CRM before Confirm, for a city outside Khobar/Dammam/Dhahran/Qatif/Sihat (courier
+    // delivery) - so there is no separate "shipped" email later, just this one.
+    const tracking = o.trackingNumber
+      ? '\n\nShipped with ' + (o.courier || 'our courier') + '. Tracking number: ' + o.trackingNumber
+      : '';
+    const trackingAr = o.trackingNumber
+      ? '\n\nتم الشحن عبر ' + (o.courier || 'شركة الشحن') + '. رقم التتبع: ' + o.trackingNumber
+      : '';
     return {
       subject: 'Order confirmed #' + ref + ' | Black Arrow 3D',
       heading: 'Your order is confirmed · تم تأكيد طلبك',
       message: 'Good news' + hi + '! Your order is confirmed and we are preparing it now. ' +
-        (pickup ? 'We will let you know when it is ready for pickup.' : 'We will contact you to arrange delivery.') + invoice + '\n\n' +
+        (pickup ? 'We will let you know when it is ready for pickup.' : 'We will contact you to arrange delivery.') + tracking + invoice + '\n\n' +
         'خبر رائع! تم تأكيد طلبك ونقوم بتجهيزه الآن. ' +
-        (pickup ? 'سنبلغك عندما يصبح جاهزًا للاستلام.' : 'سنتواصل معك لترتيب التوصيل.') + invoiceAr,
+        (pickup ? 'سنبلغك عندما يصبح جاهزًا للاستلام.' : 'سنتواصل معك لترتيب التوصيل.') + trackingAr + invoiceAr,
     };
   }
   if (kind === 'rejected') {

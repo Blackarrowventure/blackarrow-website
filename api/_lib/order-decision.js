@@ -145,9 +145,13 @@ module.exports = async (req, res) => {
     const cash = /cash/i.test([o.payment_method, o.method_label, o.notes].join(' '));
     // A paid order's confirmation carries its invoice link.
     const invoiceUrl = kind === 'confirmed' && o.paid && o.invoice_id ? invoiceLink.invoiceUrl(o.invoice_id) : null;
+    // Set in the CRM before Confirm for a non-local city (courier delivery) - carried in the same
+    // confirmation email instead of a separate "shipped" email later.
+    const trackingNumber = kind === 'confirmed' ? String(o.tracking_number || '').trim() : '';
+    const courier = kind === 'confirmed' ? String(o.courier || '').trim() : '';
     const copy = emailCopy(kind, {
       ref, name: o.customer_name || '', paid: !!o.paid, cash, afterConfirm: o.status === 'confirmed',
-      reason, delivery: o.delivery_label, invoiceUrl,
+      reason, delivery: o.delivery_label, invoiceUrl, trackingNumber, courier,
       refundAmount: kind === 'rejected' && refundAmount !== null ? refundAmount : null, orderTotal: o.total,
       deductionReason: kind === 'rejected' && refundAmount !== null ? (deductionReason || 'Cancellation fee') : null,
     });
