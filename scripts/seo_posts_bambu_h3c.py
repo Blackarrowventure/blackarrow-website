@@ -80,7 +80,7 @@ POSTS = [
                 <tr><td>Max nozzle temperature</td><td>350&nbsp;°C</td><td>350&nbsp;°C</td><td>350&nbsp;°C</td><td>300&nbsp;°C</td></tr>
                 <tr><td>Max speed</td><td>1,400&nbsp;mm/s</td><td>1,000&nbsp;mm/s</td><td>1,000&nbsp;mm/s</td><td>500&nbsp;mm/s</td></tr>
                 <tr><td>Heated chamber</td><td>up to 65&nbsp;°C</td><td>up to 65&nbsp;°C</td><td>up to 65&nbsp;°C</td><td>not listed</td></tr>
-                <tr><td>Price at Black Arrow 3D</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span>&nbsp;SAR</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span>&nbsp;SAR</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,099</span>&nbsp;SAR</td><td><span data-b3d-price="snapmaker-u1">5,499</span>&nbsp;SAR</td></tr>
+                <tr><td>Price at Black Arrow 3D</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span>&nbsp;SAR</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span>&nbsp;SAR</td><td><span data-b3d-price="bambu-lab-h2d-combo">12,690</span>&nbsp;SAR</td><td><span data-b3d-price="snapmaker-u1">5,499</span>&nbsp;SAR</td></tr>
               </tbody>
             </table>
           </div>
@@ -184,7 +184,7 @@ POSTS = [
                 <tr><td>أقصى حرارة للفوهة</td><td>350 درجة</td><td>350 درجة</td><td>350 درجة</td><td>300 درجة</td></tr>
                 <tr><td>أقصى سرعة</td><td>1,400 مم/ث</td><td>1,000 مم/ث</td><td>1,000 مم/ث</td><td>500 مم/ث</td></tr>
                 <tr><td>حجرة مسخّنة</td><td>حتى 65 درجة</td><td>حتى 65 درجة</td><td>حتى 65 درجة</td><td>غير مذكور</td></tr>
-                <tr><td>السعر في Black Arrow 3D</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span> ريالًا</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريالًا</td><td><span data-b3d-price="bambu-lab-h2d-combo">13,099</span> ريالًا</td><td><span data-b3d-price="snapmaker-u1">5,499</span> ريالًا</td></tr>
+                <tr><td>السعر في Black Arrow 3D</td><td><span data-b3d-price="bambu-lab-h3c">18,199</span> ريالًا</td><td><span data-b3d-price="bambu-lab-h2c-combo">15,990</span> ريالًا</td><td><span data-b3d-price="bambu-lab-h2d-combo">12,690</span> ريالًا</td><td><span data-b3d-price="snapmaker-u1">5,499</span> ريالًا</td></tr>
               </tbody>
             </table>
           </div>

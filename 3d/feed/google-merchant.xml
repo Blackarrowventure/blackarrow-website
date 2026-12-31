@@ -69,7 +69,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-06.webp</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>2399.00 SAR</g:price>
-      <g:availability_date>2027-01-13T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-14T12:00+03:00</g:availability_date>
       <g:sale_price>1999.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
@@ -404,7 +404,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x1e-05.jpg</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>11999.00 SAR</g:price>
-      <g:availability_date>2027-01-29T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-30T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -597,7 +597,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-c5pro-01.jpg</g:image_link>
       <g:availability>preorder</g:availability>
       <g:price>3999.00 SAR</g:price>
-      <g:availability_date>2027-01-29T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-30T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -2492,7 +2492,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-matte-red.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-matte-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/kingroon-pla-matte-yellow.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>KINGROON</g:brand>
@@ -2808,7 +2808,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -2837,7 +2837,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -2924,7 +2924,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -2953,7 +2953,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -2982,7 +2982,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3011,7 +3011,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3040,7 +3040,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-dark-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3098,7 +3098,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3185,7 +3185,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3272,7 +3272,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3301,7 +3301,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3388,7 +3388,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3417,7 +3417,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-gold.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-basic-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3624,7 +3624,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-silver.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-grey.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-petg-basic-black.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>65.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -3984,7 +3984,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-pla-basic-red-10200.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-pla-basic-gray-10103.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-pla-basic-silver-10102.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>135.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
@@ -4355,7 +4355,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-cherry-red.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sakura-pink.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sky-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>70.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>SUNLU</g:brand>
@@ -4380,7 +4380,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-mint-green.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sakura-pink.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/sunlu-pla-classic-sky-blue.webp</g:additional_image_link>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>70.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>SUNLU</g:brand>
@@ -5310,7 +5310,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-morandi-purple.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>85.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -5868,7 +5868,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-grey.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>

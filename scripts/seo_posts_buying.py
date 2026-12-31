@@ -492,11 +492,11 @@ POSTS = [
           <p><strong>Who it is for:</strong> workshops, sellers and anyone running repeat orders who wants an enclosed machine. The Combo adds the AMS 2 Pro for multi-color printing.</p>
 
           <h2>Bambu Lab X2D AMS Combo: two nozzles on a desk</h2>
-          <p>The <a href="/3d/product/bambu-lab-x2d-combo/">X2D</a> is a compact, enclosed dual-nozzle printer with a 256 x 256 x 260&nbsp;mm build volume, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. Two nozzles print two materials or colors in one job with much less waste. The AMS Combo (<span data-b3d-price="bambu-lab-x2d-combo">7,800</span>&nbsp;SAR) includes the AMS 2 Pro.</p>
+          <p>The <a href="/3d/product/bambu-lab-x2d-combo/">X2D</a> is a compact, enclosed dual-nozzle printer with a 256 x 256 x 260&nbsp;mm build volume, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. Two nozzles print two materials or colors in one job with much less waste. The AMS Combo (<span data-b3d-price="bambu-lab-x2d-combo">7,399</span>&nbsp;SAR) includes the AMS 2 Pro.</p>
           <p><strong>Who it is for:</strong> designers and small businesses who want dual-material prints, such as dissolvable supports, without a large machine.</p>
 
           <h2>Bambu Lab H2S AMS Combo: big single-nozzle prints</h2>
-          <p>The <a href="/3d/product/bambu-lab-h2s-combo/">H2S</a> has a 340 x 320 x 340&nbsp;mm build volume, a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (<span data-b3d-price="bambu-lab-h2s-combo">9,260</span>&nbsp;SAR) includes the AMS 2 Pro and is in stock.</p>
+          <p>The <a href="/3d/product/bambu-lab-h2s-combo/">H2S</a> has a 340 x 320 x 340&nbsp;mm build volume, a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (<span data-b3d-price="bambu-lab-h2s-combo">8,999</span>&nbsp;SAR) includes the AMS 2 Pro and is in stock.</p>
           <p><strong>Who it is for:</strong> anyone printing large cosplay, props and prototypes in one piece, including engineering materials.</p>
 
           <h2>Bambu Lab X1E Combo: built for companies</h2>
@@ -504,7 +504,7 @@ POSTS = [
           <p><strong>Who it is for:</strong> companies, schools and labs that print engineering materials on a secured network.</p>
 
           <h2>Bambu Lab H2D AMS Combo: the dual-nozzle flagship</h2>
-          <p>The <a href="/3d/product/bambu-lab-h2d-combo/">H2D</a> prints with two nozzles across a 350 x 320 x 325&nbsp;mm build volume, with a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (<span data-b3d-price="bambu-lab-h2d-combo">13,099</span>&nbsp;SAR) includes the AMS 2 Pro and is in stock.</p>
+          <p>The <a href="/3d/product/bambu-lab-h2d-combo/">H2D</a> prints with two nozzles across a 350 x 320 x 325&nbsp;mm build volume, with a 350&nbsp;°C hot end, a 120&nbsp;°C bed, an actively heated chamber up to 65&nbsp;°C and 1,000&nbsp;mm/s top speed. The AMS Combo (<span data-b3d-price="bambu-lab-h2d-combo">12,690</span>&nbsp;SAR) includes the AMS 2 Pro and is in stock.</p>
           <p><strong>Who it is for:</strong> studios and workshops that print large multi-material parts and engineering materials.</p>
 
           <h2>Bambu Lab H2C: professional tier</h2>
@@ -609,11 +609,11 @@ POSTS = [
           <p><strong>لمن تناسب:</strong> الورش والبائعون ومن لديه طلبات متكررة ويريد طابعة مغلقة. نسخة الكومبو تضيف AMS 2 Pro للطباعة متعددة الألوان.</p>
 
           <h2>Bambu Lab X2D AMS كومبو: فوهتان على المكتب</h2>
-          <p><a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D</a> طابعة مغلقة ومدمجة بفوهتين وحجم طباعة 256 x 256 x 260 مم، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تطبع الفوهتان خامتين أو لونين في عمل واحد بهدر أقل بكثير. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-x2d-combo">7,800</span> ريالًا) وحدة AMS 2 Pro.</p>
+          <p><a href="/3d/ar/product/bambu-lab-x2d-combo/">X2D</a> طابعة مغلقة ومدمجة بفوهتين وحجم طباعة 256 x 256 x 260 مم، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تطبع الفوهتان خامتين أو لونين في عمل واحد بهدر أقل بكثير. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-x2d-combo">7,399</span> ريالًا) وحدة AMS 2 Pro.</p>
           <p><strong>لمن تناسب:</strong> المصممون والمشاريع الصغيرة التي تريد طباعة بخامتين، مثل الدعامات القابلة للذوبان، دون طابعة كبيرة.</p>
 
           <h2>Bambu Lab H2S AMS كومبو: مطبوعات كبيرة بفوهة واحدة</h2>
-          <p>حجم طباعة <a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a> هو 340 x 320 x 340 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-h2s-combo">9,260</span> ريالًا) وحدة AMS 2 Pro، وهي متوفرة الآن.</p>
+          <p>حجم طباعة <a href="/3d/ar/product/bambu-lab-h2s-combo/">H2S</a> هو 340 x 320 x 340 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-h2s-combo">8,999</span> ريالًا) وحدة AMS 2 Pro، وهي متوفرة الآن.</p>
           <p><strong>لمن تناسب:</strong> من يطبع قطع كوسبلاي ومجسمات ونماذج أولية كبيرة في قطعة واحدة، بما في ذلك الخامات الهندسية.</p>
 
           <h2>Bambu Lab X1E كومبو: مصممة للشركات</h2>
@@ -621,7 +621,7 @@ POSTS = [
           <p><strong>لمن تناسب:</strong> الشركات والمدارس والمختبرات التي تطبع خامات هندسية على شبكة مؤمّنة.</p>
 
           <h2>Bambu Lab H2D AMS كومبو: الطابعة الرائدة بفوهتين</h2>
-          <p>تطبع <a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a> بفوهتين بحجم طباعة 350 x 320 x 325 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-h2d-combo">13,099</span> ريالًا) وحدة AMS 2 Pro، وهي متوفرة الآن.</p>
+          <p>تطبع <a href="/3d/ar/product/bambu-lab-h2d-combo/">H2D</a> بفوهتين بحجم طباعة 350 x 320 x 325 مم، مع هوت إند حتى 350 °م، وسرير حتى 120 °م، وحجرة بتسخين نشط حتى 65 °م، وسرعة قصوى 1,000 مم/ث. تشمل باقة AMS كومبو (<span data-b3d-price="bambu-lab-h2d-combo">12,690</span> ريالًا) وحدة AMS 2 Pro، وهي متوفرة الآن.</p>
           <p><strong>لمن تناسب:</strong> الاستوديوهات والورش التي تطبع قطعًا كبيرة متعددة الخامات وخامات هندسية.</p>
 
           <h2>Bambu Lab H2C: الفئة الاحترافية</h2>
