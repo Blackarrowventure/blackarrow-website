@@ -69,7 +69,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-ad5x-06.webp</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>2399.00 SAR</g:price>
-      <g:availability_date>2027-01-14T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-15T12:00+03:00</g:availability_date>
       <g:sale_price>1999.00 SAR</g:sale_price>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
@@ -404,7 +404,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-x1e-05.jpg</g:additional_image_link>
       <g:availability>preorder</g:availability>
       <g:price>11999.00 SAR</g:price>
-      <g:availability_date>2027-01-30T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-31T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -597,7 +597,7 @@
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/flashforge-c5pro-01.jpg</g:image_link>
       <g:availability>preorder</g:availability>
       <g:price>3999.00 SAR</g:price>
-      <g:availability_date>2027-01-30T12:00+03:00</g:availability_date>
+      <g:availability_date>2027-01-31T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Flashforge</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
@@ -5261,7 +5261,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-almond-yellow.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-light-blue.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-pla-matte-rainbow.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>85.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>
@@ -5823,7 +5823,7 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-black.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-white.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/esun-tpu-95a-transparent-blue.webp</g:additional_image_link>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>120.00 SAR</g:price>
       <g:condition>new</g:condition>
       <g:brand>eSUN</g:brand>

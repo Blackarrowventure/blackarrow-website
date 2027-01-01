@@ -514,7 +514,7 @@
   {
    "id": "esun-pla-matte-filament",
    "variant": "Milky White",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -598,7 +598,7 @@
   {
    "id": "esun-tpu-95a-filament",
    "variant": "Grey",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {

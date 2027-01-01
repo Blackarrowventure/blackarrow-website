@@ -1300,7 +1300,7 @@
   <!-- BEGIN /3d/ store URLs (managed by scripts/update_sitemap_3d.py) -->
   <url>
     <loc>https://www.blackarrowksa.com/3d/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/"/>
@@ -1308,7 +1308,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/"/>
@@ -1449,7 +1449,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/brands/esun/</loc>
-    <lastmod>2026-12-27</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/esun/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/esun/"/>
@@ -1457,7 +1457,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/brands/esun/</loc>
-    <lastmod>2026-12-28</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/brands/esun/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/brands/esun/"/>
@@ -2793,7 +2793,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/product/bambu-lab-tpu-95a-hf-filament/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/bambu-lab-tpu-95a-hf-filament/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/bambu-lab-tpu-95a-hf-filament/"/>
@@ -2801,7 +2801,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/product/bambu-lab-tpu-95a-hf-filament/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/bambu-lab-tpu-95a-hf-filament/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/bambu-lab-tpu-95a-hf-filament/"/>
@@ -2937,7 +2937,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/esun-pla-matte-filament/"/>
@@ -2945,7 +2945,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/product/esun-pla-matte-filament/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/esun-pla-matte-filament/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/esun-pla-matte-filament/"/>
@@ -2953,7 +2953,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/esun-tpu-95a-filament/"/>
@@ -2961,7 +2961,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/product/esun-tpu-95a-filament/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>weekly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/product/esun-tpu-95a-filament/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/product/esun-tpu-95a-filament/"/>
@@ -3129,7 +3129,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/offers/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/offers/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/offers/"/>
@@ -3137,7 +3137,7 @@
   </url>
   <url>
     <loc>https://www.blackarrowksa.com/3d/ar/offers/</loc>
-    <lastmod>2026-12-31</lastmod>    <changefreq>monthly</changefreq>
+    <lastmod>2027-01-01</lastmod>    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blackarrowksa.com/3d/offers/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.blackarrowksa.com/3d/ar/offers/"/>
