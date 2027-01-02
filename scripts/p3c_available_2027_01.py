@@ -1,6 +1,7 @@
 """P3C is now available (2 Jan 2027): pre-order, "pay half to reserve" and "delivery by 7 January"
 wording removed everywhere on the 3D shop (EN + AR), catalog flags switched to in stock.
 Re-runnable: every change is a plain (old, new) swap or an idempotent catalog edit.
+Home slide CTA for the P3C changed by hand in 3d/index.html + 3d/ar/index.html (slide_cta_preorder -> slide_cta).
 
 Run, then: generate_3d_static.py, build_merchant_feed.py, add_blog_faq_schema.py,
 seo_meta_overrides.py, minify_assets.js, update_sitemap_3d.py.
