@@ -112,7 +112,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Black",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -130,7 +130,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Gray",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -142,7 +142,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Purple",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
@@ -166,7 +166,7 @@
   {
    "id": "bambu-lab-pla-basic-filament",
    "variant": "Yellow",
-   "available": true,
+   "available": false,
    "preorder": false
   },
   {
