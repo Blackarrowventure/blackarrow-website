@@ -364,7 +364,7 @@
       co_go: 'Continue',
       thanks_acc_h: 'Want to track this order?',
       thanks_acc_p: 'Create a free account with the same email. You also start with 500 Rewards points.',
-      announce_phone: 'Pre-order Bambu Lab P3C, 8,299 SAR => /3d/product/bambu-lab-p3c/ · In stock: Bambu Lab H3C, 18,199 SAR => /3d/product/bambu-lab-h3c/ · A1 Combo + free 1 kg filament => /3d/product/bambu-lab-a1/ · Pre-order Flashforge AD5X, 1,999 SAR => /3d/product/flashforge-ad5x/ · Free delivery from 500 SAR, same-day in Khobar, Dammam, Dhahran',
+      announce_phone: 'Now available: Bambu Lab P3C, 8,299 SAR => /3d/product/bambu-lab-p3c/ · In stock: Bambu Lab H3C, 18,199 SAR => /3d/product/bambu-lab-h3c/ · A1 Combo + free 1 kg filament => /3d/product/bambu-lab-a1/ · Pre-order Flashforge AD5X, 1,999 SAR => /3d/product/flashforge-ad5x/ · Free delivery from 500 SAR, same-day in Khobar, Dammam, Dhahran',
       checkout_guest_label: 'Checking out as a guest - this order won’t be saved to an account.',
       checkout_login_prompt: 'Already have an account? Log in',
       checkout_rewards_h: 'Get your Rewards account for more benefits',
@@ -781,7 +781,7 @@
       slide_tag_ad5x: 'New · Pre-order · delivery in about 2 weeks',
       slide_ad5x_title: 'Flashforge AD5X',
       slide_ad5x_text: '4-colour printing with the filament system built in, up to 600 mm/s. Pre-order 1,999 SAR instead of 2,399.',
-      slide_tag_p3c: 'Pay half to reserve · delivery by 7 January',
+      slide_tag_p3c: 'Now available · free delivery',
       slide_p3c_title: 'Bambu Lab P3C Combo',
       slide_p3c_text: 'The H3C’s tool-changing technology at half the price: 5 PrintTools and the built-in AMS 3P. 8,299 SAR.',
       slide_h3c_title: 'Bambu Lab H3C',
@@ -797,7 +797,7 @@
       slide_kr_title: 'New KINGROON filament',
       slide_kr_text: 'New PLA and PETG colours, plus PETG HS high-speed filament.',
       slide_cta: 'Shop now',
-      announce_1: 'New, pre-order now: Bambu Lab P3C Combo, the H3C tool changer at half the price, 8,299 SAR, pay half to reserve, delivery by 7 January => /3d/product/bambu-lab-p3c/ · Now in stock: Bambu Lab H3C, the 9-tool tool changer, 18,199 SAR => /3d/product/bambu-lab-h3c/ · New offer: buy the Bambu Lab A1 Combo and get a 1 kg eSUN filament spool free, in the colour you choose => /3d/product/bambu-lab-a1/ · New, pre-order now: Flashforge AD5X 4-colour 3D printer, 1,999 SAR instead of 2,399, delivery in about 2 weeks => /3d/product/flashforge-ad5x/ · Free delivery on every 3D printer and on orders of 500 SAR or more, plus free same-day delivery in Khobar, Dammam & Dhahran'
+      announce_1: 'Now available: Bambu Lab P3C Combo, the H3C tool changer at half the price, 8,299 SAR => /3d/product/bambu-lab-p3c/ · Now in stock: Bambu Lab H3C, the 9-tool tool changer, 18,199 SAR => /3d/product/bambu-lab-h3c/ · New offer: buy the Bambu Lab A1 Combo and get a 1 kg eSUN filament spool free, in the colour you choose => /3d/product/bambu-lab-a1/ · New, pre-order now: Flashforge AD5X 4-colour 3D printer, 1,999 SAR instead of 2,399, delivery in about 2 weeks => /3d/product/flashforge-ad5x/ · Free delivery on every 3D printer and on orders of 500 SAR or more, plus free same-day delivery in Khobar, Dammam & Dhahran'
     },
     ar: {
       nav_home: 'الرئيسية',
@@ -1152,7 +1152,7 @@
       co_go: 'متابعة',
       thanks_acc_h: 'هل تريد متابعة هذا الطلب؟',
       thanks_acc_p: 'أنشئ حسابًا مجانيًا بالبريد نفسه، وابدأ بـ500 نقطة مكافآت.',
-      announce_phone: 'اطلب مسبقًا Bambu Lab P3C بـ8,299 ريالًا => /3d/ar/product/bambu-lab-p3c/ · متوفرة الآن: Bambu Lab H3C بـ18,199 ريالًا => /3d/ar/product/bambu-lab-h3c/ · A1 كومبو + بكرة 1 كجم مجانًا => /3d/ar/product/bambu-lab-a1/ · اطلب مسبقًا Flashforge AD5X بـ1,999 ريالًا => /3d/ar/product/flashforge-ad5x/ · توصيل مجاني من 500 ريال، وفي اليوم نفسه بالخبر والدمام والظهران',
+      announce_phone: 'متوفرة الآن: Bambu Lab P3C بـ8,299 ريالًا => /3d/ar/product/bambu-lab-p3c/ · متوفرة الآن: Bambu Lab H3C بـ18,199 ريالًا => /3d/ar/product/bambu-lab-h3c/ · A1 كومبو + بكرة 1 كجم مجانًا => /3d/ar/product/bambu-lab-a1/ · اطلب مسبقًا Flashforge AD5X بـ1,999 ريالًا => /3d/ar/product/flashforge-ad5x/ · توصيل مجاني من 500 ريال، وفي اليوم نفسه بالخبر والدمام والظهران',
       checkout_guest_label: 'أنت تُتمّ الطلب كزائر - لن يُحفظ هذا الطلب ضمن حساب.',
       checkout_login_prompt: 'لديك حساب بالفعل؟ سجّل الدخول',
       checkout_rewards_h: 'أنشئ حساب المكافآت واحصل على مزايا أكثر',
@@ -1569,7 +1569,7 @@
       slide_tag_ad5x: 'جديد · اطلبها مسبقًا · التسليم خلال أسبوعين تقريبًا',
       slide_ad5x_title: 'فلاش فورج AD5X',
       slide_ad5x_text: 'طباعة بأربعة ألوان مع نظام فيلامنت مدمج، وسرعة حتى 600 مم/ث. 1,999 ريال بدلًا من 2,399 للطلب المسبق.',
-      slide_tag_p3c: 'ادفع النصف للحجز · التسليم بحلول 7 يناير',
+      slide_tag_p3c: 'متوفرة الآن · توصيل مجاني',
       slide_p3c_title: 'بامبو لاب P3C كومبو',
       slide_p3c_text: 'تقنية تغيير الأدوات من H3C بنصف السعر: 5 أدوات طباعة و AMS 3P مدمج. 8,299 ريال.',
       slide_h3c_title: 'بامبو لاب H3C',
@@ -1585,7 +1585,7 @@
       slide_kr_title: 'فيلامنت KINGROON جديد',
       slide_kr_text: 'ألوان PLA و PETG جديدة، وفيلامنت PETG HS عالي السرعة.',
       slide_cta: 'تسوق الآن',
-      announce_1: 'جديد، اطلبها الآن مسبقًا: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 8,299 ريال، ادفع النصف للحجز، والتسليم بحلول 7 يناير => /3d/ar/product/bambu-lab-p3c/ · متوفرة الآن: بامبو لاب H3C بتسع أدوات طباعة، 18,199 ريالًا => /3d/ar/product/bambu-lab-h3c/ · عرض جديد: اشترِ بامبو لاب A1 كومبو واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا باللون الذي تختاره => /3d/ar/product/bambu-lab-a1/ · جديد، اطلبها الآن مسبقًا: طابعة فلاش فورج AD5X بأربعة ألوان، 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا => /3d/ar/product/flashforge-ad5x/ · توصيل مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر، وتوصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران'
+      announce_1: 'متوفرة الآن: بامبو لاب P3C كومبو، تقنية تغيير الأدوات من H3C بنصف السعر، 8,299 ريال => /3d/ar/product/bambu-lab-p3c/ · متوفرة الآن: بامبو لاب H3C بتسع أدوات طباعة، 18,199 ريالًا => /3d/ar/product/bambu-lab-h3c/ · عرض جديد: اشترِ بامبو لاب A1 كومبو واحصل على بكرة فلمنت eSUN وزن 1 كجم مجانًا باللون الذي تختاره => /3d/ar/product/bambu-lab-a1/ · جديد، اطلبها الآن مسبقًا: طابعة فلاش فورج AD5X بأربعة ألوان، 1,999 ريال بدلًا من 2,399، والتسليم خلال أسبوعين تقريبًا => /3d/ar/product/flashforge-ad5x/ · توصيل مجاني لكل طابعة ثلاثية الأبعاد وللطلبات من 500 ريال فأكثر، وتوصيل مجاني في اليوم نفسه داخل الخبر والدمام والظهران'
     }
   };
 

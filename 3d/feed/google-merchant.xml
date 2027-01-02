@@ -35,7 +35,7 @@
     <item>
       <g:id>bambu-lab-p3c</g:id>
       <g:title>Bambu Lab P3C Combo with AMS 3P</g:title>
-      <g:description>The Bambu Lab P3C brings the Swaptek tool changer from the H3C to a smaller, more affordable printer. Each PrintTool has its own nozzle and heating, so the printer swaps tools instead of purging between colours: a material change takes about 6 seconds and wastes far less filament. The Combo comes with five 0.4 mm PrintTools and two free slots, and the built-in AMS 3P keeps your spools in closed compartments, which helps in humid weather. With a 256 × 256 × 260 mm build volume, a 300 °C hardened-steel hot end, a 110 °C bed and HEPA H11 air filtration, it handles PLA, PETG, TPU and fibre-filled filaments. Pre-order now from Black Arrow 3D with delivery across Saudi Arabia.</g:description>
+      <g:description>The Bambu Lab P3C brings the Swaptek tool changer from the H3C to a smaller, more affordable printer. Each PrintTool has its own nozzle and heating, so the printer swaps tools instead of purging between colours: a material change takes about 6 seconds and wastes far less filament. The Combo comes with five 0.4 mm PrintTools and two free slots, and the built-in AMS 3P keeps your spools in closed compartments, which helps in humid weather. With a 256 × 256 × 260 mm build volume, a 300 °C hardened-steel hot end, a 110 °C bed and HEPA H11 air filtration, it handles PLA, PETG, TPU and fibre-filled filaments. Available now from Black Arrow 3D with delivery across Saudi Arabia.</g:description>
       <g:link>https://www.blackarrowksa.com/3d/product/bambu-lab-p3c/</g:link>
       <g:image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-01.webp</g:image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-02.webp</g:additional_image_link>
@@ -43,9 +43,8 @@
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-04.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-05.webp</g:additional_image_link>
       <g:additional_image_link>https://www.blackarrowksa.com/3d/assets/images/products/bambu-p3c-06.webp</g:additional_image_link>
-      <g:availability>preorder</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>8299.00 SAR</g:price>
-      <g:availability_date>2027-01-07T12:00+03:00</g:availability_date>
       <g:condition>new</g:condition>
       <g:brand>Bambu Lab</g:brand>
       <g:identifier_exists>no</g:identifier_exists>

@@ -43,9 +43,9 @@ REPL = [
     ('التي تتوفر قريباً بسعر <span data-b3d-price="bambu-lab-h3c">',
      'المتوفرة الآن بسعر <span data-b3d-price="bambu-lab-h3c">'),
     ('<p>Both tool changers are on pre-order now.</p>',
-     '<p>The H3C is in stock now and the P3C is on pre-order.</p>'),
+     '<p>The H3C and the P3C are both available now.</p>'),
     ('<p>طابعتا تغيير الأدوات متاحتان للطلب المسبق الآن.</p>',
-     '<p>طابعة H3C متوفرة الآن، وطابعة P3C متاحة للطلب المسبق.</p>'),
+     '<p>طابعتا H3C وP3C متوفرتان الآن.</p>'),
     # H3C comparison table
     ('<td>18,199&nbsp;SAR</td><td>15,990&nbsp;SAR</td><td>13,999&nbsp;SAR</td><td>5,699&nbsp;SAR</td>',
      '<td>' + sp('bambu-lab-h3c', '18,199') + '&nbsp;SAR</td><td>' + sp('bambu-lab-h2c-combo', '15,990')
@@ -101,7 +101,7 @@ REPL = [
      'وعادت Bambu Lab A1 كومبو إلى المخزون، ومعها بكرة eSUN مجانية وزن 1 كجم.'),
     # Where to buy: H2C is no longer a pre-order
     ('Pre-order items, such as the Bambu Lab H2C currently, ship when stock arrives.',
-     'Pre-order items, such as the Bambu Lab P3C right now, ship when stock arrives.'),
+     'Pre-order items, such as the Flashforge AD5X right now, ship when stock arrives.'),
     # Free delivery threshold
     ('and on any order from 3,000&nbsp;SAR.', 'and on any order from 500&nbsp;SAR.'),
     # Flashforge AD5X: live price, no hard-coded "instead of"
@@ -271,11 +271,11 @@ SECTIONS = {
     'multi-color-3d-printing-explained': (
         '<h2>New: tool changers</h2>\n          <p>Bambu Lab&#39;s newest printers skip most of the purging altogether. Instead of one nozzle that flushes between colours, a tool changer keeps a separate PrintTool for each material and swaps them in about 6 seconds:</p>\n          <ul>\n'
         '            <li><a href="' + p_en('bambu-lab-h3c') + '">Bambu Lab H3C</a> (' + sp('bambu-lab-h3c', '18,199') + '&nbsp;SAR): nine PrintTools and the AMS 3H, which holds nine spools and dries two at a time. In stock.</li>\n'
-        '            <li><a href="' + p_en('bambu-lab-p3c') + '">Bambu Lab P3C Combo</a> (' + sp('bambu-lab-p3c', '8,299') + '&nbsp;SAR): seven tool slots with five PrintTools and the built-in AMS 3P. On pre-order.</li>\n'
+        '            <li><a href="' + p_en('bambu-lab-p3c') + '">Bambu Lab P3C Combo</a> (' + sp('bambu-lab-p3c', '8,299') + '&nbsp;SAR): seven tool slots with five PrintTools and the built-in AMS 3P. Available now.</li>\n'
         '          </ul>\n          <p>Less purge means less wasted filament on every multi-colour print. Our <a href="/3d/blog/bambu-lab-h3c-vs-p3c-which-tool-changer/">H3C vs P3C guide</a> compares the two.</p>',
         '<h2>جديد: طابعات تغيير الأدوات</h2>\n          <p>أحدث طابعات بامبو لاب تستغني عن معظم التنظيف بين الألوان. فبدل فوهة واحدة تُفرغ المادة عند كل لون، تحتفظ طابعة تغيير الأدوات بأداة طباعة مستقلة لكل مادة وتبدّلها في نحو 6 ثوانٍ:</p>\n          <ul>\n'
         '            <li><a href="' + p_ar('bambu-lab-h3c') + '">بامبو لاب H3C</a> (' + sp('bambu-lab-h3c', '18,199') + ' ريالًا): تسع أدوات طباعة ونظام AMS 3H الذي يحفظ تسع بكرات ويجفف بكرتين في الوقت نفسه. متوفرة الآن.</li>\n'
-        '            <li><a href="' + p_ar('bambu-lab-p3c') + '">بامبو لاب P3C كومبو</a> (' + sp('bambu-lab-p3c', '8,299') + ' ريالًا): سبع خانات للأدوات مع خمس أدوات طباعة ووحدة AMS 3P مدمجة. متاحة للطلب المسبق.</li>\n'
+        '            <li><a href="' + p_ar('bambu-lab-p3c') + '">بامبو لاب P3C كومبو</a> (' + sp('bambu-lab-p3c', '8,299') + ' ريالًا): سبع خانات للأدوات مع خمس أدوات طباعة ووحدة AMS 3P مدمجة. متوفرة الآن.</li>\n'
         '          </ul>\n          <p>تنظيف أقل يعني فلمنتًا مهدرًا أقل في كل طبعة متعددة الألوان. ويقارن <a href="/3d/ar/blog/bambu-lab-h3c-vs-p3c-which-tool-changer/">دليل H3C مقابل P3C</a> بين الطابعتين.</p>'),
     'bambu-lab-ams-lite-vs-ams-2-pro-vs-ams-ht': (
         '<h2>AMS 3H and AMS 3P: the tool-changer units</h2>\n          <p>Bambu Lab&#39;s tool changers come with their own AMS:</p>\n          <ul>\n'

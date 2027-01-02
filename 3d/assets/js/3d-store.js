@@ -2668,7 +2668,7 @@
   // Pay half to reserve (Afzal, 26 Dec 2026): an order with one of these pre-order products, paid by
   // bank transfer, pays half the grand total now and the rest before delivery. Same list as
   // api/_lib/pricing.js DEPOSIT_PRODUCTS. Card / Apple Pay / Tabby / Tamara / cash still pay in full.
-  var DEPOSIT_PRODUCTS = ['bambu-lab-p3c'];
+  var DEPOSIT_PRODUCTS = [];
   function cartHasDepositItem() {
     var cart = getCart();
     return Object.keys(cart).some(function (id) { return DEPOSIT_PRODUCTS.indexOf(parseLineId(id).productId) !== -1; });

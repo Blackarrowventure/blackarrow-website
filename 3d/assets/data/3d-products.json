@@ -377,8 +377,8 @@
           "No, you only need filament. The filament drying module, extra PrintTools, other nozzle sizes and the 2.85 mm PrintTool are optional extras."
         ],
         [
-          "When will my pre-order arrive?",
-          "Delivery is expected by 7 January 2027. Pay half by bank transfer to reserve and the rest before delivery, and we confirm the exact date with you on WhatsApp. Bambu Lab ships the printer and the AMS 3P in separate boxes, so they can arrive on different days."
+          "When will it arrive?",
+          "It is available now and ships from Dammam. Orders placed before 4 pm (Saudi time), Sunday to Thursday, ship the same day. Delivery takes 2 to 6 business days across Saudi Arabia, or the same day in Khobar, Dammam and Dhahran, and delivery is free on every 3D printer."
         ]
       ],
       "faq_ar": [
@@ -395,8 +395,8 @@
           "لا، تحتاج إلى الفيلامنت فقط. وحدة التجفيف وأدوات الطباعة الإضافية ومقاسات الفوهات الأخرى وأداة 2.85 مم كلها إضافات اختيارية."
         ],
         [
-          "متى يصل طلبي المسبق؟",
-          "التسليم المتوقع بحلول 7 يناير 2027. ادفع النصف بالتحويل البنكي للحجز والباقي قبل التسليم، ونؤكد معك الموعد الدقيق عبر واتساب. تشحن بامبو لاب الطابعة ووحدة AMS 3P في صندوقين منفصلين، لذا قد يصلان في يومين مختلفين."
+          "متى تصل؟",
+          "متوفرة الآن وتُشحن من الدمام. الطلبات قبل الساعة 4 عصرًا (بتوقيت السعودية) من الأحد إلى الخميس تُشحن في اليوم نفسه، ويصل التوصيل خلال 2 إلى 6 أيام عمل لجميع مناطق السعودية، أو في اليوم نفسه داخل الخبر والدمام والظهران، والتوصيل مجاني لكل طابعة ثلاثية الأبعاد."
         ]
       ],
       "name": "Bambu Lab P3C Combo with AMS 3P",
@@ -408,10 +408,7 @@
       "currency": "SAR",
       "vatIncluded": true,
       "available": true,
-      "preorder": true,
-      "noPayLater": true,
-      "preorderEta": "Pre-order now: pay half by bank transfer to reserve, the rest before delivery. Delivery expected by 7 January 2027, limited units",
-      "preorderEta_ar": "اطلبها الآن بالحجز المسبق: ادفع النصف بالتحويل البنكي للحجز والباقي قبل التسليم. التسليم المتوقع بحلول 7 يناير 2027، كمية محدودة",
+      "preorder": false,
       "featured": true,
       "newArrival": true,
       "boughtTogether": [
@@ -427,8 +424,8 @@
         "/3d/assets/images/products/bambu-p3c-05.webp",
         "/3d/assets/images/products/bambu-p3c-06.webp"
       ],
-      "shortDesc": "The H3C's tool-changing technology at half the price: a 7-slot Swaptek tool changer with 5 PrintTools, a 6-second material switch and the built-in AMS 3P. Pre-order now.",
-      "description": "The Bambu Lab P3C brings the Swaptek tool changer from the H3C to a smaller, more affordable printer. Each PrintTool has its own nozzle and heating, so the printer swaps tools instead of purging between colours: a material change takes about 6 seconds and wastes far less filament. The Combo comes with five 0.4 mm PrintTools and two free slots, and the built-in AMS 3P keeps your spools in closed compartments, which helps in humid weather. With a 256 × 256 × 260 mm build volume, a 300 °C hardened-steel hot end, a 110 °C bed and HEPA H11 air filtration, it handles PLA, PETG, TPU and fibre-filled filaments. Pre-order now from Black Arrow 3D with delivery across Saudi Arabia.",
+      "shortDesc": "The H3C's tool-changing technology at half the price: a 7-slot Swaptek tool changer with 5 PrintTools, a 6-second material switch and the built-in AMS 3P. Available now.",
+      "description": "The Bambu Lab P3C brings the Swaptek tool changer from the H3C to a smaller, more affordable printer. Each PrintTool has its own nozzle and heating, so the printer swaps tools instead of purging between colours: a material change takes about 6 seconds and wastes far less filament. The Combo comes with five 0.4 mm PrintTools and two free slots, and the built-in AMS 3P keeps your spools in closed compartments, which helps in humid weather. With a 256 × 256 × 260 mm build volume, a 300 °C hardened-steel hot end, a 110 °C bed and HEPA H11 air filtration, it handles PLA, PETG, TPU and fibre-filled filaments. Available now from Black Arrow 3D with delivery across Saudi Arabia.",
       "features": [
         "Swaptek tool changer: 7 slots with 5 PrintTools included, each with its own nozzle and heating",
         "Material switch in about 6 seconds with much less purge waste, according to Bambu Lab",
@@ -523,11 +520,11 @@
           "26.5 kg with the AMS 3P"
         ]
       ],
-      "seoTitle": "Bambu Lab P3C Combo in Saudi Arabia (Pre-Order)",
-      "seoDescription": "Pre-order the Bambu Lab P3C Combo with AMS 3P in Saudi Arabia: Swaptek tool changer with 5 PrintTools, 6-second colour change, 256 mm build. 8,299 SAR.",
+      "seoTitle": "Bambu Lab P3C Combo in Saudi Arabia (Available Now)",
+      "seoDescription": "Buy the Bambu Lab P3C Combo with AMS 3P in Saudi Arabia: Swaptek tool changer with 5 PrintTools, 6-second colour change, 256 mm build. 8,299 SAR.",
       "name_ar": "بامبو لاب P3C كومبو مع AMS 3P",
-      "shortDesc_ar": "تقنية تغيير الأدوات من H3C بنصف السعر: نظام Swaptek بسبع خانات وخمس أدوات طباعة، وتبديل المادة في 6 ثوانٍ، ووحدة AMS 3P مدمجة. متاحة للطلب المسبق.",
-      "description_ar": "تنقل بامبو لاب P3C نظام Swaptek لتغيير الأدوات من طابعة H3C إلى طابعة أصغر وبسعر أقل. لكل أداة طباعة فوهتها وتسخينها الخاص، فتبدّل الطابعة الأداة بدل تنظيف الفوهة بين الألوان: يستغرق تغيير المادة نحو 6 ثوانٍ مع هدر أقل بكثير. تأتي باقة Combo بخمس أدوات طباعة مقاس 0.4 مم وخانتين فارغتين، وتحفظ وحدة AMS 3P المدمجة البكرات في حجرات مغلقة، وهذا مفيد في الأجواء الرطبة. وبحجم طباعة 256 × 256 × 260 مم، وهوت إند من الفولاذ المقسّى حتى 300 °م، وسرير حتى 110 °م، وفلترة هواء HEPA H11، تطبع PLA وPETG وTPU والخامات المقوّاة بالألياف. اطلبها الآن مسبقًا من Black Arrow 3D مع التوصيل لجميع مناطق السعودية.",
+      "shortDesc_ar": "تقنية تغيير الأدوات من H3C بنصف السعر: نظام Swaptek بسبع خانات وخمس أدوات طباعة، وتبديل المادة في 6 ثوانٍ، ووحدة AMS 3P مدمجة. متوفرة الآن.",
+      "description_ar": "تنقل بامبو لاب P3C نظام Swaptek لتغيير الأدوات من طابعة H3C إلى طابعة أصغر وبسعر أقل. لكل أداة طباعة فوهتها وتسخينها الخاص، فتبدّل الطابعة الأداة بدل تنظيف الفوهة بين الألوان: يستغرق تغيير المادة نحو 6 ثوانٍ مع هدر أقل بكثير. تأتي باقة Combo بخمس أدوات طباعة مقاس 0.4 مم وخانتين فارغتين، وتحفظ وحدة AMS 3P المدمجة البكرات في حجرات مغلقة، وهذا مفيد في الأجواء الرطبة. وبحجم طباعة 256 × 256 × 260 مم، وهوت إند من الفولاذ المقسّى حتى 300 °م، وسرير حتى 110 °م، وفلترة هواء HEPA H11، تطبع PLA وPETG وTPU والخامات المقوّاة بالألياف. متوفرة الآن لدى Black Arrow 3D مع التوصيل لجميع مناطق السعودية.",
       "features_ar": [
         "نظام Swaptek لتغيير الأدوات: سبع خانات مع خمس أدوات طباعة، لكل منها فوهة وتسخين خاص",
         "تبديل المادة في نحو 6 ثوانٍ مع هدر أقل بكثير، بحسب بامبو لاب",
@@ -660,7 +657,7 @@
           "Orca-Flashforge (free) or OrcaSlicer on a computer. It connects over Wi-Fi, Ethernet or USB."
         ],
         [
-          "When will my pre-order arrive?",
+          "When will it arrive?",
           "Delivery is expected about 2 weeks after we confirm your order. We confirm the date with you on WhatsApp."
         ],
         [
@@ -686,7 +683,7 @@
           "Orca-Flashforge المجاني أو OrcaSlicer على الكمبيوتر. وتتصل عبر Wi-Fi أو Ethernet أو USB."
         ],
         [
-          "متى يصل طلبي المسبق؟",
+          "متى تصل؟",
           "التسليم المتوقع خلال أسبوعين تقريبًا من تأكيد طلبك، ونؤكد معك الموعد عبر واتساب."
         ],
         [

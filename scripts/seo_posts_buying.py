@@ -930,7 +930,7 @@ POSTS = [
           <p>Saudi homes use 220–230&nbsp;V. Check the printer’s input rating on the spec sheet: the A1 mini, for example, is rated 100–240&nbsp;VAC, 50/60&nbsp;Hz, 150&nbsp;W max. Also check that the plug fits your sockets (many newer Saudi buildings use UK-style three-pin sockets) or plan a good-quality adapter, and use a surge-protected power strip.</p>
 
           <h3>9. Delivery time</h3>
-          <p>From <a href="/3d/">Black Arrow 3D</a> in Dammam, in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–6 business days and Fast delivery 2–3 business days to anywhere in Saudi Arabia. Pre-order items, such as the Bambu Lab P3C right now, ship when stock arrives.</p>
+          <p>From <a href="/3d/">Black Arrow 3D</a> in Dammam, in-stock items ordered before 4&nbsp;pm (Saudi time), Sunday to Thursday, ship the same day. Standard delivery takes 4–6 business days and Fast delivery 2–3 business days to anywhere in Saudi Arabia. Pre-order items, such as the Flashforge AD5X right now, ship when stock arrives.</p>
 
           <h3>10. Warranty</h3>
           <p>Printers carry the manufacturer’s warranty for defects. Ask who helps you with the claim and how the process works. Black Arrow 3D helps customers with warranty claims. Also read the <a href="/3d/returns/">return and exchange policy</a> before ordering.</p>
